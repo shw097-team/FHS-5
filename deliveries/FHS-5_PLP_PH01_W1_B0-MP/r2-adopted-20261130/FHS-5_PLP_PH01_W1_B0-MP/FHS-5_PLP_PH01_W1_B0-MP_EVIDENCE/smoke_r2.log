@@ -1,0 +1,165 @@
+{
+  "run_id": "b0mp-r2-20261130",
+  "checks": [
+    {
+      "label": "W0_HANDOFF",
+      "state": "OK",
+      "bytes": 3859,
+      "sha256": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+      "expected": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5"
+    },
+    {
+      "label": "W0_P8",
+      "state": "OK",
+      "bytes": 136017,
+      "sha256": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+      "expected": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c"
+    },
+    {
+      "label": "W0_CHECKLIST",
+      "state": "OK",
+      "bytes": 39439,
+      "sha256": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+      "expected": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318"
+    },
+    {
+      "label": "W0_CONSUME",
+      "state": "OK",
+      "bytes": 5536,
+      "sha256": "cc872413ef62dde438efdc382994af83645693099d9986b53902a287e6d7166a",
+      "expected": "cc872413ef62dde438efdc382994af83645693099d9986b53902a287e6d7166a"
+    },
+    {
+      "label": "W0_P8_COUNT",
+      "state": "OK",
+      "count": 863
+    },
+    {
+      "label": "W0_CHECKLIST_COUNT",
+      "state": "OK",
+      "count": 44
+    },
+    {
+      "label": "W0_CONSUME_COUNT",
+      "state": "OK",
+      "count": 44
+    },
+    {
+      "label": "g3pack.verify_pack Z1",
+      "state": "OK",
+      "result": {
+        "ok": true,
+        "errors": [],
+        "pack": "<g3pack.Pack object at 0x0000019BD9D14190>",
+        "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+        "tree_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004",
+        "case_set_sha256": "9e5c6a83b719c400c8d38e82156f494de8d3da65e9ccf32cef3c6c2b8dfd8262",
+        "counts": {
+          "files": 5,
+          "assets": 26,
+          "cases": 13,
+          "work_orders": 13
+        }
+      }
+    },
+    {
+      "label": "g3pack.verify_pack Z2",
+      "state": "OK",
+      "result": {
+        "ok": true,
+        "errors": [],
+        "pack": "<g3pack.Pack object at 0x0000019BD9CFF450>",
+        "manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+        "tree_sha256": "957013dd9d1152b5dd259c5d08a068b976ad2b3ef6251a9507128daf75a1bb0c",
+        "case_set_sha256": "a78e689d42265851eba8ea0deb6f125eac4da591c47e49c2f89f610051a16aaf",
+        "counts": {
+          "files": 5,
+          "assets": 25,
+          "cases": 12,
+          "work_orders": 12
+        }
+      }
+    },
+    {
+      "label": "g3pack.select_work_order Z1 W1-API-01",
+      "state": "OK",
+      "result": {
+        "project_id": "FHS-5_PLP",
+        "subject_id": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01",
+        "profile": "GENERIC_CODEX_NATIVE_FIRST",
+        "wave": "W1",
+        "operation_id": "W1-D2",
+        "case_id": "W1-API-01"
+      }
+    },
+    {
+      "label": "tpm.build_contracts Z1",
+      "state": "OK",
+      "result": {
+        "schema": "FHS5.PLP.W1.TPMContracts@2",
+        "profile": "G3-W1",
+        "identity_count": 1,
+        "views": [
+          "PI",
+          "PD",
+          "DEV",
+          "OPS",
+          "TQAEP"
+        ],
+        "permission_state": "NONE_GRANTED"
+      }
+    },
+    {
+      "label": "tpm.review Z1",
+      "state": "OK",
+      "result": {
+        "schema": "FHS5.PLP.W1.TPMReview@2",
+        "reviewer": "independent-readonly",
+        "wrote_bytes": 0,
+        "checks": 256,
+        "findings": [],
+        "finding_count": 0,
+        "first_fail": null,
+        "change_cone": [],
+        "scope_note": "0 defects only means 0 within this scope",
+        "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+      }
+    },
+    {
+      "label": "bridge.inspect Z1",
+      "state": "FAIL",
+      "type": "NFError",
+      "token": "SCHEMA_UNSUPPORTED",
+      "detail": "FHS5.PLP.W1.SourceManifest@2"
+    },
+    {
+      "label": "bridge.inspect B0",
+      "state": "FAIL",
+      "type": "NFError",
+      "token": "SCHEMA_UNSUPPORTED",
+      "detail": "FHS5.PLP.PH01.W1.B0MP.SourceManifest@1"
+    },
+    {
+      "label": "nf_reader.inspect_generic B0",
+      "state": "FAIL",
+      "type": "NFError",
+      "token": "SCHEMA_UNSUPPORTED",
+      "detail": "FHS5.PLP.PH01.W1.B0MP.SourceManifest@1"
+    },
+    {
+      "label": "guide.inspect_guide_request Z1",
+      "state": "FAIL",
+      "type": "NFError",
+      "token": "SCHEMA_UNSUPPORTED",
+      "detail": "FHS5.PLP.W1.SourceManifest@2"
+    },
+    {
+      "label": "tpm.build_contracts B0",
+      "state": "FAIL",
+      "type": "NFError",
+      "token": "SCHEMA_UNSUPPORTED",
+      "detail": "FHS5.PLP.PH01.W1.B0MP.SourceManifest@1"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "positive": {
+    "manifest_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd",
+    "manifest_bytes": 42875,
+    "pack_files": 4,
+    "assets": 22,
+    "source_refs": 43,
+    "work_orders": 25,
+    "target_cases": 11,
+    "adoption": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION",
+    "verdict": "PASS"
+  },
+  "negative_member": "MEMBER_SHA_MISMATCH",
+  "negative_self": "SELF_HASH",
+  "negative_dup": "STRICT_JSON_REJECT",
+  "negative_traversal": "PATH_OUTSIDE_ROOT",
+  "verdict": "PASS"
+}

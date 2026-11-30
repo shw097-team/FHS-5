@@ -1,0 +1,84 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B0MP.AdoptionReceipt@1",
+  "receipt_id": "B0MP-ADOPT-20261130-R2",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "phase": "PH01",
+  "wave": "W1",
+  "batch": "B0",
+  "revision": "r2-adopted-20261130",
+  "decision_source": "Human Owner explicit authorization in this turn (thin PROMPT MISSION/AUTHORITY)",
+  "decision_time": "2026-11-30 Asia/Taipei",
+  "adoption_state": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION",
+  "scope_grant": [
+    "B0 document contract primary use",
+    "B0 construction start"
+  ],
+  "not_granted": [
+    "product effect",
+    "W0/W2/G3/Release promotion",
+    "product ABI switch",
+    "protected OPS",
+    "independent acceptance"
+  ],
+  "supersedes": {
+    "revision": "r1-candidate-20261130",
+    "manifest_sha256": "e8384c9062482061a99f4f426053c69856c07d090892cbf331a753f513c1fc5b",
+    "bytes": 38193
+  },
+  "pack": {
+    "path": "deliveries/FHS-5_PLP_PH01_W1_B0-MP/r2-adopted-20261130/FHS-5_PLP_PH01_W1_B0-MP",
+    "files": [
+      {
+        "path": "00_ORSP_INDEX.md",
+        "bytes": 38693,
+        "sha256": "6dfce39570f96dedcd219526778cfbcbed3a41ab7255131c36bf2d204ebb29dd"
+      },
+      {
+        "path": "01_RECP.md",
+        "bytes": 30859,
+        "sha256": "b567cf4be3813a09dac4830163657b4d54bc1d5900ce070bc05034f9a31d9924"
+      },
+      {
+        "path": "02_OVQP.md",
+        "bytes": 22017,
+        "sha256": "cf5959bbd183187508d57d3711805b347b799cd8e90b1cdf34a749f9aff1198d"
+      },
+      {
+        "path": "03_START_THIN_PROMPT.md",
+        "bytes": 6390,
+        "sha256": "20fb1c01d67e89a2239ebba430b4af3f2661c031515328c177b88c765a793174"
+      },
+      {
+        "path": "04_SOURCE_MANIFEST.json",
+        "bytes": 42875,
+        "sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd"
+      }
+    ],
+    "assets": 22
+  },
+  "verification": {
+    "V1_V5": "PASS_FRESH",
+    "checker": "tools/check_b0mp_r2.py verdict=PASS",
+    "negative": [
+      "MEMBER_SHA_MISMATCH",
+      "SELF_HASH",
+      "STRICT_JSON_REJECT",
+      "PATH_OUTSIDE_ROOT"
+    ],
+    "smoke": "g3pack Z1/Z2 ok; tpm build/review ok; Z1 @2 bridge/guide/consumer SCHEMA_UNSUPPORTED; B0 04 SCHEMA_UNSUPPORTED",
+    "product_execution": "NOT_EXECUTED"
+  },
+  "limits": [
+    "B0 construction contract only",
+    "product canonical/ABI remains the original six files",
+    "per-op product grant still required",
+    "no fake independent"
+  ],
+  "publisher": {
+    "kind": "local CODEX",
+    "principal": "DESKTOP-57EO414\\user",
+    "remote": "PENDING"
+  },
+  "rollback": "input_snapshot/FHS-5_PLP_PH01_W1_B0-MP (local run dir); exact bytes"
+}
