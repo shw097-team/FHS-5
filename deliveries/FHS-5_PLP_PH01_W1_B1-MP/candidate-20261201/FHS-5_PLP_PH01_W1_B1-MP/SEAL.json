@@ -1,0 +1,54 @@
+{
+ "schema": "SST.PLP.B1MP.Seal/1",
+ "members": [
+  {
+   "path": "00_ORSP_INDEX.md",
+   "bytes": 4124,
+   "sha256": "9e1d94aef247934ee6231609a2d6c3f6a5f585a7ea8748b9fb8bc1d110ec9815"
+  },
+  {
+   "path": "01_RECP.md",
+   "bytes": 13764,
+   "sha256": "e6378a10268c80abf479f5667102b8f01a243b745138d142e24a31061a4d1817"
+  },
+  {
+   "path": "02_OVQP.md",
+   "bytes": 14015,
+   "sha256": "7583e6245cf2d71fd7ed17e5ea4cd0137c203ddc588f19e295969dd679da54bf"
+  },
+  {
+   "path": "03_START_THIN_PROMPT.md",
+   "bytes": 1121,
+   "sha256": "fec15136a457af905651a72551f61ebe2c3e4968bfef04bf7890bcef0da0f563"
+  },
+  {
+   "path": "04_SOURCE_MANIFEST.json",
+   "bytes": 3576,
+   "sha256": "fe54a2c15fd4d0440a62e4bc97aa2121266a7fa0631d0f62805c20432e9de2d8"
+  },
+  {
+   "path": "B1_MP_RECEIVE_APPENDIX.md",
+   "bytes": 575,
+   "sha256": "61ee1750558d92c018b4fff2eb30497506d17a13a5bb977fca124b9cc111dfc9"
+  },
+  {
+   "path": "assets/B1_READBACK_r5.json",
+   "bytes": 82895,
+   "sha256": "7b7f45bc78021e3f99b062356a39ea69458bd6e98bc196691b4c36210277d444"
+  },
+  {
+   "path": "assets/REMAINING_ATOMS.json",
+   "bytes": 71108,
+   "sha256": "7eff4e7552aff96a815d53dc82dde4f0b052f27d82f75a2ac1f1495f8ed24ff7"
+  },
+  {
+   "path": "assets/r5_PAYLOAD_MANIFEST.json",
+   "bytes": 10662,
+   "sha256": "c751e76c3cb236004ffcb3fa2b224f9a68212418ff63b221485852d71b21fbda"
+  }
+ ],
+ "member_count": 9,
+ "evidence_digest": "f7cb5dbd2b06f99e05b40f126f2f7b2d1c1cfad3bc686a11ef942846b8aa5d7f",
+ "r5_payload_manifest_sha256": "c751e76c3cb236004ffcb3fa2b224f9a68212418ff63b221485852d71b21fbda",
+ "candidate_state": "CANDIDATE_NOT_ADOPTED"
+}
