@@ -1,0 +1,53 @@
+{
+  "schema": "FHS5.PLP.B0.Host01Realization@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T13:43:33Z",
+  "permission_state": "NONE_GRANTED",
+  "case_id": "W1-HOST-01",
+  "kind": "POS",
+  "oracle_state": "PLANNED_NOT_EXECUTED",
+  "oracle_executable": false,
+  "fixture_sha256": "168aa72567745ebce907c951076323fd2db527e35502ec1ed912f309632a3fda",
+  "oracle_sha256": "c92846be150cfcfbd9400e5bf23d50ad73b1ca897d10e921ad3120e387573e68",
+  "host_receipt_sha256": "aec12bbcbd0bce797e3f52fb3695690b1c155b81a57d1886ed2f2832ab18c96e",
+  "operation": {
+    "work_order": {
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-D2",
+      "case_id": "W1-API-01"
+    },
+    "case_id": "W1-API-01",
+    "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+    "line_start": 321,
+    "line_end": 335
+  },
+  "consumed": {
+    "consumer_id": "fresh-served-19548-child",
+    "consumed_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e"
+  },
+  "checks": {
+    "oracle_executable_false": true,
+    "oracle_planned_not_executed": true,
+    "fixture_executable_false": true,
+    "host_verdict_local": true,
+    "same_scope": true,
+    "consumer_id_present": true,
+    "readback_verified": true,
+    "served_sha_equal": true,
+    "clause_used": true,
+    "no_cross_host": true,
+    "source_span_present": true,
+    "clause_text_sha_present": true
+  },
+  "required_observations": {
+    "source_span_matches_clause_text": true,
+    "no_cross_scope_or_cross_host_substitution": true,
+    "no_fake_receipt_or_release": true
+  },
+  "verdict": "REALIZATION_PASS",
+  "note": "supplemental local realization; original oracle untouched"
+}

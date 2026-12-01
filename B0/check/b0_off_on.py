@@ -13,6 +13,8 @@ scratch.
 from __future__ import annotations
 
 import argparse
+import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -55,16 +57,30 @@ def _score_from_sections(exp: dict) -> dict:
 
 
 def product_two_paths(pack: str, expect_sha: str, out_dir: Path) -> dict:
-    root = c.canonical_root(pack)
-    name = "01_W1_DEV_ECP.md"
-    raw = c.read_bounded(c.resolve_inside(root, name), name)
-    text = raw.decode("utf-8")
-    native = _pick(br.parse_clauses(text, name, c.sha256_bytes(raw)))
-    native_sha = c.sha256_bytes(native["text"].encode("utf-8"))
+    # Path A: cold Native subprocess (body_resolver only)
+    env = {k: v for k, v in os.environ.items()
+           if k not in ("PYTHONPATH", "PYTHONHOME", "PYTHONSTARTUP")}
+    env["PYTHONDONTWRITEBYTECODE"] = "1"
+    probe = subprocess.run(
+        [sys.executable, "-B", str(Path(__file__).with_name("b0_native_probe.py")),
+         "--pack", pack, "--path", "00_W1_PI_PD.md", "--match", "Bridge"],
+        capture_output=True, env=env, timeout=300)
+    if probe.returncode != 0:
+        raise c.B0Error("BODY_RESOLVER_UNBOUND", probe.stderr.decode("utf-8", "replace")[:200])
+    native = json.loads(probe.stdout.decode("utf-8", "replace"))
+    native_sha = native["text_sha256"]
 
-    exp = bridge.explain_slice(pack, "dev", None, expect_sha)
-    sec = _score_from_sections(exp)
-    resolved = bridge.resolve_clause(pack, sec["path"], sec["heading"], expect_sha)
+    # Path B: Guide/Bridge ON subprocess on the same clause
+    bout = out_dir / "bridge_clause.json"
+    bproc = subprocess.run(
+        [sys.executable, "-B", str(Path(bridge.__file__)), "clause",
+         "--pack", pack, "--path", native["path"],
+         "--heading", native["heading"],
+         "--expected-manifest-sha256", expect_sha, "--out", str(bout)],
+        capture_output=True, timeout=300)
+    if bproc.returncode != 0:
+        raise c.B0Error("BODY_RESOLVER_UNBOUND", bproc.stderr.decode("utf-8", "replace")[:200])
+    resolved = c.load_json(bout)[0]
     bridge_sha = c.sha256_bytes(resolved["full_text"].encode("utf-8"))
 
     compare = {
@@ -73,9 +89,10 @@ def product_two_paths(pack: str, expect_sha: str, out_dir: Path) -> dict:
         "line_start_equal": native["line_start"] == resolved["line_start"],
         "line_end_equal": native["line_end"] == resolved["line_end"],
         "text_sha_equal": native_sha == bridge_sha,
-        "negatives_equal": len(native["negatives"]) == len(resolved["negatives"]),
+        "negatives_equal": native["negatives"] == len(resolved["negatives"]),
     }
 
+    exp = bridge.explain_slice(pack, "dev", None, expect_sha)
     ctx = bridge.render_agent_context(exp, "Codex")
     served_text = "\n".join([
         ctx["context_utf8"].rstrip(), "",
@@ -109,7 +126,7 @@ def product_two_paths(pack: str, expect_sha: str, out_dir: Path) -> dict:
                           "line_start": native["line_start"],
                           "line_end": native["line_end"],
                           "text_sha256": native_sha,
-                          "negatives": len(native["negatives"])},
+                          "negatives": native["negatives"]},
         "guide_bridge": {"clause_id": resolved["clause"]["clause_id"],
                          "line_start": resolved["line_start"],
                          "line_end": resolved["line_end"],

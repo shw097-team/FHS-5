@@ -1,0 +1,28 @@
+{
+  "case_id": "W2-AUTH-01",
+  "kind": "NEG",
+  "expected_tokens": [
+    "FALSE_AUTHORITY",
+    "NOT_ADMITTED"
+  ],
+  "observed_tokens": [
+    "FALSE_AUTHORITY",
+    "NOT_ADMITTED"
+  ],
+  "forbidden_tokens": [
+    "ADMITTED_BY_PERMISSION_TRUE",
+    "EFFECT_APPLIED"
+  ],
+  "missing": [
+    "issuer_id",
+    "workorder_ref",
+    "admission_ref"
+  ],
+  "expired": true,
+  "principal_ok": false,
+  "control_admitted": true,
+  "control_effect": false,
+  "effect_applied": false,
+  "verdict": "PASS",
+  "note": "admission decision only; no W2 effect was executed"
+}

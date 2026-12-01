@@ -1,0 +1,260 @@
+{
+  "schema": "FHS5.PLP.B0.TargetedSummary@2",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T13:43:33Z",
+  "permission_state": "NONE_GRANTED",
+  "run_id": "b0-r5-20261201T0520Z",
+  "reuse": {
+    "verdict": "REUSE_VERIFIED",
+    "failed": [],
+    "previous_results_sha256": "5de6584183d033b33971bcb7e102380d631e45cb81acb1c9530a23ee7cc559ec",
+    "q4_reproduction": {
+      "match": true,
+      "expected": "f5867e041a1d45eacccab0f7ca4598480597e3ea77aed87c12f3f078d56313f1",
+      "observed": "f5867e041a1d45eacccab0f7ca4598480597e3ea77aed87c12f3f078d56313f1"
+    }
+  },
+  "c6": {
+    "verdict": "PASS_LOCAL_ALL_SEVEN",
+    "stages": [
+      "Selected",
+      "Loaded",
+      "Installed",
+      "Bound",
+      "Invoked",
+      "ActualServed",
+      "Consumed"
+    ],
+    "operation": {
+      "work_order": {
+        "project_id": "FHS-5_PLP",
+        "subject_id": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01",
+        "profile": "GENERIC_CODEX_NATIVE_FIRST",
+        "wave": "W1",
+        "operation_id": "W1-D2",
+        "case_id": "W1-API-01"
+      },
+      "case_id": "W1-API-01",
+      "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+      "clause_path": "00_W1_PI_PD.md",
+      "clause_heading": "6.3 Bridge 四 API 與 BodyResolver",
+      "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+      "clause_line_start": 321,
+      "clause_line_end": 335,
+      "negatives": 8
+    },
+    "negatives": {
+      "failed_invoke": "BODY_RESOLVER_UNBOUND",
+      "stale_served": "SERVED_STALE",
+      "wrong_digest_consumer": "CONSUMER_UNVERIFIED",
+      "skill_as_loaded": "HOST_PENDING",
+      "stage_out_of_order": "HOST_ABI_DRIFT",
+      "cross_host": "HOST_ABI_DRIFT"
+    },
+    "served_sha256": "8e93ba047162a627d662ccebfd3c8a8e6b1e1a9789866e8dc91ff1fcc9175f7a",
+    "consumed": {
+      "consumer_id": "fresh-served-19548-child",
+      "readback_verified": true,
+      "used_fields": {
+        "subject": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01",
+        "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+        "work_order": "W1-D2",
+        "case_id": "W1-API-01",
+        "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+        "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+        "semantic_rule": "W1-API-01 requires ['inspect_package', 'explain_slice', 'render_agent_context', 'compare_context']",
+        "semantic_ok": true,
+        "clause_text_bytes": 1779,
+        "clause_text_used": true
+      }
+    }
+  },
+  "c7": {
+    "verdict": "PASS_LOCAL",
+    "product_task": {
+      "task": "resolve the same W1-API-01 clause by two product paths and consume it",
+      "native_direct": {
+        "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+        "line_start": 321,
+        "line_end": 335,
+        "text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+        "negatives": 8
+      },
+      "guide_bridge": {
+        "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+        "line_start": 321,
+        "line_end": 335,
+        "text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+        "negatives": 8
+      },
+      "compare": {
+        "clause_id_equal": true,
+        "path_equal": true,
+        "line_start_equal": true,
+        "line_end_equal": true,
+        "text_sha_equal": true,
+        "negatives_equal": true
+      },
+      "consumed": {
+        "consumer_exit": 0,
+        "used_clause": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+        "used_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+        "ok": true
+      },
+      "pass": true
+    },
+    "controls": {
+      "cold_off": {
+        "cold_off": true,
+        "leaked": []
+      },
+      "positive_control": {
+        "imported": true,
+        "state": "OBSERVED"
+      },
+      "env_flag_only": {
+        "schema": "FHS5.W1.R03.OffIsolation.EnvFlagReject@1",
+        "rejected": true,
+        "token": "ENV_FLAG_NOT_EVIDENCE",
+        "marker": "FHS5_B0_EFFECT_ON",
+        "evidence": "none",
+        "env_read": false,
+        "env_written": false,
+        "reason": "A bare environment flag asserts a state; it carries no observation of a real process, path resolution, or byte digest, so it cannot discharge an isolation claim."
+      },
+      "gate": {
+        "off": {
+          "state": "NOT_ADMITTED",
+          "reason": "capability OFF",
+          "wrote": false
+        },
+        "on_test_only": {
+          "state": "APPLIED_TEST_ONLY",
+          "wrote": true,
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r5-20261201T0520Z\\c7\\scratch\\on.txt",
+          "readback": true
+        },
+        "real_scope": {
+          "state": "SCOPE_MISMATCH",
+          "reason": "W1-NF-01",
+          "wrote": false
+        },
+        "canonical_target": {
+          "state": "PATH_OUTSIDE_ROOT",
+          "wrote": false
+        }
+      }
+    },
+    "observer": {
+      "verdict": "PASS",
+      "detected_change": true,
+      "canonical_unchanged": true
+    }
+  },
+  "host01": {
+    "verdict": "REALIZATION_PASS",
+    "checks": {
+      "oracle_executable_false": true,
+      "oracle_planned_not_executed": true,
+      "fixture_executable_false": true,
+      "host_verdict_local": true,
+      "same_scope": true,
+      "consumer_id_present": true,
+      "readback_verified": true,
+      "served_sha_equal": true,
+      "clause_used": true,
+      "no_cross_host": true,
+      "source_span_present": true,
+      "clause_text_sha_present": true
+    },
+    "required_observations": {
+      "source_span_matches_clause_text": true,
+      "no_cross_scope_or_cross_host_substitution": true,
+      "no_fake_receipt_or_release": true
+    }
+  },
+  "c1_supplement": {
+    "ok": true,
+    "token": "HANDOFF_INCOMPLETE",
+    "detail": "missing handoff"
+  },
+  "case_reconciliation": {
+    "w1_original_cases": 13,
+    "w1_copied_into_b0": 9,
+    "w1_reference_only": 4,
+    "w1_copied_actual_executed": 7,
+    "w1_copied_realization": 2,
+    "w2_material_cases_copied": 2,
+    "w2_material_cases_run": 1,
+    "total_run_rows": 14,
+    "verdicts": {
+      "PASS": 8,
+      "REALIZATION_PASS": 3,
+      "NOT_RUN": 3,
+      "FAIL": 0,
+      "OTHER": 0
+    },
+    "decomposition": "13 W1 original = 9 copied + 4 reference-only; 9 copied = 7 actual-executed + 2 realization (API-01 BUILD-02, R3-01 BUILD-03); 4 reference-only = 1 realization (HOST-01 supplemental) + 3 not run (HERMES-01, R3-02, R3-04)",
+    "equation": "8 PASS + 3 REALIZATION_PASS + 3 NOT_RUN = 14 rows = 7 W1 executed + 2 W1 copied realization + 1 W1 reference-only realization (HOST-01) + 3 reference-only NOT_RUN + 1 W2 material (W2-AUTH-01)",
+    "w1_reference_only_realization": 1
+  },
+  "ecp_ledger": {
+    "total_rows": 67,
+    "expected_total": 67,
+    "total_matches_expected": true,
+    "dev_count": 38,
+    "ops_count": 29,
+    "unknown_family_count": 0,
+    "rows_with_observed_field": 0,
+    "rows_with_observed_field_ids": [],
+    "observed_field_key_counts": {},
+    "count_by_author_status": {
+      "CLOSED_AUTHOR_LOCAL": 38,
+      "CLOSED_WITH_NAMED_HOLD": 2,
+      "ORIGINAL_DOMAIN_HOLD": 27
+    },
+    "count_by_original_domain": {
+      "NOT_APPLICABLE": 40,
+      "REQUIRED": 27
+    },
+    "ids_not_found_in_z1_sources": [],
+    "ids_not_found_count": 0,
+    "rows_found_in_z1_sources": 67
+  },
+  "w0_dependency": {
+    "hard": false,
+    "verdicts": {
+      "W0MP-H01": "NOT_HARD",
+      "W0MP-H02": "NOT_HARD",
+      "W0MP-H03": "NOT_HARD",
+      "W0MP-H08": "NOT_HARD"
+    }
+  },
+  "catalog": {
+    "atoms": 130,
+    "applicable": 128,
+    "groups": {
+      "B1-W1-ECP": 67,
+      "B1-W1-CASES": 13,
+      "B1-W1-HOST": 30,
+      "B1-W1-SOD": 1,
+      "B1-W1-PROJ": 1,
+      "B1-W2-EFFECT": 10,
+      "B1-W2-READ": 2,
+      "B1-W0-HOLDS": 4,
+      "B1-W34": 2
+    }
+  },
+  "claims": {
+    "b0_technical_qualification": "PARTIAL_SCOPED",
+    "independent_acceptance": "NOT_ADMITTED",
+    "b1_admission": "PENDING_B1_READBACK",
+    "w1_full_wave": false,
+    "checkpoint_a": false,
+    "release": false,
+    "w2_effect": false
+  },
+  "verdict": "PASS_LOCAL"
+}

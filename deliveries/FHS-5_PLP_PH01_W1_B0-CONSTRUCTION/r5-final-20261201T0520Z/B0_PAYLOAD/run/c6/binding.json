@@ -1,0 +1,23 @@
+{
+  "schema": "FHS5.PLP.B0.HostBinding@2",
+  "host": "CODEX_NATIVE_LOCAL",
+  "entry": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0\\impl\\b0_g3_bridge.py",
+  "entry_sha256": "11d45f9f84b4faa7acdcc14ccdbd704fd4cd7708fc56c8e8335c238ac87cf353",
+  "scope": "W1-NF-01",
+  "pack_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "work_order": {
+    "project_id": "FHS-5_PLP",
+    "subject_id": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "profile": "GENERIC_CODEX_NATIVE_FIRST",
+    "wave": "W1",
+    "operation_id": "W1-D2",
+    "case_id": "W1-API-01"
+  },
+  "case_id": "W1-API-01",
+  "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+  "clause_path": "00_W1_PI_PD.md",
+  "clause_heading": "6.3 Bridge 四 API 與 BodyResolver",
+  "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+  "bound_at": "2026-12-01T13:43:31Z"
+}

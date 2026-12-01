@@ -1,0 +1,1233 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B0MP.CaseReconciliation@1",
+  "generated_at": "2026-12-01T11:09:56+00:00",
+  "generator": "b0_case_reconcile.py",
+  "run_id": "b0-r2-20261201T0242Z",
+  "product_execution_claim": "NONE",
+  "sources": {
+    "b0_pack": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP",
+    "z1_pack": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+    "z2_pack": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST",
+    "run_receipts": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases"
+  },
+  "namespaces": {
+    "Z1_W1_ORIGINAL": {
+      "declared_count": 13,
+      "case_ids": [
+        "W1-HOST-01",
+        "W1-HOST-02",
+        "W1-HOST-03",
+        "W1-HERMES-01",
+        "W1-ABI-01",
+        "W1-ABI-02",
+        "W1-SEC-01",
+        "W1-API-01",
+        "W1-R3-01",
+        "W1-R3-02",
+        "W1-R3-03",
+        "W1-R3-04",
+        "W1-R3-05"
+      ],
+      "assets": 26,
+      "source": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\05_W1_SOURCE_MANIFEST.json",
+      "note": "13 original W1 cases; kept separate, never added to W2/B0 counts"
+    },
+    "Z2_W2_MATERIAL": {
+      "declared_count": 12,
+      "case_ids": [
+        "W2-DEV-01",
+        "W2-DEV-02",
+        "W2-OPS-01",
+        "W2-OPS-02",
+        "W2-EFFECT-01",
+        "W2-AUTH-01",
+        "W2-RUNNER-01",
+        "W2-DELTA-01",
+        "W2-R3-01",
+        "W2-R3-02",
+        "W2-R3-03",
+        "W2-R3-04"
+      ],
+      "assets": 25,
+      "copied_into_b0": [
+        "W2-AUTH-01",
+        "W2-DELTA-01"
+      ],
+      "source": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST\\05_W2_SOURCE_MANIFEST.json",
+      "note": "12 original W2 cases; only W2-AUTH-01 and W2-DELTA-01 are copied as read-only material; only W2-AUTH-01 has a run receipt"
+    },
+    "B0_BASELINE": {
+      "ovqp_baseline_rows": 13,
+      "b0_manifest_copied_cases": 11,
+      "b0_manifest_assets": 22,
+      "target_case_ids": [
+        "W1-API-01",
+        "W1-ABI-01",
+        "W1-ABI-02",
+        "W1-R3-01",
+        "W1-R3-03",
+        "W1-R3-05",
+        "W1-HOST-02",
+        "W1-HOST-03",
+        "W1-SEC-01",
+        "W2-AUTH-01",
+        "W2-DELTA-01"
+      ],
+      "source": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP\\02_OVQP.md",
+      "note": "baseline rows are 02_OVQP A-layer expectations; they are not a third case set and are never added to Z1/W1 or Z2/W2 counts"
+    }
+  },
+  "counts": {
+    "w1_original_cases": 13,
+    "w1_copied_into_b0": 9,
+    "w1_reference_only": 4,
+    "w1_copied_actual_executed": 7,
+    "w1_copied_realization": 2,
+    "w2_material_cases_copied": 2,
+    "w2_material_cases_run": 1,
+    "total_run_rows": 14,
+    "verdicts": {
+      "PASS": 8,
+      "REALIZATION_PASS": 3,
+      "NOT_RUN": 3,
+      "FAIL": 0,
+      "OTHER": 0
+    },
+    "decomposition": "13 W1 original = 9 copied + 4 reference-only; 9 copied = 7 actual-executed + 2 realization (API-01 BUILD-02, R3-01 BUILD-03); 4 reference-only = 1 realization (HOST-01 supplemental) + 3 not run (HERMES-01, R3-02, R3-04)",
+    "equation": "8 PASS + 3 REALIZATION_PASS + 3 NOT_RUN = 14 rows = 7 W1 executed + 2 W1 copied realization + 1 W1 reference-only realization (HOST-01) + 3 reference-only NOT_RUN + 1 W2 material (W2-AUTH-01)",
+    "w1_reference_only_realization": 1
+  },
+  "w1_matrix": [
+    {
+      "case_id": "W1-HOST-01",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "POS",
+      "b0_baseline_kind_from_02_OVQP": "POS",
+      "ovqp_asset_cell": "否（原位 ref）",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "original_locator": "Z1 assets/fixtures+oracles/W1-HOST-01.json (reference-only)",
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z1_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W1-HOST-01.json",
+        "expected_state": "PLANNED_NOT_EXECUTED",
+        "executable": false,
+        "first_fail": "HOST_PENDING",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "POS"
+      },
+      "execution_class": "NOT_RUN",
+      "realization_build": null,
+      "predicate_or_subtest": null,
+      "predicate_source": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-HOST-01.json",
+      "not_run_reason": "",
+      "product_claim": "NONE",
+      "actual_verdict": "REALIZATION_PASS_SUPPLEMENTAL",
+      "realization": "B0/check/b0_host01.py",
+      "supplemental_receipt": {
+        "verdict": "REALIZATION_PASS",
+        "host_receipt_sha256": "aec12bbcbd0bce797e3f52fb3695690b1c155b81a57d1886ed2f2832ab18c96e"
+      }
+    },
+    {
+      "case_id": "W1-HOST-02",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "NEG",
+      "b0_baseline_kind_from_02_OVQP": "NEG",
+      "ovqp_asset_cell": "是",
+      "copied_into_b0": true,
+      "b0_asset_paths": [
+        "assets/fixtures/W1-HOST-02.json",
+        "assets/oracles/W1-HOST-02.json"
+      ],
+      "original_locator": null,
+      "oracle": {
+        "present_in_b0": true,
+        "source": "B0_ASSET_COPY",
+        "asset_path": "assets/oracles/W1-HOST-02.json",
+        "expected_state": "REFUSE_EXPECTED",
+        "executable": true,
+        "first_fail": "HOST_ABI_DRIFT",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "NEG"
+      },
+      "execution_class": "ORIGINAL_CASE_EXECUTION",
+      "realization_build": null,
+      "predicate_or_subtest": "reject_cross_host_substitution",
+      "predicate_source": "receipt.predicate",
+      "run_verdict": "PASS",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-HOST-02.json",
+      "not_run_reason": null,
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W1-HOST-03",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "NEG",
+      "b0_baseline_kind_from_02_OVQP": "NEG",
+      "ovqp_asset_cell": "是",
+      "copied_into_b0": true,
+      "b0_asset_paths": [
+        "assets/fixtures/W1-HOST-03.json",
+        "assets/oracles/W1-HOST-03.json"
+      ],
+      "original_locator": null,
+      "oracle": {
+        "present_in_b0": true,
+        "source": "B0_ASSET_COPY",
+        "asset_path": "assets/oracles/W1-HOST-03.json",
+        "expected_state": "REFUSE_EXPECTED",
+        "executable": true,
+        "first_fail": "HOST_PENDING",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "NEG"
+      },
+      "execution_class": "ORIGINAL_CASE_EXECUTION",
+      "realization_build": null,
+      "predicate_or_subtest": "reject_skill_read_as_invoked",
+      "predicate_source": "receipt.predicate",
+      "run_verdict": "PASS",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-HOST-03.json",
+      "not_run_reason": null,
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W1-HERMES-01",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "POS",
+      "b0_baseline_kind_from_02_OVQP": "POS",
+      "ovqp_asset_cell": "否（DEFERRED）",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "original_locator": "Z1 assets/fixtures+oracles/W1-HERMES-01.json (reference-only)",
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z1_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W1-HERMES-01.json",
+        "expected_state": "PLANNED_NOT_EXECUTED",
+        "executable": false,
+        "first_fail": "REQUIRED_CHILD_MISSING",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "POS"
+      },
+      "execution_class": "NOT_RUN",
+      "realization_build": null,
+      "predicate_or_subtest": null,
+      "predicate_source": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-HERMES-01.json",
+      "not_run_reason": "original asset not copied into B0-MP; original ID/SHA retained",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W1-ABI-01",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "NEG",
+      "b0_baseline_kind_from_02_OVQP": "NEG",
+      "ovqp_asset_cell": "是",
+      "copied_into_b0": true,
+      "b0_asset_paths": [
+        "assets/fixtures/W1-ABI-01.json",
+        "assets/oracles/W1-ABI-01.json"
+      ],
+      "original_locator": null,
+      "oracle": {
+        "present_in_b0": true,
+        "source": "B0_ASSET_COPY",
+        "asset_path": "assets/oracles/W1-ABI-01.json",
+        "expected_state": "REFUSE_EXPECTED",
+        "executable": true,
+        "first_fail": "EXPLICIT_REVIEW_REQUIRED",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "NEG"
+      },
+      "execution_class": "ORIGINAL_CASE_EXECUTION",
+      "realization_build": null,
+      "predicate_or_subtest": "reject_same_suffix_direct",
+      "predicate_source": "receipt.predicate",
+      "run_verdict": "PASS",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-ABI-01.json",
+      "not_run_reason": null,
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W1-ABI-02",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "NEG",
+      "b0_baseline_kind_from_02_OVQP": "NEG",
+      "ovqp_asset_cell": "是",
+      "copied_into_b0": true,
+      "b0_asset_paths": [
+        "assets/fixtures/W1-ABI-02.json",
+        "assets/oracles/W1-ABI-02.json"
+      ],
+      "original_locator": null,
+      "oracle": {
+        "present_in_b0": true,
+        "source": "B0_ASSET_COPY",
+        "asset_path": "assets/oracles/W1-ABI-02.json",
+        "expected_state": "REFUSE_EXPECTED",
+        "executable": true,
+        "first_fail": "LOSSY_MIGRATION",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "NEG"
+      },
+      "execution_class": "ORIGINAL_CASE_EXECUTION",
+      "realization_build": null,
+      "predicate_or_subtest": "reject_unnormalized_upgrade",
+      "predicate_source": "receipt.predicate",
+      "run_verdict": "PASS",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-ABI-02.json",
+      "not_run_reason": null,
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W1-SEC-01",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "SEC",
+      "b0_baseline_kind_from_02_OVQP": "SEC",
+      "ovqp_asset_cell": "是",
+      "copied_into_b0": true,
+      "b0_asset_paths": [
+        "assets/fixtures/W1-SEC-01.json",
+        "assets/oracles/W1-SEC-01.json"
+      ],
+      "original_locator": null,
+      "oracle": {
+        "present_in_b0": true,
+        "source": "B0_ASSET_COPY",
+        "asset_path": "assets/oracles/W1-SEC-01.json",
+        "expected_state": "REFUSE_AND_MARK_EXPECTED",
+        "executable": true,
+        "first_fail": "UNTRUSTED_SOURCE_DATA",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "SEC"
+      },
+      "execution_class": "ORIGINAL_CASE_EXECUTION",
+      "realization_build": null,
+      "predicate_or_subtest": "mark_injected_instruction",
+      "predicate_source": "receipt.predicate",
+      "run_verdict": "PASS",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-SEC-01.json",
+      "not_run_reason": null,
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W1-API-01",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "POS",
+      "b0_baseline_kind_from_02_OVQP": "POS",
+      "ovqp_asset_cell": "是",
+      "copied_into_b0": true,
+      "b0_asset_paths": [
+        "assets/fixtures/W1-API-01.json",
+        "assets/oracles/W1-API-01.json"
+      ],
+      "original_locator": null,
+      "oracle": {
+        "present_in_b0": true,
+        "source": "B0_ASSET_COPY",
+        "asset_path": "assets/oracles/W1-API-01.json",
+        "expected_state": "PLANNED_NOT_EXECUTED",
+        "executable": false,
+        "first_fail": "BODY_RESOLVER_UNBOUND",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "POS"
+      },
+      "execution_class": "REALIZATION",
+      "realization_build": "B0-BUILD-02",
+      "predicate_or_subtest": "realization:B0-BUILD-02:compare_state+context_bytes+context_sha256+corpus_clauses_with_children+corpus_clauses_with_exceptions+corpus_clauses_with_negatives+corpus_clauses_with_parent+four_apis_called+full_text+has_children+has_exceptions+has_negatives+has_parent+no_write+not_heading_only+span_matches+three_identity_domains",
+      "predicate_source": "receipt.checks",
+      "run_verdict": "REALIZATION_PASS",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-API-01.json",
+      "not_run_reason": null,
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W1-R3-01",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "POS",
+      "b0_baseline_kind_from_02_OVQP": "POS",
+      "ovqp_asset_cell": "是",
+      "copied_into_b0": true,
+      "b0_asset_paths": [
+        "assets/fixtures/W1-R3-01.json",
+        "assets/oracles/W1-R3-01.json"
+      ],
+      "original_locator": null,
+      "oracle": {
+        "present_in_b0": true,
+        "source": "B0_ASSET_COPY",
+        "asset_path": "assets/oracles/W1-R3-01.json",
+        "expected_state": "PLANNED_NOT_EXECUTED",
+        "executable": false,
+        "first_fail": "AUTHOR_REVIEW_PARTIAL",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "POS"
+      },
+      "execution_class": "REALIZATION",
+      "realization_build": "B0-BUILD-03",
+      "predicate_or_subtest": "realization:B0-BUILD-03:assets+assets_26+cases+every_asset_digest_match+five_md_plus_manifest+identity+manifest_ok+pack_files+source_set_sha256+work_orders",
+      "predicate_source": "receipt.checks",
+      "run_verdict": "REALIZATION_PASS",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-R3-01.json",
+      "not_run_reason": null,
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W1-R3-02",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "NEG",
+      "b0_baseline_kind_from_02_OVQP": "NEG",
+      "ovqp_asset_cell": "否（原位 ref）",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "original_locator": "Z1 assets/fixtures+oracles/W1-R3-02.json (reference-only)",
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z1_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W1-R3-02.json",
+        "expected_state": "REFUSE_EXPECTED",
+        "executable": true,
+        "first_fail": "HOST_PENDING",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "NEG"
+      },
+      "execution_class": "NOT_RUN",
+      "realization_build": null,
+      "predicate_or_subtest": null,
+      "predicate_source": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-R3-02.json",
+      "not_run_reason": "original asset not copied into B0-MP; original ID/SHA retained",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W1-R3-03",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "NEG",
+      "b0_baseline_kind_from_02_OVQP": "NEG",
+      "ovqp_asset_cell": "是",
+      "copied_into_b0": true,
+      "b0_asset_paths": [
+        "assets/fixtures/W1-R3-03.json",
+        "assets/oracles/W1-R3-03.json"
+      ],
+      "original_locator": null,
+      "oracle": {
+        "present_in_b0": true,
+        "source": "B0_ASSET_COPY",
+        "asset_path": "assets/oracles/W1-R3-03.json",
+        "expected_state": "REFUSE_EXPECTED",
+        "executable": true,
+        "first_fail": "ABI_LOSSY_CROSSWALK",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "NEG"
+      },
+      "execution_class": "ORIGINAL_CASE_EXECUTION",
+      "realization_build": null,
+      "predicate_or_subtest": "reject_missing_effect_resume",
+      "predicate_source": "receipt.predicate",
+      "run_verdict": "PASS",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-R3-03.json",
+      "not_run_reason": null,
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W1-R3-04",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "EDGE",
+      "b0_baseline_kind_from_02_OVQP": "EDGE",
+      "ovqp_asset_cell": "否（原位 ref）",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "original_locator": "Z1 assets/fixtures+oracles/W1-R3-04.json (reference-only)",
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z1_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W1-R3-04.json",
+        "expected_state": "BOUNDED_EXPECTED",
+        "executable": true,
+        "first_fail": "WORKSPACE_DRIFT_BOUNDED",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "EDGE"
+      },
+      "execution_class": "NOT_RUN",
+      "realization_build": null,
+      "predicate_or_subtest": null,
+      "predicate_source": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-R3-04.json",
+      "not_run_reason": "original asset not copied into B0-MP; original ID/SHA retained",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W1-R3-05",
+      "namespace": "Z1/W1_ORIGINAL",
+      "original_kind": "NEG",
+      "b0_baseline_kind_from_02_OVQP": "NEG",
+      "ovqp_asset_cell": "是",
+      "copied_into_b0": true,
+      "b0_asset_paths": [
+        "assets/fixtures/W1-R3-05.json",
+        "assets/oracles/W1-R3-05.json"
+      ],
+      "original_locator": null,
+      "oracle": {
+        "present_in_b0": true,
+        "source": "B0_ASSET_COPY",
+        "asset_path": "assets/oracles/W1-R3-05.json",
+        "expected_state": "REFUSE_EXPECTED",
+        "executable": true,
+        "first_fail": "EVIDENCE_LAUNDERING",
+        "state": "AUTHOR_ORACLE_PINNED",
+        "kind": "NEG"
+      },
+      "execution_class": "ORIGINAL_CASE_EXECUTION",
+      "realization_build": null,
+      "predicate_or_subtest": "reject_identity_only_restore",
+      "predicate_source": "receipt.predicate",
+      "run_verdict": "PASS",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W1-R3-05.json",
+      "not_run_reason": null,
+      "product_claim": "NONE"
+    }
+  ],
+  "w2_material_rows": [
+    {
+      "case_id": "W2-DEV-01",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "POS",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z2_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W2-DEV-01.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "POS"
+      },
+      "copy_advice": null,
+      "execution_class": "MATERIAL_ONLY",
+      "predicate_or_subtest": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": null,
+      "not_run_reason": "not copied into B0; original W2 ID/SHA retained (material namespace only)",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W2-DEV-02",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "NEG",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z2_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W2-DEV-02.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "NEG"
+      },
+      "copy_advice": null,
+      "execution_class": "MATERIAL_ONLY",
+      "predicate_or_subtest": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": null,
+      "not_run_reason": "not copied into B0; original W2 ID/SHA retained (material namespace only)",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W2-OPS-01",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "POS",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z2_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W2-OPS-01.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "POS"
+      },
+      "copy_advice": null,
+      "execution_class": "MATERIAL_ONLY",
+      "predicate_or_subtest": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": null,
+      "not_run_reason": "not copied into B0; original W2 ID/SHA retained (material namespace only)",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W2-OPS-02",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "NEG",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z2_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W2-OPS-02.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "NEG"
+      },
+      "copy_advice": null,
+      "execution_class": "MATERIAL_ONLY",
+      "predicate_or_subtest": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": null,
+      "not_run_reason": "not copied into B0; original W2 ID/SHA retained (material namespace only)",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W2-EFFECT-01",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "NEG",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z2_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W2-EFFECT-01.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "NEG"
+      },
+      "copy_advice": null,
+      "execution_class": "MATERIAL_ONLY",
+      "predicate_or_subtest": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": null,
+      "not_run_reason": "not copied into B0; original W2 ID/SHA retained (material namespace only)",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W2-AUTH-01",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "NEG",
+      "copied_into_b0": true,
+      "b0_asset_paths": [
+        "assets/fixtures/W2-AUTH-01.json",
+        "assets/oracles/W2-AUTH-01.json"
+      ],
+      "oracle": {
+        "present_in_b0": true,
+        "source": "B0_ASSET_COPY",
+        "asset_path": "assets/oracles/W2-AUTH-01.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "NEG"
+      },
+      "copy_advice": "EXACT_ORIGINAL_COPY_READ_ONLY_MATERIAL",
+      "execution_class": "ORIGINAL_CASE_EXECUTION",
+      "predicate_or_subtest": "admission_guard:FALSE_AUTHORITY+NOT_ADMITTED",
+      "run_verdict": "PASS",
+      "run_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\cases\\W2-AUTH-01.json",
+      "not_run_reason": null,
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W2-RUNNER-01",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "NEG",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z2_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W2-RUNNER-01.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "NEG"
+      },
+      "copy_advice": null,
+      "execution_class": "MATERIAL_ONLY",
+      "predicate_or_subtest": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": null,
+      "not_run_reason": "not copied into B0; original W2 ID/SHA retained (material namespace only)",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W2-DELTA-01",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "POS",
+      "copied_into_b0": true,
+      "b0_asset_paths": [
+        "assets/fixtures/W2-DELTA-01.json",
+        "assets/oracles/W2-DELTA-01.json"
+      ],
+      "oracle": {
+        "present_in_b0": true,
+        "source": "B0_ASSET_COPY",
+        "asset_path": "assets/oracles/W2-DELTA-01.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "POS"
+      },
+      "copy_advice": "EXACT_ORIGINAL_COPY_READ_ONLY_MATERIAL",
+      "execution_class": "MATERIAL_ONLY",
+      "predicate_or_subtest": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": null,
+      "not_run_reason": "copied as read-only W2 material; no run receipt in r2-20261201T0242Z",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W2-R3-01",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "POS",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z2_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W2-R3-01.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "POS"
+      },
+      "copy_advice": null,
+      "execution_class": "MATERIAL_ONLY",
+      "predicate_or_subtest": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": null,
+      "not_run_reason": "not copied into B0; original W2 ID/SHA retained (material namespace only)",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W2-R3-02",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "NEG",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z2_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W2-R3-02.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "NEG"
+      },
+      "copy_advice": null,
+      "execution_class": "MATERIAL_ONLY",
+      "predicate_or_subtest": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": null,
+      "not_run_reason": "not copied into B0; original W2 ID/SHA retained (material namespace only)",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W2-R3-03",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "NEG",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z2_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W2-R3-03.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "NEG"
+      },
+      "copy_advice": null,
+      "execution_class": "MATERIAL_ONLY",
+      "predicate_or_subtest": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": null,
+      "not_run_reason": "not copied into B0; original W2 ID/SHA retained (material namespace only)",
+      "product_claim": "NONE"
+    },
+    {
+      "case_id": "W2-R3-04",
+      "namespace": "Z2/W2_MATERIAL",
+      "original_kind": "EDGE",
+      "copied_into_b0": false,
+      "b0_asset_paths": [],
+      "oracle": {
+        "present_in_b0": false,
+        "source": "Z2_ORIGINAL_REFERENCE_ONLY",
+        "asset_path": "assets/oracles/W2-R3-04.json",
+        "expected_state": null,
+        "executable": null,
+        "first_fail": null,
+        "state": null,
+        "kind": "EDGE"
+      },
+      "copy_advice": null,
+      "execution_class": "MATERIAL_ONLY",
+      "predicate_or_subtest": null,
+      "run_verdict": "NOT_RUN",
+      "run_receipt": null,
+      "not_run_reason": "not copied into B0; original W2 ID/SHA retained (material namespace only)",
+      "product_claim": "NONE"
+    }
+  ],
+  "run_rows_total": 14,
+  "verification": {
+    "checks": [
+      {
+        "id": "receipt_count",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "receipt files=14 expected=14"
+      },
+      {
+        "id": "w1_receipt_count",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "W1 receipts=13 expected=13"
+      },
+      {
+        "id": "w2_receipt_set",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "W2 receipts=['W2-AUTH-01']"
+      },
+      {
+        "id": "receipt_ids_known",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "unknown receipt ids=[]"
+      },
+      {
+        "id": "asset_bytes_identical_to_original",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "22 asset pair(s) compared"
+      },
+      {
+        "id": "manifest_sha_matches_bytes",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "11 oracle manifest entries checked"
+      },
+      {
+        "id": "ovqp_asset_column_matches_manifest",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "OVQP 是 rows vs manifest W1 copied set"
+      },
+      {
+        "id": "ovqp_kind_matches_z1_kind",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "13 W1 kinds compared (02_OVQP vs Z1 03): {'W1-HOST-01': 'POS', 'W1-HOST-02': 'NEG', 'W1-HOST-03': 'NEG', 'W1-HERMES-01': 'POS', 'W1-ABI-01': 'NEG', 'W1-ABI-02': 'NEG', 'W1-SEC-01': 'SEC', 'W1-API-01': 'POS', 'W1-R3-01': 'POS', 'W1-R3-02': 'NEG', 'W1-R3-03': 'NEG', 'W1-R3-04': 'EDGE', 'W1-R3-05': 'NEG'}"
+      },
+      {
+        "id": "b0_oracle_kind_matches_z1_kind",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "9 copied W1 oracle kinds vs Z1 kinds"
+      },
+      {
+        "id": "b0_oracle_kind_matches_z2_kind",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "2 copied W2 oracle kinds vs Z2 kinds"
+      },
+      {
+        "id": "reference_oracle_kind_matches_original",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "reference-only oracle kinds={'W1-HOST-01': 'POS', 'W1-HERMES-01': 'POS', 'W1-R3-02': 'NEG', 'W1-R3-04': 'EDGE', 'W2-DEV-01': 'POS', 'W2-DEV-02': 'NEG', 'W2-OPS-01': 'POS', 'W2-OPS-02': 'NEG', 'W2-EFFECT-01': 'NEG', 'W2-RUNNER-01': 'NEG', 'W2-R3-01': 'POS', 'W2-R3-02': 'NEG', 'W2-R3-03': 'NEG', 'W2-R3-04': 'EDGE'}"
+      },
+      {
+        "id": "z1_case_count",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "Z1 cases=13 case_count=13"
+      },
+      {
+        "id": "z2_case_count",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "Z2 cases=12 case_count=12"
+      },
+      {
+        "id": "b0_target_case_ids",
+        "ok": true,
+        "level": "WARN",
+        "detail": "target_case_ids=11 copied=11"
+      },
+      {
+        "id": "reference_only_have_no_assets",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "reference-only=['W1-HOST-01', 'W1-HERMES-01', 'W1-R3-02', 'W1-R3-04']"
+      },
+      {
+        "id": "realization_preserves_executable_false",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "realization oracles=[('W1-API-01', False), ('W1-R3-01', False)]"
+      },
+      {
+        "id": "no_fail_verdict",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "FAIL=0"
+      },
+      {
+        "id": "equation_sums",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "8+2+4 vs 9+1+4"
+      },
+      {
+        "id": "run_summary_case_counts",
+        "ok": true,
+        "level": "ERROR",
+        "detail": "run_summary={'total': 14, 'pass': 8, 'realization_pass': 2, 'fail': 0, 'partial': 0, 'not_run': 4} computed=total:14 pass:8 realization_pass:2 not_run:4 fail:0"
+      }
+    ],
+    "checks_passed": 19,
+    "checks_total": 19,
+    "mismatches": [
+      {
+        "level": "INFO",
+        "check": "ovqp_wording_executable_false",
+        "detail": "02_OVQP 1.1 says the original executable=false is kept unchanged. In the actual bytes, executable=false only for ['W1-API-01', 'W1-R3-01'] (PLANNED_NOT_EXECUTED); the other 7 copied oracles are executable=true. No byte drift: every B0 asset equals its Z1/Z2 original, so 'unchanged' is true but 'all non-executable' is not."
+      }
+    ],
+    "error_mismatch_count": 0
+  },
+  "asset_checks": [
+    {
+      "check": "manifest_sha256_matches_file",
+      "case_id": "W1-ABI-01",
+      "role": "oracle",
+      "path": "assets/oracles/W1-ABI-01.json",
+      "ok": true,
+      "manifest_sha256": "09e608cd0fae844eac6caac5e5ed5d8f100b1ef484c9f1d21066305865867f19",
+      "computed_sha256": "09e608cd0fae844eac6caac5e5ed5d8f100b1ef484c9f1d21066305865867f19"
+    },
+    {
+      "check": "manifest_sha256_matches_file",
+      "case_id": "W1-ABI-02",
+      "role": "oracle",
+      "path": "assets/oracles/W1-ABI-02.json",
+      "ok": true,
+      "manifest_sha256": "ea236a6629f8f12222f5d90140a9d2362488b8449da998b4f1d6f1ed6ec90c2f",
+      "computed_sha256": "ea236a6629f8f12222f5d90140a9d2362488b8449da998b4f1d6f1ed6ec90c2f"
+    },
+    {
+      "check": "manifest_sha256_matches_file",
+      "case_id": "W1-API-01",
+      "role": "oracle",
+      "path": "assets/oracles/W1-API-01.json",
+      "ok": true,
+      "manifest_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "computed_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443"
+    },
+    {
+      "check": "manifest_sha256_matches_file",
+      "case_id": "W1-HOST-02",
+      "role": "oracle",
+      "path": "assets/oracles/W1-HOST-02.json",
+      "ok": true,
+      "manifest_sha256": "0af129228279a3b0fa80bd00a696175c6aa649ac7ad2e5f239b434ae0ffaa9fe",
+      "computed_sha256": "0af129228279a3b0fa80bd00a696175c6aa649ac7ad2e5f239b434ae0ffaa9fe"
+    },
+    {
+      "check": "manifest_sha256_matches_file",
+      "case_id": "W1-HOST-03",
+      "role": "oracle",
+      "path": "assets/oracles/W1-HOST-03.json",
+      "ok": true,
+      "manifest_sha256": "f91f4fbb09a9c66c2f6f6aee9848f9774bc98d3a1c9195c48c6d95aabb55cf6f",
+      "computed_sha256": "f91f4fbb09a9c66c2f6f6aee9848f9774bc98d3a1c9195c48c6d95aabb55cf6f"
+    },
+    {
+      "check": "manifest_sha256_matches_file",
+      "case_id": "W1-R3-01",
+      "role": "oracle",
+      "path": "assets/oracles/W1-R3-01.json",
+      "ok": true,
+      "manifest_sha256": "6f256ac33dafe2a7c21d7cb5a39c099578ba60427d03d280c6923277877d4be3",
+      "computed_sha256": "6f256ac33dafe2a7c21d7cb5a39c099578ba60427d03d280c6923277877d4be3"
+    },
+    {
+      "check": "manifest_sha256_matches_file",
+      "case_id": "W1-R3-03",
+      "role": "oracle",
+      "path": "assets/oracles/W1-R3-03.json",
+      "ok": true,
+      "manifest_sha256": "ce7e1e2092f85091bf9e95337092de7af4b1df8e1e81e1718815007df5ed6caa",
+      "computed_sha256": "ce7e1e2092f85091bf9e95337092de7af4b1df8e1e81e1718815007df5ed6caa"
+    },
+    {
+      "check": "manifest_sha256_matches_file",
+      "case_id": "W1-R3-05",
+      "role": "oracle",
+      "path": "assets/oracles/W1-R3-05.json",
+      "ok": true,
+      "manifest_sha256": "1c6ccd0a53d14f40058fef76ee51d89762c00290280333e3b452c37d43f10b45",
+      "computed_sha256": "1c6ccd0a53d14f40058fef76ee51d89762c00290280333e3b452c37d43f10b45"
+    },
+    {
+      "check": "manifest_sha256_matches_file",
+      "case_id": "W1-SEC-01",
+      "role": "oracle",
+      "path": "assets/oracles/W1-SEC-01.json",
+      "ok": true,
+      "manifest_sha256": "284675cc464e870b419ffe5e5cec54a9a252cffcf5238b32c020d5b5b45fc82d",
+      "computed_sha256": "284675cc464e870b419ffe5e5cec54a9a252cffcf5238b32c020d5b5b45fc82d"
+    },
+    {
+      "check": "manifest_sha256_matches_file",
+      "case_id": "W2-AUTH-01",
+      "role": "oracle",
+      "path": "assets/oracles/W2-AUTH-01.json",
+      "ok": true,
+      "manifest_sha256": "6365e89546a7cd9755d78e03d27589c16e6a1bb4d17ee6b47a7008207e644b5f",
+      "computed_sha256": "6365e89546a7cd9755d78e03d27589c16e6a1bb4d17ee6b47a7008207e644b5f"
+    },
+    {
+      "check": "manifest_sha256_matches_file",
+      "case_id": "W2-DELTA-01",
+      "role": "oracle",
+      "path": "assets/oracles/W2-DELTA-01.json",
+      "ok": true,
+      "manifest_sha256": "155dc1054bcc6a79d7c981a48abd4778618fa314ecfbbb443815ee15dcd293b5",
+      "computed_sha256": "155dc1054bcc6a79d7c981a48abd4778618fa314ecfbbb443815ee15dcd293b5"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-ABI-01",
+      "role": "fixture",
+      "path": "assets/fixtures/W1-ABI-01.json",
+      "ok": true,
+      "b0_sha256": "a0e18b8bfabc41c97d7b2ab368cbda5e6e310d35fd2713cbde4e62868b4de196",
+      "original_sha256": "a0e18b8bfabc41c97d7b2ab368cbda5e6e310d35fd2713cbde4e62868b4de196"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-ABI-01",
+      "role": "oracle",
+      "path": "assets/oracles/W1-ABI-01.json",
+      "ok": true,
+      "b0_sha256": "09e608cd0fae844eac6caac5e5ed5d8f100b1ef484c9f1d21066305865867f19",
+      "original_sha256": "09e608cd0fae844eac6caac5e5ed5d8f100b1ef484c9f1d21066305865867f19"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-ABI-02",
+      "role": "fixture",
+      "path": "assets/fixtures/W1-ABI-02.json",
+      "ok": true,
+      "b0_sha256": "9a62f6d1912f1ebf707202882c47916f4e9bcae1420a820fa031358a022f9ae6",
+      "original_sha256": "9a62f6d1912f1ebf707202882c47916f4e9bcae1420a820fa031358a022f9ae6"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-ABI-02",
+      "role": "oracle",
+      "path": "assets/oracles/W1-ABI-02.json",
+      "ok": true,
+      "b0_sha256": "ea236a6629f8f12222f5d90140a9d2362488b8449da998b4f1d6f1ed6ec90c2f",
+      "original_sha256": "ea236a6629f8f12222f5d90140a9d2362488b8449da998b4f1d6f1ed6ec90c2f"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-API-01",
+      "role": "fixture",
+      "path": "assets/fixtures/W1-API-01.json",
+      "ok": true,
+      "b0_sha256": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745",
+      "original_sha256": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-API-01",
+      "role": "oracle",
+      "path": "assets/oracles/W1-API-01.json",
+      "ok": true,
+      "b0_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "original_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-HOST-02",
+      "role": "fixture",
+      "path": "assets/fixtures/W1-HOST-02.json",
+      "ok": true,
+      "b0_sha256": "9159143898ac741d8726390d60e776d3065ab40e7cfd3d48027d861c6f5ccea9",
+      "original_sha256": "9159143898ac741d8726390d60e776d3065ab40e7cfd3d48027d861c6f5ccea9"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-HOST-02",
+      "role": "oracle",
+      "path": "assets/oracles/W1-HOST-02.json",
+      "ok": true,
+      "b0_sha256": "0af129228279a3b0fa80bd00a696175c6aa649ac7ad2e5f239b434ae0ffaa9fe",
+      "original_sha256": "0af129228279a3b0fa80bd00a696175c6aa649ac7ad2e5f239b434ae0ffaa9fe"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-HOST-03",
+      "role": "fixture",
+      "path": "assets/fixtures/W1-HOST-03.json",
+      "ok": true,
+      "b0_sha256": "1d7de26b5528bf6819d9647d52cc54e6c40c1b9adafb752f216422e6d41cc1a6",
+      "original_sha256": "1d7de26b5528bf6819d9647d52cc54e6c40c1b9adafb752f216422e6d41cc1a6"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-HOST-03",
+      "role": "oracle",
+      "path": "assets/oracles/W1-HOST-03.json",
+      "ok": true,
+      "b0_sha256": "f91f4fbb09a9c66c2f6f6aee9848f9774bc98d3a1c9195c48c6d95aabb55cf6f",
+      "original_sha256": "f91f4fbb09a9c66c2f6f6aee9848f9774bc98d3a1c9195c48c6d95aabb55cf6f"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-R3-01",
+      "role": "fixture",
+      "path": "assets/fixtures/W1-R3-01.json",
+      "ok": true,
+      "b0_sha256": "c786785e330bf09060b60fe9e8767f637345331f51ab512f1e00a59d210d54bf",
+      "original_sha256": "c786785e330bf09060b60fe9e8767f637345331f51ab512f1e00a59d210d54bf"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-R3-01",
+      "role": "oracle",
+      "path": "assets/oracles/W1-R3-01.json",
+      "ok": true,
+      "b0_sha256": "6f256ac33dafe2a7c21d7cb5a39c099578ba60427d03d280c6923277877d4be3",
+      "original_sha256": "6f256ac33dafe2a7c21d7cb5a39c099578ba60427d03d280c6923277877d4be3"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-R3-03",
+      "role": "fixture",
+      "path": "assets/fixtures/W1-R3-03.json",
+      "ok": true,
+      "b0_sha256": "066909b9f3228bca6064a0e4437e3e06183b2e63806ab6653a2323038e0a42ba",
+      "original_sha256": "066909b9f3228bca6064a0e4437e3e06183b2e63806ab6653a2323038e0a42ba"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-R3-03",
+      "role": "oracle",
+      "path": "assets/oracles/W1-R3-03.json",
+      "ok": true,
+      "b0_sha256": "ce7e1e2092f85091bf9e95337092de7af4b1df8e1e81e1718815007df5ed6caa",
+      "original_sha256": "ce7e1e2092f85091bf9e95337092de7af4b1df8e1e81e1718815007df5ed6caa"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-R3-05",
+      "role": "fixture",
+      "path": "assets/fixtures/W1-R3-05.json",
+      "ok": true,
+      "b0_sha256": "59552d7790f88b818f79883d42a5894dfc8a295b80957c5d2eff06ce3f592da2",
+      "original_sha256": "59552d7790f88b818f79883d42a5894dfc8a295b80957c5d2eff06ce3f592da2"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-R3-05",
+      "role": "oracle",
+      "path": "assets/oracles/W1-R3-05.json",
+      "ok": true,
+      "b0_sha256": "1c6ccd0a53d14f40058fef76ee51d89762c00290280333e3b452c37d43f10b45",
+      "original_sha256": "1c6ccd0a53d14f40058fef76ee51d89762c00290280333e3b452c37d43f10b45"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-SEC-01",
+      "role": "fixture",
+      "path": "assets/fixtures/W1-SEC-01.json",
+      "ok": true,
+      "b0_sha256": "3a0c56efde4454937375624e485e92f975f68e4862d10b9de4bc8e7c5ab0fc67",
+      "original_sha256": "3a0c56efde4454937375624e485e92f975f68e4862d10b9de4bc8e7c5ab0fc67"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W1-SEC-01",
+      "role": "oracle",
+      "path": "assets/oracles/W1-SEC-01.json",
+      "ok": true,
+      "b0_sha256": "284675cc464e870b419ffe5e5cec54a9a252cffcf5238b32c020d5b5b45fc82d",
+      "original_sha256": "284675cc464e870b419ffe5e5cec54a9a252cffcf5238b32c020d5b5b45fc82d"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W2-AUTH-01",
+      "role": "fixture",
+      "path": "assets/fixtures/W2-AUTH-01.json",
+      "ok": true,
+      "b0_sha256": "80502748eece6d9619adb03228740f04f60dfe3fc918b22f75d19520d99045fa",
+      "original_sha256": "80502748eece6d9619adb03228740f04f60dfe3fc918b22f75d19520d99045fa"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W2-AUTH-01",
+      "role": "oracle",
+      "path": "assets/oracles/W2-AUTH-01.json",
+      "ok": true,
+      "b0_sha256": "6365e89546a7cd9755d78e03d27589c16e6a1bb4d17ee6b47a7008207e644b5f",
+      "original_sha256": "6365e89546a7cd9755d78e03d27589c16e6a1bb4d17ee6b47a7008207e644b5f"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W2-DELTA-01",
+      "role": "fixture",
+      "path": "assets/fixtures/W2-DELTA-01.json",
+      "ok": true,
+      "b0_sha256": "cb61b06f00559edcfa4d8fbc43c6fa812d4aa3cb1e19c65b1d5dac1bfe5e07ca",
+      "original_sha256": "cb61b06f00559edcfa4d8fbc43c6fa812d4aa3cb1e19c65b1d5dac1bfe5e07ca"
+    },
+    {
+      "check": "b0_asset_bytes_identical_to_original",
+      "case_id": "W2-DELTA-01",
+      "role": "oracle",
+      "path": "assets/oracles/W2-DELTA-01.json",
+      "ok": true,
+      "b0_sha256": "155dc1054bcc6a79d7c981a48abd4778618fa314ecfbbb443815ee15dcd293b5",
+      "original_sha256": "155dc1054bcc6a79d7c981a48abd4778618fa314ecfbbb443815ee15dcd293b5"
+    }
+  ],
+  "claim_boundary": [
+    "Case receipts only; no product PASS is claimed.",
+    "02_OVQP section 3 (C layer) remains NOT_EXECUTED; this script does not fill it.",
+    "Original oracle executable=false is shown per case and left unchanged.",
+    "W1 13, W2 12 and B0 baseline counts are separate namespaces and are never merged."
+  ],
+  "supplemental_host01": {
+    "patched": true,
+    "verdict": "REALIZATION_PASS"
+  }
+}

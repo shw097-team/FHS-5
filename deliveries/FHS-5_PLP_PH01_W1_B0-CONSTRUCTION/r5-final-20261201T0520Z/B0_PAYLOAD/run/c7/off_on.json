@@ -1,0 +1,85 @@
+{
+  "schema": "FHS5.PLP.B0.OffOn@2",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T13:43:33Z",
+  "permission_state": "NONE_GRANTED",
+  "action": "two_product_paths_plus_controls",
+  "product_task": {
+    "task": "resolve the same W1-API-01 clause by two product paths and consume it",
+    "native_direct": {
+      "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+      "line_start": 321,
+      "line_end": 335,
+      "text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+      "negatives": 8
+    },
+    "guide_bridge": {
+      "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+      "line_start": 321,
+      "line_end": 335,
+      "text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+      "negatives": 8
+    },
+    "compare": {
+      "clause_id_equal": true,
+      "path_equal": true,
+      "line_start_equal": true,
+      "line_end_equal": true,
+      "text_sha_equal": true,
+      "negatives_equal": true
+    },
+    "consumed": {
+      "consumer_exit": 0,
+      "used_clause": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+      "used_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+      "ok": true
+    },
+    "pass": true
+  },
+  "controls": {
+    "cold_off": {
+      "cold_off": true,
+      "leaked": []
+    },
+    "positive_control": {
+      "imported": true,
+      "state": "OBSERVED"
+    },
+    "env_flag_only": {
+      "schema": "FHS5.W1.R03.OffIsolation.EnvFlagReject@1",
+      "rejected": true,
+      "token": "ENV_FLAG_NOT_EVIDENCE",
+      "marker": "FHS5_B0_EFFECT_ON",
+      "evidence": "none",
+      "env_read": false,
+      "env_written": false,
+      "reason": "A bare environment flag asserts a state; it carries no observation of a real process, path resolution, or byte digest, so it cannot discharge an isolation claim."
+    },
+    "gate": {
+      "off": {
+        "state": "NOT_ADMITTED",
+        "reason": "capability OFF",
+        "wrote": false
+      },
+      "on_test_only": {
+        "state": "APPLIED_TEST_ONLY",
+        "wrote": true,
+        "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r5-20261201T0520Z\\c7\\scratch\\on.txt",
+        "readback": true
+      },
+      "real_scope": {
+        "state": "SCOPE_MISMATCH",
+        "reason": "W1-NF-01",
+        "wrote": false
+      },
+      "canonical_target": {
+        "state": "PATH_OUTSIDE_ROOT",
+        "wrote": false
+      }
+    }
+  },
+  "controls_meaning": "isolation/OFF/ON only; the product POS is the two-path clause result",
+  "product_effect": "NOT_ADMITTED",
+  "real_grant_present": false,
+  "verdict": "PASS_LOCAL"
+}

@@ -66,6 +66,16 @@ def main(argv=None) -> int:
         print(json.dumps({"result": "REJECT", "token": "CONSUMER_UNVERIFIED",
                           "detail": f"clause text sha {got}"}))
         return 2
+    rules = {"W1-API-01": ["inspect_package", "explain_slice",
+                           "render_agent_context", "compare_context"]}
+    need = rules.get(used.get("case_id"), [])
+    hits = [w for w in need if w in clause_text]
+    if need and len(hits) != len(need):
+        print(json.dumps({"result": "REJECT", "token": "CONSUMER_UNVERIFIED",
+                          "detail": "semantic miss " + ",".join(set(need) - set(hits))}))
+        return 2
+    used["semantic_rule"] = f"{used.get('case_id')} requires {need}" if need else "none"
+    used["semantic_ok"] = True
     used["clause_text_bytes"] = len(clause_text.encode("utf-8"))
     used["clause_text_used"] = True
     out = Path(a.out_dir)

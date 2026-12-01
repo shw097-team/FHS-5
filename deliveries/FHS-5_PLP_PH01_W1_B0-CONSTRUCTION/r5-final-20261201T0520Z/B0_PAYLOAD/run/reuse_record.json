@@ -1,0 +1,74 @@
+{
+  "schema": "FHS5.PLP.B0.ReuseRecord@2",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T13:43:31Z",
+  "permission_state": "NONE_GRANTED",
+  "previous_payload": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r4-final-20261201T0440Z\\B0_PAYLOAD",
+  "previous_manifest_sha256": "ea9294a6e31fc112f8577f17648fabecb2a50c02906afa50f6f36369123ce3dd",
+  "previous_results_sha256": "5de6584183d033b33971bcb7e102380d631e45cb81acb1c9530a23ee7cc559ec",
+  "verdict": "REUSE_VERIFIED",
+  "criteria": [
+    {
+      "criterion": "manifest_sha_matches",
+      "ok": true,
+      "detail": "ea9294a6e31fc112f8577f17648fabecb2a50c02906afa50f6f36369123ce3dd"
+    },
+    {
+      "criterion": "manifest_schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "criterion": "member_count",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "criterion": "member_paths_unique",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "criterion": "members_digest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "criterion": "member_set_sha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "criterion": "results_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "criterion": "results_sha_matches",
+      "ok": true,
+      "detail": "5de6584183d033b33971bcb7e102380d631e45cb81acb1c9530a23ee7cc559ec"
+    },
+    {
+      "criterion": "results_schema",
+      "ok": true,
+      "detail": "FHS5.PLP.B0.TargetedSummary@2"
+    },
+    {
+      "criterion": "pins_subject",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "criterion": "pins_scope",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "criterion": "q4_context_reproduced",
+      "ok": true,
+      "detail": "f5867e041a1d45eacccab0f7ca4598480597e3ea77aed87c12f3f078d56313f1"
+    }
+  ],
+  "failed": [],
+  "decision": "REUSE_VERIFIED: same bytes/pins/scope/schema"
+}

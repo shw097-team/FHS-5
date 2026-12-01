@@ -33,6 +33,14 @@ STAGES = ["Selected", "Loaded", "Installed", "Bound", "Invoked",
 W0_HOLDS = ["W0MP-H01", "W0MP-H02", "W0MP-H03", "W0MP-H08"]
 W2_READ = ["W2-AUTH-01", "W2-DELTA-01"]
 
+# Native adjudication of the 40 original-domain N/A ECP rows.  The original
+# tag is not a B1 exclusion by itself: most are Native core controls.  Only
+# rows whose obligation is explicitly another host/tooling are deferred.
+NA_DEFER = {
+    "OPS-POST-04": "OTHER_HOST_DEFER (Hermes 3 child rows)",
+    "OPS-RB-01": "HOST_TOOLING_DEFER (container probe, not the Native CODEX entry)",
+}
+
 
 def sha(p) -> str:
     return c.sha256_file(p)
@@ -51,52 +59,66 @@ def build_catalog(z1: str, z2: str, b0_root: str, ecp_ledger: str) -> dict:
     atoms = []
 
     def add(aid, group, kind, predicate, applies=True, reason="", owner="",
-            authority="", entry="", oracle="", extra=None):
+            authority="", entry="", oracle="", extra=None, source="Z1",
+            source_pin=""):
         atoms.append({
             "id": aid, "group": group, "kind": kind, "predicate": predicate,
             "subject": "FHS-5_PLP/W1", "scope": "W1-NF-01",
             "applies": applies, "applicability_reason": reason,
             "owner": owner, "authority": authority, "entry": entry,
             "oracle": oracle, "dedup_key": f"FHS-5_PLP/W1|{kind}|{predicate}|W1-NF-01",
+            "source": source, "source_pin": source_pin,
             **(extra or {}),
         })
 
-    # 67 ECP: only original_domain=REQUIRED applies now; NA is reasoned-NA.
+    z1_pin = sha(z1 / "05_W1_SOURCE_MANIFEST.json")
+    z2_pin = sha(z2 / "05_W2_SOURCE_MANIFEST.json")
+    b0_pin = sha(b0 / "04_SOURCE_MANIFEST.json")
+
+    # 67 ECP: adjudicate every original-domain N/A row for Native.
     for rid, r in sorted(rows.items()):
-        applies = r.get("original_domain") == "REQUIRED"
-        add(f"W1-ECP:{rid}", "B1-W1-ECP", "ECP", rid, applies,
-            "" if applies else "REASONED_NA_ORIGINAL_DOMAIN_NOT_APPLICABLE",
+        if r.get("original_domain") == "REQUIRED":
+            applies, reason = True, "ORIGINAL_DOMAIN_REQUIRED"
+        elif rid in NA_DEFER:
+            applies, reason = False, NA_DEFER[rid]
+        else:
+            applies, reason = True, "NA_ORIGINAL_DOMAIN_ADJUDICATED_NATIVE_CORE_CONTROL"
+        add(f"W1-ECP:{rid}", "B1-W1-ECP", "ECP", rid, applies, reason,
             "W1 Case Owner", "W1 full-wave grant",
             "W1/check/run_cases_nf.py",
-            f"Z1 05 {z1man.get('manifest_self_hash', '')}",
+            f"Z1 05 {z1_pin}",
             {"original_domain": r.get("original_domain"),
-             "author_status": r.get("author_status")})
+             "author_status": r.get("author_status"),
+             "adjudication": "DEFER" if not applies else "NATIVE_REQUIRED"},
+            source="Z1", source_pin=z1_pin)
 
     # 13 W1 cases
     for case in z1man.get("cases") or []:
         cid = case.get("case_id")
         add(f"W1-CASE:{cid}", "B1-W1-CASES", "CASE", cid, True, "",
             "W1 Case Owner", "Oracle realization freeze or original acceptance",
-            "B0/impl/b0_case_runner.py", f"Z1 05 {sha(z1 / '05_W1_SOURCE_MANIFEST.json')}")
+            "B0/impl/b0_case_runner.py", f"Z1 05 {z1_pin}",
+            source="Z1", source_pin=z1_pin)
 
     # 21 host cells + 9 child
     for h in HOSTS:
         for st in STAGES:
             add(f"HOST:{h}:{st}", "B1-W1-HOST", "HOST", f"{h}/{st}", True, "",
                 "Host Owner", "Host entry + served raw", "W1/impl/host_facade.py",
-                "W1-HOST-01..03")
+                "W1-HOST-01..03", source="Z1", source_pin=z1_pin)
     for i in range(1, 10):
         add(f"HOST-CHILD:{i:02d}", "B1-W1-HOST", "HOST_CHILD", f"child-{i:02d}",
             True, "", "Host Owner", "child raw", "W1/check/run_host_nf.py",
-            "W1-HERMES-01")
+            "W1-HERMES-01", source="Z1", source_pin=z1_pin)
 
     add("W1-SOD:distinct-principal", "B1-W1-SOD", "SOD",
         "distinct Checker/Consumer principal", True, "", "Human Owner",
-        "B0-U05", "B0/check/b0_harness.py", "02_OVQP §2.4")
+        "B0-U05", "B0/check/b0_harness.py", "02_OVQP §2.4",
+        source="B0", source_pin=b0_pin)
     add("W1-PROJ:S5-switch", "B1-W1-PROJ", "PROJECTION",
         "3+2 shadow to canonical S5", True, "", "PLP Owner",
         "separate S5 adoption", "B0/impl/b0_b0mp_projection.py",
-        "Z1 05 digest_contract")
+        "Z1 05 digest_contract", source="Z1", source_pin=z1_pin)
 
     for case in z2man.get("cases") or []:
         cid = case.get("case_id")
@@ -107,16 +129,16 @@ def build_catalog(z1: str, z2: str, b0_root: str, ecp_ledger: str) -> dict:
             "W2 Owner" if read_only else "Original Issuer",
             "READ/DRAFT" if read_only else "W2-05/W2-06 ISSUED grant",
             "B0/impl/b0_case_consumer.py w2-read" if read_only else "W1/check/w2_receiver.py",
-            f"Z2 05 {sha(z2 / '05_W2_SOURCE_MANIFEST.json')}")
+            f"Z2 05 {z2_pin}", source="Z2", source_pin=z2_pin)
 
     for h in W0_HOLDS:
         add(f"W0-HOLD:{h}", "B1-W0-HOLDS", "W0_HOLD", h, True, "",
             "W0 Case Owner", "W0 remediation", "G3_20261127 w0_close",
-            "W0 P8 1b4bbcc9...")
+            "W0 P8 1b4bbcc9...", source="W0", source_pin="W0_P8_1b4bbcc9")
 
     for w in ("W3", "W4"):
         add(f"{w}:program", "B1-W34", "WAVE", w, True, "", "PLP Release Owner",
-            f"{w} admission", "N/A", "N/A")
+            f"{w} admission", "N/A", "N/A", source="NONE", source_pin="")
 
     groups = {}
     for a in atoms:
@@ -239,7 +261,8 @@ def _claims(by_path: dict) -> dict:
 
 
 # ------------------------------------------------------------------ set math
-def _compute(catalog: dict, claims: dict, subject: str, scope: str) -> dict:
+def _compute(catalog: dict, claims: dict, subject: str, scope: str,
+             invalid: set | None = None) -> dict:
     if subject != catalog.get("subject") or scope != catalog.get("scope"):
         raise c.B0Error("SCOPE_MISMATCH", f"{subject}/{scope}")
     atoms = catalog.get("atoms") or []
@@ -248,10 +271,10 @@ def _compute(catalog: dict, claims: dict, subject: str, scope: str) -> dict:
     applicable = [a for a in atoms if a.get("applies")]
     v_b0 = set(claims)
     v_existing: set = set()  # nothing promoted without same-position raw pins
-    I: set = set()
+    I = set(invalid or ())
     remaining = [a for a in applicable
-                 if a["id"] not in v_b0 and a["id"] not in v_existing
-                 and a["id"] not in I]
+                 if a["id"] in I
+                 or (a["id"] not in v_b0 and a["id"] not in v_existing)]
     dedup = {}
     for a in remaining:
         dedup.setdefault(a["dedup_key"], a)
@@ -270,6 +293,47 @@ def _compute(catalog: dict, claims: dict, subject: str, scope: str) -> dict:
         "excluded_na": [{"id": a["id"], "reason": a["applicability_reason"]}
                         for a in atoms if not a.get("applies")],
     }
+
+
+def _validate_claims(by_path: dict, claims: dict) -> None:
+    for atom, claim in claims.items():
+        ev = (claim or {}).get("evidence") or ""
+        rel = ev.split("#", 1)[0]
+        if not rel or rel not in by_path:
+            raise c.B0Error("CLAIM_UNSUPPORTED", f"{atom}:{ev}")
+
+
+def _root_under(root: Path, allowed: list[Path]) -> bool:
+    for a in allowed:
+        try:
+            root.relative_to(a)
+            return True
+        except ValueError:
+            continue
+    return False
+
+
+def _invalidations(catalog: dict, z1: str | None, z2: str | None,
+                   b0_root: str | None, w0_p8: str | None) -> dict:
+    current = {}
+    if z1:
+        current["Z1"] = sha(os.path.join(z1, "05_W1_SOURCE_MANIFEST.json"))
+    if z2:
+        current["Z2"] = sha(os.path.join(z2, "05_W2_SOURCE_MANIFEST.json"))
+    if b0_root:
+        current["B0"] = sha(os.path.join(b0_root, "04_SOURCE_MANIFEST.json"))
+    if w0_p8:
+        current["W0"] = sha(w0_p8)
+    invalid = set()
+    changed = {}
+    for a in catalog.get("atoms") or []:
+        src = a.get("source")
+        if src in current and a.get("source_pin") and \
+                current[src] != a.get("source_pin"):
+            invalid.add(a["id"])
+            changed.setdefault(src, {"catalog": a["source_pin"], "current": current[src]})
+    return {"I": invalid, "changed_sources": changed,
+            "computed": bool(current)}
 
 
 def _counter_tests(catalog: dict, claims: dict, comp: dict) -> list[dict]:
@@ -308,6 +372,23 @@ def _counter_tests(catalog: dict, claims: dict, comp: dict) -> list[dict]:
         except c.B0Error as exc:
             out.append({"name": name, "pass": exc.token == "SCOPE_MISMATCH",
                         "token": exc.token})
+    # 5. a claim that points at no verified member is refused
+    try:
+        _validate_claims({}, {"X": {"evidence": "run/absent.json"}})
+        out.append({"name": "false_claim", "pass": False, "error": "accepted"})
+    except c.B0Error as exc:
+        out.append({"name": "false_claim", "pass": exc.token == "CLAIM_UNSUPPORTED",
+                    "token": exc.token})
+    # 6. a non-empty invalidation set re-enters the remaining set
+    if comp["v_b0"]:
+        victim = sorted(comp["v_b0"])[0]
+        r_i = _compute(catalog, claims, catalog["subject"], catalog["scope"],
+                       invalid={victim})
+        out.append({"name": "non_empty_I", "pass": victim in
+                    {a["id"] for a in r_i["remaining"]}, "atom": victim})
+    # 7. a root outside the allowed set is refused
+    out.append({"name": "root_outside",
+                "pass": not _root_under(Path("C:/outside"), [Path("C:/allowed")])})
     return out
 
 
@@ -339,9 +420,23 @@ def freeze(payload_root: str, out_manifest: str | None = None) -> dict:
             "manifest_sha256": c.sha256_file(target)}
 
 
-def read(payload_root: str, manifest: str | None = None) -> dict:
+def read(payload_root: str, manifest: str | None = None,
+         expect_manifest_sha: str | None = None,
+         expect_subject: str | None = None,
+         expect_scope: str | None = None,
+         allowed_roots: list[str] | None = None,
+         z1: str | None = None, z2: str | None = None,
+         b0_root: str | None = None, w0_p8: str | None = None) -> dict:
     root = c.canonical_root(payload_root)
     mpath = Path(manifest) if manifest else root / "PAYLOAD_MANIFEST.json"
+    raw_manifest = mpath.read_bytes()
+    actual_manifest_sha = c.sha256_bytes(raw_manifest)
+    if expect_manifest_sha and actual_manifest_sha != expect_manifest_sha:
+        raise c.B0Error("MANIFEST_PIN_MISMATCH",
+                        f"{actual_manifest_sha} != {expect_manifest_sha}")
+    roots = [c.canonical_root(p) for p in (allowed_roots or [])]
+    if roots and not _root_under(root, roots):
+        raise c.B0Error("ROOT_OUTSIDE_ALLOWED", str(root))
     man, by_path, vmeta = _verify_payload(root, mpath)
     cat_m = _pick(by_path, ["run/required_catalog.json", "required_catalog.json"])
     if not cat_m:
@@ -349,15 +444,27 @@ def read(payload_root: str, manifest: str | None = None) -> dict:
     catalog = c.strict_json(cat_m["raw"], "required_catalog.json")
     if catalog.get("schema") != "FHS5.PLP.B0.B1Catalog@1":
         raise c.B0Error("UNKNOWN_SCHEMA", str(catalog.get("schema")))
+    if expect_subject and catalog.get("subject") != expect_subject:
+        raise c.B0Error("SUBJECT_MISMATCH", catalog.get("subject"))
+    if expect_scope and catalog.get("scope") != expect_scope:
+        raise c.B0Error("SCOPE_MISMATCH", catalog.get("scope"))
     got = _claims(by_path)
     claims, meta = got["claims"], got["meta"]
-    comp = _compute(catalog, claims, catalog["subject"], catalog["scope"])
+    _validate_claims(by_path, claims)
+    inv = _invalidations(catalog, z1, z2, b0_root, w0_p8)
+    comp = _compute(catalog, claims, catalog["subject"], catalog["scope"],
+                    invalid=inv["I"])
     tests = _counter_tests(catalog, claims, comp)
     return c.receipt(
         "FHS5.PLP.B1.Readback@2",
         action="fresh_b1_set_algebra_read",
         payload_root=str(root),
         payload_manifest_sha256=vmeta["manifest_sha256"],
+        external_manifest_pin=expect_manifest_sha,
+        root_containment=("CHECKED" if roots else "NOT_PROVIDED"),
+        expected_subject=expect_subject, expected_scope=expect_scope,
+        invalidations={"I": sorted(inv["I"]), "changed_sources":
+                       inv["changed_sources"], "computed": inv["computed"]},
         member_count=man["member_count"],
         member_set_sha256=man["member_set_sha256"],
         verified=True,
@@ -404,6 +511,14 @@ def main(argv=None) -> int:
     d = sub.add_parser("read")
     d.add_argument("--payload-root", required=True)
     d.add_argument("--manifest")
+    d.add_argument("--expect-manifest-sha256")
+    d.add_argument("--expect-subject", default="FHS-5_PLP/W1")
+    d.add_argument("--expect-scope", default="W1-NF-01")
+    d.add_argument("--allowed-root", action="append", default=[])
+    d.add_argument("--z1")
+    d.add_argument("--z2")
+    d.add_argument("--b0-root")
+    d.add_argument("--w0-p8")
     d.add_argument("--out")
     args = ap.parse_args(argv)
     try:
@@ -418,7 +533,10 @@ def main(argv=None) -> int:
         if args.cmd == "freeze":
             res = freeze(args.payload_root, args.out_manifest)
         else:
-            res = read(args.payload_root, args.manifest)
+            res = read(args.payload_root, args.manifest,
+                       args.expect_manifest_sha256, args.expect_subject,
+                       args.expect_scope, args.allowed_root,
+                       args.z1, args.z2, args.b0_root, args.w0_p8)
     except c.B0Error as exc:
         c.emit(exc.as_dict(), getattr(args, "out", None))
         return 2

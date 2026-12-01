@@ -1,0 +1,26 @@
+{
+  "schema": "FHS5.PLP.B0.ServedConsumed@2",
+  "consumer_id": "offon-consumer-19548",
+  "action": "use_named_clause_workorder_case",
+  "target": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+  "used_fields": {
+    "subject": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "work_order": "W1-D2",
+    "case_id": "W1-API-01",
+    "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+    "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+    "semantic_rule": "W1-API-01 requires ['inspect_package', 'explain_slice', 'render_agent_context', 'compare_context']",
+    "semantic_ok": true,
+    "clause_text_bytes": 1779,
+    "clause_text_used": true
+  },
+  "served_sha256": "5e8167e5c9e0c5a1d385b5c9b85363dc2fddb61981fe50f89ac62579c4dc5b4c",
+  "consumed_sha256": "247e082c6f9b8a2a93c2c869a0d0fe096e4dc8bfb5456ab78ba6ba21e9c643e5",
+  "readback_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r5-20261201T0520Z\\c7\\product\\consumed\\served_readback.md",
+  "readback_sha256": "247e082c6f9b8a2a93c2c869a0d0fe096e4dc8bfb5456ab78ba6ba21e9c643e5",
+  "readback_verified": true,
+  "parsed_not_hashed_only": true,
+  "permission_state": "NONE_GRANTED"
+}

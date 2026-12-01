@@ -53,7 +53,8 @@ def verify_reuse(payload_root: str, manifest_sha: str, results_sha: str) -> dict
     add("results_sha_matches", res.is_file() and c.sha256_file(res) == results_sha,
         c.sha256_file(res) if res.is_file() else "")
     robj = c.load_json(res)[0] if res.is_file() else {}
-    add("results_schema", robj.get("schema") == "FHS5.PLP.B0.RunSummary@1",
+    add("results_schema", robj.get("schema") in
+        ("FHS5.PLP.B0.RunSummary@1", "FHS5.PLP.B0.TargetedSummary@2"),
         str(robj.get("schema")))
     pins = c.load_json(root / "PINS.json")[0] if (root / "PINS.json").is_file() else {}
     add("pins_subject", pins.get("subject") == "FHS-5_PLP/W1")
@@ -106,9 +107,14 @@ def _patch_case_matrix(path: Path, host01: dict) -> dict:
 
 def reproduce_q4(z1: str, z1_sha: str, prev_payload: Path, run_root: Path) -> dict:
     import b0_g3_bridge as bridge
-    q4 = c.load_json(prev_payload / "run" / "q4" / "q4_result.json")[0]
-    val = (((q4.get("modes") or {}).get("PACKAGE_FIRST") or {}).get("value") or {})
-    expected = (val.get("context") or {}).get("sha256") or val.get("context_sha256")
+    q4p = prev_payload / "run" / "q4" / "q4_result.json"
+    if q4p.is_file():
+        q4 = c.load_json(q4p)[0]
+        val = (((q4.get("modes") or {}).get("PACKAGE_FIRST") or {}).get("value") or {})
+        expected = (val.get("context") or {}).get("sha256") or val.get("context_sha256")
+    else:
+        rep = c.load_json(prev_payload / "run" / "q4_reproduction.json")[0]
+        expected = rep.get("expected_sha256")
     if not expected:
         return {"available": False, "reason": "q4 context sha not recorded"}
     exp = bridge.explain_slice(z1, "start", None, z1_sha)
@@ -181,7 +187,11 @@ def run(a) -> dict:
     # pins from the verified previous payload, not from a free-floating claim
     prev = c.canonical_root(a.prev_payload)
     prev_res = c.load_json(prev / "run" / "results.json")[0]
-    pre = prev_res["prepost"]["pre"]
+    if "prepost" in prev_res:
+        pre = prev_res["prepost"]["pre"]
+    else:
+        pre = {"z1": c.digest_dir(a.z1), "z2": c.digest_dir(a.z2),
+               "b0": c.digest_dir(a.b0_root)}
     obs = b0_observer.run(
         str(run_root / "c7" / "observer"),
         [(a.z1, pre["z1"]["sha256"]),

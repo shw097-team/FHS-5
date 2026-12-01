@@ -121,6 +121,11 @@ def run(pack: str, out_dir: str, expect_sha: str, work_id: str) -> dict:
     cp = subprocess.run(argv, capture_output=True, timeout=300)
     if cp.returncode != 0:
         raise c.B0Error("HOST_ABI_DRIFT", "clause invoke failed")
+    inv = c.load_json(out / "invoke_clause.json")[0]
+    if inv.get("clause", {}).get("clause_id") != clause["clause"]["clause_id"]:
+        raise c.B0Error("HOST_ABI_DRIFT", "invoke clause id drift")
+    clause_text = inv["full_text"]
+    clause_sha = sha_bytes(clause_text.encode("utf-8"))
     hf.record(led, "CODEX", "Invoked", {
         "argv": argv, "exit": cp.returncode,
         "stdout_sha256": sha_bytes(cp.stdout), "stderr_sha256": sha_bytes(cp.stderr),
