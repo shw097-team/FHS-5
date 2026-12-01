@@ -1,0 +1,46 @@
+{
+  "schema": "FHS5.PLP.B0.PublicationReadbackAfterPush@2",
+  "run_id": "b0-r4-20261201T0440Z",
+  "generated_at": "2026-12-01T05:00:00Z",
+  "state": "PUSHED_VERIFIED",
+  "remote": "https://github.com/shw097-team/FHS-5.git",
+  "branch": "codex/w1-b0-r2-20261201",
+  "base_commit": "f9a2a87b0fb02835fde32cc1bf4c46235019d889",
+  "pushed_commits": [
+    {"commit": "77ccd2ce64d02ec8eb62ad64d236718ef4568cc8", "role": "r2 content"},
+    {"commit": "5a4f60252d784650e792957cda8800b3c5859706", "role": "r2 publication record",
+     "tree": "1dc9c6c2b1ddd019b930dd1dad383b8b760275f5"},
+    {"commit": "ee4fe029437bdfd19e13515914405c15d9355186", "role": "r3 targeted content",
+     "tree": "0be5262bc96fa3efc431e628fc808286613c50e4"},
+    {"commit": "22e11872d08eb1eb0ac70836a6ba71a3b0013ea0", "role": "r3 publication record",
+     "tree": "3b76fb11a2b68b3335c34c86b4399cbc307d18fa"},
+    {"commit": "1b6ef183cb0e6892b4688ff03e16fdb1a70f209e", "role": "r4 final content",
+     "tree": "06ea55a7775183b3fa534ee384de1e133d56e06e",
+     "readback": {"remote_sha_matches_local": true,
+                  "fetched_tree_matches_local": true,
+                  "r4_delivery_files": 71,
+                  "b0_files": 22,
+                  "openspec_files": 4}}
+  ],
+  "head_commit_at_readback": "1b6ef183cb0e6892b4688ff03e16fdb1a70f209e",
+  "head_tree_at_readback": "06ea55a7775183b3fa534ee384de1e133d56e06e",
+  "followup": "this file is added by a documentation commit after the verified content commit; verify the final head with git ls-remote",
+  "commands_used": [
+    "git push origin codex/w1-b0-r2-20261201",
+    "git ls-remote origin refs/heads/codex/w1-b0-r2-20261201",
+    "git fetch origin codex/w1-b0-r2-20261201",
+    "git rev-parse FETCH_HEAD^{tree}"
+  ],
+  "credential_channel": "temporary git credential store under %TEMP%, removed immediately; token never printed or committed",
+  "force_push": false,
+  "main_modified": false,
+  "pr_created": false,
+  "pr_note": "incremental review base should be codex/w0-w2-g3-native-20261127",
+  "payloads": {
+    "r2": "654d76d2c5a898f8cd6bb97631164f8e3521bb77f39edb24c580216b4ffc38da",
+    "r3": "176f6b021153e23715b2dfa02b38dc20133718c575529ab56d3901c81f9648b7",
+    "r4": "ea9294a6e31fc112f8577f17648fabecb2a50c02906afa50f6f36369123ce3dd"
+  },
+  "b1": {"remaining_atoms": 75, "v_b0": 15, "readback_ok": true},
+  "not_claimed": ["release", "checkpoint A", "W1 full wave", "independent acceptance"]
+}
