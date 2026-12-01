@@ -1,0 +1,100 @@
+{
+  "schema": "FHS5.PLP.B0.GuideVerifiedPair@1",
+  "state": "PARK_NO_DELTA",
+  "nine_keys": {
+    "A": {
+      "subject": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "source_sha": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "repo_head": "f9a2a87b0fb02835fde32cc1bf4c46235019d889",
+      "host_id": "CODEX_NATIVE_LOCAL:DESKTOP-57EO414",
+      "policy_epoch": "UNBOUND",
+      "oracle_sha": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "world_raw_sha": "451ab66f845f697a285ebe9f826cccace29ac1ddbf56ccc5819ee7288996ea4e",
+      "first_fail": "NONE"
+    },
+    "B": {
+      "subject": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "source_sha": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "repo_head": "f9a2a87b0fb02835fde32cc1bf4c46235019d889",
+      "host_id": "CODEX_NATIVE_LOCAL:DESKTOP-57EO414",
+      "policy_epoch": "UNBOUND",
+      "oracle_sha": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "world_raw_sha": "451ab66f845f697a285ebe9f826cccace29ac1ddbf56ccc5819ee7288996ea4e",
+      "first_fail": "NONE"
+    }
+  },
+  "changed_keys": [],
+  "delta": {
+    "schema": "FHS5.PLP.W1.GuideDelta@1",
+    "state": "PARK_NO_DELTA",
+    "candidate": true,
+    "note": "nine keys identical; PARK is a candidate, not an automatic close",
+    "before": {
+      "subject": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "source_sha": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "repo_head": "f9a2a87b0fb02835fde32cc1bf4c46235019d889",
+      "host_id": "CODEX_NATIVE_LOCAL:DESKTOP-57EO414",
+      "policy_epoch": "UNBOUND",
+      "oracle_sha": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "world_raw_sha": "451ab66f845f697a285ebe9f826cccace29ac1ddbf56ccc5819ee7288996ea4e",
+      "first_fail": "NONE"
+    },
+    "after": {
+      "subject": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "source_sha": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "repo_head": "f9a2a87b0fb02835fde32cc1bf4c46235019d889",
+      "host_id": "CODEX_NATIVE_LOCAL:DESKTOP-57EO414",
+      "policy_epoch": "UNBOUND",
+      "oracle_sha": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "world_raw_sha": "451ab66f845f697a285ebe9f826cccace29ac1ddbf56ccc5819ee7288996ea4e",
+      "first_fail": "NONE"
+    },
+    "changed_keys": [],
+    "verifier_receipt": {
+      "verified": true,
+      "evidence": [
+        {
+          "side": "A",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\period_a_probe.json",
+          "sha256": "cf94badc276fc85916fad464663aa2e3ca170326d37d30a9b6c579d0d3fe9997"
+        },
+        {
+          "side": "B",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\period_b_probe.json",
+          "sha256": "29f5c9f76f196f126497f5b215105036f208a6a2c50621033fa8efadebd0a7fa"
+        }
+      ],
+      "candidate_sha": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "evidence_sha": "759135857d6ce5314ff572db46de2adeff96198ca166433ac88ead44ffb5d952"
+    }
+  },
+  "period_ids": [
+    "ad0c08154a7843d59f42360832d4d3c8",
+    "13de87e3e28d4a86aeced5a29efdcc9b"
+  ],
+  "evidence_checked": [
+    [
+      {
+        "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\period_a_probe.json",
+        "sha256": "cf94badc276fc85916fad464663aa2e3ca170326d37d30a9b6c579d0d3fe9997",
+        "recorded": "cf94badc276fc85916fad464663aa2e3ca170326d37d30a9b6c579d0d3fe9997",
+        "match": true
+      }
+    ],
+    [
+      {
+        "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\period_b_probe.json",
+        "sha256": "29f5c9f76f196f126497f5b215105036f208a6a2c50621033fa8efadebd0a7fa",
+        "recorded": "29f5c9f76f196f126497f5b215105036f208a6a2c50621033fa8efadebd0a7fa",
+        "match": true
+      }
+    ]
+  ],
+  "verified": true,
+  "independence_note": "same OS principal (B0-U05): AUTHOR_SELF_CHECK, not independent checker",
+  "park_candidate": true
+}

@@ -1,0 +1,28 @@
+{
+  "case_id": "W1-R3-01",
+  "kind": "POS",
+  "oracle_state": "PLANNED_NOT_EXECUTED",
+  "oracle_executable": false,
+  "realization": "B0-BUILD-03 (pack identity re-read)",
+  "checks": {
+    "manifest_ok": true,
+    "pack_files": 5,
+    "assets": 26,
+    "cases": 13,
+    "work_orders": 13,
+    "five_md_plus_manifest": true,
+    "assets_26": true,
+    "every_asset_digest_match": true,
+    "source_set_sha256": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+    "identity": {
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "wave_id": "W1",
+      "batch_id": "FHS-5/W1",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST"
+    }
+  },
+  "verdict": "REALIZATION_PASS",
+  "note": "5 md + 1 manifest + 26 assets re-read; original oracle untouched"
+}

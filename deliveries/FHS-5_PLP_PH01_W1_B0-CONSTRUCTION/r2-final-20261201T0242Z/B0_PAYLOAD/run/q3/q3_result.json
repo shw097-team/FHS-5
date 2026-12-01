@@ -1,0 +1,126 @@
+{
+  "schema": "FHS5.PLP.B0.Q3@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T02:06:18Z",
+  "permission_state": "NONE_GRANTED",
+  "inspect": {
+    "subject_id": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "counts": {
+      "files": 5,
+      "assets": 26,
+      "cases": 13,
+      "work_orders": 13
+    },
+    "digest_domains": {
+      "source_set_sha256": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+      "manifest_identity_sha256": "2212abb76a42fca2f408364e6cc3324054d3a0d506b726c15de78516f3193aad",
+      "package_tree_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004",
+      "context_identity_sha256": null
+    },
+    "read_only": true,
+    "wrote_bytes": 0
+  },
+  "explain": {
+    "sections": 83,
+    "full_body_bytes": 108505,
+    "span_checked": true
+  },
+  "clause": {
+    "path": "01_W1_DEV_ECP.md",
+    "heading": "2｜38 個原 DEV ECP ID：逐原義 Native 承接",
+    "line_start": 120,
+    "line_end": 168,
+    "has_parent": false,
+    "children": 0,
+    "negatives": 40,
+    "exceptions": 0,
+    "span_matches": true
+  },
+  "context": {
+    "sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3",
+    "bytes": 130603,
+    "untrusted_markers": [
+      {
+        "path": "03_W1_TQAEP.md",
+        "heading": "G3-0 13 原案（原 kind）",
+        "marker": "UNTRUSTED_SOURCE_DATA"
+      },
+      {
+        "path": "03_W1_TQAEP.md",
+        "heading": "1｜13 原 Case（fixture/oracle 真 bytes；產品 `NOT_RUN`）",
+        "marker": "UNTRUSTED_SOURCE_DATA"
+      }
+    ]
+  },
+  "compare_self": "PARK_NO_DELTA_CANDIDATE",
+  "negatives": {
+    "..\\04": {
+      "ok": false,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "backslash path"
+    },
+    "../04_SOURCE_MANIFEST.json": {
+      "ok": false,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "dot segment"
+    },
+    "C:/Windows/win.ini": {
+      "ok": false,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "drive or ADS path"
+    },
+    "//server/share/x": {
+      "ok": false,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "UNC path"
+    },
+    "04_SOURCE_MANIFEST.json:ads": {
+      "ok": false,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "drive or ADS path"
+    },
+    "a\\b": {
+      "ok": false,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "backslash path"
+    },
+    "symlink": {
+      "ok": false,
+      "token": "NOT_FORCED",
+      "detail": "OS refused link creation: [WinError 1314] 用戶端沒有這項特殊權限。: 'C:\\\\Projects\\\\Agent_Workspace\\\\FHS-5_Workspace\\\\B0_WORK\\\\r2-20261201T0242Z\\\\q3\\\\outside_secret.txt' -> 'C:\\\\Projects\\\\Agent_Workspace\\\\FHS-5_Workspace\\\\B0_WORK\\\\r2-20261201T0242Z\\\\q3\\\\scratch\\\\link.txt'"
+    },
+    "junction": {
+      "ok": false,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "link/reparse at jlink"
+    },
+    "dup_json": {
+      "ok": false,
+      "token": "STRICT_JSON_REJECT",
+      "detail": "dup.json: duplicate keys ['a']"
+    },
+    "nan_json": {
+      "ok": false,
+      "token": "STRICT_JSON_REJECT",
+      "detail": "non-finite NaN"
+    },
+    "oversize": {
+      "ok": false,
+      "token": "OVERSIZE_FILE",
+      "detail": "big.txt: 8388609"
+    },
+    "heading_only": {
+      "ok": false,
+      "token": "BODY_RESOLVER_UNBOUND",
+      "detail": "heading_only.md#Empty: heading only"
+    },
+    "unknown_heading": {
+      "ok": false,
+      "token": "BODY_RESOLVER_UNBOUND",
+      "detail": "01_W1_DEV_ECP.md#no-such-heading-xyz"
+    }
+  },
+  "verdict": "PASS"
+}

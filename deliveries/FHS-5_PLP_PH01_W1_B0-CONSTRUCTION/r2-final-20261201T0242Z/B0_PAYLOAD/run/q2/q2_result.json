@@ -1,0 +1,88 @@
+{
+  "schema": "FHS5.PLP.B0.Q2@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T02:06:18Z",
+  "permission_state": "NONE_GRANTED",
+  "contracts": {
+    "z1": {
+      "profile": "G3-W1",
+      "views": {
+        "PI": {
+          "count": null,
+          "ids": 0
+        },
+        "PD": {
+          "count": null,
+          "ids": 0
+        },
+        "DEV": {
+          "count": 38,
+          "ids": 38
+        },
+        "OPS": {
+          "count": 29,
+          "ids": 29
+        },
+        "TQAEP": {
+          "count": 13,
+          "ids": 0
+        }
+      },
+      "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+    },
+    "z2": {
+      "profile": "G3-W2",
+      "views": {
+        "PI": {
+          "count": null,
+          "ids": 0
+        },
+        "PD": {
+          "count": null,
+          "ids": 0
+        },
+        "DEV": {
+          "count": 7,
+          "ids": 7
+        },
+        "OPS": {
+          "count": 6,
+          "ids": 6
+        },
+        "TQAEP": {
+          "count": 12,
+          "ids": 0
+        }
+      },
+      "manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0"
+    }
+  },
+  "review": {
+    "z1": {
+      "checks": 256,
+      "findings": 0,
+      "wrote_bytes": 0
+    },
+    "z2": {
+      "checks": 384,
+      "findings": 0,
+      "wrote_bytes": 0
+    }
+  },
+  "injected_review": {
+    "findings": [
+      "R-002",
+      "R-009"
+    ],
+    "has_missing_B": true,
+    "has_subject_mutation": true,
+    "wrote_bytes": 0
+  },
+  "trace": {
+    "state": "TRACE_COMPLETE",
+    "nodes": 116,
+    "edges": 408,
+    "dangling": []
+  },
+  "verdict": "PASS"
+}

@@ -1,0 +1,143 @@
+{
+  "schema": "FHS5.PLP.B0.Identity@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T02:06:18Z",
+  "permission_state": "NONE_GRANTED",
+  "repo_root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201",
+  "git": {
+    "head": {
+      "cmd": [
+        "git",
+        "-C",
+        "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": "f9a2a87b0fb02835fde32cc1bf4c46235019d889",
+      "stderr": ""
+    },
+    "tree": {
+      "cmd": [
+        "git",
+        "-C",
+        "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201",
+        "rev-parse",
+        "HEAD^{tree}"
+      ],
+      "exit": 0,
+      "stdout": "06655eae8d3a80eed522dd32acd31f3e861f5ccc",
+      "stderr": ""
+    },
+    "branch": {
+      "cmd": [
+        "git",
+        "-C",
+        "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201",
+        "rev-parse",
+        "--abbrev-ref",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": "codex/w1-b0-r2-20261201",
+      "stderr": ""
+    },
+    "status": {
+      "cmd": [
+        "git",
+        "-C",
+        "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201",
+        "status",
+        "--porcelain=v2"
+      ],
+      "exit": 0,
+      "stdout": "? B0/",
+      "stderr": ""
+    },
+    "remote": {
+      "cmd": [
+        "git",
+        "-C",
+        "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201",
+        "remote",
+        "-v"
+      ],
+      "exit": 0,
+      "stdout": "origin\thttps://github.com/shw097-team/FHS-5.git (fetch)\norigin\thttps://github.com/shw097-team/FHS-5.git (push)",
+      "stderr": ""
+    }
+  },
+  "principal": {
+    "whoami": {
+      "cmd": [
+        "whoami"
+      ],
+      "exit": 0,
+      "stdout": "desktop-57eo414\\user",
+      "stderr": ""
+    },
+    "acl": {
+      "cmd": [
+        "icacls",
+        "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201"
+      ],
+      "exit": 0,
+      "stdout": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201 DESKTOP-57EO414\\CodexSandboxUsers:(I)(OI)(CI)(M)\n                                                                     S-1-5-21-2939360458-3831534895-2828434169-1755235887:(I)(OI)(CI)(M)\n                                                                     BUILTIN\\Administrators:(I)(OI)(CI)(F)\n                                                                     NT AUTHORITY\\SYSTEM:(I)(OI)(CI)(F)\n                                                                     BUILTIN\\Users:(I)(OI)(CI)(RX)\n                                                                     NT AUTHORITY\\Authenticated Users:(I)(M)\n                                                                     NT AUTHORITY\\Authenticated Users:(I)(OI)(CI)(IO)(M)\n\nSuccessfully processed 1 files; Failed processing 0 files",
+      "stderr": ""
+    }
+  },
+  "platform": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "os": "Windows-10-10.0.26200-SP0",
+    "node": {
+      "cmd": [
+        "node",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "v24.19.0",
+      "stderr": ""
+    }
+  },
+  "b0_files": {
+    "00_ORSP_INDEX.md": {
+      "bytes": 38693,
+      "sha256": "6dfce39570f96dedcd219526778cfbcbed3a41ab7255131c36bf2d204ebb29dd"
+    },
+    "01_RECP.md": {
+      "bytes": 30859,
+      "sha256": "b567cf4be3813a09dac4830163657b4d54bc1d5900ce070bc05034f9a31d9924"
+    },
+    "02_OVQP.md": {
+      "bytes": 22017,
+      "sha256": "cf5959bbd183187508d57d3711805b347b799cd8e90b1cdf34a749f9aff1198d"
+    },
+    "03_START_THIN_PROMPT.md": {
+      "bytes": 6390,
+      "sha256": "20fb1c01d67e89a2239ebba430b4af3f2661c031515328c177b88c765a793174"
+    },
+    "04_SOURCE_MANIFEST.json": {
+      "bytes": 42875,
+      "sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd"
+    }
+  },
+  "z1": {
+    "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+    "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+  },
+  "z2": {
+    "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST",
+    "manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0"
+  },
+  "expected": {
+    "z1": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "z2": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0"
+  },
+  "declared_gaps": {
+    "policy_epoch": "UNBOUND",
+    "protected_effect_grant": "ABSENT",
+    "distinct_checker_principal": "ABSENT",
+    "host_seven_stage_served": "PARTIAL_LOCAL_ONLY"
+  },
+  "acl_state": "probed"
+}

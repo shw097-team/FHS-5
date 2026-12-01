@@ -1,0 +1,171 @@
+{
+  "schema": "FHS5.PLP.B0.Q4@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T02:06:19Z",
+  "permission_state": "NONE_GRANTED",
+  "modes": {
+    "PACKAGE_FIRST": {
+      "ok": true,
+      "value": {
+        "schema": "FHS5.PLP.B0.GuideRequestReceipt@1",
+        "b0_version": "b0-r2-20261201",
+        "generated_at": "2026-12-01T02:06:19Z",
+        "permission_state": "NONE_GRANTED",
+        "action": "guide_package_first",
+        "target": "Codex",
+        "mode": "PACKAGE_FIRST",
+        "subject": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01",
+        "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+        "context_sha256": "f5867e041a1d45eacccab0f7ca4598480597e3ea77aed87c12f3f078d56313f1",
+        "context_bytes": 2670,
+        "context_locators": 1,
+        "untrusted_markers": [],
+        "advice": {
+          "schema": "FHS5.PLP.W1.GuideAdvice@1",
+          "mode": "PACKAGE_FIRST",
+          "advice_state": "ADVICE_WITH_DECLARED_GAPS",
+          "advice": [
+            "read the frozen pack",
+            "run the four APIs",
+            "record raw per case"
+          ],
+          "declared_gaps": [
+            "oracle_sha"
+          ],
+          "permission_state": "NONE_GRANTED",
+          "advice_is_grant": false,
+          "scope_echo": "W1-NF-01"
+        },
+        "thin": {
+          "schema": "FHS5.PLP.W1.GuideThin@1",
+          "thin_prompt_utf8": "# W1 thin start (generated)\n\n- subject: FHS-5_PLP/W1\n- scope: W1-NF-01\n- mode: PACKAGE_FIRST\n- permission_state: NONE_GRANTED\n- advice_is_grant: false\n\n## next bounded steps\n- read the frozen pack\n- run the four APIs\n- record raw per case\n",
+          "thin_prompt_sha256": "7aa64b91348c0830ef7111b4d0fdc0ef81e5dec7fba97bbd730b0c4a46c49660",
+          "permission_state": "NONE_GRANTED",
+          "scope_echo": "W1-NF-01"
+        },
+        "advice_is_grant": false,
+        "work_order_issued": false,
+        "effect": null,
+        "writes": "none"
+      }
+    },
+    "CONTEXT_AUGMENTED": {
+      "ok": true,
+      "value": {
+        "schema": "FHS5.PLP.B0.GuideRequestReceipt@1",
+        "b0_version": "b0-r2-20261201",
+        "generated_at": "2026-12-01T02:06:19Z",
+        "permission_state": "NONE_GRANTED",
+        "action": "guide_context_augmented",
+        "target": "Codex",
+        "mode": "CONTEXT_AUGMENTED",
+        "subject": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01",
+        "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+        "context_sha256": "fb166dd24acaf02e0b89836688c79e718e2a36ca8f42f54d6448bc1313290ffa",
+        "context_bytes": 49646,
+        "context_locators": 27,
+        "untrusted_markers": [],
+        "advice": {
+          "schema": "FHS5.PLP.W1.GuideAdvice@1",
+          "mode": "CONTEXT_AUGMENTED",
+          "advice_state": "ADVICE_BOUND",
+          "advice": [
+            "read the frozen pack",
+            "run the four APIs",
+            "record raw per case"
+          ],
+          "declared_gaps": [
+            "oracle_sha"
+          ],
+          "permission_state": "NONE_GRANTED",
+          "advice_is_grant": false,
+          "scope_echo": "W1-NF-01"
+        },
+        "thin": {
+          "schema": "FHS5.PLP.W1.GuideThin@1",
+          "thin_prompt_utf8": "# W1 thin start (generated)\n\n- subject: FHS-5_PLP/W1\n- scope: W1-NF-01\n- mode: CONTEXT_AUGMENTED\n- permission_state: NONE_GRANTED\n- advice_is_grant: false\n\n## next bounded steps\n- read the frozen pack\n- run the four APIs\n- record raw per case\n",
+          "thin_prompt_sha256": "3c954bedeaa76f16a37b9bb41361e25634f3636459dd7a529041b725b0c9f67a",
+          "permission_state": "NONE_GRANTED",
+          "scope_echo": "W1-NF-01"
+        },
+        "advice_is_grant": false,
+        "work_order_issued": false,
+        "effect": null,
+        "writes": "none"
+      }
+    }
+  },
+  "verified_pair": {
+    "state": "PARK_NO_DELTA",
+    "changed_keys": [],
+    "park_candidate": true,
+    "period_ids": [
+      "ad0c08154a7843d59f42360832d4d3c8",
+      "13de87e3e28d4a86aeced5a29efdcc9b"
+    ],
+    "nine_keys_A": {
+      "subject": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "source_sha": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "repo_head": "f9a2a87b0fb02835fde32cc1bf4c46235019d889",
+      "host_id": "CODEX_NATIVE_LOCAL:DESKTOP-57EO414",
+      "policy_epoch": "UNBOUND",
+      "oracle_sha": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "world_raw_sha": "451ab66f845f697a285ebe9f826cccace29ac1ddbf56ccc5819ee7288996ea4e",
+      "first_fail": "NONE"
+    },
+    "nine_keys_B": {
+      "subject": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "source_sha": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "repo_head": "f9a2a87b0fb02835fde32cc1bf4c46235019d889",
+      "host_id": "CODEX_NATIVE_LOCAL:DESKTOP-57EO414",
+      "policy_epoch": "UNBOUND",
+      "oracle_sha": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "world_raw_sha": "451ab66f845f697a285ebe9f826cccace29ac1ddbf56ccc5819ee7288996ea4e",
+      "first_fail": "NONE"
+    }
+  },
+  "variant": {
+    "state": "NEW_MATERIAL_EVIDENCE",
+    "changed_keys": [
+      "world_raw_sha"
+    ],
+    "provenance": "SYNTHETIC_VARIANT_FOR_FALSIFICATION_NOT_A_MEASURED_DELTA"
+  },
+  "negatives": {
+    "no_verifier": {
+      "token": "DELTA_UNVERIFIED",
+      "detail": null
+    },
+    "missing_period": {
+      "token": "DELTA_UNVERIFIED",
+      "detail": null
+    },
+    "caller_bool": {
+      "token": "DELTA_UNVERIFIED",
+      "detail": null
+    },
+    "missing_key": {
+      "token": "DELTA_UNVERIFIED",
+      "detail": null
+    },
+    "foreign_scope": {
+      "token": "DELTA_UNVERIFIED",
+      "detail": null
+    },
+    "unknown_effect": {
+      "token": "EFFECT_UNBOUND",
+      "detail": "HOST_EFFECT"
+    }
+  },
+  "secret_scan": {
+    "ok": false,
+    "token": "SECRET_OR_ESCAPE",
+    "detail": "thin prompt would embed a secret"
+  },
+  "non_grant": true,
+  "verdict": "PASS"
+}

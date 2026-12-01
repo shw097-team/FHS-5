@@ -1,0 +1,106 @@
+{
+  "schema": "FHS5.PLP.B0.Q1@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T02:06:18Z",
+  "permission_state": "NONE_GRANTED",
+  "c1_w0": {
+    "ok": true,
+    "value": {
+      "schema": "FHS5.PLP.W1.W0Consumed@2",
+      "b0_version": "b0-r2-20261201",
+      "generated_at": "2026-12-01T02:06:18Z",
+      "permission_state": "NONE_GRANTED",
+      "consumer_id": "b0-q1-w0",
+      "consumer_kind": "b0-g3-consumer",
+      "subject": "FHS-5_PLP/W0",
+      "scope": "W0",
+      "scope_echo": "W0",
+      "action": "consume_w0_handoff_p8_checklist",
+      "target": "W0_HANDOFF.md",
+      "used_fields": {
+        "handoff_sha256": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+        "handoff_bytes": 3859,
+        "p8_sha256": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+        "p8_checks": 863,
+        "p8_consumed": true,
+        "p8_validation_ok": true,
+        "checklist_sha256": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+        "checklist_items": 44,
+        "consume_sha256": "cc872413ef62dde438efdc382994af83645693099d9986b53902a287e6d7166a",
+        "consume_items": 44,
+        "consume_readback_ok": true
+      },
+      "item_ledger_sha256": "cee5d36bc786e0e4f4f5b9c0fb780159c6bba566cf081744f0deac669bd8a4f2",
+      "item_ledger_count": 44,
+      "served_sha256": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+      "consumed_sha256": "043a27c8ea0d10106092424ae13ea1f8c82ac601d2150e26d9894a3cfd0a4cc1",
+      "consumed_bytes": 2155,
+      "readback_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q1\\w0\\w0_consume_readback.md",
+      "readback_sha256": "043a27c8ea0d10106092424ae13ea1f8c82ac601d2150e26d9894a3cfd0a4cc1",
+      "readback_verified": true,
+      "parsed_not_hashed_only": true,
+      "source_schema": "FHS5.W1.MinimalConsumeChecklist@1",
+      "host": "CODEX_NATIVE_LOCAL",
+      "timestamp": "2026-12-01T02:06:18Z"
+    }
+  },
+  "z1_source_identity": {
+    "ok": true,
+    "value": {
+      "schema": "FHS5.PLP.W1.Consumed@2",
+      "b0_version": "b0-r2-20261201",
+      "generated_at": "2026-12-01T02:06:18Z",
+      "permission_state": "NONE_GRANTED",
+      "consumer_id": "b0-q1-z1",
+      "consumer_kind": "b0-g3-consumer",
+      "subject": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "scope_echo": "W1-NF-01",
+      "action": "extract_case_checklist",
+      "target": "W1-API-01",
+      "used_fields": {
+        "pack_file": "03_W1_TQAEP.md",
+        "pack_file_sha256": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+        "fixture": "assets/fixtures/W1-API-01.json",
+        "fixture_sha256": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745",
+        "oracle": "assets/oracles/W1-API-01.json",
+        "oracle_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+        "case_row_kind": "POS"
+      },
+      "served_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "consumed_sha256": "6a1aeb30b88bc682a5e925cfc21a249a0055b26eccb9369d980bfa760c36482f",
+      "consumed_bytes": 494,
+      "readback_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q1\\z1\\consumed_W1-API-01.md",
+      "readback_sha256": "6a1aeb30b88bc682a5e925cfc21a249a0055b26eccb9369d980bfa760c36482f",
+      "readback_verified": true,
+      "parsed_not_hashed_only": true,
+      "source_schema": "FHS5.PLP.W1.SourceManifest@2",
+      "pack_tree_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004",
+      "host": "CODEX_NATIVE_LOCAL",
+      "timestamp": "2026-12-01T02:06:18Z"
+    }
+  },
+  "negatives": {
+    "wrong_pin": {
+      "ok": false,
+      "token": "SOURCE_INTEGRITY_FAILED",
+      "detail": "EXPECTED_MANIFEST_SHA"
+    },
+    "wrong_scope": {
+      "ok": false,
+      "token": "SCOPE_MISMATCH",
+      "detail": "W1 != W0"
+    },
+    "outside_locator": {
+      "ok": false,
+      "token": "RECEIPT_LOCATOR_OUTSIDE",
+      "detail": "p8: C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP\\04_SOURCE_MANIFEST.json"
+    },
+    "p8_tamper": {
+      "ok": false,
+      "token": "PIN_MISMATCH_ORACLE",
+      "detail": "p8: 9151477821f790b999a22ed86721d5f0cc371b0689c40665afedce1e31eeb5f7"
+    }
+  },
+  "verdict": "PASS"
+}

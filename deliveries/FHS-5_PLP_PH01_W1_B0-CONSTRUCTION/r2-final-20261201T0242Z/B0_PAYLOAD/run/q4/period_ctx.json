@@ -1,0 +1,16 @@
+{
+  "subject": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "identity": {
+    "subject_id": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01"
+  },
+  "pack_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "repo_root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201",
+  "repo_head_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\repo_head.txt",
+  "host_id_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\host_id.json",
+  "policy_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\policy.json",
+  "oracle_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP\\assets\\oracles\\W1-API-01.json",
+  "world_raw_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\world_raw.txt",
+  "first_fail": "NONE"
+}

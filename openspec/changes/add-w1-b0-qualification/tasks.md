@@ -1,0 +1,29 @@
+# Tasks
+
+## 1. Adapters
+
+- [x] 1.1 `b0_common` identity/strict JSON/digest/containment/receipt
+- [x] 1.2 B0-BUILD-01 G3 `@2` consumer + W0 consume
+- [x] 1.3 B0-BUILD-02 Bridge four APIs + full body spans
+- [x] 1.4 B0-BUILD-03 B0-MP projection + parity crosswalk
+- [x] 1.5 B0-BUILD-04 case checklist + W2 typed READ
+- [x] 1.6 B0-BUILD-05 Guide verifier (no `None` verifier)
+- [x] 1.7 B0-BUILD-06 bidirectional TraceGraph
+- [x] 1.8 B0-BUILD-07 case runner + controls
+
+## 2. Qualification
+
+- [x] 2.1 Q1 C1 POS + 4 typed NEG
+- [x] 2.2 Q2 both packs + injected findings + trace
+- [x] 2.3 Q3 four APIs + path/JSON/size/heading NEG
+- [x] 2.4 Q4 two modes + nine-key pair + falsification variant
+- [x] 2.5 Q5 projection + parity + rollback
+- [x] 2.6 Q8 fresh consumer + W2 READ
+- [ ] 2.7 Q6 Host 21 cells + 9 child (only CODEX slice observed)
+- [ ] 2.8 Q7 cold OFF/ON and distinct Checker/Consumer principal
+
+## 3. Delivery
+
+- [x] 3.1 frozen payload + 77/77 B1 readback
+- [x] 3.2 CLOSEOUT / HANDOFF / SEAL / ZIP
+- [ ] 3.3 remote push readback (recorded outside the payload)

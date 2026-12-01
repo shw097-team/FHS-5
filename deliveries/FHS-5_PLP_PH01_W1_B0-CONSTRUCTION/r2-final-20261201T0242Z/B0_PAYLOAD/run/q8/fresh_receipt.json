@@ -1,0 +1,33 @@
+{
+  "schema": "FHS5.PLP.W1.Consumed@2",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T02:06:20Z",
+  "permission_state": "NONE_GRANTED",
+  "consumer_id": "fresh-pid-2808-child",
+  "consumer_kind": "b0-g3-consumer",
+  "subject": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "scope_echo": "W1-NF-01",
+  "action": "extract_case_checklist",
+  "target": "W1-API-01",
+  "used_fields": {
+    "pack_file": "03_W1_TQAEP.md",
+    "pack_file_sha256": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+    "fixture": "assets/fixtures/W1-API-01.json",
+    "fixture_sha256": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745",
+    "oracle": "assets/oracles/W1-API-01.json",
+    "oracle_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+    "case_row_kind": "POS"
+  },
+  "served_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "consumed_sha256": "6a1aeb30b88bc682a5e925cfc21a249a0055b26eccb9369d980bfa760c36482f",
+  "consumed_bytes": 494,
+  "readback_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q8\\fresh\\consumed_W1-API-01.md",
+  "readback_sha256": "6a1aeb30b88bc682a5e925cfc21a249a0055b26eccb9369d980bfa760c36482f",
+  "readback_verified": true,
+  "parsed_not_hashed_only": true,
+  "source_schema": "FHS5.PLP.W1.SourceManifest@2",
+  "pack_tree_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004",
+  "host": "CODEX_NATIVE_LOCAL",
+  "timestamp": "2026-12-01T02:06:20Z"
+}

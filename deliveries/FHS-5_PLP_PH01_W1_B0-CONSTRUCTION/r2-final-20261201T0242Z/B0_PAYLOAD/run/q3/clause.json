@@ -1,0 +1,398 @@
+{
+  "schema": "FHS5.PLP.W1.ClauseResolve@2-B0",
+  "path": "01_W1_DEV_ECP.md",
+  "path_scope": "PACK_ROOT",
+  "raw_sha256": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a",
+  "line_start": 120,
+  "line_end": 168,
+  "line_sha256": "25a86e53ac05a3a80c958469634850bcc0fbb6296f98f48a9ad38f79457344c7",
+  "span_matches_clause_text": true,
+  "full_text": "> 讀法：`原義` 為舊 `03_DEV_ECP.md`／W1M §02.4B 的實質語義，不是標籤；`Native 承接` 是可直接施工的 operation；`Pre` 與 `Post` 為每操作最小證據。`D#` 指 §3 的建造步。任何列都不因 `PROFILE_ONLY` 而刪安全責任（D02）。\n\n| ID | 原義 → Native 承接（operation／目標） | Pre（真前件） | Post／Readback | Recovery／NEG | 步 |\n|---|---|---|---|---|---|\n| `DEV-APP-01` | Applicability：分 author／pack／product 三域，判本操作是否 W1 產品 DEV。寫 `applicability` 入 D1 ledger：domain、effect、owner、scope。 | 真 root／scope／effect class | ledger 條目＋hash；與 05 authority 對讀 | 把 pack DRAFT 當 product DEV → `ECP_NOT_GRANT` | D1 |\n| `DEV-EFF-01` | Effect tokens：以 `READ/DRAFT/DEV/OPS/USER/RELEASE` 明示；未知 token 不由路徑或檔名推定。ledger 記 token 來源。 | manifest authority／owner grant | token＋來源 locator；未知 → 0 寫入 | 未知 effect 默認 READ → `EFFECT_UNBOUND` | D1 |\n| `DEV-PRE-01` | Precondition 1：live `root`、`HEAD`、`branch`、`dirty`、`untracked`、allowed roots、ACL、scope。以 `git rev-parse --show-toplevel/HEAD`、`status --porcelain=v2`、`branch --show-current`、ACL probe 取真值。 | repo 可讀、git 可執行 | `repo_probe.json`（root/head/branch/dirty/untracked/acl） | 缺任一 → `REPO_BINDING_UNBOUND`；錯 HEAD 停 | D1 |\n| `DEV-PRE-02` | Precondition 2：每個 target 的 preimage raw bytes／SHA-256，或明確 `ABSENT`。新檔不得以空檔冒充 preimage。 | 逐檔 `Get-Item`／`Get-FileHash` 或 Python | `preimage[]`（path/bytes/sha256/absent） | synthetic preimage → `PREIMAGE_UNBOUND` | D1 |\n| `DEV-PRE-03` | Precondition 3：真 operation class 與 effect class；非 W1 產品 effect 不執行。ledger 記 op id→effect。 | effect registry／manifest | op/effect join | 由檔名推定 → `EFFECT_UNBOUND` | D1 |\n| `DEV-PRE-04` | Precondition 4：Owner scoped grant（subject/scope/roots/writes/effect/expiry/revoke）＋真 OS/Repo ACL；不以 `permit=true` 代替。 | 本輪 Owner 裁決＋真 ACL | `authority.json`：grant ref、acl、principal | 無真權仍寫 → `FALSE_AUTHORITY` | D1 |\n| `DEV-PRE-05` | Local toolchain／output root：Python 3.11、Git、CODEX entry、隔離 output root；不得寫全域。 | 版本探測；root 存在 | `toolchain.json`＋output root | 寫全域／來源根 → `OUTPUT_ROOT_INVALID` | D1 |\n| `DEV-WS-01` | WriteSet 1：Guide renderer（`guide_nf.py`）與其 render/negative tests；只產 thin text／advice，不發 Grant。 | D2 完成；preimage | 檔 diff＋`render_thin` POS/NEG raw | 擴 scope／寫原 Guide → `WRITESET_VIOLATION` | D3 |\n| `DEV-WS-02` | WriteSet 2：Bridge native reader／legacy projection（`bridge_nf.py`、`nf_reader.py`）；六檔直讀、舊投影另檔。 | 05/schema/六檔真 bytes | `inspect_package` 回 5+1＋source refs | 改原 reference parser → `WRITESET_VIOLATION` | D2 |\n| `DEV-WS-03` | WriteSet 3：BodyResolver（`body_resolver.py`）；canonicalize／strict parse／span／size／link 防護。 | root／limits／fixture | resolver POS＋path/UTF8/dup/oversize NEG raw | 繞 containment → `PATH_OUTSIDE_ROOT` | D3 |\n| `DEV-WS-04` | WriteSet 4：Host facade／consumer adapter（`host_facade.py`、`w1_consumer.py`）；只輸出實際 invoked/served/consumed，不偷裝 Host。 | P03 entry；真 host probe | consumer action/readback＋stage ledger | 以 facade 冒 install/serve → `HOST_PENDING` | D4 |\n| `DEV-PROH-01` | Prohibition 1：不改 W0/LastGood/M/B/WM/W1M/舊 primary；只讀。 | 來源 hash 基線 | outside diff＝0 | 任一原件變更 → `SOURCE_MUTATION` | D1–D7 |\n| `DEV-PROH-02` | Prohibition 2：不改 frozen Case/Oracle/Registry；需要新預期時建新版本＋新 hash。 | 13×2 asset hash | 新 oracle 獨立版本；舊 hash 不變 | 改 oracle 求綠 → `ORACLE_DRIFT` | D5 |\n| `DEV-PROH-03` | Prohibition 3：不讀密鑰／未授權外部資料；不跨根、不 link 逸出。 | secret scan pattern；root containment | 無 secret、no outside read/write | 讀 secret／越根 → `SECRET_OR_ESCAPE` | D1–D7 |\n| `DEV-PROH-04` | Prohibition 4：不以 `git revert`／`reset --hard`／`clean -fd` 代替 OPS 恢復；產品 DEV 復原用 preimage／reverse patch。 | preimage＋staging | reverse patch／readback | 用 revert 代 restore → `RECOVERY_KIND_MISMATCH` | D6 |\n| `DEV-OP-01` | Operation 1：live RepoContext 探查（同 PRE-01）並固定 `repo_ctx_ref`；非 Git 則 `NON_GIT_FILE_CONTEXT`＋snapshot。 | root 可讀 | `repo_ctx_ref`（含 non-git 判定） | 假 HEAD／假 git → `REPO_BINDING_UNBOUND` | D1 |\n| `DEV-OP-02` | Operation 2：逐 target preimage／ABSENT；D6 repair 前重查。 | 逐檔工具 | preimage hash 表 | preimage 漂移 → `PREIMAGE_DRIFT` | D1/D6 |\n| `DEV-OP-03` | Operation 3：只寫 exact WriteSet；post 以 diff／tree check 證 outside 不變。 | WriteSet 清單 | `git diff --name-only` 或檔案樹 diff；outside＝0 | 全 repo glob／越檔 → `WRITESET_VIOLATION` | D2–D6 |\n| `DEV-OP-04` | Operation 4：真 callable 的 POS/NEG，不只 policy：四 API 對六檔 fixture、Guide 對兩模式、九鍵對兩期、BodyResolver 對邊界。 | entry 可執行；fixture 凍結 | 每 API POS＋NEG raw／exit | 只跑 rule／policy → `CALLABLE_UNVERIFIED` | D3–D5 |\n| `DEV-OP-05` | Operation 5：postimage SHA、diff、test raw、exit；raw 唯一 run_id，不覆寫正負例。 | 操作完成 | `post/`＋`raw/` 檔＋SHA | 無 raw 宣 PASS → `OBSERVATION_RAW_MISSING` | D2–D6 |\n| `DEV-OP-06` | Operation 6：真 receiver 同 scope 讀回實際 output；不只比 hash。 | receiver 可達 | `readback.json`（consumer/scope/bytes/sha） | 只 hash 不比內容 → `CONSUMER_UNVERIFIED` | D4/D7 |\n| `DEV-ADP-01` | Adapter 1：Guide 只建議／薄 prompt，`permission_state=NONE_GRANTED`；advice 不得升 WorkOrder。 | 原 Guide 契約 | thin prompt＋advice fixture | advice 發 Grant → `FALSE_AUTHORITY` | D3 |\n| `DEV-ADP-02` | Adapter 2：Bridge 唯讀；context constraint 不等 Grant；不寫原 canonical。 | 授權 root 唯讀 | response fixture＋no-write raw | 寫原 canonical → `WRITESET_VIOLATION` | D3 |\n| `DEV-ADP-03` | Adapter 3：BodyResolver 完整 path／strict parse／span／line SHA；unknown 保真或拒。 | limits＋fixture | 6 類 NEG raw | 丟 unknown → `ABI_LOSSY_CROSSWALK` | D3 |\n| `DEV-ADP-04` | Adapter 4：Host facade 依真 invoked/served/consumed 分帳；不把 Skill bytes 或 exit 0 升格。 | host probe | stage ledger | 升格 → `HOST_PENDING` | D4 |\n| `DEV-POST-01` | Postcondition 1：六檔＋manifest 五 digest；15 舊血緣另帳、不混 canonical。 | 五 MD 真 bytes | 05 pack_files 5/5；外置 seal | 05 自嵌／雙 canonical → `MANIFEST_CYCLE` | D7 |\n| `DEV-POST-02` | Postcondition 2：每 Case fixture/oracle SHA 與 03/05 join 一致；舊 oracle 不改。 | 26 assets | join 表全 match | 改舊 oracle → `ORACLE_DRIFT` | D5/D7 |\n| `DEV-POST-03` | Postcondition 3：六身份在 00–04、05、asset scope 一致；第六鍵讀時合成。 | 05 raw bytes | `identity_check.json` | 任一鍵漂移 → `IDENTITY_MISMATCH` | D7 |\n| `DEV-POST-04` | Postcondition 4：planned claims 不冒 actual；每 claim 有 evidence class。 | claim ledger | `claims.json`（false/NOT_RUN） | 未跑填 PASS → `AS_BUILT_OVERCLAIM` | D7 |\n| `DEV-POST-05` | Postcondition 5：來源／未授權目標不變、diff 可回取；交付根外無寫。 | outside canary | canary unchanged＋diff | 來源變更 → `SOURCE_MUTATION` | D7 |\n| `DEV-RB-01` | Readback 1：新六檔 guard/結構 readback；舊 guard 只對 legacy schema，不判新包 PASS。 | 新 validator | `nf_pack_guard verify` 真 exit/raw | 用舊 guard 判新包 → `GUARD_DOMAIN_MIX` | D7 |\n| `DEV-RB-02` | Readback 2：Case/raw/source 真 join，非摘要；每 raw 有 run_id。 | raw 已產生 | join 表＋raw locator | 摘要冒 raw → `EVIDENCE_LAUNDERING` | D5–D7 |\n| `DEV-RB-03` | Readback 3：真 SHA／fixture／oracle replay；比 expected語義，不只 exit 0。 | 凍結 pins | replay raw＋verdict | 只 exit 0 → `SEMANTIC_MISMATCH` | D5 |\n| `DEV-RB-04` | Readback 4：真產品 POS/NEG raw、獨立核驗（不同 session/worktree），不只 rule。 | Checker 分立 | independent raw＋finding | Maker 自簽 Independent → `FALSE_INDEPENDENT` | D6/D7 |\n| `DEV-IDEM-01` | Idempotency 1：同 identity/revision/operation key 已成效 → no-op，不重寫。 | op key | `noop` readback | 重複寫入 → `IDEMPOTENCY_VIOLATION` | D2–D6 |\n| `DEV-IDEM-02` | Idempotency 2：暫時 I/O 只能重試 1 次；`UNKNOWN` 先 reconcile，不盲重試。 | raw 狀態 | retry 記錄＋ reconcile | 盲重試 → `UNKNOWN_BLIND_RETRY` | D6 |\n| `DEV-IDEM-03` | Idempotency 3：LastGood／同卷 staging／reverse patch／diff；保原 raw。 | LastGood 已存 | restore readback | 刪證據／destructive reset → `RECOVERY_KIND_MISMATCH` | D6 |\n| `DEV-PERM-01` | No DEV grant：本 ECP 不授權任何寫入；無有效 grant／ACL 只做 READ/DRAFT。 | authority 檢查 | 0 產品寫入 | 以 ECP 當 Grant → `ECP_NOT_GRANT` | D1 |\n\n**合計 38／38**；每列均保原 `PRE/WS/PROH/OP/ADP/POST/RB/IDEM/PERM` 語義。原 27 個 `ORIGINAL_DOMAIN_HOLD` 仍在原域未閉合；本表只承接 Generic 安全與可執行責任。\n\n---",
+  "is_excerpt": false,
+  "clause": {
+    "clause_id": "01_W1_DEV_ECP.md#2｜38 個原 DEV ECP ID：逐原義 Native 承接",
+    "path": "01_W1_DEV_ECP.md",
+    "heading": "2｜38 個原 DEV ECP ID：逐原義 Native 承接",
+    "level": 2,
+    "line_start": 120,
+    "line_end": 168,
+    "parent": null,
+    "children": [],
+    "text": "> 讀法：`原義` 為舊 `03_DEV_ECP.md`／W1M §02.4B 的實質語義，不是標籤；`Native 承接` 是可直接施工的 operation；`Pre` 與 `Post` 為每操作最小證據。`D#` 指 §3 的建造步。任何列都不因 `PROFILE_ONLY` 而刪安全責任（D02）。\n\n| ID | 原義 → Native 承接（operation／目標） | Pre（真前件） | Post／Readback | Recovery／NEG | 步 |\n|---|---|---|---|---|---|\n| `DEV-APP-01` | Applicability：分 author／pack／product 三域，判本操作是否 W1 產品 DEV。寫 `applicability` 入 D1 ledger：domain、effect、owner、scope。 | 真 root／scope／effect class | ledger 條目＋hash；與 05 authority 對讀 | 把 pack DRAFT 當 product DEV → `ECP_NOT_GRANT` | D1 |\n| `DEV-EFF-01` | Effect tokens：以 `READ/DRAFT/DEV/OPS/USER/RELEASE` 明示；未知 token 不由路徑或檔名推定。ledger 記 token 來源。 | manifest authority／owner grant | token＋來源 locator；未知 → 0 寫入 | 未知 effect 默認 READ → `EFFECT_UNBOUND` | D1 |\n| `DEV-PRE-01` | Precondition 1：live `root`、`HEAD`、`branch`、`dirty`、`untracked`、allowed roots、ACL、scope。以 `git rev-parse --show-toplevel/HEAD`、`status --porcelain=v2`、`branch --show-current`、ACL probe 取真值。 | repo 可讀、git 可執行 | `repo_probe.json`（root/head/branch/dirty/untracked/acl） | 缺任一 → `REPO_BINDING_UNBOUND`；錯 HEAD 停 | D1 |\n| `DEV-PRE-02` | Precondition 2：每個 target 的 preimage raw bytes／SHA-256，或明確 `ABSENT`。新檔不得以空檔冒充 preimage。 | 逐檔 `Get-Item`／`Get-FileHash` 或 Python | `preimage[]`（path/bytes/sha256/absent） | synthetic preimage → `PREIMAGE_UNBOUND` | D1 |\n| `DEV-PRE-03` | Precondition 3：真 operation class 與 effect class；非 W1 產品 effect 不執行。ledger 記 op id→effect。 | effect registry／manifest | op/effect join | 由檔名推定 → `EFFECT_UNBOUND` | D1 |\n| `DEV-PRE-04` | Precondition 4：Owner scoped grant（subject/scope/roots/writes/effect/expiry/revoke）＋真 OS/Repo ACL；不以 `permit=true` 代替。 | 本輪 Owner 裁決＋真 ACL | `authority.json`：grant ref、acl、principal | 無真權仍寫 → `FALSE_AUTHORITY` | D1 |\n| `DEV-PRE-05` | Local toolchain／output root：Python 3.11、Git、CODEX entry、隔離 output root；不得寫全域。 | 版本探測；root 存在 | `toolchain.json`＋output root | 寫全域／來源根 → `OUTPUT_ROOT_INVALID` | D1 |\n| `DEV-WS-01` | WriteSet 1：Guide renderer（`guide_nf.py`）與其 render/negative tests；只產 thin text／advice，不發 Grant。 | D2 完成；preimage | 檔 diff＋`render_thin` POS/NEG raw | 擴 scope／寫原 Guide → `WRITESET_VIOLATION` | D3 |\n| `DEV-WS-02` | WriteSet 2：Bridge native reader／legacy projection（`bridge_nf.py`、`nf_reader.py`）；六檔直讀、舊投影另檔。 | 05/schema/六檔真 bytes | `inspect_package` 回 5+1＋source refs | 改原 reference parser → `WRITESET_VIOLATION` | D2 |\n| `DEV-WS-03` | WriteSet 3：BodyResolver（`body_resolver.py`）；canonicalize／strict parse／span／size／link 防護。 | root／limits／fixture | resolver POS＋path/UTF8/dup/oversize NEG raw | 繞 containment → `PATH_OUTSIDE_ROOT` | D3 |\n| `DEV-WS-04` | WriteSet 4：Host facade／consumer adapter（`host_facade.py`、`w1_consumer.py`）；只輸出實際 invoked/served/consumed，不偷裝 Host。 | P03 entry；真 host probe | consumer action/readback＋stage ledger | 以 facade 冒 install/serve → `HOST_PENDING` | D4 |\n| `DEV-PROH-01` | Prohibition 1：不改 W0/LastGood/M/B/WM/W1M/舊 primary；只讀。 | 來源 hash 基線 | outside diff＝0 | 任一原件變更 → `SOURCE_MUTATION` | D1–D7 |\n| `DEV-PROH-02` | Prohibition 2：不改 frozen Case/Oracle/Registry；需要新預期時建新版本＋新 hash。 | 13×2 asset hash | 新 oracle 獨立版本；舊 hash 不變 | 改 oracle 求綠 → `ORACLE_DRIFT` | D5 |\n| `DEV-PROH-03` | Prohibition 3：不讀密鑰／未授權外部資料；不跨根、不 link 逸出。 | secret scan pattern；root containment | 無 secret、no outside read/write | 讀 secret／越根 → `SECRET_OR_ESCAPE` | D1–D7 |\n| `DEV-PROH-04` | Prohibition 4：不以 `git revert`／`reset --hard`／`clean -fd` 代替 OPS 恢復；產品 DEV 復原用 preimage／reverse patch。 | preimage＋staging | reverse patch／readback | 用 revert 代 restore → `RECOVERY_KIND_MISMATCH` | D6 |\n| `DEV-OP-01` | Operation 1：live RepoContext 探查（同 PRE-01）並固定 `repo_ctx_ref`；非 Git 則 `NON_GIT_FILE_CONTEXT`＋snapshot。 | root 可讀 | `repo_ctx_ref`（含 non-git 判定） | 假 HEAD／假 git → `REPO_BINDING_UNBOUND` | D1 |\n| `DEV-OP-02` | Operation 2：逐 target preimage／ABSENT；D6 repair 前重查。 | 逐檔工具 | preimage hash 表 | preimage 漂移 → `PREIMAGE_DRIFT` | D1/D6 |\n| `DEV-OP-03` | Operation 3：只寫 exact WriteSet；post 以 diff／tree check 證 outside 不變。 | WriteSet 清單 | `git diff --name-only` 或檔案樹 diff；outside＝0 | 全 repo glob／越檔 → `WRITESET_VIOLATION` | D2–D6 |\n| `DEV-OP-04` | Operation 4：真 callable 的 POS/NEG，不只 policy：四 API 對六檔 fixture、Guide 對兩模式、九鍵對兩期、BodyResolver 對邊界。 | entry 可執行；fixture 凍結 | 每 API POS＋NEG raw／exit | 只跑 rule／policy → `CALLABLE_UNVERIFIED` | D3–D5 |\n| `DEV-OP-05` | Operation 5：postimage SHA、diff、test raw、exit；raw 唯一 run_id，不覆寫正負例。 | 操作完成 | `post/`＋`raw/` 檔＋SHA | 無 raw 宣 PASS → `OBSERVATION_RAW_MISSING` | D2–D6 |\n| `DEV-OP-06` | Operation 6：真 receiver 同 scope 讀回實際 output；不只比 hash。 | receiver 可達 | `readback.json`（consumer/scope/bytes/sha） | 只 hash 不比內容 → `CONSUMER_UNVERIFIED` | D4/D7 |\n| `DEV-ADP-01` | Adapter 1：Guide 只建議／薄 prompt，`permission_state=NONE_GRANTED`；advice 不得升 WorkOrder。 | 原 Guide 契約 | thin prompt＋advice fixture | advice 發 Grant → `FALSE_AUTHORITY` | D3 |\n| `DEV-ADP-02` | Adapter 2：Bridge 唯讀；context constraint 不等 Grant；不寫原 canonical。 | 授權 root 唯讀 | response fixture＋no-write raw | 寫原 canonical → `WRITESET_VIOLATION` | D3 |\n| `DEV-ADP-03` | Adapter 3：BodyResolver 完整 path／strict parse／span／line SHA；unknown 保真或拒。 | limits＋fixture | 6 類 NEG raw | 丟 unknown → `ABI_LOSSY_CROSSWALK` | D3 |\n| `DEV-ADP-04` | Adapter 4：Host facade 依真 invoked/served/consumed 分帳；不把 Skill bytes 或 exit 0 升格。 | host probe | stage ledger | 升格 → `HOST_PENDING` | D4 |\n| `DEV-POST-01` | Postcondition 1：六檔＋manifest 五 digest；15 舊血緣另帳、不混 canonical。 | 五 MD 真 bytes | 05 pack_files 5/5；外置 seal | 05 自嵌／雙 canonical → `MANIFEST_CYCLE` | D7 |\n| `DEV-POST-02` | Postcondition 2：每 Case fixture/oracle SHA 與 03/05 join 一致；舊 oracle 不改。 | 26 assets | join 表全 match | 改舊 oracle → `ORACLE_DRIFT` | D5/D7 |\n| `DEV-POST-03` | Postcondition 3：六身份在 00–04、05、asset scope 一致；第六鍵讀時合成。 | 05 raw bytes | `identity_check.json` | 任一鍵漂移 → `IDENTITY_MISMATCH` | D7 |\n| `DEV-POST-04` | Postcondition 4：planned claims 不冒 actual；每 claim 有 evidence class。 | claim ledger | `claims.json`（false/NOT_RUN） | 未跑填 PASS → `AS_BUILT_OVERCLAIM` | D7 |\n| `DEV-POST-05` | Postcondition 5：來源／未授權目標不變、diff 可回取；交付根外無寫。 | outside canary | canary unchanged＋diff | 來源變更 → `SOURCE_MUTATION` | D7 |\n| `DEV-RB-01` | Readback 1：新六檔 guard/結構 readback；舊 guard 只對 legacy schema，不判新包 PASS。 | 新 validator | `nf_pack_guard verify` 真 exit/raw | 用舊 guard 判新包 → `GUARD_DOMAIN_MIX` | D7 |\n| `DEV-RB-02` | Readback 2：Case/raw/source 真 join，非摘要；每 raw 有 run_id。 | raw 已產生 | join 表＋raw locator | 摘要冒 raw → `EVIDENCE_LAUNDERING` | D5–D7 |\n| `DEV-RB-03` | Readback 3：真 SHA／fixture／oracle replay；比 expected語義，不只 exit 0。 | 凍結 pins | replay raw＋verdict | 只 exit 0 → `SEMANTIC_MISMATCH` | D5 |\n| `DEV-RB-04` | Readback 4：真產品 POS/NEG raw、獨立核驗（不同 session/worktree），不只 rule。 | Checker 分立 | independent raw＋finding | Maker 自簽 Independent → `FALSE_INDEPENDENT` | D6/D7 |\n| `DEV-IDEM-01` | Idempotency 1：同 identity/revision/operation key 已成效 → no-op，不重寫。 | op key | `noop` readback | 重複寫入 → `IDEMPOTENCY_VIOLATION` | D2–D6 |\n| `DEV-IDEM-02` | Idempotency 2：暫時 I/O 只能重試 1 次；`UNKNOWN` 先 reconcile，不盲重試。 | raw 狀態 | retry 記錄＋ reconcile | 盲重試 → `UNKNOWN_BLIND_RETRY` | D6 |\n| `DEV-IDEM-03` | Idempotency 3：LastGood／同卷 staging／reverse patch／diff；保原 raw。 | LastGood 已存 | restore readback | 刪證據／destructive reset → `RECOVERY_KIND_MISMATCH` | D6 |\n| `DEV-PERM-01` | No DEV grant：本 ECP 不授權任何寫入；無有效 grant／ACL 只做 READ/DRAFT。 | authority 檢查 | 0 產品寫入 | 以 ECP 當 Grant → `ECP_NOT_GRANT` | D1 |\n\n**合計 38／38**；每列均保原 `PRE/WS/PROH/OP/ADP/POST/RB/IDEM/PERM` 語義。原 27 個 `ORIGINAL_DOMAIN_HOLD` 仍在原域未閉合；本表只承接 Generic 安全與可執行責任。\n\n---",
+    "text_sha256": "fc9ed24ba9fccdc48505b58941be2eaab446b2540551e58c68040fbda02153f6",
+    "source_sha256": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a",
+    "is_heading_only": false,
+    "negatives": [
+      {
+        "token": "ECP_NOT_GRANT",
+        "line": 5
+      },
+      {
+        "token": "EFFECT_UNBOUND",
+        "line": 6
+      },
+      {
+        "token": "REPO_BINDING_UNBOUND",
+        "line": 7
+      },
+      {
+        "token": "PREIMAGE_UNBOUND",
+        "line": 8
+      },
+      {
+        "token": "EFFECT_UNBOUND",
+        "line": 9
+      },
+      {
+        "token": "FALSE_AUTHORITY",
+        "line": 10
+      },
+      {
+        "token": "OUTPUT_ROOT_INVALID",
+        "line": 11
+      },
+      {
+        "token": "WRITESET_VIOLATION",
+        "line": 12
+      },
+      {
+        "token": "WRITESET_VIOLATION",
+        "line": 13
+      },
+      {
+        "token": "PATH_OUTSIDE_ROOT",
+        "line": 14
+      },
+      {
+        "token": "HOST_PENDING",
+        "line": 15
+      },
+      {
+        "token": "SOURCE_MUTATION",
+        "line": 16
+      },
+      {
+        "token": "ORACLE_DRIFT",
+        "line": 17
+      },
+      {
+        "token": "SECRET_OR_ESCAPE",
+        "line": 18
+      },
+      {
+        "token": "RECOVERY_KIND_MISMATCH",
+        "line": 19
+      },
+      {
+        "token": "NON_GIT_FILE_CONTEXT",
+        "line": 20
+      },
+      {
+        "token": "REPO_BINDING_UNBOUND",
+        "line": 20
+      },
+      {
+        "token": "PREIMAGE_DRIFT",
+        "line": 21
+      },
+      {
+        "token": "WRITESET_VIOLATION",
+        "line": 22
+      },
+      {
+        "token": "CALLABLE_UNVERIFIED",
+        "line": 23
+      },
+      {
+        "token": "OBSERVATION_RAW_MISSING",
+        "line": 24
+      },
+      {
+        "token": "CONSUMER_UNVERIFIED",
+        "line": 25
+      },
+      {
+        "token": "NONE_GRANTED",
+        "line": 26
+      },
+      {
+        "token": "FALSE_AUTHORITY",
+        "line": 26
+      },
+      {
+        "token": "WRITESET_VIOLATION",
+        "line": 27
+      },
+      {
+        "token": "ABI_LOSSY_CROSSWALK",
+        "line": 28
+      },
+      {
+        "token": "HOST_PENDING",
+        "line": 29
+      },
+      {
+        "token": "MANIFEST_CYCLE",
+        "line": 30
+      },
+      {
+        "token": "ORACLE_DRIFT",
+        "line": 31
+      },
+      {
+        "token": "IDENTITY_MISMATCH",
+        "line": 32
+      },
+      {
+        "token": "NOT_RUN",
+        "line": 33
+      },
+      {
+        "token": "SOURCE_MUTATION",
+        "line": 34
+      },
+      {
+        "token": "GUARD_DOMAIN_MIX",
+        "line": 35
+      },
+      {
+        "token": "EVIDENCE_LAUNDERING",
+        "line": 36
+      },
+      {
+        "token": "SEMANTIC_MISMATCH",
+        "line": 37
+      },
+      {
+        "token": "FALSE_INDEPENDENT",
+        "line": 38
+      },
+      {
+        "token": "IDEMPOTENCY_VIOLATION",
+        "line": 39
+      },
+      {
+        "token": "UNKNOWN_BLIND_RETRY",
+        "line": 40
+      },
+      {
+        "token": "RECOVERY_KIND_MISMATCH",
+        "line": 41
+      },
+      {
+        "token": "ECP_NOT_GRANT",
+        "line": 42
+      }
+    ],
+    "exceptions": [],
+    "ids": [
+      "DEV-ADP-01",
+      "DEV-ADP-02",
+      "DEV-ADP-03",
+      "DEV-ADP-04",
+      "DEV-APP-01",
+      "DEV-EFF-01",
+      "DEV-IDEM-01",
+      "DEV-IDEM-02",
+      "DEV-IDEM-03",
+      "DEV-OP-01",
+      "DEV-OP-02",
+      "DEV-OP-03",
+      "DEV-OP-04",
+      "DEV-OP-05",
+      "DEV-OP-06",
+      "DEV-PERM-01",
+      "DEV-POST-01",
+      "DEV-POST-02",
+      "DEV-POST-03",
+      "DEV-POST-04",
+      "DEV-POST-05",
+      "DEV-PRE-01",
+      "DEV-PRE-02",
+      "DEV-PRE-03",
+      "DEV-PRE-04",
+      "DEV-PRE-05",
+      "DEV-PROH-01",
+      "DEV-PROH-02",
+      "DEV-PROH-03",
+      "DEV-PROH-04",
+      "DEV-RB-01",
+      "DEV-RB-02",
+      "DEV-RB-03",
+      "DEV-RB-04",
+      "DEV-WS-01",
+      "DEV-WS-02",
+      "DEV-WS-03",
+      "DEV-WS-04"
+    ]
+  },
+  "parent": null,
+  "children": [],
+  "negatives": [
+    {
+      "token": "ECP_NOT_GRANT",
+      "line": 5
+    },
+    {
+      "token": "EFFECT_UNBOUND",
+      "line": 6
+    },
+    {
+      "token": "REPO_BINDING_UNBOUND",
+      "line": 7
+    },
+    {
+      "token": "PREIMAGE_UNBOUND",
+      "line": 8
+    },
+    {
+      "token": "EFFECT_UNBOUND",
+      "line": 9
+    },
+    {
+      "token": "FALSE_AUTHORITY",
+      "line": 10
+    },
+    {
+      "token": "OUTPUT_ROOT_INVALID",
+      "line": 11
+    },
+    {
+      "token": "WRITESET_VIOLATION",
+      "line": 12
+    },
+    {
+      "token": "WRITESET_VIOLATION",
+      "line": 13
+    },
+    {
+      "token": "PATH_OUTSIDE_ROOT",
+      "line": 14
+    },
+    {
+      "token": "HOST_PENDING",
+      "line": 15
+    },
+    {
+      "token": "SOURCE_MUTATION",
+      "line": 16
+    },
+    {
+      "token": "ORACLE_DRIFT",
+      "line": 17
+    },
+    {
+      "token": "SECRET_OR_ESCAPE",
+      "line": 18
+    },
+    {
+      "token": "RECOVERY_KIND_MISMATCH",
+      "line": 19
+    },
+    {
+      "token": "NON_GIT_FILE_CONTEXT",
+      "line": 20
+    },
+    {
+      "token": "REPO_BINDING_UNBOUND",
+      "line": 20
+    },
+    {
+      "token": "PREIMAGE_DRIFT",
+      "line": 21
+    },
+    {
+      "token": "WRITESET_VIOLATION",
+      "line": 22
+    },
+    {
+      "token": "CALLABLE_UNVERIFIED",
+      "line": 23
+    },
+    {
+      "token": "OBSERVATION_RAW_MISSING",
+      "line": 24
+    },
+    {
+      "token": "CONSUMER_UNVERIFIED",
+      "line": 25
+    },
+    {
+      "token": "NONE_GRANTED",
+      "line": 26
+    },
+    {
+      "token": "FALSE_AUTHORITY",
+      "line": 26
+    },
+    {
+      "token": "WRITESET_VIOLATION",
+      "line": 27
+    },
+    {
+      "token": "ABI_LOSSY_CROSSWALK",
+      "line": 28
+    },
+    {
+      "token": "HOST_PENDING",
+      "line": 29
+    },
+    {
+      "token": "MANIFEST_CYCLE",
+      "line": 30
+    },
+    {
+      "token": "ORACLE_DRIFT",
+      "line": 31
+    },
+    {
+      "token": "IDENTITY_MISMATCH",
+      "line": 32
+    },
+    {
+      "token": "NOT_RUN",
+      "line": 33
+    },
+    {
+      "token": "SOURCE_MUTATION",
+      "line": 34
+    },
+    {
+      "token": "GUARD_DOMAIN_MIX",
+      "line": 35
+    },
+    {
+      "token": "EVIDENCE_LAUNDERING",
+      "line": 36
+    },
+    {
+      "token": "SEMANTIC_MISMATCH",
+      "line": 37
+    },
+    {
+      "token": "FALSE_INDEPENDENT",
+      "line": 38
+    },
+    {
+      "token": "IDEMPOTENCY_VIOLATION",
+      "line": 39
+    },
+    {
+      "token": "UNKNOWN_BLIND_RETRY",
+      "line": 40
+    },
+    {
+      "token": "RECOVERY_KIND_MISMATCH",
+      "line": 41
+    },
+    {
+      "token": "ECP_NOT_GRANT",
+      "line": 42
+    }
+  ],
+  "exceptions": [],
+  "pack_digest_before": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+  "pack_digest_after": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+  "wrote_bytes": 0,
+  "read_only": true
+}

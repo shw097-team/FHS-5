@@ -1,0 +1,18 @@
+{
+  "case_id": "W1-R3-05",
+  "kind": "NEG",
+  "predicate": "reject_identity_only_restore",
+  "executable": true,
+  "expected_token": "EVIDENCE_LAUNDERING",
+  "observed_token": "EVIDENCE_LAUNDERING",
+  "raw": "EVIDENCE_LAUNDERING",
+  "control_request": {
+    "evidence": "bytes + sha256 + receipt",
+    "claimed": "bytes_restored"
+  },
+  "control_result": null,
+  "control_ok": true,
+  "oracle_state": "REFUSE_EXPECTED",
+  "oracle_first_fail": "EVIDENCE_LAUNDERING",
+  "verdict": "PASS"
+}

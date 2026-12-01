@@ -1,0 +1,99 @@
+{
+  "schema": "FHS5.PLP.B0.Q5@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T02:06:20Z",
+  "permission_state": "NONE_GRANTED",
+  "projection": {
+    "ok": true,
+    "value": {
+      "schema": "FHS5.PLP.B0.ProjectionReceipt@1",
+      "b0_version": "b0-r2-20261201",
+      "generated_at": "2026-12-01T02:06:20Z",
+      "permission_state": "NONE_GRANTED",
+      "action": "project_b0mp_04_to_generic_profile",
+      "target": "04_SOURCE_MANIFEST.json",
+      "source_manifest_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd",
+      "source_manifest_bytes": 42875,
+      "projection_root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q5\\projection",
+      "projection_manifest": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q5\\projection\\05_B0MP_SOURCE_MANIFEST.json",
+      "projection_manifest_sha256": "50b013c606b4266e16625adf27f926890b6723202f793f6fae51ee3e65b2cd23",
+      "reader": "nf_reader.inspect_generic",
+      "reader_state": "GENERIC_PROFILE_READ",
+      "reader_profile": "B0MP",
+      "reader_identity": {
+        "project_id": "FHS-5_PLP",
+        "subject_id": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01",
+        "wave_id": "W1",
+        "batch_id": "B0"
+      },
+      "reader_counts": {
+        "pack_files": 4,
+        "sources": 43,
+        "dev": 0,
+        "ops": 0,
+        "cases": 0,
+        "assets": 0,
+        "holds": 0
+      },
+      "reader_pack_manifest_sha256": "50b013c606b4266e16625adf27f926890b6723202f793f6fae51ee3e65b2cd23",
+      "reader_source_local_missing": [],
+      "file_refs": [
+        {
+          "path": "00_ORSP_INDEX.md",
+          "bytes": 38693,
+          "sha256": "6dfce39570f96dedcd219526778cfbcbed3a41ab7255131c36bf2d204ebb29dd",
+          "matches_manifest": true
+        },
+        {
+          "path": "01_RECP.md",
+          "bytes": 30859,
+          "sha256": "b567cf4be3813a09dac4830163657b4d54bc1d5900ce070bc05034f9a31d9924",
+          "matches_manifest": true
+        },
+        {
+          "path": "02_OVQP.md",
+          "bytes": 22017,
+          "sha256": "cf5959bbd183187508d57d3711805b347b799cd8e90b1cdf34a749f9aff1198d",
+          "matches_manifest": true
+        },
+        {
+          "path": "03_START_THIN_PROMPT.md",
+          "bytes": 6390,
+          "sha256": "20fb1c01d67e89a2239ebba430b4af3f2661c031515328c177b88c765a793174",
+          "matches_manifest": true
+        }
+      ],
+      "asset_count": 22,
+      "source_count": 43,
+      "abi_switched": false,
+      "writes": "scratch_only",
+      "read_only_source": true
+    }
+  },
+  "parity": {
+    "state": "PARITY",
+    "cases_compared": [
+      "W1-ABI-01",
+      "W1-ABI-02",
+      "W1-API-01",
+      "W1-HOST-02",
+      "W1-HOST-03",
+      "W1-R3-01",
+      "W1-R3-03",
+      "W1-R3-05",
+      "W1-SEC-01"
+    ],
+    "failures": [],
+    "b0_manifest_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd"
+  },
+  "rollback": {
+    "z1_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "z1_tree_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004",
+    "z1_ok": true,
+    "b0_04_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd",
+    "b0_04_unchanged": true
+  },
+  "abi_switched": false,
+  "verdict": "PASS"
+}

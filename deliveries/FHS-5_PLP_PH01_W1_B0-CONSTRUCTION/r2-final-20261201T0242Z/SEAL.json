@@ -1,0 +1,16 @@
+{
+  "schema": "FHS5.PLP.B0.ExternalSeal@1",
+  "run_id": "b0-r2-20261201T0242Z",
+  "sealed_at": "2026-12-01T02:55:00Z",
+  "payload_manifest_sha256": "654d76d2c5a898f8cd6bb97631164f8e3521bb77f39edb24c580216b4ffc38da",
+  "payload_member_count": 77,
+  "payload_member_set_sha256": "c64cc2e3756d80ee2315e06ab863cca1c444eb1d6fc0d0e63eff0899cd8db782",
+  "pins_sha256": "ac60bf800530272b3a9fd799edf8868a6226a6bb5e61ca92c79be1734e264a9d",
+  "b1_readback_sha256": "8ba8bd47c159ed69d4af0341d27f9fca508cb7f28b6eec9d6c524ffb236db539",
+  "closeout_sha256": "9a44b9d143154556eec56e00ee481bd99d32ce2ed84392206be1e241f12092e0",
+  "handoff_sha256": "1ad5ef930bc6b0e4bed85db0d63459585f9338dc1610bffadf37daeafb43ab50",
+  "readme_sha256": "8378ab661e37716c0860dc4c76a2864d29fe14058ed3c92a579c13fce155eb51",
+  "code_commit": null,
+  "note": "code_commit is recorded after push in PUBLICATION_READBACK.json",
+  "seal_rule": "sha256 over exact bytes; this file excludes itself"
+}

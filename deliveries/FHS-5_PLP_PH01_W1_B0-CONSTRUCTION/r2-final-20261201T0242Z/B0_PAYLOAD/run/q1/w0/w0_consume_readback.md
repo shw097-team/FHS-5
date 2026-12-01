@@ -1,0 +1,52 @@
+# B0 W0 consume readback
+
+- scope_echo: W0
+- handoff_bytes: 3859
+- p8_checks: 863
+- checklist_items: 44
+- consume_readback_ok: true
+
+| SAMPLE-R1 | SAMPLE | PASS | 05ece9e83b31b600 |
+| SAMPLE-R2 | SAMPLE | PASS | f1b8ff69c0e7264b |
+| SAMPLE-R3 | SAMPLE | PASS | a025e318f3b66ef6 |
+| SAMPLE-R5 | SAMPLE | PASS | 4bf8cac920fd4f64 |
+| SAMPLE-R6 | SAMPLE | PASS | 03bd6e7dc07987a5 |
+| SAMPLE-R7 | SAMPLE | PASS | e04f90a9d1ef0480 |
+| SAMPLE-R8 | SAMPLE | PASS | 2e76d858944154c8 |
+| SAMPLE-R9 | SAMPLE | PASS | 05ece9e83b31b600 |
+| SAMPLE-R10 | SAMPLE | PASS | 05ece9e83b31b600 |
+| SAMPLE-R4 | SAMPLE | PASS | 7e4f202be9aefcba |
+| F5-W0-T01 | POS | PASS | a24ac9c8602f5682 |
+| F5-W0-T02 | NEG | PASS | c9c231dafaab60c4 |
+| F5-W0-T03 | NEG | PASS | b43a6f4568566c64 |
+| F5-W0-T04 | NEG | PASS | 3f5f7ca87151ee4d |
+| F5-W0-T05 | NEG | PASS | 14362821b22dd15f |
+| F5-W0-T06 | SEC | PASS | 20c116071b250963 |
+| F5-W0-T07 | EDGE | PASS | 7e31d22cfac586f0 |
+| F5-W0-T08 | NEG | PASS | 3e3bbd8863ca009d |
+| F5-W0-T09 | NEG | PASS | f2a24aa21d6b7066 |
+| F5-W0-T10 | NEG | PASS | d2aecd1d8aea4f5d |
+| F5-W0-T11 | NEG | PASS | 6f05e15a8e885c81 |
+| F5-W0-T12 | NEG | PASS | 02a906c7a3eca0f0 |
+| F5-W0-T13 | POS | PASS | b5e570df277f12d3 |
+| F5-W0-T14 | NEG | PASS | f8b3ff22f00a3bf2 |
+| F5-W0-T15 | NEG | PASS | f97738497a3da281 |
+| F5-W0-T16 | EDGE | PASS | 3519388caa485832 |
+| F5-W0-T17 | NEG | PASS | 6e2ab4b77b9d360f |
+| F5-W0-T18 | NEG | PASS | fbb14649d6f0eb26 |
+| F5-W0-T19 | NEG | PASS | 6353f4c7ca5c3c65 |
+| F5-W0-T20 | EDGE | PASS | 987818a526bb0a0f |
+| F5-W0-T21 | NEG | PASS | 12ea295b59602cc1 |
+| F5-W0-T22 | NEG | PASS | 771717a36aee8ca1 |
+| F5-W0-T23 | SEC | PASS | fd0d584f7f24a725 |
+| F5-W0-T24 | POS/NEG | PASS | 92a8b4238ba7d61e |
+| NF-T01 | NF | PASS | e706d1ff4ffff634 |
+| NF-T02 | NF | PASS | 42b958e853a1b4bb |
+| NF-T03 | NF | PASS | cacb627d7b05ca59 |
+| NF-T04 | NF | PASS | 976d5da550781754 |
+| NF-T05 | NF | PASS | 34cc44d10961e182 |
+| NF-T06 | NF | PASS | 194e21273621502a |
+| NF-T07 | NF | PASS | 5e5002a6cefbcdcf |
+| NF-T08 | NF | PASS | 295cf9a5c3e1d707 |
+| NF-T09 | NF | PASS | b0fcd931c9375539 |
+| NF-T10 | NF | PASS | ab1e887f5842ecf4 |

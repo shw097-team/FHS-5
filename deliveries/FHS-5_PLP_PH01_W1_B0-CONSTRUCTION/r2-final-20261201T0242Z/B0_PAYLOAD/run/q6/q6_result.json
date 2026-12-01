@@ -1,0 +1,54 @@
+{
+  "schema": "FHS5.PLP.B0.Q6@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T02:06:20Z",
+  "permission_state": "NONE_GRANTED",
+  "host": "CODEX_NATIVE_LOCAL",
+  "stages": {
+    "Selected": {
+      "state": "OBSERVED",
+      "evidence": "harness process launched"
+    },
+    "Loaded": {
+      "state": "OBSERVED",
+      "evidence": "python imported W1 impl modules"
+    },
+    "Installed": {
+      "state": "NOT_OBSERVED",
+      "evidence": "no host install performed"
+    },
+    "Bound": {
+      "state": "NOT_OBSERVED",
+      "evidence": "no host bind performed"
+    },
+    "Invoked": {
+      "state": "OBSERVED",
+      "evidence": "bridge/case tools invoked"
+    },
+    "ActualServed": {
+      "state": "PARTIAL",
+      "evidence": "rendered context bytes served to consumer"
+    },
+    "Consumed": {
+      "state": "OBSERVED",
+      "evidence": "fresh consumer readback (Q8)"
+    }
+  },
+  "other_hosts": {
+    "ChatGPT": "NOT_OBSERVED",
+    "Hermes": "NOT_OBSERVED",
+    "FHS_3LM": "NOT_OBSERVED",
+    "Legacy": "NOT_OBSERVED"
+  },
+  "denominators": {
+    "host_cells_original": 21,
+    "child_original": 9,
+    "actual_cells_this_run": 5,
+    "note": "21/9 not shrunk; this run covers only the CODEX slice"
+  },
+  "negative_routes": {
+    "cross_host": "W1-HOST-02 (case runner)",
+    "skill_only": "W1-HOST-03 (case runner)"
+  },
+  "verdict": "PARTIAL_CODEX_SLICE_ONLY"
+}
