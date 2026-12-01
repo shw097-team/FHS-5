@@ -1,165 +1,163 @@
 # 02｜OVQP — B1 驗收
 
-## 1｜五維 AND
+## 1｜範圍消歧
 
-| 維度 | B1 必要 |
+- **B1_NOW = 114** atoms：本輪施工／驗收對象。
+- **B1_LATER = 17** atoms（W2 effect／S5／W0／W34）：不是 B1 完成條件，具名後置。
+- 不以「131 全部完成」作 B1 出口；B1 出口只看 NOW 與原接受。
+
+## 2｜五維 AND
+
+| 維度 | B1_NOW 必要 |
 |---|---|
 | Outcome | 真 Consumer 使用原 clause／case 語義 |
-| Requirements | 113 atoms 逐義；原 ID／child／NEG／Exception 不縮 |
-| Implementation | 真 callable／entry／version；非 mock |
-| Governance | scope／authority／SoD／no-forbidden |
-| Evidence | 四前 pins＋後生 raw＋Checker／Consumer 分帳 |
+| Requirements | 原 ID／child／NEG；ACC/FUO/WP 分母 |
+| Implementation | 真 entry／version；非 mock |
+| Governance | scope／SoD／no-forbidden |
+| Evidence | 四前 pins＋raw＋Checker／Consumer |
 
-## 2｜Case 與 V_B0
+## 3｜Case 分帳
 
-- V_B0 7 案：HOST-02/03、ABI-01/02、SEC-01、R3-03/05（`PASS`，E4/r2 同位）。
-- realization：API-01（BUILD-02）、R3-01（BUILD-03）、HOST-01（supplemental）。
-- remaining 6：4 未複製＋2 原接受待 Case Owner。
-- 原 Oracle `executable=false` 保持；不得改 expected。
+- V_B0 7 PASS；realization 3（API-01／R3-01／HOST-01）；NOT_RUN 3（HERMES-01／R3-02／R3-04）。
+- 6 remaining cases = 3 realization 待 Case Owner＋3 NOT_RUN。
 
-## 3｜每組驗收 gate
+## 4｜逐 atom 驗收（131）
 
-| B1-W1-ECP | 65 | POS＋單變量 NEG＋Consumer | raw＋scope echo＋readback |
-| B1-W1-CASES | 6 | POS＋單變量 NEG＋Consumer | raw＋scope echo＋readback |
-| B1-W1-HOST | 23 | POS＋單變量 NEG＋Consumer | raw＋scope echo＋readback |
-| B1-W1-SOD | 1 | POS＋單變量 NEG＋Consumer | raw＋scope echo＋readback |
-| B1-W1-PROJ | 1 | POS＋單變量 NEG＋Consumer | raw＋scope echo＋readback |
-| B1-W2-EFFECT | 10 | POS＋單變量 NEG＋Consumer | raw＋scope echo＋readback |
-| B1-W2-READ | 1 | POS＋單變量 NEG＋Consumer | raw＋scope echo＋readback |
-| B1-W0-HOLDS | 4 | POS＋單變量 NEG＋Consumer | raw＋scope echo＋readback |
-| B1-W34 | 2 | POS＋單變量 NEG＋Consumer | raw＋scope echo＋readback |
-
-## 4｜Checker／Consumer
-
-- Checker 讀 frozen expected＋raw；輸出 candidate/oracle/raw 三 pin。
-- Consumer fresh process 讀 verified bytes；輸出 action／target／used fields／digest／scope echo。
-- 同 principal 只 `AUTHOR_SELF_CHECK`；獨立接受需 distinct principal。
-
-## 5｜Final qualification
-
-`SCOPED_B1_QUALIFIED` 需：113 atoms 完成／原接受成立／Checker＋Consumer 分責。
-不足則 `PARTIAL`／`HOLD`，具名 blocker。
-
-## 6｜逐 atom 驗收（113）
-
-| atom | 必要證據 | Consumer | 停止 |
+| atom | phase | 必要證據 | 停止 |
 |---|---|---|---|
-| W1-ECP:DEV-ADP-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-ADP-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-ADP-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-ADP-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-APP-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-EFF-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-IDEM-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-IDEM-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-IDEM-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-OP-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-OP-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-OP-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-OP-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-OP-05 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-OP-06 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-PERM-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-POST-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-POST-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-POST-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-POST-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-POST-05 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-PRE-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-PRE-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-PRE-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-PRE-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-PRE-05 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-PROH-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-PROH-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-PROH-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-PROH-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-RB-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-RB-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-RB-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-RB-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-WS-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-WS-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-WS-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:DEV-WS-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-APP-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-CON-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-CON-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-CON-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-EFF-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-OP-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-OP-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-OP-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-OP-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-OP-05 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-OP-06 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-POST-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-POST-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-POST-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-POST-05 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-PRE-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-PRE-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-PRE-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-PRE-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-PRE-05 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-RB-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-REC-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-REC-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-REC-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-REC-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-RESUME-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-ECP:OPS-STOP-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-CASE:W1-HOST-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-CASE:W1-HERMES-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-CASE:W1-API-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-CASE:W1-R3-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-CASE:W1-R3-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-CASE:W1-R3-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:ChatGPT:Selected | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:ChatGPT:Loaded | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:ChatGPT:Installed | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:ChatGPT:Bound | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:ChatGPT:Invoked | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:ChatGPT:ActualServed | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:ChatGPT:Consumed | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:Hermes:Selected | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:Hermes:Loaded | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:Hermes:Installed | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:Hermes:Bound | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:Hermes:Invoked | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:Hermes:ActualServed | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST:Hermes:Consumed | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST-CHILD:01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST-CHILD:02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST-CHILD:03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST-CHILD:04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST-CHILD:05 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST-CHILD:06 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST-CHILD:07 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST-CHILD:08 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| HOST-CHILD:09 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-SOD:distinct-principal | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W1-PROJ:S5-switch | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W2-EFFECT:W2-DEV-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W2-EFFECT:W2-DEV-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W2-EFFECT:W2-OPS-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W2-EFFECT:W2-OPS-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W2-EFFECT:W2-EFFECT-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W2-EFFECT:W2-RUNNER-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W2-READ:W2-DELTA-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W2-EFFECT:W2-R3-01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W2-EFFECT:W2-R3-02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W2-EFFECT:W2-R3-03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W2-EFFECT:W2-R3-04 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W0-HOLD:W0MP-H01 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W0-HOLD:W0MP-H02 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W0-HOLD:W0MP-H03 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W0-HOLD:W0MP-H08 | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W3:program | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
-| W4:program | raw＋expected＋first_fail | fresh parse/use/readback | 缺 raw／scope 不符 |
+| W1-ECP:DEV-ADP-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-ADP-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-ADP-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-ADP-04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-APP-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-EFF-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-IDEM-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-IDEM-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-IDEM-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-OP-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-OP-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-OP-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-OP-04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-OP-05 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-OP-06 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-PERM-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-POST-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-POST-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-POST-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-POST-04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-POST-05 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-PRE-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-PRE-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-PRE-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-PRE-04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-PRE-05 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-PROH-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-PROH-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-PROH-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-PROH-04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-RB-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-RB-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-RB-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-RB-04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-WS-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-WS-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-WS-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:DEV-WS-04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-APP-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-CON-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-CON-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-CON-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-EFF-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-OP-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-OP-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-OP-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-OP-04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-OP-05 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-OP-06 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-POST-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-POST-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-POST-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-POST-05 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-PRE-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-PRE-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-PRE-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-PRE-04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-PRE-05 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-RB-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-REC-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-REC-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-REC-03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-REC-04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-RESUME-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ECP:OPS-STOP-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-CASE:W1-HOST-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-CASE:W1-HERMES-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-CASE:W1-API-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-CASE:W1-R3-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-CASE:W1-R3-02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-CASE:W1-R3-04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:ChatGPT:Selected | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:ChatGPT:Loaded | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:ChatGPT:Installed | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:ChatGPT:Bound | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:ChatGPT:Invoked | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:ChatGPT:ActualServed | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:ChatGPT:Consumed | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:Hermes:Selected | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:Hermes:Loaded | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:Hermes:Installed | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:Hermes:Bound | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:Hermes:Invoked | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:Hermes:ActualServed | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST:Hermes:Consumed | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST-CHILD:01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST-CHILD:02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST-CHILD:03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST-CHILD:04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST-CHILD:05 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST-CHILD:06 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST-CHILD:07 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST-CHILD:08 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| HOST-CHILD:09 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-SOD:distinct-principal | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-PROJ:S5-switch | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W2-EFFECT:W2-DEV-01 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W2-EFFECT:W2-DEV-02 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W2-EFFECT:W2-OPS-01 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W2-EFFECT:W2-OPS-02 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W2-EFFECT:W2-EFFECT-01 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W2-EFFECT:W2-RUNNER-01 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W2-READ:W2-DELTA-01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W2-EFFECT:W2-R3-01 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W2-EFFECT:W2-R3-02 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W2-EFFECT:W2-R3-03 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W2-EFFECT:W2-R3-04 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W0-HOLD:W0MP-H01 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W0-HOLD:W0MP-H02 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W0-HOLD:W0MP-H03 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W0-HOLD:W0MP-H08 | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W3:program | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W4:program | B1_LATER | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ACC:W1-A01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-FUO:P01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-WP:WM1-P01 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ACC:W1-A02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-FUO:P02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-WP:WM1-P02 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ACC:W1-A03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-FUO:P03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-WP:WM1-P03 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ACC:W1-A04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-FUO:P04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-WP:WM1-P04 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ACC:W1-A05 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-FUO:P05 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-WP:WM1-P05 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-ACC:W1-A06 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-FUO:P06 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
+| W1-WP:WM1-P06 | B1_NOW | raw＋expected＋first_fail＋consumer | 缺 raw／scope |
 
-## 7｜非膨脹
+## 5｜非膨脹
 
-- 不以 PASS label、count、ACK、hash-only 代 D3。
-- V_B0 只列 15 個真同位 atom；其餘不得升格。
-- `I` 非固定空：source pin 變更即回納。
+- V_B0 15 只列同位；不以 count／ACK／hash-only。
+- I 非固定空；ChangeCone 任一 surface 變更即回納。

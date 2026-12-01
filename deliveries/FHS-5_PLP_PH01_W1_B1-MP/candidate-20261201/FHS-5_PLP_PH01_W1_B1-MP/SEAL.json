@@ -1,35 +1,45 @@
 {
- "schema": "SST.PLP.B1MP.Seal/1",
+ "schema": "FHS5.PLP.PH01.W1.B1MP.Seal@1",
  "members": [
   {
    "path": "00_ORSP_INDEX.md",
-   "bytes": 4124,
-   "sha256": "9e1d94aef247934ee6231609a2d6c3f6a5f585a7ea8748b9fb8bc1d110ec9815"
+   "bytes": 2728,
+   "sha256": "eda401ebd46466c020805828fe6a1ce9ba753a9c70fca35cc330b354d097a4f3"
   },
   {
    "path": "01_RECP.md",
-   "bytes": 13764,
-   "sha256": "e6378a10268c80abf479f5667102b8f01a243b745138d142e24a31061a4d1817"
+   "bytes": 14184,
+   "sha256": "a14a12d3b870db10e04a6e872358cc895337adc00f554aa21d112f78e59c47de"
   },
   {
    "path": "02_OVQP.md",
-   "bytes": 14015,
-   "sha256": "7583e6245cf2d71fd7ed17e5ea4cd0137c203ddc588f19e295969dd679da54bf"
+   "bytes": 12801,
+   "sha256": "ccb64deb8837b6dcc0b71a3fdaa7f43a5e48b1f38ec72f4106856b4c4b429d5d"
   },
   {
    "path": "03_START_THIN_PROMPT.md",
-   "bytes": 1121,
-   "sha256": "fec15136a457af905651a72551f61ebe2c3e4968bfef04bf7890bcef0da0f563"
+   "bytes": 1364,
+   "sha256": "aef0a511487bbe95d68caadd5764b810238c3178cc0274f8f921a8a9cefae057"
   },
   {
    "path": "04_SOURCE_MANIFEST.json",
-   "bytes": 3576,
-   "sha256": "fe54a2c15fd4d0440a62e4bc97aa2121266a7fa0631d0f62805c20432e9de2d8"
+   "bytes": 3024,
+   "sha256": "58be3355d8d7ba1022c52ce21bce92ac6aceb39e522df6e85dcc2619b4f1bda6"
+  },
+  {
+   "path": "A5_A6_DECISION_REQUEST.md",
+   "bytes": 927,
+   "sha256": "6a39550eb76eb5b0a7efdab22019447a922da65ca5ff2706b7b04695a97a0908"
   },
   {
    "path": "B1_MP_RECEIVE_APPENDIX.md",
    "bytes": 575,
    "sha256": "61ee1750558d92c018b4fff2eb30497506d17a13a5bb977fca124b9cc111dfc9"
+  },
+  {
+   "path": "assets/B1_FINAL_REMAINING.json",
+   "bytes": 94015,
+   "sha256": "d87d4c92993b3b788a833fd18fa81170d38ba9e66be971fa8e655c3f9b981f41"
   },
   {
    "path": "assets/B1_READBACK_r5.json",
@@ -47,8 +57,8 @@
    "sha256": "c751e76c3cb236004ffcb3fa2b224f9a68212418ff63b221485852d71b21fbda"
   }
  ],
- "member_count": 9,
- "evidence_digest": "f7cb5dbd2b06f99e05b40f126f2f7b2d1c1cfad3bc686a11ef942846b8aa5d7f",
+ "member_count": 11,
+ "evidence_digest": "98266510c288bd7191057102a7b75d6c10e44d62323a676fbeebbcd189f767e5",
  "r5_payload_manifest_sha256": "c751e76c3cb236004ffcb3fa2b224f9a68212418ff63b221485852d71b21fbda",
  "candidate_state": "CANDIDATE_NOT_ADOPTED"
 }

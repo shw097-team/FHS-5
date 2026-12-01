@@ -12,70 +12,60 @@
  "host": null,
  "adoption": {
   "state": "CANDIDATE_NOT_ADOPTED",
-  "note": "B1-MP candidate; needs same-candidate A5/A6 and authority"
+  "required": [
+   "same-candidate A5",
+   "bounded A6",
+   "construction grant"
+  ]
  },
  "parent": {
   "b0_payload_manifest_sha256": "c751e76c3cb236004ffcb3fa2b224f9a68212418ff63b221485852d71b21fbda",
   "b0_b1_readback_sha256": "7b7f45bc78021e3f99b062356a39ea69458bd6e98bc196691b4c36210277d444",
   "b0_status": "PARTIAL_SCOPED"
  },
- "sources": [
-  {
-   "id": "B0-MP 00",
-   "bytes": 38693,
-   "sha256": "6dfce39570f96dedcd219526778cfbcbed3a41ab7255131c36bf2d204ebb29dd"
-  },
-  {
-   "id": "B0-MP 01",
-   "bytes": 30859,
-   "sha256": "b567cf4be3813a09dac4830163657b4d54bc1d5900ce070bc05034f9a31d9924"
-  },
-  {
-   "id": "B0-MP 02",
-   "bytes": 22017,
-   "sha256": "cf5959bbd183187508d57d3711805b347b799cd8e90b1cdf34a749f9aff1198d"
-  },
-  {
-   "id": "B0-MP 03",
-   "bytes": 6390,
-   "sha256": "20fb1c01d67e89a2239ebba430b4af3f2661c031515328c177b88c765a793174"
-  },
-  {
-   "id": "B0-MP 04",
-   "bytes": 42875,
-   "sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd"
-  },
-  {
-   "id": "Z1 05",
-   "bytes": 19648,
-   "sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
-  },
-  {
-   "id": "Z2 05",
-   "bytes": 19147,
-   "sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0"
+ "counts": {
+  "R_total": 146,
+  "applicable": 144,
+  "B1_NOW_remaining": 114,
+  "B1_LATER_remaining": 17,
+  "B1_LATER": 17,
+  "V_B0": 15,
+  "remaining_total": 131,
+  "groups": {
+   "B1-W1-ECP": 65,
+   "B1-W1-CASES": 6,
+   "B1-W1-HOST": 23,
+   "B1-W1-SOD": 1,
+   "B1-W1-PROJ": 1,
+   "B1-W2-EFFECT": 10,
+   "B1-W2-READ": 1,
+   "B1-W0-HOLDS": 4,
+   "B1-W34": 2,
+   "B1-W1-ACC": 6,
+   "B1-W1-FUO": 6,
+   "B1-W1-WP": 6
   }
- ],
+ },
  "pack_files": [
   {
    "path": "00_ORSP_INDEX.md",
-   "bytes": 4124,
-   "sha256": "9e1d94aef247934ee6231609a2d6c3f6a5f585a7ea8748b9fb8bc1d110ec9815"
+   "bytes": 2728,
+   "sha256": "eda401ebd46466c020805828fe6a1ce9ba753a9c70fca35cc330b354d097a4f3"
   },
   {
    "path": "01_RECP.md",
-   "bytes": 13764,
-   "sha256": "e6378a10268c80abf479f5667102b8f01a243b745138d142e24a31061a4d1817"
+   "bytes": 14184,
+   "sha256": "a14a12d3b870db10e04a6e872358cc895337adc00f554aa21d112f78e59c47de"
   },
   {
    "path": "02_OVQP.md",
-   "bytes": 14015,
-   "sha256": "7583e6245cf2d71fd7ed17e5ea4cd0137c203ddc588f19e295969dd679da54bf"
+   "bytes": 12801,
+   "sha256": "ccb64deb8837b6dcc0b71a3fdaa7f43a5e48b1f38ec72f4106856b4c4b429d5d"
   },
   {
    "path": "03_START_THIN_PROMPT.md",
-   "bytes": 1121,
-   "sha256": "fec15136a457af905651a72551f61ebe2c3e4968bfef04bf7890bcef0da0f563"
+   "bytes": 1364,
+   "sha256": "aef0a511487bbe95d68caadd5764b810238c3178cc0274f8f921a8a9cefae057"
   }
  ],
  "assets": [
@@ -93,46 +83,31 @@
    "path": "assets/REMAINING_ATOMS.json",
    "bytes": 71108,
    "sha256": "7eff4e7552aff96a815d53dc82dde4f0b052f27d82f75a2ac1f1495f8ed24ff7"
+  },
+  {
+   "path": "assets/B1_FINAL_REMAINING.json",
+   "bytes": 94015,
+   "sha256": "d87d4c92993b3b788a833fd18fa81170d38ba9e66be971fa8e655c3f9b981f41"
   }
  ],
- "counts": {
-  "atoms_total": 130,
-  "applicable": 128,
-  "v_b0": 15,
-  "remaining": 113,
-  "groups": {
-   "B1-W1-ECP": 65,
-   "B1-W1-CASES": 6,
-   "B1-W1-HOST": 23,
-   "B1-W1-SOD": 1,
-   "B1-W1-PROJ": 1,
-   "B1-W2-EFFECT": 10,
-   "B1-W2-READ": 1,
-   "B1-W0-HOLDS": 4,
-   "B1-W34": 2
-  }
- },
  "z1": {
   "candidate": "W1-G3-PCNF-r2",
-  "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
-  "cases": 13,
-  "work_orders": 13
+  "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
  },
  "z2": {
   "candidate": "W2-G3-PCNF-r2",
-  "manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
-  "cases": 12,
-  "work_orders": 12
+  "manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0"
  },
  "b0_mp": {
-  "revision": "r2-adopted-20261130",
   "manifest_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd"
  },
+ "aggregate_rule": "sha256 over sorted 'path|bytes|sha256' of pack_files+assets",
+ "aggregate_digest": "df5459780de3394fc2ce87dd5056e13ac94578e0c9d5d6631b24c7077bab1abe",
+ "manifest_self_hash": "EXTERNAL_RECORD_ONLY",
  "claim_ceiling": {
   "b1_candidate": true,
   "b1_adopted": false,
   "product_effect": false,
   "release": false
- },
- "manifest_self_hash": "EXTERNAL_RECORD_ONLY"
+ }
 }
