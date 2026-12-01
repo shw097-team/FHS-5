@@ -1,0 +1,186 @@
+{
+  "schema": "FHS5.PLP.B0.PayloadManifest@1",
+  "b0_version": "b0-r2-20261201",
+  "frozen_at": "2026-12-01T11:11:15Z",
+  "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r3-targeted-20261201T0320Z\\B0_PAYLOAD",
+  "member_count": 35,
+  "members": [
+    {
+      "path": "PINS.json",
+      "bytes": 3899,
+      "sha256": "4e70f70797cdaccd15fdd384a734ba7ba2b2ad89068a89e32d9b28bd29ee8aa4"
+    },
+    {
+      "path": "code/check/b0_b1_readback.py",
+      "bytes": 7899,
+      "sha256": "075d3d40908c73be84c4bbc550082e27164913da4f893b43fe8d91625fb2fecc"
+    },
+    {
+      "path": "code/check/b0_harness.py",
+      "bytes": 30359,
+      "sha256": "60b8670b5e7363fb914b91668175df50d20723a329c84110798b4e0ee543fd33"
+    },
+    {
+      "path": "code/check/b0_host_stages.py",
+      "bytes": 9866,
+      "sha256": "80e762fe43a8d8b05125ed3c417a357eba9c301b795beeecef8b9a1357a63db6"
+    },
+    {
+      "path": "code/check/b0_observer.py",
+      "bytes": 2561,
+      "sha256": "bf678bae79082eff1d6586e84d3b59c18557bdd6f97ab02d1af1ed3c49d0a33f"
+    },
+    {
+      "path": "code/check/b0_off_on.py",
+      "bytes": 4660,
+      "sha256": "9f0897971cfd34960644a69baf5e8148bec8637bfecf520b16524d3472c593e0"
+    },
+    {
+      "path": "code/check/b0_served_consumer.py",
+      "bytes": 2655,
+      "sha256": "56df610e1f0bae7b813dc3e38c690d9fb39c9e1d42adb36627efdac0faa3596b"
+    },
+    {
+      "path": "code/check/b0_targeted.py",
+      "bytes": 5413,
+      "sha256": "4b9039a4191746f2892b028546f2c1d4b6cd9091a239c84c01b89a7d7939f804"
+    },
+    {
+      "path": "code/impl/b0_b0mp_projection.py",
+      "bytes": 12804,
+      "sha256": "a77d7821241e4d8a3f55dda588cf7c0ec41fc4db97f8d3f70116d3bc85727a85"
+    },
+    {
+      "path": "code/impl/b0_case_consumer.py",
+      "bytes": 7719,
+      "sha256": "96b13da80ef62a9a34a70f60a2acd8a4268d53c171c86c0694f9edbc658fb1d5"
+    },
+    {
+      "path": "code/impl/b0_case_runner.py",
+      "bytes": 14022,
+      "sha256": "3064e3f079abf422bd284688a27a49cf36a3b415504edd2acea002dec9cdfe29"
+    },
+    {
+      "path": "code/impl/b0_common.py",
+      "bytes": 8534,
+      "sha256": "f9114ec709e19c70bc3b9d3579d43d1e50f30dcc2cceea343ad3582af0f23869"
+    },
+    {
+      "path": "code/impl/b0_g3_bridge.py",
+      "bytes": 18824,
+      "sha256": "11d45f9f84b4faa7acdcc14ccdbd704fd4cd7708fc56c8e8335c238ac87cf353"
+    },
+    {
+      "path": "code/impl/b0_g3_consumer.py",
+      "bytes": 14668,
+      "sha256": "52b8f3014f7b2bc1a158e36940f9bc8219b8f716beee21a298b910dca4ec9bf3"
+    },
+    {
+      "path": "code/impl/b0_guide_verifier.py",
+      "bytes": 11076,
+      "sha256": "4c5e93a972c98e302e458a3053c5bad26dbc069868deeb0664dd4601926878d1"
+    },
+    {
+      "path": "code/impl/b0_trace_projection.py",
+      "bytes": 6181,
+      "sha256": "27d5a32caa714fd6f7c86db720916922204a529d2dec2f3d2478b4149e69d904"
+    },
+    {
+      "path": "run/c6/binding.json",
+      "bytes": 432,
+      "sha256": "1f5ce87785d50c63da18916fa10eb333328380d7e911ca5dc09e3adc58bac8df"
+    },
+    {
+      "path": "run/c6/consumed/served_readback.md",
+      "bytes": 183,
+      "sha256": "1d7f7bca807dc6849eedc91b41be7a026547dfbe41fd70167f25deb351e7597b"
+    },
+    {
+      "path": "run/c6/consumed_receipt.json",
+      "bytes": 874,
+      "sha256": "1363cc9c5380bcd0f4875b659b1eb5afd34e55d30963cd9bf7012ba173c84068"
+    },
+    {
+      "path": "run/c6/host_stages.json",
+      "bytes": 6808,
+      "sha256": "3976a7ed29305532c337a03201a81509b8611eecd071e3cb855334dd0dbcd27b"
+    },
+    {
+      "path": "run/c6/invoke_receipt.json",
+      "bytes": 13403,
+      "sha256": "3c86ff7b96e5c146934a00aa6204ee210f9b71ef2e07e0ddfc9b52e26ae0bf2b"
+    },
+    {
+      "path": "run/c6/served/context.md",
+      "bytes": 49646,
+      "sha256": "fb166dd24acaf02e0b89836688c79e718e2a36ca8f42f54d6448bc1313290ffa"
+    },
+    {
+      "path": "run/c7/observer.json",
+      "bytes": 1622,
+      "sha256": "03c3500715f22c8cd38b21591f463b65d180908b79b977434b323a71279f1090"
+    },
+    {
+      "path": "run/c7/observer/observer_tree/f0.txt",
+      "bytes": 7,
+      "sha256": "2ebec9f67113fe51018906ee270559e0067bd3a5ae0204702457c7cdedcecc01"
+    },
+    {
+      "path": "run/c7/observer/observer_tree/f1.txt",
+      "bytes": 7,
+      "sha256": "39d031a6c1c196352ec2aea7fb3dc91ff031888b841d140bc400baa403f2d4de"
+    },
+    {
+      "path": "run/c7/observer/observer_tree/f2.txt",
+      "bytes": 7,
+      "sha256": "dc91a167dc016058f9151871161f246795574f8e488b1ba72d43403951d4ae68"
+    },
+    {
+      "path": "run/c7/off_on.json",
+      "bytes": 1676,
+      "sha256": "ec4e593d2e661ac314ad2d6fda72a0b20904a3cb9c852d98e6d63d826ffa0875"
+    },
+    {
+      "path": "run/c7/scratch/on.txt",
+      "bytes": 23,
+      "sha256": "ae59c3c41c86ff228cf12a060371fef5e7e069943b7de16e5e4f7f8177ff067d"
+    },
+    {
+      "path": "run/case_reconciliation.json",
+      "bytes": 45869,
+      "sha256": "0c57afc4a1c728b10b776cc2bcd71847e32e0fd6a08dce5e5f5f2d2822e38308"
+    },
+    {
+      "path": "run/case_reconciliation.md",
+      "bytes": 9800,
+      "sha256": "296170cc52aa8bc27a4d79175131c53b6b27dedeac71981225faf2a9e1c66ec7"
+    },
+    {
+      "path": "run/ecp_ledger.json",
+      "bytes": 53380,
+      "sha256": "eafbf73df200f21bbe2be6f9568ae9eb687a9463f02fe1345fd695f9f751b7e4"
+    },
+    {
+      "path": "run/ecp_ledger.md",
+      "bytes": 12068,
+      "sha256": "c46b00b0b0b25b0124d4d1c0726419e6cf99b10b760d6f7451c0df681e3c99aa"
+    },
+    {
+      "path": "run/results.json",
+      "bytes": 8295,
+      "sha256": "6366fb75954165c0c1707f828829297815f7dec4b253c346f9eafb356bc02713"
+    },
+    {
+      "path": "run/reuse_record.json",
+      "bytes": 1047,
+      "sha256": "bb65ff13343d70f03651d18505426a6603b272e8e84581f82cc42e137beb6bf9"
+    },
+    {
+      "path": "run/targeted_summary.json",
+      "bytes": 8295,
+      "sha256": "6366fb75954165c0c1707f828829297815f7dec4b253c346f9eafb356bc02713"
+    }
+  ],
+  "digest_rule": "sha256 over exact bytes; manifest excludes itself",
+  "member_set_sha256": "e0e8b770585bb048f819751b50014984606175cb2b3173aa201992aa9f0fe8a8"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "FHS5.PLP.B0.ServedConsumed@1",
+  "consumer_id": "fresh-served-10548-child",
+  "action": "parse_use_rendered_context",
+  "target": "served/context.md",
+  "used_fields": {
+    "subject": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "sections": 27,
+    "bytes": 49646
+  },
+  "served_sha256": "fb166dd24acaf02e0b89836688c79e718e2a36ca8f42f54d6448bc1313290ffa",
+  "consumed_sha256": "1d7f7bca807dc6849eedc91b41be7a026547dfbe41fd70167f25deb351e7597b",
+  "readback_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r3-20261201T0320Z\\c6\\consumed\\served_readback.md",
+  "readback_sha256": "1d7f7bca807dc6849eedc91b41be7a026547dfbe41fd70167f25deb351e7597b",
+  "readback_verified": true,
+  "parsed_not_hashed_only": true,
+  "permission_state": "NONE_GRANTED"
+}

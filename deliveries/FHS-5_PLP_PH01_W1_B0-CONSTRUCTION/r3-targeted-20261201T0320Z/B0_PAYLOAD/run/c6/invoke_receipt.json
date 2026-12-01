@@ -1,0 +1,550 @@
+{
+  "schema": "FHS5.PLP.W1.BridgeInspect@2-B0",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "profile": "GENERIC_CODEX_NATIVE_FIRST",
+  "wave_id": "W1",
+  "batch_id": "FHS-5/W1",
+  "manifest_path": "05_W1_SOURCE_MANIFEST.json",
+  "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "manifest_bytes": 19648,
+  "source_schema": "FHS5.PLP.W1.SourceManifest@2",
+  "file_refs": [
+    {
+      "path": "00_W1_PI_PD.md",
+      "bytes": 43853,
+      "sha256": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d"
+    },
+    {
+      "path": "01_W1_DEV_ECP.md",
+      "bytes": 25875,
+      "sha256": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a"
+    },
+    {
+      "path": "02_W1_OPS_ECP.md",
+      "bytes": 16267,
+      "sha256": "7bb35da7276de8e552fd8f7a315cd704495b77eb1401f8ddde65452658255ecd"
+    },
+    {
+      "path": "03_W1_TQAEP.md",
+      "bytes": 25102,
+      "sha256": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2"
+    },
+    {
+      "path": "04_W1_START_THIN_PROMPT.md",
+      "bytes": 2030,
+      "sha256": "93c17ddf1ee8a8131ecebcfcac40e51fb4c5753732ed065e1adba94ee05ba7ad"
+    }
+  ],
+  "source_refs": [
+    {
+      "id": "B0",
+      "role": "architecture blueprint",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS-5_第三代重構_藍圖.md",
+      "sha256": "0b14ff67fd39842ebd9725e60ec1e0f37f7fef4a943a0338aaba977cadd779ce",
+      "bytes": 374669
+    },
+    {
+      "id": "B2",
+      "role": "program ADR PC01-10",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_PROG_全PROJ_第三代Native-first重構_ADR\\FHS-5_PLP_PROG_全PROJ_第三代Native-first重構_ADR.md",
+      "sha256": "4b0e60256dc74632520ab95675c1d0533429606823bb27d49f3863eaa6f7a9dd",
+      "bytes": 132109
+    },
+    {
+      "id": "B4",
+      "role": "direct repair SPEC",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS-5_PLP_W0～W2_執行控制包_重構藍圖.md",
+      "sha256": "cce55fa66d6b4a8e89ae8271c17005cd74140914ad53c221e4fb75dc27dc4072",
+      "bytes": 535859
+    },
+    {
+      "id": "M0",
+      "role": "W0 design",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0M-W2M_第三代Native-first重構\\FHS-5_PLP_W0M_第三代Native-first_完整實質正文.md",
+      "sha256": "3040d6a2b0b7f563c65434e5cddba33ab3118d93cbfdcdb25e741b3896b6e8db",
+      "bytes": 48986
+    },
+    {
+      "id": "M1",
+      "role": "W1 design",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0M-W2M_第三代Native-first重構\\FHS-5_PLP_W1M_第三代Native-first_完整實質正文.md",
+      "sha256": "a0d008054de83c865103c8f62e41a6cbc5fe6a8f871c8dfae74b37b13c633c00",
+      "bytes": 48012
+    },
+    {
+      "id": "M2",
+      "role": "W2 design",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0M-W2M_第三代Native-first重構\\FHS-5_PLP_W2M_第三代Native-first_完整實質正文.md",
+      "sha256": "faf471a50c941bd10848f80b10397add61b6ebe982ce5185c307471b666ed0ea",
+      "bytes": 42426
+    },
+    {
+      "id": "N07",
+      "role": "original W0M",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_WM\\OLD\\FHS-5_PLP_W0M_完整實質正文.md",
+      "sha256": "a1f186cc337a4b3828e53f77533df5c97fdda63e132521d861a79b884f0c3aef",
+      "bytes": 106859
+    },
+    {
+      "id": "N08",
+      "role": "original W1M",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_WM\\15_WM1_4_NF_20261125\\01_NORMATIVE\\FHS-5_PLP_W1M_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "sha256": "a91c4ed36cc2977372a5333bce068abe6a5e222b95cda5fe5dc81ef6cfe6c9c1",
+      "bytes": 99289
+    },
+    {
+      "id": "N09",
+      "role": "original W2M",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_WM\\15_WM1_4_NF_20261125\\01_NORMATIVE\\FHS-5_PLP_W2M_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "sha256": "2b98be965651721257164c555f7e9f86228e5e6dd15787c0540c1a6a0cd90093",
+      "bytes": 67015
+    },
+    {
+      "id": "CTRL",
+      "role": "this task control pack",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS-5_PLP_W0-W2_CODEX_最小執行控制包.md",
+      "sha256": "725aa21df043d8d48724667a6b441be976f5e49ff492f71df87acab3c7bdce27",
+      "bytes": 36501
+    },
+    {
+      "id": "PROMPT",
+      "role": "this task thin prompt",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS-5_PLP_W0-W2_CODEX_啟動薄PROMPT.md",
+      "sha256": "1277d73951b74535ef88f53a97da7e1e0839f644596905d7ab09366400e6d164",
+      "bytes": 2429
+    },
+    {
+      "id": "HIST-05",
+      "role": "historical original 05 (exact pin, non-competing)",
+      "path": "FHS5-PLP/W1/CONTROL_PACK/2026-11-25-nf-r2",
+      "sha256": "61f34a08fa63190b9213d2affab2df0688a2497ba0bf753edf60c82ce4bfa30a",
+      "bytes": null
+    }
+  ],
+  "requirements": [
+    {
+      "id": "W1-HOST-01",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-HOST-02",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-HOST-03",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-HERMES-01",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-ABI-01",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-ABI-02",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-SEC-01",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-API-01",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-R3-01",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-R3-02",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-R3-03",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-R3-04",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "W1-R3-05",
+      "kind": "CASE",
+      "source": "03_W1_TQAEP.md"
+    },
+    {
+      "id": "DEV-ADP-01",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-ADP-02",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-ADP-03",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-ADP-04",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-APP-01",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-EFF-01",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-IDEM-01",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-IDEM-02",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-IDEM-03",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-OP-01",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-OP-02",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-OP-03",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-OP-04",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-OP-05",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-OP-06",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-PERM-01",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-POST-01",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-POST-02",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-POST-03",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-POST-04",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-POST-05",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-PRE-01",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-PRE-02",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-PRE-03",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-PRE-04",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-PRE-05",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-PROH-01",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-PROH-02",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-PROH-03",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-PROH-04",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-RB-01",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-RB-02",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-RB-03",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-RB-04",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-WS-01",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-WS-02",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-WS-03",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "DEV-WS-04",
+      "kind": "DEV",
+      "source": "01_W1_DEV_ECP.md"
+    },
+    {
+      "id": "OPS-APP-01",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-CON-01",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-CON-02",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-CON-03",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-EFF-01",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-OP-01",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-OP-02",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-OP-03",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-OP-04",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-OP-05",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-OP-06",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-POST-01",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-POST-02",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-POST-03",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-POST-04",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-POST-05",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-PRE-01",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-PRE-02",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-PRE-03",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-PRE-04",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-PRE-05",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-RB-01",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-RB-02",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-REC-01",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-REC-02",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-REC-03",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-REC-04",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-RESUME-01",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    },
+    {
+      "id": "OPS-STOP-01",
+      "kind": "OPS",
+      "source": "02_W1_OPS_ECP.md"
+    }
+  ],
+  "counts": {
+    "files": 5,
+    "assets": 26,
+    "cases": 13,
+    "work_orders": 13
+  },
+  "digest_domains": {
+    "source_set_sha256": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+    "manifest_identity_sha256": "2212abb76a42fca2f408364e6cc3324054d3a0d506b726c15de78516f3193aad",
+    "package_tree_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004",
+    "context_identity_sha256": null
+  },
+  "effect_constraints": {
+    "permission_state": "NONE_GRANTED",
+    "host_effect": "NOT_ADMITTED",
+    "advice_is_grant": false,
+    "ecp_is_grant": false
+  },
+  "unresolved_refs": [],
+  "read_only": true,
+  "wrote_bytes": 0,
+  "pack_digest_before": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+  "pack_digest_after": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd"
+}

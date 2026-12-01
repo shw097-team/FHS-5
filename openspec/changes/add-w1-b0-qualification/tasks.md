@@ -19,11 +19,15 @@
 - [x] 2.4 Q4 two modes + nine-key pair + falsification variant
 - [x] 2.5 Q5 projection + parity + rollback
 - [x] 2.6 Q8 fresh consumer + W2 READ
-- [ ] 2.7 Q6 Host 21 cells + 9 child (only CODEX slice observed)
-- [ ] 2.8 Q7 cold OFF/ON and distinct Checker/Consumer principal
+- [x] 2.7a Q6 local CODEX seven stages (Selected..Consumed) with evidence
+- [ ] 2.7b Q6 Host 21 cells + 9 child (other hosts/cells not observed)
+- [x] 2.8a Q7 cold OFF/ON semantics + observer positive control
+- [ ] 2.8b Q7 distinct Checker/Consumer principal
+- [x] 2.9 Case namespace reconciliation (13 = 9 copied + 4 reference-only)
+- [x] 2.10 67 ECP structural ledger (0 observed fields, 0 missing ids)
 
 ## 3. Delivery
 
 - [x] 3.1 frozen payload + 77/77 B1 readback
 - [x] 3.2 CLOSEOUT / HANDOFF / SEAL / ZIP
-- [ ] 3.3 remote push readback (recorded outside the payload)
+- [x] 3.3 branch push + remote commit/tree readback

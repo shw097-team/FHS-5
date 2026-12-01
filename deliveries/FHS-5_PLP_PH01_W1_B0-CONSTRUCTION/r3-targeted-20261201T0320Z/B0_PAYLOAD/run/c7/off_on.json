@@ -1,0 +1,59 @@
+{
+  "schema": "FHS5.PLP.B0.OffOn@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T11:10:38Z",
+  "permission_state": "NONE_GRANTED",
+  "action": "off_on_semantics",
+  "cold_off": {
+    "cold_off": true,
+    "blocked": [
+      "b0_forbidden_alpha",
+      "b0_forbidden_beta"
+    ],
+    "leaked": [],
+    "child_python": "3.11.9"
+  },
+  "positive_control": {
+    "observed_success": true,
+    "module": "json",
+    "state": "OBSERVED",
+    "exit": 0
+  },
+  "env_flag_only": {
+    "schema": "FHS5.W1.R03.OffIsolation.EnvFlagReject@1",
+    "rejected": true,
+    "token": "ENV_FLAG_NOT_EVIDENCE",
+    "marker": "FHS5_B0_EFFECT_ON",
+    "evidence": "none",
+    "env_read": false,
+    "env_written": false,
+    "reason": "A bare environment flag asserts a state; it carries no observation of a real process, path resolution, or byte digest, so it cannot discharge an isolation claim."
+  },
+  "gate": {
+    "off": {
+      "state": "NOT_ADMITTED",
+      "reason": "capability OFF",
+      "wrote": false
+    },
+    "on_test_only": {
+      "state": "APPLIED_TEST_ONLY",
+      "wrote": true,
+      "bytes": 23,
+      "readback": true,
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r3-20261201T0320Z\\c7\\scratch\\on.txt"
+    },
+    "real_scope": {
+      "state": "SCOPE_MISMATCH",
+      "reason": "W1-NF-01",
+      "wrote": false
+    },
+    "canonical_target": {
+      "state": "PATH_OUTSIDE_ROOT",
+      "reason": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0\\check\\b0_off_on.py",
+      "wrote": false
+    }
+  },
+  "product_effect": "NOT_ADMITTED",
+  "real_grant_present": false,
+  "verdict": "PASS_LOCAL"
+}

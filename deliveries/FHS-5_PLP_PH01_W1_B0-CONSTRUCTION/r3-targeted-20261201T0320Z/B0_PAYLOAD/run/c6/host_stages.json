@@ -1,0 +1,190 @@
+{
+  "schema": "FHS5.PLP.B0.HostStages@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T11:10:36Z",
+  "permission_state": "NONE_GRANTED",
+  "action": "drive_seven_stage_local_ledger",
+  "work_id": "b0-r3-20261201T0320Z",
+  "host": "CODEX_NATIVE_LOCAL",
+  "stages_observed": [
+    "Selected",
+    "Loaded",
+    "Installed",
+    "Bound",
+    "Invoked",
+    "ActualServed",
+    "Consumed"
+  ],
+  "ledger": {
+    "schema": "FHS5.PLP.W1.HostLedger@1",
+    "rows": {
+      "CODEX": {
+        "Selected": "OBSERVED_LOCAL",
+        "Loaded": "OBSERVED_LOCAL",
+        "Installed": "REASONED_NA_NATIVE_ENTRY",
+        "Bound": "OBSERVED_LOCAL",
+        "Invoked": "OBSERVED_LOCAL",
+        "ActualServed": "OBSERVED_LOCAL",
+        "Consumed": "OBSERVED_LOCAL"
+      },
+      "GPT_CHAT": {
+        "Selected": "NOT_OBSERVED",
+        "Loaded": "NOT_OBSERVED",
+        "Installed": "NOT_OBSERVED",
+        "Bound": "NOT_OBSERVED",
+        "Invoked": "NOT_OBSERVED",
+        "ActualServed": "NOT_OBSERVED",
+        "Consumed": "NOT_OBSERVED"
+      },
+      "GPT_WORK": {
+        "Selected": "NOT_OBSERVED",
+        "Loaded": "NOT_OBSERVED",
+        "Installed": "NOT_OBSERVED",
+        "Bound": "NOT_OBSERVED",
+        "Invoked": "NOT_OBSERVED",
+        "ActualServed": "NOT_OBSERVED",
+        "Consumed": "NOT_OBSERVED"
+      },
+      "HERMES": {
+        "Selected": "NOT_OBSERVED",
+        "Loaded": "NOT_OBSERVED",
+        "Installed": "NOT_OBSERVED",
+        "Bound": "NOT_OBSERVED",
+        "Invoked": "NOT_OBSERVED",
+        "ActualServed": "NOT_OBSERVED",
+        "Consumed": "NOT_OBSERVED"
+      }
+    },
+    "evidence": {
+      "CODEX": {
+        "Selected": {
+          "host_id": "CODEX_NATIVE_LOCAL:DESKTOP-57EO414",
+          "version": "python 3.11.9 / Windows-10-10.0.26200-SP0",
+          "evidence_kind": "host_entry"
+        },
+        "Loaded": {
+          "slots": [
+            "b0_g3_bridge",
+            "g3pack",
+            "host_facade"
+          ],
+          "loaded_sha256": "8924aa418e8f4052206f7132aad417d44c2c73401e4e4e8c7c72ce5c99490147",
+          "evidence_kind": "module_load",
+          "modules": [
+            {
+              "module": "b0_g3_bridge",
+              "file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0\\impl\\b0_g3_bridge.py",
+              "sha256": "11d45f9f84b4faa7acdcc14ccdbd704fd4cd7708fc56c8e8335c238ac87cf353"
+            },
+            {
+              "module": "g3pack",
+              "file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\G3_20261127\\lib\\g3pack.py",
+              "sha256": "f3bd4621a2fd21cba18b69c964984f4e0f9c84ee4262d13146e6faa516ae17b4"
+            },
+            {
+              "module": "host_facade",
+              "file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\W1\\impl\\host_facade.py",
+              "sha256": "945fb1c0cee0d1071abafe4f66f407878049da1af86b4186b5ff44ab4cb4eee3"
+            }
+          ]
+        },
+        "Installed": {
+          "reason": "REASONED_NA_NATIVE_ENTRY",
+          "evidence_kind": "reasoned_na",
+          "note": "no installer/register step exists for a native local entry"
+        },
+        "Bound": {
+          "binding_ref": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r3-20261201T0320Z\\c6\\binding.json",
+          "binding_sha256": "1f5ce87785d50c63da18916fa10eb333328380d7e911ca5dc09e3adc58bac8df",
+          "scope": "W1-NF-01",
+          "evidence_kind": "binding_receipt"
+        },
+        "Invoked": {
+          "argv": [
+            "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "-B",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0\\impl\\b0_g3_bridge.py",
+            "inspect",
+            "--pack",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+            "--expected-manifest-sha256",
+            "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+            "--out",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r3-20261201T0320Z\\c6\\invoke_receipt.json"
+          ],
+          "exit": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "evidence_kind": "process_invoke"
+        },
+        "ActualServed": {
+          "served_bytes_sha256": "fb166dd24acaf02e0b89836688c79e718e2a36ca8f42f54d6448bc1313290ffa",
+          "scope_echo": "W1-NF-01",
+          "served_at": "2026-12-01T11:10:35Z",
+          "evidence_kind": "served_bytes",
+          "served_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r3-20261201T0320Z\\c6\\served\\context.md",
+          "served_bytes": 49646
+        },
+        "Consumed": {
+          "consumer_id": "fresh-served-10548-child",
+          "consumed_sha256": "1d7f7bca807dc6849eedc91b41be7a026547dfbe41fd70167f25deb351e7597b",
+          "action": "parse_use_rendered_context",
+          "readback_at": "2026-12-01T11:10:36Z",
+          "evidence_kind": "consumer_receipt",
+          "served_sha256": "fb166dd24acaf02e0b89836688c79e718e2a36ca8f42f54d6448bc1313290ffa"
+        }
+      },
+      "GPT_CHAT": {},
+      "GPT_WORK": {},
+      "HERMES": {}
+    }
+  },
+  "negatives": {
+    "skill_as_loaded": {
+      "rejected": true,
+      "token": "HOST_PENDING"
+    },
+    "exit0_as_served": {
+      "rejected": true,
+      "token": "SERVED_UNVERIFIED"
+    },
+    "stage_out_of_order": {
+      "rejected": true,
+      "token": "HOST_ABI_DRIFT"
+    },
+    "hash_as_consumed": {
+      "rejected": true,
+      "token": "CONSUMER_UNVERIFIED"
+    },
+    "cross_host": {
+      "rejected": true,
+      "token": "HOST_ABI_DRIFT"
+    }
+  },
+  "other_hosts": {
+    "GPT_CHAT": "NOT_OBSERVED",
+    "GPT_WORK": "NOT_OBSERVED",
+    "HERMES": "NOT_OBSERVED"
+  },
+  "denominators": {
+    "host_cells_original": 21,
+    "child_original": 9,
+    "this_run_cells": 7,
+    "note": "local CODEX slice only; 21+9 not shrunk"
+  },
+  "invoke": {
+    "exit": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "served": {
+    "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r3-20261201T0320Z\\c6\\served\\context.md",
+    "sha256": "fb166dd24acaf02e0b89836688c79e718e2a36ca8f42f54d6448bc1313290ffa",
+    "scope_echo": "W1-NF-01"
+  },
+  "consumed": {
+    "consumer_id": "fresh-served-10548-child",
+    "readback_verified": true,
+    "served_sha256": "fb166dd24acaf02e0b89836688c79e718e2a36ca8f42f54d6448bc1313290ffa"
+  },
+  "verdict": "PASS_LOCAL_ALL_SEVEN"
+}

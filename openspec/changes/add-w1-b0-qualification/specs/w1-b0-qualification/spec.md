@@ -77,3 +77,41 @@ results to construct the B1 remaining plan.
 
 - **WHEN** a payload member byte differs from the manifest
 - **THEN** the readback reports a digest failure and `readback_ok=false`
+
+### Requirement: Local seven-stage host ledger
+
+The B0 host driver SHALL record Selected, Loaded, Installed, Bound, Invoked,
+ActualServed and Consumed for the local CODEX entry with stage-specific
+evidence, and SHALL reject skill bytes as Loaded, exit 0 as served, hash-only
+as consumed, out-of-order stages and cross-host substitution.
+
+#### Scenario: complete local chain
+
+- **WHEN** the driver binds the bridge entry and serves rendered context bytes
+- **THEN** the ledger shows seven OBSERVED_LOCAL stages and the fresh consumer
+  re-hashes the same served bytes
+
+### Requirement: OFF/ON and observer positive control
+
+The B0 security driver SHALL show a cold-off probe with a positive control, an
+environment flag rejection, an OFF gate refusal, an ON test-fixture write
+confined to scratch, and a product-scope refusal. The digest observer used for
+`forbidden_effect_count=0` SHALL first detect a deliberate scratch change.
+
+#### Scenario: observer detects change
+
+- **WHEN** a scratch file is modified after a snapshot
+- **THEN** the observer reports a different digest, and reports the canonical
+  packs unchanged after restore
+
+### Requirement: Case and ECP reconciliation
+
+The B0 closeout SHALL separate W1/W2 namespaces, explain 13 = 9 copied + 4
+reference-only (9 = 7 executed + 2 realization), and account for all 67 ECP
+rows as structural only with zero observed fields.
+
+#### Scenario: no merged denominator
+
+- **WHEN** the reconciliation matrix is produced
+- **THEN** W1 13 cases, W2 material and 67 ECP rows are reported separately and
+  no structural row is presented as a product PASS

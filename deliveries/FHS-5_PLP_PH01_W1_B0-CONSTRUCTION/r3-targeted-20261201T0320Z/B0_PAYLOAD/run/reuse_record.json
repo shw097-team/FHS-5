@@ -1,0 +1,39 @@
+{
+  "schema": "FHS5.PLP.B0.ReuseRecord@1",
+  "previous_run": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z",
+  "previous_results_sha256": "febcb5966eb9479600f9f26e9ef61ecba9a7d7e6a448d2785e492e67c4f4a782",
+  "previous_verdicts": {
+    "Q1": "PASS",
+    "Q2": "PASS",
+    "Q3": "PASS",
+    "Q4": "PASS",
+    "Q5": "PASS",
+    "Q6": "PARTIAL_CODEX_SLICE_ONLY",
+    "Q7": "PARTIAL_UNBOUND_SOD_AND_HOST",
+    "Q8": "PASS",
+    "cases": null
+  },
+  "previous_case_counts": {
+    "total": 14,
+    "pass": 8,
+    "realization_pass": 2,
+    "fail": 0,
+    "partial": 0,
+    "not_run": 4
+  },
+  "previous_pins": {
+    "z1": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+    "z2": "96174ae3ed26367bc890bb75839324bb4e70a9786d70d4f2e27ccb96175698d9",
+    "b0": "5816d25e263479cf7630a8d17e911c6c9fe852e8e5c8c272760b5b23e176ce58"
+  },
+  "decision": "REUSE_VERIFIED (same bytes, same entry, same scope)",
+  "not_rerun": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q8",
+    "case predicates"
+  ]
+}
