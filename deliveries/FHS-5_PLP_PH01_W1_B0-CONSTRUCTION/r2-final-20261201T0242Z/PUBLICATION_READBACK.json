@@ -1,0 +1,52 @@
+{
+  "schema": "FHS5.PLP.B0.PublicationReadback@1",
+  "run_id": "b0-r2-20261201T0242Z",
+  "generated_at": "2026-12-01T03:05:00Z",
+  "state": "NOT_PUSHED_APPROVAL_REQUIRED",
+  "reason": "The execution policy rejected the external push without an explicit in-session approval for this payload and destination. No workaround was attempted; the local commit is intact.",
+  "branch": "codex/w1-b0-r2-20261201",
+  "base_commit": "f9a2a87b0fb02835fde32cc1bf4c46235019d889",
+  "base_branch": "codex/w0-w2-g3-native-20261127",
+  "local_commit": "77ccd2ce64d02ec8eb62ad64d236718ef4568cc8",
+  "local_tree": "759ac829c9d2cc45fb2a04c2754f5f86614f313f",
+  "remote": "https://github.com/shw097-team/FHS-5.git",
+  "commit_scope": {
+    "code": "B0/README.md, B0/impl/*.py (8), B0/check/*.py (2)",
+    "openspec": "openspec/changes/add-w1-b0-qualification/**",
+    "delivery": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/r2-final-20261201T0242Z/**",
+    "gitattributes": "byte-preserving (-text) rules for B0, the B0 delivery and the OpenSpec change"
+  },
+  "repo_copy_verification": {
+    "payload_manifest_sha256": "654d76d2c5a898f8cd6bb97631164f8e3521bb77f39edb24c580216b4ffc38da",
+    "fresh_readback": "77/77 members verified from the committed worktree copy",
+    "report": "REPO_READBACK.json"
+  },
+  "resume": [
+    {
+      "step": 1,
+      "command": "cd C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201",
+      "note": "no working-tree change is needed"
+    },
+    {
+      "step": 2,
+      "command": "git push -u origin codex/w1-b0-r2-20261201",
+      "note": "uses the machine's configured credential manager; the credential file was not read or printed"
+    },
+    {
+      "step": 3,
+      "command": "open https://github.com/shw097-team/FHS-5/compare/main...codex/w1-b0-r2-20261201?expand=1",
+      "note": "the B0 branch is stacked on the published g3 line; a PR to main carries that 58-commit line, a PR to codex/w0-w2-g3-native-20261127 carries only the B0 commit"
+    },
+    {
+      "step": 4,
+      "command": "git ls-remote origin refs/heads/codex/w1-b0-r2-20261201",
+      "note": "record the remote commit in this file as PUBLICATION_READBACK_AFTER_PUSH.json"
+    }
+  ],
+  "not_claimed": [
+    "remote publication",
+    "pull request creation",
+    "main-branch merge",
+    "release"
+  ]
+}
