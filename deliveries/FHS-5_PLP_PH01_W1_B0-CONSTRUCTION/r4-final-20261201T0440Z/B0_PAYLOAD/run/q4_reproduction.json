@@ -1,0 +1,14 @@
+{
+  "schema": "FHS5.PLP.B0.DerivedReproduction@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T11:46:09Z",
+  "permission_state": "NONE_GRANTED",
+  "action": "reproduce_q4_rendered_context",
+  "expected_sha256": "f5867e041a1d45eacccab0f7ca4598480597e3ea77aed87c12f3f078d56313f1",
+  "observed_sha256": "f5867e041a1d45eacccab0f7ca4598480597e3ea77aed87c12f3f078d56313f1",
+  "bytes": 2670,
+  "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r4-20261201T0440Z\\reproduction\\q4_package_first_context.md",
+  "match": true,
+  "method": "pure function, same pack pin, same host, same scope",
+  "note": "derived bytes only; no product predicate re-executed"
+}

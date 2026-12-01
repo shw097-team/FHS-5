@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Fresh consumer of *served* context bytes (C6 Consumed / C8).
+"""Fresh consumer of served bytes with named Clause / WorkOrder / Case.
 
-Consumes the bytes a host actually served, not the pack manifest: it parses
-the rendered context, uses subject/scope/locators, writes a readback file and
-re-hashes it.
+It must actually use the named semantics: parse the work order, case id,
+clause id and the exact clause text, re-hash that text and compare it with
+the served digest.  Identity/hash/section-count alone is not consumption.
 """
 from __future__ import annotations
 
@@ -18,6 +18,11 @@ from pathlib import Path
 SUBJ = re.compile(r"^- subject_id: (.+)$", re.M)
 SCOPE = re.compile(r"^- scope: (.+)$", re.M)
 MANI = re.compile(r"^- manifest_sha256: (.+)$", re.M)
+WO = re.compile(r"^- work_order: (.+)$", re.M)
+CASE = re.compile(r"^- case_id: (.+)$", re.M)
+CLAUSE = re.compile(r"^- clause_id: (.+)$", re.M)
+CTEXT_SHA = re.compile(r"^- clause_text_sha256: ([0-9a-f]{64})$", re.M)
+BLOCK = re.compile(r"## CLAUSE TEXT\n\n(.*?)\n\nEND CLAUSE TEXT", re.S)
 
 
 def sha(b: bytes) -> str:
@@ -29,23 +34,43 @@ def main(argv=None) -> int:
     ap.add_argument("--served", required=True)
     ap.add_argument("--out-dir", required=True)
     ap.add_argument("--consumer-id", required=True)
+    ap.add_argument("--expected-served-sha")
     ap.add_argument("--out")
     a = ap.parse_args(argv)
     raw = Path(a.served).read_bytes()
-    text = raw.decode("utf-8")
-    subj = SUBJ.search(text)
-    scope = SCOPE.search(text)
-    mani = MANI.search(text)
-    if not subj or not scope or not mani:
-        print(json.dumps({"result": "REJECT", "token": "CONSUMER_UNVERIFIED",
-                          "detail": "served bytes missing identity lines"}))
+    served_sha = sha(raw)
+    if a.expected_served_sha and served_sha != a.expected_served_sha:
+        print(json.dumps({"result": "REJECT", "token": "SERVED_STALE",
+                          "detail": f"{served_sha} != {a.expected_served_sha}"}))
         return 2
-    used = {"subject": subj.group(1).strip(), "scope": scope.group(1).strip(),
-            "manifest_sha256": mani.group(1).strip(),
-            "sections": text.count("\n## "), "bytes": len(raw)}
+    text = raw.decode("utf-8")
+    fields = {"subject": SUBJ, "scope": SCOPE, "manifest_sha256": MANI,
+              "work_order": WO, "case_id": CASE, "clause_id": CLAUSE,
+              "clause_text_sha256": CTEXT_SHA}
+    used = {}
+    for k, rx in fields.items():
+        m = rx.search(text)
+        if not m:
+            print(json.dumps({"result": "REJECT", "token": "CONSUMER_UNVERIFIED",
+                              "detail": "served bytes missing " + k}))
+            return 2
+        used[k] = m.group(1).strip()
+    block = BLOCK.search(text)
+    if not block:
+        print(json.dumps({"result": "REJECT", "token": "CONSUMER_UNVERIFIED",
+                          "detail": "clause text block missing"}))
+        return 2
+    clause_text = block.group(1).rstrip("\n")
+    got = sha(clause_text.encode("utf-8"))
+    if got != used["clause_text_sha256"]:
+        print(json.dumps({"result": "REJECT", "token": "CONSUMER_UNVERIFIED",
+                          "detail": f"clause text sha {got}"}))
+        return 2
+    used["clause_text_bytes"] = len(clause_text.encode("utf-8"))
+    used["clause_text_used"] = True
     out = Path(a.out_dir)
     out.mkdir(parents=True, exist_ok=True)
-    body = ("# consumed served context\n\n"
+    body = ("# consumed served bytes (named semantics)\n\n"
             + "\n".join(f"- {k}: {v}" for k, v in used.items()) + "\n")
     rb = out / "served_readback.md"
     rb.write_text(body, encoding="utf-8", newline="\n")
@@ -53,12 +78,12 @@ def main(argv=None) -> int:
         print(json.dumps({"result": "REJECT", "token": "CONSUMER_UNVERIFIED"}))
         return 2
     res = {
-        "schema": "FHS5.PLP.B0.ServedConsumed@1",
+        "schema": "FHS5.PLP.B0.ServedConsumed@2",
         "consumer_id": a.consumer_id,
-        "action": "parse_use_rendered_context",
-        "target": "served/context.md",
+        "action": "use_named_clause_workorder_case",
+        "target": used["clause_id"],
         "used_fields": used,
-        "served_sha256": sha(raw),
+        "served_sha256": served_sha,
         "consumed_sha256": sha(body.encode("utf-8")),
         "readback_path": str(rb),
         "readback_sha256": sha(rb.read_bytes()),

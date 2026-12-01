@@ -115,3 +115,52 @@ rows as structural only with zero observed fields.
 - **WHEN** the reconciliation matrix is produced
 - **THEN** W1 13 cases, W2 material and 67 ECP rows are reported separately and
   no structural row is presented as a product PASS
+
+### Requirement: B1 set algebra from verified bytes
+
+The B1 reader SHALL verify the payload manifest, every member digest, the
+unique member set and the results digest; SHALL parse the same bytes it hashes;
+SHALL reject unknown schemas, wrong scope and wrong namespace; and SHALL
+compute `B1_minimum=(R_required−V_existing−V_B0)∪I` over an explicit atom
+catalog with applicability and dedup.
+
+#### Scenario: adding a valid predicate
+
+- **WHEN** one remaining atom receives a valid V_B0 receipt
+- **THEN** the remaining set shrinks by exactly that atom
+
+#### Scenario: invalidating evidence
+
+- **WHEN** one V_B0 receipt is removed
+- **THEN** exactly that atom returns to the remaining set
+
+#### Scenario: empty or foreign results
+
+- **WHEN** the results are empty, or carry a W2 scope/namespace for a W1
+  payload
+- **THEN** nothing is closed; the empty case returns the full applicable set
+  and the foreign case is rejected with `SCOPE_MISMATCH`
+
+### Requirement: Named-operation host chain
+
+Bound, Invoked, ActualServed and Consumed SHALL carry the same WorkOrder,
+case and clause identity, and the fresh consumer SHALL parse and re-hash the
+served clause text. A failed invoke, stale served bytes or a wrong clause
+digest SHALL be rejected.
+
+#### Scenario: stale served bytes
+
+- **WHEN** the served file changes after ActualServed
+- **THEN** the consumer rejects with `SERVED_STALE`
+
+### Requirement: Two product paths and honest controls
+
+The Native direct path and the Guide/Bridge path SHALL resolve the same clause
+with equal id, span and text digest, and a fresh consumer SHALL use it. Cold-off
+isolation and the OFF/ON gate are controls only and SHALL NOT be reported as the
+product positive result.
+
+#### Scenario: path disagreement
+
+- **WHEN** one path returns a different line span or text digest
+- **THEN** the two-path product result is not PASS

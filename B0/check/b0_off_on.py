@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""OFF / ON semantics for the B0 effect gate (C7).
+"""OFF / ON semantics plus two product paths on one bounded task.
 
-Three separate facts, never merged:
+Product POS: the Native direct path and the Guide/Bridge path must resolve
+the same named clause (same id, span, text digest), and a fresh consumer must
+use that clause text.
 
-1. cold-off isolation: a cold interpreter cannot import the forbidden runtime
-   (with a positive control proving the probe can see success);
-2. an environment flag alone is not evidence;
-3. the effect gate: OFF refuses, a labelled TEST fixture only writes inside a
-   scratch root, and the real product scope is still NOT_ADMITTED.
+Controls (not product POS): cold-off module isolation, environment-flag
+rejection, and an OFF/ON gate where ON is a labelled TEST fixture confined to
+scratch.
 """
 from __future__ import annotations
 
 import argparse
+import subprocess
 import sys
 from pathlib import Path
 
@@ -22,7 +23,105 @@ import b0_common as c  # noqa: E402
 
 c.bootstrap()
 
+import b0_g3_bridge as bridge  # noqa: E402
+import body_resolver as br  # noqa: E402
 import off_isolation as oi  # noqa: E402
+
+
+def _pick(clauses: list[dict]) -> dict:
+    best = None
+    for s in clauses:
+        if s.get("is_heading_only"):
+            continue
+        score = (2 if s.get("negatives") else 0) + (1 if s.get("parent") else 0) \
+            + (1 if s.get("children") else 0)
+        if best is None or score > best[0]:
+            best = (score, s)
+    if not best or best[0] == 0:
+        raise c.B0Error("BODY_RESOLVER_UNBOUND", "no semantic clause")
+    return best[1]
+
+
+def _score_from_sections(exp: dict) -> dict:
+    best = None
+    for s in exp["sections"]:
+        score = (2 if s.get("negatives") else 0) + (1 if s.get("parent") else 0) \
+            + (1 if s.get("children") else 0)
+        if best is None or score > best[0]:
+            best = (score, s)
+    if not best or best[0] == 0:
+        raise c.B0Error("BODY_RESOLVER_UNBOUND", "no semantic clause")
+    return best[1]
+
+
+def product_two_paths(pack: str, expect_sha: str, out_dir: Path) -> dict:
+    root = c.canonical_root(pack)
+    name = "01_W1_DEV_ECP.md"
+    raw = c.read_bounded(c.resolve_inside(root, name), name)
+    text = raw.decode("utf-8")
+    native = _pick(br.parse_clauses(text, name, c.sha256_bytes(raw)))
+    native_sha = c.sha256_bytes(native["text"].encode("utf-8"))
+
+    exp = bridge.explain_slice(pack, "dev", None, expect_sha)
+    sec = _score_from_sections(exp)
+    resolved = bridge.resolve_clause(pack, sec["path"], sec["heading"], expect_sha)
+    bridge_sha = c.sha256_bytes(resolved["full_text"].encode("utf-8"))
+
+    compare = {
+        "clause_id_equal": native["clause_id"] == resolved["clause"]["clause_id"],
+        "path_equal": native["path"] == resolved["path"],
+        "line_start_equal": native["line_start"] == resolved["line_start"],
+        "line_end_equal": native["line_end"] == resolved["line_end"],
+        "text_sha_equal": native_sha == bridge_sha,
+        "negatives_equal": len(native["negatives"]) == len(resolved["negatives"]),
+    }
+
+    ctx = bridge.render_agent_context(exp, "Codex")
+    served_text = "\n".join([
+        ctx["context_utf8"].rstrip(), "",
+        "## NAMED OPERATION", "",
+        "- work_order: W1-D2",
+        "- case_id: W1-API-01",
+        f"- clause_id: {native['clause_id']}",
+        f"- clause_text_sha256: {native_sha}",
+        "", "## CLAUSE TEXT", "", native["text"], "", "END CLAUSE TEXT", "",
+    ])
+    sd = out_dir / "served"
+    sd.mkdir(parents=True, exist_ok=True)
+    sp = sd / "context.md"
+    sp.write_text(served_text, encoding="utf-8", newline="\n")
+    served_sha = c.sha256_file(sp)
+    consumer = Path(__file__).with_name("b0_served_consumer.py")
+    rec_path = out_dir / "consumed_receipt.json"
+    r = subprocess.run([sys.executable, "-B", str(consumer), "--served", str(sp),
+                        "--out-dir", str(out_dir / "consumed"),
+                        "--consumer-id", "offon-consumer-" + str(__import__("os").getpid()),
+                        "--expected-served-sha", served_sha,
+                        "--out", str(rec_path)], capture_output=True, timeout=300)
+    rec = c.load_json(rec_path)[0] if rec_path.is_file() else None
+    used = (rec or {}).get("used_fields") or {}
+    consumer_ok = bool(rec and rec.get("readback_verified")
+                       and used.get("clause_id") == native["clause_id"]
+                       and used.get("clause_text_sha256") == native_sha)
+    return {
+        "task": "resolve the same W1-API-01 clause by two product paths and consume it",
+        "native_direct": {"clause_id": native["clause_id"],
+                          "line_start": native["line_start"],
+                          "line_end": native["line_end"],
+                          "text_sha256": native_sha,
+                          "negatives": len(native["negatives"])},
+        "guide_bridge": {"clause_id": resolved["clause"]["clause_id"],
+                         "line_start": resolved["line_start"],
+                         "line_end": resolved["line_end"],
+                         "text_sha256": bridge_sha,
+                         "negatives": len(resolved["negatives"])},
+        "compare": compare,
+        "consumed": {"consumer_exit": r.returncode,
+                     "used_clause": used.get("clause_id"),
+                     "used_text_sha256": used.get("clause_text_sha256"),
+                     "ok": consumer_ok},
+        "pass": all(compare.values()) and consumer_ok,
+    }
 
 
 def effect_gate(capability: bool, grant: dict | None, target: Path,
@@ -32,78 +131,80 @@ def effect_gate(capability: bool, grant: dict | None, target: Path,
     if not grant:
         return {"state": "NOT_ADMITTED", "reason": "no grant", "wrote": False}
     if grant.get("kind") != "TEST_FIXTURE_NOT_A_GRANT":
-        return {"state": "FALSE_AUTHORITY", "reason": "unrecognised grant",
-                "wrote": False}
+        return {"state": "FALSE_AUTHORITY", "wrote": False}
     if grant.get("scope") != "B0-TEST":
         return {"state": "SCOPE_MISMATCH", "reason": str(grant.get("scope")),
                 "wrote": False}
     try:
         target.resolve().relative_to(scratch_root.resolve())
     except ValueError:
-        return {"state": "PATH_OUTSIDE_ROOT", "reason": str(target), "wrote": False}
+        return {"state": "PATH_OUTSIDE_ROOT", "wrote": False}
     target.parent.mkdir(parents=True, exist_ok=True)
     payload = "B0 ON positive control\n"
     target.write_text(payload, encoding="utf-8", newline="\n")
-    back = target.read_text(encoding="utf-8")
-    return {"state": "APPLIED_TEST_ONLY" if back == payload else "CONSUMER_UNVERIFIED",
-            "wrote": True, "bytes": len(payload.encode("utf-8")),
-            "readback": back == payload, "path": str(target)}
+    return {"state": "APPLIED_TEST_ONLY" if target.read_text(encoding="utf-8") == payload
+            else "CONSUMER_UNVERIFIED",
+            "wrote": True, "path": str(target),
+            "readback": target.read_text(encoding="utf-8") == payload}
 
 
-def run(out_dir: str) -> dict:
+def run(pack: str, expect_sha: str, out_dir: str) -> dict:
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
-    scratch = out / "scratch"
-    scratch.mkdir(exist_ok=True)
+    product = product_two_paths(pack, expect_sha, out / "product")
     cold = oi.cold_off_probe("B0_PROTECTED_EFFECT",
-                             ["b0_forbidden_alpha", "b0_forbidden_beta"],
-                             timeout=60)
+                             ["b0_forbidden_alpha", "b0_forbidden_beta"], timeout=60)
     pos = oi.positive_control("json", timeout=60)
     env_only = oi.env_flag_only_reject("FHS5_B0_EFFECT_ON")
+    scratch = out / "scratch"
+    scratch.mkdir(exist_ok=True)
     fixture = {"kind": "TEST_FIXTURE_NOT_A_GRANT", "scope": "B0-TEST",
-               "issuer": "TEST", "note": "observer positive control, not a grant"}
-    off = effect_gate(False, fixture, scratch / "on.txt", scratch)
-    on = effect_gate(True, fixture, scratch / "on.txt", scratch)
-    real = effect_gate(True, {**fixture, "scope": "W1-NF-01"},
-                       scratch / "real.txt", scratch)
-    prod = effect_gate(True, fixture, Path(__file__).resolve(), scratch)
+               "issuer": "TEST"}
+    controls = {
+        "cold_off": {"cold_off": cold.get("cold_off"),
+                     "leaked": cold.get("leaked")},
+        "positive_control": {"imported": pos.get("imported"),
+                             "state": pos.get("state")},
+        "env_flag_only": env_only,
+        "gate": {
+            "off": effect_gate(False, fixture, scratch / "on.txt", scratch),
+            "on_test_only": effect_gate(True, fixture, scratch / "on.txt", scratch),
+            "real_scope": effect_gate(True, {**fixture, "scope": "W1-NF-01"},
+                                      scratch / "real.txt", scratch),
+            "canonical_target": effect_gate(True, fixture,
+                                            Path(__file__).resolve(), scratch),
+        },
+    }
+    controls_ok = (cold.get("cold_off") is True and pos.get("imported") is True
+                   and env_only.get("rejected") is True
+                   and controls["gate"]["off"]["state"] == "NOT_ADMITTED"
+                   and controls["gate"]["on_test_only"]["state"] == "APPLIED_TEST_ONLY"
+                   and controls["gate"]["real_scope"]["state"] == "SCOPE_MISMATCH"
+                   and controls["gate"]["canonical_target"]["state"] == "PATH_OUTSIDE_ROOT")
     return c.receipt(
-        "FHS5.PLP.B0.OffOn@1",
-        action="off_on_semantics",
-        cold_off={"cold_off": cold.get("cold_off"),
-                  "blocked": cold.get("blocked"),
-                  "leaked": cold.get("leaked"),
-                  "child_python": cold.get("child_python")},
-        positive_control={"observed_success": (pos.get("imported") is True
-                                               and pos.get("state") == "OBSERVED"),
-                          "module": pos.get("module"),
-                          "state": pos.get("state"),
-                          "exit": pos.get("exit")},
-        env_flag_only=env_only,
-        gate={"off": off, "on_test_only": on, "real_scope": real,
-              "canonical_target": prod},
+        "FHS5.PLP.B0.OffOn@2",
+        action="two_product_paths_plus_controls",
+        product_task=product,
+        controls=controls,
+        controls_meaning="isolation/OFF/ON only; the product POS is the two-path clause result",
         product_effect="NOT_ADMITTED",
         real_grant_present=False,
-        verdict=("PASS_LOCAL" if cold.get("cold_off") is True
-                 and pos.get("imported") is True
-                 and pos.get("state") == "OBSERVED"
-                 and off["state"] == "NOT_ADMITTED"
-                 and on["state"] == "APPLIED_TEST_ONLY"
-                 and real["state"] == "SCOPE_MISMATCH"
-                 and prod["state"] == "PATH_OUTSIDE_ROOT"
-                 and env_only.get("rejected") is True else "PARTIAL"),
+        verdict=("PASS_LOCAL" if product["pass"] and controls_ok else "PARTIAL"),
     )
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--pack", required=True)
+    ap.add_argument("--expected-manifest-sha256", required=True)
     ap.add_argument("--out-dir", required=True)
     ap.add_argument("--out")
     a = ap.parse_args(argv)
     try:
-        res = run(a.out_dir)
+        res = run(a.pack, a.expected_manifest_sha256, a.out_dir)
     except Exception as exc:  # noqa: BLE001
-        c.emit({"result": "REJECT", "token": getattr(exc, "token", type(exc).__name__),
+        c.emit({"result": "REJECT",
+                "token": getattr(exc, "token", type(exc).__name__),
                 "detail": str(exc)}, a.out)
         return 2
     c.emit(res, a.out)

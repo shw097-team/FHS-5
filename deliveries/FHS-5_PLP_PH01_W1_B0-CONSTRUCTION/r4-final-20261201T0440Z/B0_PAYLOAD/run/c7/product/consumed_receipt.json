@@ -1,0 +1,24 @@
+{
+  "schema": "FHS5.PLP.B0.ServedConsumed@2",
+  "consumer_id": "offon-consumer-18040",
+  "action": "use_named_clause_workorder_case",
+  "target": "01_W1_DEV_ECP.md#D1 Bootstrap 與 LastGood",
+  "used_fields": {
+    "subject": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "work_order": "W1-D2",
+    "case_id": "W1-API-01",
+    "clause_id": "01_W1_DEV_ECP.md#D1 Bootstrap 與 LastGood",
+    "clause_text_sha256": "e2859c477c09a858ac3b14e025502e27730e4ce32618eeda8000e3e2e70e3402",
+    "clause_text_bytes": 823,
+    "clause_text_used": true
+  },
+  "served_sha256": "db6f05c58e27d9583a7e1ab127b95df9c4f0cc1cae509476fd3c5c70ac0790cf",
+  "consumed_sha256": "108494df8071707c17b4811c55e99b9382f3bf36a5c5c37c1979b37a72c86040",
+  "readback_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r4-20261201T0440Z\\c7\\product\\consumed\\served_readback.md",
+  "readback_sha256": "108494df8071707c17b4811c55e99b9382f3bf36a5c5c37c1979b37a72c86040",
+  "readback_verified": true,
+  "parsed_not_hashed_only": true,
+  "permission_state": "NONE_GRANTED"
+}

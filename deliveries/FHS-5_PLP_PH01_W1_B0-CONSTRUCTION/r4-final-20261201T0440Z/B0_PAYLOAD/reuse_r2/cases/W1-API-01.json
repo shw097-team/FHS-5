@@ -1,0 +1,43 @@
+{
+  "case_id": "W1-API-01",
+  "kind": "POS",
+  "oracle_state": "PLANNED_NOT_EXECUTED",
+  "oracle_executable": false,
+  "realization": "B0-BUILD-02",
+  "selected_clause": {
+    "path": "00_W1_PI_PD.md",
+    "heading": "6.3 Bridge 四 API 與 BodyResolver",
+    "line_start": 321,
+    "line_end": 335
+  },
+  "checks": {
+    "four_apis_called": [
+      "inspect_package",
+      "explain_slice",
+      "render_agent_context",
+      "compare_context"
+    ],
+    "full_text": true,
+    "not_heading_only": true,
+    "span_matches": true,
+    "has_parent": true,
+    "has_children": false,
+    "has_negatives": true,
+    "has_exceptions": true,
+    "corpus_clauses_with_children": 4,
+    "corpus_clauses_with_parent": 23,
+    "corpus_clauses_with_negatives": 15,
+    "corpus_clauses_with_exceptions": 24,
+    "context_sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3",
+    "context_bytes": 130603,
+    "three_identity_domains": {
+      "source_set_sha256": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+      "manifest_identity_sha256": "2212abb76a42fca2f408364e6cc3324054d3a0d506b726c15de78516f3193aad",
+      "context_identity_sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3"
+    },
+    "no_write": true,
+    "compare_state": "PARK_NO_DELTA_CANDIDATE"
+  },
+  "verdict": "REALIZATION_PASS",
+  "note": "original oracle executable=false is preserved; this is a scoped realization"
+}

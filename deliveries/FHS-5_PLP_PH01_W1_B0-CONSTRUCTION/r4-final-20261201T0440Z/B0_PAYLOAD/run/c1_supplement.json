@@ -1,0 +1,13 @@
+{
+  "schema": "FHS5.PLP.B0.C1Supplement@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T11:46:11Z",
+  "permission_state": "NONE_GRANTED",
+  "action": "missing_handoff_negative",
+  "expected": "HANDOFF_INCOMPLETE",
+  "observed": {
+    "ok": true,
+    "token": "HANDOFF_INCOMPLETE",
+    "detail": "missing handoff"
+  }
+}

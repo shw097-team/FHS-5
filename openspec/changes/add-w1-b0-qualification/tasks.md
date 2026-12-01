@@ -25,9 +25,15 @@
 - [ ] 2.8b Q7 distinct Checker/Consumer principal
 - [x] 2.9 Case namespace reconciliation (13 = 9 copied + 4 reference-only)
 - [x] 2.10 67 ECP structural ledger (0 observed fields, 0 missing ids)
+- [x] 2.11 Named-operation seven-stage chain (W1-D2 / W1-API-01 / clause 6.3)
+- [x] 2.12 Two product paths (Native direct vs Guide/Bridge) on one clause
+- [x] 2.13 HOST-01 supplemental realization (oracle stays executable=false)
+- [x] 2.14 Verified reuse criteria (manifest/members/results/schema/scope)
 
 ## 3. Delivery
 
 - [x] 3.1 frozen payload + 77/77 B1 readback
 - [x] 3.2 CLOSEOUT / HANDOFF / SEAL / ZIP
 - [x] 3.3 branch push + remote commit/tree readback
+- [x] 3.4 B1 v2 set algebra: 130 atoms, 90 applicable, 75 remaining
+- [x] 3.5 B1 counter-tests: add/invalidate/empty/wrong scope/wrong namespace

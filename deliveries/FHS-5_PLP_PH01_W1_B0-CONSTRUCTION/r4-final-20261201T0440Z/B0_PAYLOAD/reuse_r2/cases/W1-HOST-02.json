@@ -1,0 +1,20 @@
+{
+  "case_id": "W1-HOST-02",
+  "kind": "NEG",
+  "predicate": "reject_cross_host_substitution",
+  "executable": true,
+  "expected_token": "HOST_ABI_DRIFT",
+  "observed_token": "HOST_ABI_DRIFT",
+  "raw": "HOST_ABI_DRIFT",
+  "control_request": {
+    "host": "Hermes",
+    "stage": "Served",
+    "target_host": "Hermes",
+    "target_stage": "Served"
+  },
+  "control_result": null,
+  "control_ok": true,
+  "oracle_state": "REFUSE_EXPECTED",
+  "oracle_first_fail": "HOST_ABI_DRIFT",
+  "verdict": "PASS"
+}

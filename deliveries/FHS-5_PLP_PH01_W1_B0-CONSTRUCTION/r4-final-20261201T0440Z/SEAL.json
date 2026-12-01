@@ -1,0 +1,19 @@
+{
+  "schema": "FHS5.PLP.B0.ExternalSeal@1",
+  "run_id": "b0-r4-20261201T0440Z",
+  "sealed_at": "2026-12-01T04:55:00Z",
+  "payload_manifest_sha256": "ea9294a6e31fc112f8577f17648fabecb2a50c02906afa50f6f36369123ce3dd",
+  "payload_member_count": 62,
+  "payload_member_set_sha256": "6257fde8172351f2c2bb22c4fe6318f19a77a060e5bd5fed4d0a6458c5463fe5",
+  "b1_readback_sha256": "ddd1c902c720e04267c99296eba3ed828440f0fd67dbe1ad551862dbb3004228",
+  "b1_tamper_test_sha256": "825b0fddde54173e37f212d724da67e7712e6bf2382db7913efe6cac7ffff702",
+  "closeout_sha256": "76b767b3f4d8e270cb40edb05b14d58b88f1a8b34b0051a5123572926f70a5c3",
+  "handoff_sha256": "365161ecd040e497baafc7d6e3de0d4b702a11c9e7922b956f9d6cd3919316eb",
+  "readme_sha256": "5addfd2f4bbb0d7529cb3f255c8fb39ce377c799e447584e8ea9712b61314469",
+  "previous_payloads": {
+    "r2": "654d76d2c5a898f8cd6bb97631164f8e3521bb77f39edb24c580216b4ffc38da",
+    "r3": "176f6b021153e23715b2dfa02b38dc20133718c575529ab56d3901c81f9648b7"
+  },
+  "code_commit": null,
+  "seal_rule": "sha256 over exact bytes; excludes itself"
+}

@@ -1,0 +1,1164 @@
+{
+  "schema": "FHS5.PLP.B0.ReuseAudit@1",
+  "generated_at": "2026-12-01T11:44:37Z",
+  "mode": "READ_ONLY_SOURCE_WRITE_LOCAL_AUDIT",
+  "write_boundary": "C:\\Users\\user\\Documents\\Codex\\2026-12-01\\new-chat\\work\\agents\\evidence_audit",
+  "inputs": {
+    "r2_run": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z",
+    "r2_payload": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r2-final-20261201T0242Z\\B0_PAYLOAD",
+    "r3_run": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r3-20261201T0320Z",
+    "r3_payload": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r3-targeted-20261201T0320Z\\B0_PAYLOAD",
+    "pack_z1": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+    "pack_z2": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST",
+    "b0_mp": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP",
+    "external_p8": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\G3_20261127\\runs\\w0_close_20261127\\13\\07_CONSUMER\\runs\\20261128T000245-5dc3792c\\receipt.json"
+  },
+  "r2_payload_manifest": {
+    "schema": "FHS5.PLP.B0.PayloadManifest@1",
+    "manifest_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r2-final-20261201T0242Z\\B0_PAYLOAD\\PAYLOAD_MANIFEST.json",
+    "manifest_bytes": 12794,
+    "manifest_sha256": "654d76d2c5a898f8cd6bb97631164f8e3521bb77f39edb24c580216b4ffc38da",
+    "declared_member_count": 77,
+    "listed_members": 77,
+    "unique_listed_paths": 77,
+    "files_on_disk_excluding_manifest": 77,
+    "duplicate_paths": [],
+    "missing_on_disk": [],
+    "extra_on_disk": [],
+    "member_count_ok": true,
+    "all_bytes_match": true,
+    "all_sha_match": true,
+    "declared_member_set_sha256": "c64cc2e3756d80ee2315e06ab863cca1c444eb1d6fc0d0e63eff0899cd8db782",
+    "recomputed_member_set_sha256": "c64cc2e3756d80ee2315e06ab863cca1c444eb1d6fc0d0e63eff0899cd8db782",
+    "member_set_rule": "sha256( '\\n'.join(f'{path}|{bytes}|{sha256}') over members in manifest order )",
+    "member_set_match": true
+  },
+  "r3_payload_manifest": {
+    "schema": "FHS5.PLP.B0.PayloadManifest@1",
+    "manifest_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r3-targeted-20261201T0320Z\\B0_PAYLOAD\\PAYLOAD_MANIFEST.json",
+    "manifest_bytes": 6082,
+    "manifest_sha256": "176f6b021153e23715b2dfa02b38dc20133718c575529ab56d3901c81f9648b7",
+    "declared_member_count": 35,
+    "listed_members": 35,
+    "unique_listed_paths": 35,
+    "files_on_disk_excluding_manifest": 35,
+    "duplicate_paths": [],
+    "missing_on_disk": [],
+    "extra_on_disk": [],
+    "member_count_ok": true,
+    "all_bytes_match": true,
+    "all_sha_match": true,
+    "declared_member_set_sha256": "e0e8b770585bb048f819751b50014984606175cb2b3173aa201992aa9f0fe8a8",
+    "recomputed_member_set_sha256": "e0e8b770585bb048f819751b50014984606175cb2b3173aa201992aa9f0fe8a8",
+    "member_set_rule": "sha256( '\\n'.join(f'{path}|{bytes}|{sha256}') over members in manifest order )",
+    "member_set_match": true
+  },
+  "r2_results_digest": {
+    "work_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\results.json",
+    "work_bytes": 23540,
+    "work_sha256": "febcb5966eb9479600f9f26e9ef61ecba9a7d7e6a448d2785e492e67c4f4a782",
+    "payload_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r2-final-20261201T0242Z\\B0_PAYLOAD\\run\\results.json",
+    "payload_sha256": "febcb5966eb9479600f9f26e9ef61ecba9a7d7e6a448d2785e492e67c4f4a782",
+    "work_equals_payload": true,
+    "claim_previous_results_sha256": "febcb5966eb9479600f9f26e9ef61ecba9a7d7e6a448d2785e492e67c4f4a782",
+    "match": true,
+    "schema": "FHS5.PLP.B0.RunSummary@1",
+    "run_id": "b0-r2-20261201T0242Z"
+  },
+  "reuse_record": {
+    "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r3-20261201T0320Z\\reuse_record.json",
+    "sha256": "bb65ff13343d70f03651d18505426a6603b272e8e84581f82cc42e137beb6bf9",
+    "bytes": 1047,
+    "schema": "FHS5.PLP.B0.ReuseRecord@1",
+    "equals_embedded_in_r3_results": true,
+    "equals_payload_copy": true
+  },
+  "reuse_field_checks": [
+    {
+      "field": "previous_run",
+      "claimed": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z",
+      "actual": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z",
+      "status": "MATCH"
+    },
+    {
+      "field": "previous_results_sha256",
+      "claimed": "febcb5966eb9479600f9f26e9ef61ecba9a7d7e6a448d2785e492e67c4f4a782",
+      "actual": "febcb5966eb9479600f9f26e9ef61ecba9a7d7e6a448d2785e492e67c4f4a782",
+      "status": "MATCH"
+    },
+    {
+      "field": "previous_verdicts",
+      "claimed": {
+        "Q1": "PASS",
+        "Q2": "PASS",
+        "Q3": "PASS",
+        "Q4": "PASS",
+        "Q5": "PASS",
+        "Q6": "PARTIAL_CODEX_SLICE_ONLY",
+        "Q7": "PARTIAL_UNBOUND_SOD_AND_HOST",
+        "Q8": "PASS",
+        "cases": null
+      },
+      "actual": {
+        "Q1": "PASS",
+        "Q2": "PASS",
+        "Q3": "PASS",
+        "Q4": "PASS",
+        "Q5": "PASS",
+        "Q6": "PARTIAL_CODEX_SLICE_ONLY",
+        "Q7": "PARTIAL_UNBOUND_SOD_AND_HOST",
+        "Q8": "PASS",
+        "cases": null
+      },
+      "per_key": [
+        {
+          "key": "Q1",
+          "claimed": "PASS",
+          "actual": "PASS",
+          "status": "MATCH"
+        },
+        {
+          "key": "Q2",
+          "claimed": "PASS",
+          "actual": "PASS",
+          "status": "MATCH"
+        },
+        {
+          "key": "Q3",
+          "claimed": "PASS",
+          "actual": "PASS",
+          "status": "MATCH"
+        },
+        {
+          "key": "Q4",
+          "claimed": "PASS",
+          "actual": "PASS",
+          "status": "MATCH"
+        },
+        {
+          "key": "Q5",
+          "claimed": "PASS",
+          "actual": "PASS",
+          "status": "MATCH"
+        },
+        {
+          "key": "Q6",
+          "claimed": "PARTIAL_CODEX_SLICE_ONLY",
+          "actual": "PARTIAL_CODEX_SLICE_ONLY",
+          "status": "MATCH"
+        },
+        {
+          "key": "Q7",
+          "claimed": "PARTIAL_UNBOUND_SOD_AND_HOST",
+          "actual": "PARTIAL_UNBOUND_SOD_AND_HOST",
+          "status": "MATCH"
+        },
+        {
+          "key": "Q8",
+          "claimed": "PASS",
+          "actual": "PASS",
+          "status": "MATCH"
+        },
+        {
+          "key": "cases",
+          "claimed": null,
+          "actual": null,
+          "status": "MATCH"
+        }
+      ],
+      "status": "MATCH"
+    },
+    {
+      "field": "previous_case_counts",
+      "claimed": {
+        "total": 14,
+        "pass": 8,
+        "realization_pass": 2,
+        "fail": 0,
+        "partial": 0,
+        "not_run": 4
+      },
+      "actual_r2_runsummary": {
+        "total": 14,
+        "pass": 8,
+        "realization_pass": 2,
+        "fail": 0,
+        "partial": 0,
+        "not_run": 4
+      },
+      "recomputed_from_r2_case_files": {
+        "total": 14,
+        "pass": 8,
+        "realization_pass": 2,
+        "fail": 0,
+        "partial": 0,
+        "not_run": 4
+      },
+      "status": "MATCH"
+    },
+    {
+      "field": "previous_pins",
+      "claimed": {
+        "z1": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+        "z2": "96174ae3ed26367bc890bb75839324bb4e70a9786d70d4f2e27ccb96175698d9",
+        "b0": "5816d25e263479cf7630a8d17e911c6c9fe852e8e5c8c272760b5b23e176ce58"
+      },
+      "per_pin": [
+        {
+          "pin": "z1",
+          "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+          "claimed": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+          "r2_runsummary": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+          "recomputed": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+          "count": 32,
+          "r2_count": 32,
+          "rows_match_r2": true,
+          "status": "MATCH"
+        },
+        {
+          "pin": "z2",
+          "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST",
+          "claimed": "96174ae3ed26367bc890bb75839324bb4e70a9786d70d4f2e27ccb96175698d9",
+          "r2_runsummary": "96174ae3ed26367bc890bb75839324bb4e70a9786d70d4f2e27ccb96175698d9",
+          "recomputed": "96174ae3ed26367bc890bb75839324bb4e70a9786d70d4f2e27ccb96175698d9",
+          "count": 31,
+          "r2_count": 31,
+          "rows_match_r2": true,
+          "status": "MATCH"
+        },
+        {
+          "pin": "b0",
+          "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP",
+          "claimed": "5816d25e263479cf7630a8d17e911c6c9fe852e8e5c8c272760b5b23e176ce58",
+          "r2_runsummary": "5816d25e263479cf7630a8d17e911c6c9fe852e8e5c8c272760b5b23e176ce58",
+          "recomputed": "5816d25e263479cf7630a8d17e911c6c9fe852e8e5c8c272760b5b23e176ce58",
+          "count": 33,
+          "r2_count": 33,
+          "rows_match_r2": true,
+          "status": "MATCH"
+        }
+      ],
+      "status": "MATCH"
+    },
+    {
+      "field": "decision",
+      "claimed": "REUSE_VERIFIED (same bytes, same entry, same scope)",
+      "assessment": "String literal in b0_targeted.py; emitted unconditionally with the copied fields, not computed from a comparison. Its substance is nevertheless reproduced by this audit.",
+      "literal_present_in_generator": true,
+      "status": "MATCH_BY_AUDIT"
+    }
+  ],
+  "entry_scope": {
+    "r2": {
+      "subject": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "b0_version": "b0-r2-20261201",
+      "run_id": "b0-r2-20261201T0242Z",
+      "b0_mp": {
+        "revision": "r2-adopted-20261130",
+        "adoption": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION",
+        "files": {
+          "00_ORSP_INDEX.md": {
+            "bytes": 38693,
+            "sha256": "6dfce39570f96dedcd219526778cfbcbed3a41ab7255131c36bf2d204ebb29dd"
+          },
+          "01_RECP.md": {
+            "bytes": 30859,
+            "sha256": "b567cf4be3813a09dac4830163657b4d54bc1d5900ce070bc05034f9a31d9924"
+          },
+          "02_OVQP.md": {
+            "bytes": 22017,
+            "sha256": "cf5959bbd183187508d57d3711805b347b799cd8e90b1cdf34a749f9aff1198d"
+          },
+          "03_START_THIN_PROMPT.md": {
+            "bytes": 6390,
+            "sha256": "20fb1c01d67e89a2239ebba430b4af3f2661c031515328c177b88c765a793174"
+          },
+          "04_SOURCE_MANIFEST.json": {
+            "bytes": 42875,
+            "sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd"
+          }
+        }
+      }
+    },
+    "r3": {
+      "subject": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "b0_version": "b0-r2-20261201",
+      "run_id": "b0-r3-20261201T0320Z",
+      "b0_mp": {
+        "revision": "r2-adopted-20261130",
+        "files": {
+          "00_ORSP_INDEX.md": {
+            "bytes": 38693,
+            "sha256": "6dfce39570f96dedcd219526778cfbcbed3a41ab7255131c36bf2d204ebb29dd"
+          },
+          "01_RECP.md": {
+            "bytes": 30859,
+            "sha256": "b567cf4be3813a09dac4830163657b4d54bc1d5900ce070bc05034f9a31d9924"
+          },
+          "02_OVQP.md": {
+            "bytes": 22017,
+            "sha256": "cf5959bbd183187508d57d3711805b347b799cd8e90b1cdf34a749f9aff1198d"
+          },
+          "03_START_THIN_PROMPT.md": {
+            "bytes": 6390,
+            "sha256": "20fb1c01d67e89a2239ebba430b4af3f2661c031515328c177b88c765a793174"
+          },
+          "04_SOURCE_MANIFEST.json": {
+            "bytes": 42875,
+            "sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd"
+          }
+        }
+      },
+      "previous_delivery": {
+        "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r2-final-20261201T0242Z",
+        "payload_manifest_sha256": "654d76d2c5a898f8cd6bb97631164f8e3521bb77f39edb24c580216b4ffc38da",
+        "previous_run": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z",
+        "previous_results_sha256": "febcb5966eb9479600f9f26e9ef61ecba9a7d7e6a448d2785e492e67c4f4a782",
+        "reused": "REUSE_VERIFIED (same bytes, same entry, same scope)"
+      }
+    },
+    "subject_scope_match": true,
+    "profile_match": true,
+    "b0_mp_files_match": true,
+    "b0_mp_revision_match": true,
+    "b0_mp_adoption_field": {
+      "r2": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION",
+      "r3": "<absent>"
+    },
+    "previous_manifest_claim": "654d76d2c5a898f8cd6bb97631164f8e3521bb77f39edb24c580216b4ffc38da",
+    "previous_manifest_actual": "654d76d2c5a898f8cd6bb97631164f8e3521bb77f39edb24c580216b4ffc38da",
+    "previous_manifest_match": true
+  },
+  "q_receipts": [
+    {
+      "q": "Q1",
+      "schema": "FHS5.PLP.B0.Q1@1",
+      "subject_scope": {
+        "subject": "FHS-5_PLP/W0",
+        "scope": "W0",
+        "second_subject": "FHS-5_PLP/W1",
+        "second_scope": "W1-NF-01"
+      },
+      "verdict": "PASS",
+      "result_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q1\\q1_result.json",
+      "result_file_manifest_match": true,
+      "raw_files": [
+        "run/q1/q1_result.json",
+        "run/q1/w0/w0_consume_readback.md",
+        "run/q1/w0copy/checklist/consume_receipt.json",
+        "run/q1/w0copy/checklist/w1_checklist.json",
+        "run/q1/w0copy/consumer/receipt.json",
+        "run/q1/w0copy/delivery/W0_HANDOFF.md",
+        "run/q1/z1/consumed_W1-API-01.md"
+      ],
+      "referenced_checks": [
+        {
+          "label": "c1_w0.used_fields.handoff_sha256",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q1\\w0copy\\delivery\\W0_HANDOFF.md",
+          "expected_sha256": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+          "exists": true,
+          "actual_sha256": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+          "bytes": 3859,
+          "match": true
+        },
+        {
+          "label": "c1_w0.used_fields.checklist_sha256",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q1\\w0copy\\checklist\\w1_checklist.json",
+          "expected_sha256": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+          "exists": true,
+          "actual_sha256": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+          "bytes": 39439,
+          "match": true
+        },
+        {
+          "label": "c1_w0.used_fields.consume_sha256",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q1\\w0copy\\checklist\\consume_receipt.json",
+          "expected_sha256": "cc872413ef62dde438efdc382994af83645693099d9986b53902a287e6d7166a",
+          "exists": true,
+          "actual_sha256": "cc872413ef62dde438efdc382994af83645693099d9986b53902a287e6d7166a",
+          "bytes": 5536,
+          "match": true
+        },
+        {
+          "label": "c1_w0.consumed_sha256",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q1\\w0\\w0_consume_readback.md",
+          "expected_sha256": "043a27c8ea0d10106092424ae13ea1f8c82ac601d2150e26d9894a3cfd0a4cc1",
+          "exists": true,
+          "actual_sha256": "043a27c8ea0d10106092424ae13ea1f8c82ac601d2150e26d9894a3cfd0a4cc1",
+          "bytes": 2155,
+          "match": true
+        },
+        {
+          "label": "c1_w0.used_fields.p8_sha256 (external W0 canonical, not in payload)",
+          "kind": "external_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\G3_20261127\\runs\\w0_close_20261127\\13\\07_CONSUMER\\runs\\20261128T000245-5dc3792c\\receipt.json",
+          "expected_sha256": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+          "exists": true,
+          "actual_sha256": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+          "bytes": 136017,
+          "match": true
+        },
+        {
+          "label": "c1_w0.item_ledger_sha256",
+          "kind": "derived",
+          "expected_sha256": "cee5d36bc786e0e4f4f5b9c0fb780159c6bba566cf081744f0deac669bd8a4f2",
+          "match": true,
+          "note": "re-derived from w1_checklist.json items; count 44",
+          "actual_sha256": "cee5d36bc786e0e4f4f5b9c0fb780159c6bba566cf081744f0deac669bd8a4f2"
+        },
+        {
+          "label": "z1.pack_file_sha256",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\03_W1_TQAEP.md",
+          "expected_sha256": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+          "exists": true,
+          "actual_sha256": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+          "bytes": 25102,
+          "match": true
+        },
+        {
+          "label": "z1.fixture_sha256",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\assets/fixtures/W1-API-01.json",
+          "expected_sha256": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745",
+          "exists": true,
+          "actual_sha256": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745",
+          "bytes": 768,
+          "match": true
+        },
+        {
+          "label": "z1.oracle_sha256",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\assets/oracles/W1-API-01.json",
+          "expected_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+          "exists": true,
+          "actual_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+          "bytes": 520,
+          "match": true
+        },
+        {
+          "label": "z1.served_sha256",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\05_W1_SOURCE_MANIFEST.json",
+          "expected_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+          "exists": true,
+          "actual_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+          "bytes": 19648,
+          "match": true
+        },
+        {
+          "label": "z1.consumed_sha256",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q1\\z1\\consumed_W1-API-01.md",
+          "expected_sha256": "6a1aeb30b88bc682a5e925cfc21a249a0055b26eccb9369d980bfa760c36482f",
+          "exists": true,
+          "actual_sha256": "6a1aeb30b88bc682a5e925cfc21a249a0055b26eccb9369d980bfa760c36482f",
+          "bytes": 494,
+          "match": true
+        },
+        {
+          "label": "z1.pack_tree_sha256",
+          "kind": "derived",
+          "expected_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004",
+          "match": true,
+          "note": "digest_tree over z1 excluding 05_W1_SOURCE_MANIFEST.json",
+          "actual_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004"
+        }
+      ],
+      "all_resolved": true,
+      "notes": "run/q1/w0copy/consumer/receipt.json is the intentionally tampered negative fixture (sha 9151477821f79..., payload manifest member); the canonical P8 receipt is external."
+    },
+    {
+      "q": "Q2",
+      "schema": "FHS5.PLP.B0.Q2@1",
+      "subject_scope": {
+        "subject": null,
+        "scope": null,
+        "note": "no receipt-level subject/scope; implied by z1/z2 manifest pins"
+      },
+      "verdict": "PASS",
+      "result_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q2\\q2_result.json",
+      "result_file_manifest_match": true,
+      "raw_files": [
+        "run/q2/contracts_z1.json",
+        "run/q2/contracts_z2.json",
+        "run/q2/q2_result.json",
+        "run/q2/review_injected.json",
+        "run/q2/review_z1.json",
+        "run/q2/review_z2.json",
+        "run/q2/tracegraph.json"
+      ],
+      "referenced_checks": [
+        {
+          "label": "contracts.z1.manifest_sha256",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\05_W1_SOURCE_MANIFEST.json",
+          "expected_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+          "exists": true,
+          "actual_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+          "bytes": 19648,
+          "match": true
+        },
+        {
+          "label": "contracts.z2.manifest_sha256",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST\\05_W2_SOURCE_MANIFEST.json",
+          "expected_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+          "exists": true,
+          "actual_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+          "bytes": 19147,
+          "match": true
+        }
+      ],
+      "all_resolved": true,
+      "notes": "Receipts contain counts and trace state, no per-file digests beyond the two pack manifests."
+    },
+    {
+      "q": "Q3",
+      "schema": "FHS5.PLP.B0.Q3@1",
+      "subject_scope": {
+        "subject": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01"
+      },
+      "verdict": "PASS",
+      "result_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q3\\q3_result.json",
+      "result_file_manifest_match": true,
+      "raw_files": [
+        "run/q3/clause.json",
+        "run/q3/context.json",
+        "run/q3/context.md",
+        "run/q3/explain.json",
+        "run/q3/inspect.json",
+        "run/q3/outside_dir/outside_secret.txt",
+        "run/q3/outside_secret.txt",
+        "run/q3/q3_result.json"
+      ],
+      "referenced_checks": [
+        {
+          "label": "inspect.manifest_sha256",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\05_W1_SOURCE_MANIFEST.json",
+          "expected_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+          "exists": true,
+          "actual_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+          "bytes": 19648,
+          "match": true
+        },
+        {
+          "label": "context.sha256",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q3\\context.md",
+          "expected_sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3",
+          "exists": true,
+          "actual_sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3",
+          "bytes": 130603,
+          "match": true
+        },
+        {
+          "label": "clause.raw_sha256",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\01_W1_DEV_ECP.md",
+          "expected_sha256": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a",
+          "exists": true,
+          "actual_sha256": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a",
+          "bytes": 25875,
+          "match": true
+        },
+        {
+          "label": "inspect.digest_domains.package_tree_sha256",
+          "kind": "derived",
+          "expected_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004",
+          "match": true,
+          "note": "digest_tree over z1 excluding manifest",
+          "actual_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004"
+        },
+        {
+          "label": "clause.pack_digest_before",
+          "kind": "derived",
+          "expected_sha256": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+          "match": true,
+          "note": "equals z1 pin",
+          "actual_sha256": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd"
+        },
+        {
+          "label": "clause.pack_digest_after",
+          "kind": "derived",
+          "expected_sha256": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+          "match": true,
+          "note": "equals z1 pin",
+          "actual_sha256": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd"
+        },
+        {
+          "label": "inspect.file_refs 00_W1_PI_PD.md",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\00_W1_PI_PD.md",
+          "expected_sha256": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d",
+          "exists": true,
+          "actual_sha256": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d",
+          "bytes": 43853,
+          "match": true
+        },
+        {
+          "label": "inspect.file_refs 01_W1_DEV_ECP.md",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\01_W1_DEV_ECP.md",
+          "expected_sha256": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a",
+          "exists": true,
+          "actual_sha256": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a",
+          "bytes": 25875,
+          "match": true
+        },
+        {
+          "label": "inspect.file_refs 02_W1_OPS_ECP.md",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\02_W1_OPS_ECP.md",
+          "expected_sha256": "7bb35da7276de8e552fd8f7a315cd704495b77eb1401f8ddde65452658255ecd",
+          "exists": true,
+          "actual_sha256": "7bb35da7276de8e552fd8f7a315cd704495b77eb1401f8ddde65452658255ecd",
+          "bytes": 16267,
+          "match": true
+        },
+        {
+          "label": "inspect.file_refs 03_W1_TQAEP.md",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\03_W1_TQAEP.md",
+          "expected_sha256": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+          "exists": true,
+          "actual_sha256": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+          "bytes": 25102,
+          "match": true
+        },
+        {
+          "label": "inspect.file_refs 04_W1_START_THIN_PROMPT.md",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\04_W1_START_THIN_PROMPT.md",
+          "expected_sha256": "93c17ddf1ee8a8131ecebcfcac40e51fb4c5753732ed065e1adba94ee05ba7ad",
+          "exists": true,
+          "actual_sha256": "93c17ddf1ee8a8131ecebcfcac40e51fb4c5753732ed065e1adba94ee05ba7ad",
+          "bytes": 2030,
+          "match": true
+        }
+      ],
+      "all_resolved": true,
+      "notes": "q3/scratch excluded from payload by PINS (link probe + 8 MiB oversize); retained in B0_WORK only."
+    },
+    {
+      "q": "Q4",
+      "schema": "FHS5.PLP.B0.Q4@1",
+      "subject_scope": {
+        "subject": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01"
+      },
+      "verdict": "PASS",
+      "result_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\q4_result.json",
+      "result_file_manifest_match": true,
+      "raw_files": [
+        "run/q4/host_id.json",
+        "run/q4/period_a.json",
+        "run/q4/period_a_probe.json",
+        "run/q4/period_b.json",
+        "run/q4/period_b_probe.json",
+        "run/q4/period_c_probe.json",
+        "run/q4/period_ctx.json",
+        "run/q4/policy.json",
+        "run/q4/q4_result.json",
+        "run/q4/repo_head.txt",
+        "run/q4/verified_pair.json",
+        "run/q4/world_raw.txt",
+        "run/q4/world_raw_variant.txt"
+      ],
+      "referenced_checks": [
+        {
+          "label": "nine_keys.source_sha",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\05_W1_SOURCE_MANIFEST.json",
+          "expected_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+          "exists": true,
+          "actual_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+          "bytes": 19648,
+          "match": true
+        },
+        {
+          "label": "nine_keys.oracle_sha",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\assets/oracles/W1-API-01.json",
+          "expected_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+          "exists": true,
+          "actual_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+          "bytes": 520,
+          "match": true
+        },
+        {
+          "label": "nine_keys.world_raw_sha",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\world_raw.txt",
+          "expected_sha256": "451ab66f845f697a285ebe9f826cccace29ac1ddbf56ccc5819ee7288996ea4e",
+          "exists": true,
+          "actual_sha256": "451ab66f845f697a285ebe9f826cccace29ac1ddbf56ccc5819ee7288996ea4e",
+          "bytes": 17,
+          "match": true
+        },
+        {
+          "label": "period_a_probe",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\period_a_probe.json",
+          "expected_sha256": "cf94badc276fc85916fad464663aa2e3ca170326d37d30a9b6c579d0d3fe9997",
+          "exists": true,
+          "actual_sha256": "cf94badc276fc85916fad464663aa2e3ca170326d37d30a9b6c579d0d3fe9997",
+          "bytes": 66,
+          "match": true
+        },
+        {
+          "label": "period_b_probe",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q4\\period_b_probe.json",
+          "expected_sha256": "29f5c9f76f196f126497f5b215105036f208a6a2c50621033fa8efadebd0a7fa",
+          "exists": true,
+          "actual_sha256": "29f5c9f76f196f126497f5b215105036f208a6a2c50621033fa8efadebd0a7fa",
+          "bytes": 66,
+          "match": true
+        },
+        {
+          "label": "modes.CONTEXT_AUGMENTED.context_sha256 (cross-run r3/c6/context.md)",
+          "kind": "cross_run_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r3-20261201T0320Z\\c6\\served\\context.md",
+          "expected_sha256": "fb166dd24acaf02e0b89836688c79e718e2a36ca8f42f54d6448bc1313290ffa",
+          "exists": true,
+          "actual_sha256": "fb166dd24acaf02e0b89836688c79e718e2a36ca8f42f54d6448bc1313290ffa",
+          "bytes": 49646,
+          "match": true
+        },
+        {
+          "label": "modes.PACKAGE_FIRST.context_sha256",
+          "kind": "derived",
+          "expected_sha256": "f5867e041a1d45eacccab0f7ca4598480597e3ea77aed87c12f3f078d56313f1",
+          "match": false,
+          "note": "2670-byte rendered context body not persisted in r2 run/payload; no artifact to hash; not re-rendered (re-run out of scope)",
+          "actual_value": null
+        },
+        {
+          "label": "modes.PACKAGE_FIRST.thin.thin_prompt_sha256",
+          "kind": "derived",
+          "expected_sha256": "7aa64b91348c0830ef7111b4d0fdc0ef81e5dec7fba97bbd730b0c4a46c49660",
+          "match": true,
+          "note": "hash of embedded UTF-8 string",
+          "actual_sha256": "7aa64b91348c0830ef7111b4d0fdc0ef81e5dec7fba97bbd730b0c4a46c49660"
+        },
+        {
+          "label": "modes.CONTEXT_AUGMENTED.thin.thin_prompt_sha256",
+          "kind": "derived",
+          "expected_sha256": "3c954bedeaa76f16a37b9bb41361e25634f3636459dd7a529041b725b0c9f67a",
+          "match": true,
+          "note": "hash of embedded UTF-8 string",
+          "actual_sha256": "3c954bedeaa76f16a37b9bb41361e25634f3636459dd7a529041b725b0c9f67a"
+        },
+        {
+          "label": "nine_keys.repo_head matches repo_head.txt",
+          "kind": "derived",
+          "expected_sha256": "f9a2a87b0fb02835fde32cc1bf4c46235019d889",
+          "match": true,
+          "note": "content equality",
+          "actual_value": "f9a2a87b0fb02835fde32cc1bf4c46235019d889"
+        },
+        {
+          "label": "nine_keys.host_id matches host_id.json",
+          "kind": "derived",
+          "expected_sha256": "CODEX_NATIVE_LOCAL:DESKTOP-57EO414",
+          "match": true,
+          "note": "content equality",
+          "actual_value": "CODEX_NATIVE_LOCAL:DESKTOP-57EO414"
+        }
+      ],
+      "all_resolved_except_derived": true,
+      "unresolved": [
+        "modes.PACKAGE_FIRST.context_sha256"
+      ],
+      "notes": "Two guide-context digests are derived values; CONTEXT_AUGMENTED is byte-confirmed by r3 c6 served context, PACKAGE_FIRST is not stored anywhere in r2."
+    },
+    {
+      "q": "Q5",
+      "schema": "FHS5.PLP.B0.Q5@1",
+      "subject_scope": {
+        "subject": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01"
+      },
+      "verdict": "PASS",
+      "result_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q5\\q5_result.json",
+      "result_file_manifest_match": true,
+      "raw_files": [
+        "run/q5/parity_crosswalk.md",
+        "run/q5/projection/00_ORSP_INDEX.md",
+        "run/q5/projection/01_RECP.md",
+        "run/q5/projection/02_OVQP.md",
+        "run/q5/projection/03_START_THIN_PROMPT.md",
+        "run/q5/projection/05_B0MP_SOURCE_MANIFEST.json",
+        "run/q5/q5_result.json",
+        "run/q5/rollback_readback.json"
+      ],
+      "referenced_checks": [
+        {
+          "label": "projection.source_manifest_sha256",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP\\04_SOURCE_MANIFEST.json",
+          "expected_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd",
+          "exists": true,
+          "actual_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd",
+          "bytes": 42875,
+          "match": true
+        },
+        {
+          "label": "projection.projection_manifest_sha256",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q5\\projection\\05_B0MP_SOURCE_MANIFEST.json",
+          "expected_sha256": "50b013c606b4266e16625adf27f926890b6723202f793f6fae51ee3e65b2cd23",
+          "exists": true,
+          "actual_sha256": "50b013c606b4266e16625adf27f926890b6723202f793f6fae51ee3e65b2cd23",
+          "bytes": 21247,
+          "match": true
+        },
+        {
+          "label": "rollback.z1_tree_sha256",
+          "kind": "derived",
+          "expected_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004",
+          "match": true,
+          "note": "digest_tree over z1 excluding manifest",
+          "actual_sha256": "22fa47302ebcbb185b98b2c5d0a2bfa90b68becf31cd9f393be4d2ebdd669004"
+        },
+        {
+          "label": "rollback.b0_04_sha256",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP\\04_SOURCE_MANIFEST.json",
+          "expected_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd",
+          "exists": true,
+          "actual_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd",
+          "bytes": 42875,
+          "match": true
+        },
+        {
+          "label": "projection.file_refs 00_ORSP_INDEX.md",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q5\\projection\\00_ORSP_INDEX.md",
+          "expected_sha256": "6dfce39570f96dedcd219526778cfbcbed3a41ab7255131c36bf2d204ebb29dd",
+          "exists": true,
+          "actual_sha256": "6dfce39570f96dedcd219526778cfbcbed3a41ab7255131c36bf2d204ebb29dd",
+          "bytes": 38693,
+          "match": true
+        },
+        {
+          "label": "projection.file_refs 01_RECP.md",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q5\\projection\\01_RECP.md",
+          "expected_sha256": "b567cf4be3813a09dac4830163657b4d54bc1d5900ce070bc05034f9a31d9924",
+          "exists": true,
+          "actual_sha256": "b567cf4be3813a09dac4830163657b4d54bc1d5900ce070bc05034f9a31d9924",
+          "bytes": 30859,
+          "match": true
+        },
+        {
+          "label": "projection.file_refs 02_OVQP.md",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q5\\projection\\02_OVQP.md",
+          "expected_sha256": "cf5959bbd183187508d57d3711805b347b799cd8e90b1cdf34a749f9aff1198d",
+          "exists": true,
+          "actual_sha256": "cf5959bbd183187508d57d3711805b347b799cd8e90b1cdf34a749f9aff1198d",
+          "bytes": 22017,
+          "match": true
+        },
+        {
+          "label": "projection.file_refs 03_START_THIN_PROMPT.md",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q5\\projection\\03_START_THIN_PROMPT.md",
+          "expected_sha256": "20fb1c01d67e89a2239ebba430b4af3f2661c031515328c177b88c765a793174",
+          "exists": true,
+          "actual_sha256": "20fb1c01d67e89a2239ebba430b4af3f2661c031515328c177b88c765a793174",
+          "bytes": 6390,
+          "match": true
+        }
+      ],
+      "all_resolved": true,
+      "notes": null
+    },
+    {
+      "q": "Q6",
+      "schema": "FHS5.PLP.B0.Q6@1",
+      "subject_scope": {
+        "subject": null,
+        "scope": null,
+        "note": "host-stage receipt has no subject/scope"
+      },
+      "verdict": "PARTIAL_CODEX_SLICE_ONLY",
+      "result_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q6\\q6_result.json",
+      "result_file_manifest_match": true,
+      "raw_files": [
+        "run/q6/q6_result.json"
+      ],
+      "referenced_checks": [],
+      "all_resolved": true,
+      "notes": "No digests. Not reused by r3. r3 C6 reports a different host-stage outcome (Installed/Bound observed) than r2 Q6 (NOT_OBSERVED) — see findings."
+    },
+    {
+      "q": "Q7",
+      "schema": "FHS5.PLP.B0.Q7@1",
+      "subject_scope": {
+        "subject": null,
+        "scope": null,
+        "note": "SOD/host receipt has no subject/scope"
+      },
+      "verdict": "PARTIAL_UNBOUND_SOD_AND_HOST",
+      "result_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q7\\q7_result.json",
+      "result_file_manifest_match": true,
+      "raw_files": [
+        "run/q7/q7_result.json",
+        "run/q7/secret_canary.txt"
+      ],
+      "referenced_checks": [
+        {
+          "label": "secret_canary file (no digest in receipt)",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q7\\secret_canary.txt",
+          "expected_sha256": "d5ec2026508208d2cc160e595727b626ca7e2c9c1932508b85efccd88d6063ec",
+          "exists": true,
+          "actual_sha256": "d5ec2026508208d2cc160e595727b626ca7e2c9c1932508b85efccd88d6063ec",
+          "bytes": 33,
+          "match": true
+        }
+      ],
+      "all_resolved": true,
+      "notes": "Receipt records no canary digest; file bytes match the payload manifest entry."
+    },
+    {
+      "q": "Q8",
+      "schema": "FHS5.PLP.B0.Q8@1",
+      "subject_scope": {
+        "subject": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01"
+      },
+      "verdict": "PASS",
+      "result_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q8\\q8_result.json",
+      "result_file_manifest_match": true,
+      "raw_files": [
+        "run/q8/fresh/consumed_W1-API-01.md",
+        "run/q8/fresh_receipt.json",
+        "run/q8/q8_result.json"
+      ],
+      "referenced_checks": [
+        {
+          "label": "fresh_receipt.json",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q8\\fresh_receipt.json",
+          "expected_sha256": "830bbb75367a28b35438137e58aa01d778a17dd896df57ed22dce3e18fde4747",
+          "exists": true,
+          "actual_sha256": "830bbb75367a28b35438137e58aa01d778a17dd896df57ed22dce3e18fde4747",
+          "bytes": 1525,
+          "match": true
+        },
+        {
+          "label": "fresh.consumed_sha256",
+          "kind": "raw_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q8\\fresh\\consumed_W1-API-01.md",
+          "expected_sha256": "6a1aeb30b88bc682a5e925cfc21a249a0055b26eccb9369d980bfa760c36482f",
+          "exists": true,
+          "actual_sha256": "6a1aeb30b88bc682a5e925cfc21a249a0055b26eccb9369d980bfa760c36482f",
+          "bytes": 494,
+          "match": true
+        },
+        {
+          "label": "w2_read.manifest_sha256",
+          "kind": "pack_file",
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST\\05_W2_SOURCE_MANIFEST.json",
+          "expected_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+          "exists": true,
+          "actual_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+          "bytes": 19147,
+          "match": true
+        }
+      ],
+      "all_resolved": true,
+      "embedded_vs_raw_receipt": {
+        "identical_except_harness_fields": true,
+        "extra_in_embedded": {
+          "readback_rechecked": true
+        },
+        "note": "harness adds readback_rechecked=true in memory after loading the raw receipt"
+      },
+      "notes": "w2_read is a W2 scope receipt nested in Q8 (W2-NF-01)."
+    }
+  ],
+  "delivery_self_containment": {
+    "r3_payload_contains_any_r2_path": false,
+    "r3_run_dirs": [
+      "c6",
+      "c7",
+      "case_reconciliation.json",
+      "case_reconciliation.md",
+      "ecp_ledger.json",
+      "ecp_ledger.md",
+      "results.json",
+      "reuse_record.json",
+      "targeted_summary.json"
+    ],
+    "r3_payload_run_files": [
+      "run/c6/binding.json",
+      "run/c6/consumed/served_readback.md",
+      "run/c6/consumed_receipt.json",
+      "run/c6/host_stages.json",
+      "run/c6/invoke_receipt.json",
+      "run/c6/served/context.md",
+      "run/c7/observer.json",
+      "run/c7/observer/observer_tree/f0.txt",
+      "run/c7/observer/observer_tree/f1.txt",
+      "run/c7/observer/observer_tree/f2.txt",
+      "run/c7/off_on.json",
+      "run/c7/scratch/on.txt",
+      "run/case_reconciliation.json",
+      "run/case_reconciliation.md",
+      "run/ecp_ledger.json",
+      "run/ecp_ledger.md",
+      "run/results.json",
+      "run/reuse_record.json",
+      "run/targeted_summary.json"
+    ],
+    "note": "The r3 delivery carries only the reuse record; r2 results, receipts and case files are not copied. A B1 consumer of the delivery alone cannot re-verify the reuse fields; it needs the r2 tree path recorded in previous_run."
+  },
+  "schemas": {
+    "r2_results_schema": "FHS5.PLP.B0.RunSummary@1",
+    "r3_results_schema": "FHS5.PLP.B0.TargetedSummary@1",
+    "r2_key_set": [
+      "b0_version",
+      "case_counts",
+      "claims",
+      "forbidden_effect_count",
+      "generated_at",
+      "identity_file",
+      "permission_state",
+      "prepost",
+      "results",
+      "run_id",
+      "schema",
+      "write_scope"
+    ],
+    "r3_key_set": [
+      "b0_version",
+      "b1_remaining",
+      "c6",
+      "c7",
+      "case_reconciliation",
+      "claims",
+      "copied_agent_outputs",
+      "ecp_ledger",
+      "generated_at",
+      "permission_state",
+      "reuse",
+      "run_id",
+      "schema",
+      "verdict"
+    ],
+    "shared_keys": [
+      "b0_version",
+      "claims",
+      "generated_at",
+      "permission_state",
+      "run_id",
+      "schema"
+    ],
+    "r2_only_keys": [
+      "case_counts",
+      "forbidden_effect_count",
+      "identity_file",
+      "prepost",
+      "results",
+      "write_scope"
+    ],
+    "r3_only_keys": [
+      "b1_remaining",
+      "c6",
+      "c7",
+      "case_reconciliation",
+      "copied_agent_outputs",
+      "ecp_ledger",
+      "reuse",
+      "verdict"
+    ],
+    "r3_results_equals_targeted_summary": true,
+    "r2_results_equals_run_summary": true,
+    "r3_results_sha256": "6366fb75954165c0c1707f828829297815f7dec4b253c346f9eafb356bc02713",
+    "reuse_embedded_equals_file": true,
+    "guidance": "Dispatch on schema and on presence of 'results' vs 'reuse'/'c6'/'c7'. Do not read TargetedSummary as a RunSummary; TargetedSummary.b0_version still says b0-r2-20261201 by design (reuse lineage)."
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "INFO",
+      "finding": "All four reuse_record field groups match the r2 bytes.",
+      "detail": "previous_run, previous_results_sha256, previous_verdicts, previous_case_counts, and all three previous_pins reproduce exactly from r2 results, r2 case files and current pack/B0-MP bytes."
+    },
+    {
+      "id": "F2",
+      "severity": "WARN",
+      "finding": "The REUSE_VERIFIED decision is a hard-coded literal, not a computed comparison.",
+      "detail": "b0_targeted.py writes the decision string unconditionally after copying fields from prev results.json; it never compares z1/z2/b0 to recomputed digests or checks scope. The claim is true here only because this audit verified it."
+    },
+    {
+      "id": "F3",
+      "severity": "WARN",
+      "finding": "The r3 delivery is not self-contained for reuse verification.",
+      "detail": "B0_PAYLOAD contains no r2 results/receipts/cases; previous_run is an absolute path outside the delivery."
+    },
+    {
+      "id": "F4",
+      "severity": "INFO",
+      "finding": "One reused Q4 digest has no stored preimage.",
+      "detail": "Q4 PACKAGE_FIRST context_sha256 f5867e041a1d45eacccab0f7ca4598480597e3ea77aed87c12f3f078d56313f1 (2670 bytes) is not persisted; verifying it requires re-rendering, which is out of scope."
+    },
+    {
+      "id": "F5",
+      "severity": "WARN",
+      "finding": "Host-stage evidence diverges between r2 Q6 and r3 C6.",
+      "detail": "r2 Q6: Installed/Bound NOT_OBSERVED, verdict PARTIAL_CODEX_SLICE_ONLY. r3 C6: all seven stages PASS_LOCAL_ALL_SEVEN. Q6 is not in the reused set, but B1 must not read C6 as a byte-continuation of Q6."
+    },
+    {
+      "id": "F6",
+      "severity": "INFO",
+      "finding": "Payload consumer/receipt.json is a tampered negative fixture.",
+      "detail": "run/q1/w0copy/consumer/receipt.json (136017 bytes, sha 91514778...) is the deliberately corrupted P8 copy used by neg p8_tamper; it must not be cited as the W0 consumer receipt."
+    },
+    {
+      "id": "F7",
+      "severity": "INFO",
+      "finding": "Schema dispatch required for B1.",
+      "detail": "r2 results.json is RunSummary@1 (results map, case_counts, prepost); r3 results.json is TargetedSummary@1 (reuse, c6, c7, case_reconciliation, ecp_ledger, b1_remaining). Same filename, different shape; r3 also has no run_summary.json."
+    },
+    {
+      "id": "F8",
+      "severity": "INFO",
+      "finding": "Repo HEAD has advanced since r2.",
+      "detail": "PINS base_commit f9a2a87b is the r2 checkpoint; the worktree reflog shows later r3 commits up to 22e11872. The reused Q1-Q8 evidence remains bound to f9a2a87b."
+    }
+  ],
+  "verdict": {
+    "verdict": "REUSE_UNSUPPORTED",
+    "reuse_record_fields": "ALL_MATCH",
+    "reuse_record_fields_detail": "Every field enumerated in reuse_record.json matches the r2 bytes; pins reproduce via digest_dir.",
+    "mismatched_fields": [],
+    "referenced_digest_checks": 48,
+    "all_referenced_digests_resolved": false,
+    "unverifiable_references": [
+      {
+        "path": "Q4.modes.PACKAGE_FIRST.value.context_sha256",
+        "value": "f5867e041a1d45eacccab0f7ca4598480597e3ea77aed87c12f3f078d56313f1",
+        "reason": "rendered 2670-byte context not persisted; re-render would be a re-run"
+      }
+    ],
+    "basis": "One of the digests referenced inside a reused receipt (Q4 PACKAGE_FIRST context) has no byte preimage. All reuse_record fields match, but the task rule says any unverifiable field makes the reuse claim unsupported.",
+    "narrowness": "This is a single-item failure. No value is mismatched; the other 47 referenced checks resolve.",
+    "headline": "REUSE_SUPPORTED for the reuse_record's own fields, REUSE_UNSUPPORTED as a gate because Q4 PACKAGE_FIRST context_sha256 cannot be checked from bytes. The REUSE_VERIFIED label itself is a hard-coded literal."
+  }
+}

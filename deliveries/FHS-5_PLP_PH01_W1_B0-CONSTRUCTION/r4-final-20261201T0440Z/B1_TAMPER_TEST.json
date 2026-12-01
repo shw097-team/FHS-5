@@ -1,0 +1,10 @@
+{
+  "schema": "FHS5.PLP.B0.B1TamperTest@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-01T11:46:42Z",
+  "permission_state": "NONE_GRANTED",
+  "action": "tamper_one_result_byte",
+  "expected": "CONSUMER_UNVERIFIED",
+  "observed": "CONSUMER_UNVERIFIED",
+  "pass_": true
+}
