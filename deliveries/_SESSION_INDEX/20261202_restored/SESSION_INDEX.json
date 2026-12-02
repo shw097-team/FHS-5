@@ -4,7 +4,8 @@
   "repo": {
     "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
     "branch": "codex/w1-b0-r2-20261201",
-    "previous_head": "09ac0fcf944c5d966a5676e76a498ecd44a562bf"
+    "previous_head": "09ac0fcf944c5d966a5676e76a498ecd44a562bf",
+    "hygiene_head": "e93365ddf6366c22fa7ba1b8fdc5a3339e6911a0"
   },
   "authority": {
     "owner": "OWNER-AUTH-20261202-01",
@@ -22,6 +23,16 @@
     "Old FHS evidence cannot be reused as Generic PLP evidence"
   ],
   "native_equivalence": "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202/EQUIVALENCE_MATRIX.json",
+  "layers": {
+    "primary_product": null,
+    "active_records": [
+      "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202",
+      "deliveries/FHS-5_PLP_GOVERNANCE_ASBUILT_20261202"
+    ],
+    "candidate": [],
+    "ph02_historical": "PH02_HISTORICAL",
+    "discard": []
+  },
   "not_claimed": [
     "SCOPED_B0_QUALIFIED",
     "B1 admission",

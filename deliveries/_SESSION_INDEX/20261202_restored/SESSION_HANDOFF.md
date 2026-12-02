@@ -12,6 +12,21 @@
 - 合成 `PH01_GENERIC` 移入 `PH02_HISTORICAL/PH01_GENERIC_SPIKE/`。
 - active restore 移入 `deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202/`。
 - `deliveries/PRIMARY_LAYER.json` 明確記錄：目前無 primary product、無候選、無可棄；main 不應合併歷史 spike。
+- hygiene commit：`e93365ddf6366c22fa7ba1b8fdc5a3339e6911a0`；以 `-text` 固定 PH02/restore exact bytes，SEAL 驗證 0 bad。
+
+## 新 SESSION 入口
+
+1. `deliveries/_SESSION_INDEX/CURRENT.json`
+2. `deliveries/_SESSION_INDEX/20261202_restored/SESSION_INDEX.json`
+3. `deliveries/PRIMARY_LAYER.json`
+4. `PH02_HISTORICAL/INDEX.json`
+5. `deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202/{VALUE_BASELINE,B0_RESTORED_STATUS,B1_RESTORED_STATUS,EQUIVALENCE_MATRIX}.json`
+
+## 交接狀態
+
+- 無 primary product 可合併 main；B0 `BLOCKED_INPUT`、B1 `NOT_ADMITTED`。
+- 下一步唯一輸入：指定真實、非原域、具使用價值的 PLP 需求／來源／consumer。
+- 不恢復舊 FHS Runtime；不得把 PH02 歷史或合成 spike 升格。
 
 ## 真 blocker
 
