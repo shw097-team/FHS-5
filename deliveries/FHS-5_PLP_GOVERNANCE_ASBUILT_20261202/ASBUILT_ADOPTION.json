@@ -8,8 +8,8 @@
   "scope": "Affected governance clauses only; original bytes of unaffected sections are preserved.",
   "security_hold": {
     "ph_d03": "PRESERVED_NOT_LOWERED",
-    "b0_status": "SCOPED_B0_QUALIFIED_GENERIC",
-    "reason": "PH-D02 S-C Generic-only and PH-D04 old-domain exit adopted. Generic B0 is PH01_GENERIC; old FHS B0/B1 are PH02_HISTORICAL. Protected effects still require real distinct principal/ACL and exact grant."
+    "b0_status": "BLOCKED_INPUT_PARTIAL_SCOPED",
+    "reason": "PH01 value baseline restored; PH01_GENERIC synthetic spike is PH02_HISTORICAL. No real non-original-domain need/source is specified. Old FHS B0/B1 are PH02. Protected effects still require real distinct principal/ACL and exact grant."
   },
   "as_built": [
     "single Human Owner",

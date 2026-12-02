@@ -7,17 +7,15 @@
 - PH-D02 由 S-B 改採 **S-C Generic-only**。
 - PH-D04 擴大至全部舊原域專用承載退出 PH01；FHS/SBL/3LM/HGK/Fabric 及重複 Native 能力的自有 Runtime/Harness/Reader/Registry 不再屬有效主路。
 - 舊項保留 original ID、來源、歷史、恢復條件，移 PH02；不得改名保留、隱性依賴或 fallback。
+- **修正：** Generic-only 是替換承載，不取消 PH01 產品價值；`PH01_GENERIC` 合成 spike 已降 PH02。原 PH-O01..06、五方、W1 C1-C8 由 `PH01_PLP_RESTORE/VALUE_BASELINE.json` 恢復。
 
 ## 有效主路
 
 | 層 | 內容 |
 |---|---|
-| 產品 | `PH01_GENERIC/generic_product.py`（stdlib-only） |
-| Consumer | `PH01_GENERIC/generic_consumer.py` |
-| E2E | `PH01_GENERIC/run_generic_e2e.py`（10/10 PASS） |
-| B0 | `B0-GENERIC-ACCEPT-20261202-01` / `SCOPED_B0_QUALIFIED` |
-| B1 | `B1_GENERIC_RVI.json`：R=2、V_B0=1、V_existing=0、I=0、B1_min=1 |
-| 依賴 | `DEPENDENCY_SCAN.json`：0 個舊原域 import |
+| 產品 | 原 PLP 必要結果，使用 Native/成熟工具；非 `PH01_GENERIC` 合成產品 |
+| 狀態 | B0 `BLOCKED_INPUT / PARTIAL_SCOPED`；B1 `NOT_ADMITTED` |
+| 依據 | `PH01_PLP_RESTORE/VALUE_BASELINE.json`、`EQUIVALENCE_MATRIX.json` |
 
 ## 上游受影
 

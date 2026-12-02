@@ -1,0 +1,32 @@
+{
+  "schema": "FHS5.PH01.ValueBaseline@1",
+  "restored_at": "2026-12-02",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "principle": "Generic-only replaces the implementation carrier, not the product value. PH01 is the whole product MVP.",
+  "ph_o": {
+    "PH-O01": "cold Generic direct and five-party capability with OFF/ON",
+    "PH-O02": "W1 true contract value",
+    "PH-O03": "W2 true authorized effect and recovery (original wave)",
+    "PH-O04": "W3 true counterexample and repair (original wave)",
+    "PH-O05": "W4 Generic E2E and the originally necessary FHS slice (original wave)",
+    "PH-O06": "security, quality and reusability"
+  },
+  "five_party": ["TPM/Reviewer", "Bridge/source/context", "Guide/START/RESUME", "Challenge/FAR", "security/recovery/delivery"],
+  "w1_c1_c8": {
+    "C1": "true source reception and W0/P8 identity consumption",
+    "C2": "TPM two packs, three SPEC/four contracts/five views, Reviewer finding, trace",
+    "C3": "Bridge complete source/context/child/NEG/exception/span and true use",
+    "C4": "Guide two modes, START/RESUME, true two periods and verifier",
+    "C5": "canonical/parity/LastGood rollback",
+    "C6": "CODEX Host stages and second pack",
+    "C7": "OFF/ON, security, no forbidden effect",
+    "C8": "fresh consumer, C/H, W2 minimal READ"
+  },
+  "waves_preserved": {
+    "W2": "protected effect and recovery, original grant",
+    "W3": "challenge and FAR, original wave",
+    "W4": "Generic E2E and necessary FHS slice, original wave"
+  },
+  "not_replaced_by": "The synthetic PH01_GENERIC 10/10/R=2/B1_min=1 spike does not represent these values.",
+  "claim_ceiling": "No PH01 completion or W1 full wave until the restored values have real evidence."
+}

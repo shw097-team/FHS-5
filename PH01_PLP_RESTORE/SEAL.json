@@ -1,0 +1,42 @@
+{
+  "schema": "FHS5.PLP.Seal@1",
+  "layer": "ADOPTED",
+  "state": "SEALED_BY_LOCAL_PUBLISHER",
+  "members": [
+    {
+      "path": "B0_RESTORED_STATUS.json",
+      "bytes": 1484,
+      "sha256": "d876693fe879dcf22680d5632297953ee6a33e067862451122b13248ff80ea4a"
+    },
+    {
+      "path": "B1_RESTORED_STATUS.json",
+      "bytes": 845,
+      "sha256": "e4107f9a1da6cb8a48b5909ca77b88e87df1a240b5fad33a48b3933011185efb"
+    },
+    {
+      "path": "CLOSEOUT.md",
+      "bytes": 948,
+      "sha256": "ca3750b8a42cfde2930bbfe561daa0be616603111788889053d9cc2f45aa0855"
+    },
+    {
+      "path": "EQUIVALENCE_MATRIX.json",
+      "bytes": 2844,
+      "sha256": "aa445ce947ed24fe87e78160488f528193f37f7dfe8cd52d962ca7320c255f90"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 700,
+      "sha256": "8a10cf3b1a5b9a84d2ac96f710b4a5dea1be07b29c932832b1fe64d5e6ecddb8"
+    },
+    {
+      "path": "VALUE_BASELINE.json",
+      "bytes": 1714,
+      "sha256": "195c1b520af9e7d528b59138ead69d0df88d44712a7bf39fdc2a89c85a85bc0a"
+    }
+  ],
+  "member_count": 6,
+  "evidence_digest": "fb34a0034c3a0c545b9807824af06edef3e760450222c687a2c7531ded4635ae",
+  "aggregate_digest": "fb34a0034c3a0c545b9807824af06edef3e760450222c687a2c7531ded4635ae",
+  "independent": false,
+  "note": "Functional/process-separated evidence; not an external independent principal."
+}

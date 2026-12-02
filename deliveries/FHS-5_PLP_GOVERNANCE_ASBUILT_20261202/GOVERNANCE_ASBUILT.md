@@ -62,8 +62,8 @@ PH02 是受界後置，不是 PASS、不是 N/A。每一列保留 original ID、
 
 只把本輪已實證的能力標為 **AsBuilt**；未證設計維持 **To-Be／HOLD**。
 
-- AsBuilt：PH01 Generic-only；`PH01_GENERIC` stdlib-only E2E 10/10；Generic B0 `SCOPED_B0_QUALIFIED`；Generic B1 `B1_min=1` with `GENERIC-002` admitted.
-- PH02_HISTORICAL：舊 FHS B0/B1、g3pack/bridge/host facade/legacy reader/registry、W1 138、63 ECP、protected effects、W2/S5/W3/W4/Release、其他 Host。
+- AsBuilt：PH01 value baseline restored (`PH01_PLP_RESTORE`); Generic-only is an implementation replacement, not value removal. Native equivalence matrix shows TPM/Reviewer, Bridge/Context, Guide, Challenge, FAR, security have native/mature carriers.
+- PH02_HISTORICAL：`PH01_GENERIC` synthetic spike, old FHS B0/B1, g3pack/bridge/host facade/legacy reader/registry, W1 138, 63 ECP, protected effects, W2/S5/W3/W4/Release, other Host.
 
 ## G-09 上游單一真源
 
@@ -71,9 +71,9 @@ GEN4／ADR／PH01／W0-MP／W1M／B0-MP／B1-MP 的受影條款以本檔與 `DEL
 
 ## G-10 Claim ceiling
 
-本輪可宣：PH01 Generic-only scope、Generic B0 `SCOPED_B0_QUALIFIED`、Generic B1 `B1_min=1`、零舊原域有效依賴、合法 branch 交付。
+本輪可宣：PH01 value baseline restored、synthetic Generic spike retired、native equivalence matrix、合法 branch 交付。
 
-不宣 W1 全波、PH01 完成、其他 Host、protected effect、S5、W3/W4、Release 或 external independent。
+不宣 B0 qualified、B1 admission、W1 全波、PH01 完成、protected effect、S5、W3/W4、Release 或 external independent；B0 為 `BLOCKED_INPUT / PARTIAL_SCOPED`。
 
 不宣：W1 全波完成、PH01 完成、其他 Host PASS、未授 W2 protected effect、S5、W3／W4、Release、external independent acceptance。
 

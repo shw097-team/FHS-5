@@ -39,6 +39,11 @@
       "sha256": "27bd785cc237ee37217f49815a6c88b9a531e758f6765c892f2db7a5d3a32df9"
     },
     {
+      "path": "PH02_SPIKE_STATUS.json",
+      "bytes": 613,
+      "sha256": "5ba841f2ff80a56b0bcbfe0a506ceaa64932c9044e31da3c0b35caeedb996290"
+    },
+    {
       "path": "b1/GENERIC-002/B1_GENERIC_ADMISSION.json",
       "bytes": 1713,
       "sha256": "da07e9f123ce5d29d6c9ddfa1b9150966b64303ecb49aa9dbd14c444b6f7212f"
@@ -129,9 +134,9 @@
       "sha256": "548eadea8af2a2f063325a1c533d9d7df865607ac6226cf5b22f7d0dd7c65a0d"
     }
   ],
-  "member_count": 25,
-  "evidence_digest": "eacde43889e279984b9b12074b38d8147b1314f751cd6e17637039b2f22f2d83",
-  "aggregate_digest": "eacde43889e279984b9b12074b38d8147b1314f751cd6e17637039b2f22f2d83",
+  "member_count": 26,
+  "evidence_digest": "3687ab035db365dd601b59a1645648d031dcdb2cae87a0a44827578b71b6e8f0",
+  "aggregate_digest": "3687ab035db365dd601b59a1645648d031dcdb2cae87a0a44827578b71b6e8f0",
   "independent": false,
   "note": "Functional/process-separated evidence; not an external independent principal."
 }

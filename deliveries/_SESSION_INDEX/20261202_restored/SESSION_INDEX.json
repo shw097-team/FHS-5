@@ -1,0 +1,35 @@
+{
+  "schema": "FHS5.Session.Index@6",
+  "audited_at": "2026-12-02",
+  "repo": {
+    "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
+    "branch": "codex/w1-b0-r2-20261201",
+    "previous_head": "09ac0fcf944c5d966a5676e76a498ecd44a562bf"
+  },
+  "authority": {
+    "owner": "OWNER-AUTH-20261202-01",
+    "scope": "PH01 Generic-only implementation replacement, value preserved",
+    "restore": "PH01_PLP_RESTORE"
+  },
+  "state": {
+    "b0": "BLOCKED_INPUT / PARTIAL_SCOPED",
+    "b1": "NOT_ADMITTED_BLOCKED_BY_B0_INPUT",
+    "synthetic_generic": "PH02_HISTORICAL_SPIKE",
+    "old_fhs_b0_b1": "PH02_HISTORICAL"
+  },
+  "blockers": [
+    "No real non-original-domain product need/source is specified",
+    "Old FHS evidence cannot be reused as Generic PLP evidence"
+  ],
+  "native_equivalence": "PH01_PLP_RESTORE/EQUIVALENCE_MATRIX.json",
+  "not_claimed": [
+    "SCOPED_B0_QUALIFIED",
+    "B1 admission",
+    "W1 full wave",
+    "PH01 completion",
+    "protected effect",
+    "S5",
+    "W3/W4",
+    "Release"
+  ]
+}

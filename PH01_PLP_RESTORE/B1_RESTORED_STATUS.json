@@ -1,0 +1,26 @@
+{
+  "schema": "FHS5.PH01.B1RestoredStatus@1",
+  "generated_at": "2026-12-02",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "status": "NOT_ADMITTED_BLOCKED_BY_B0_INPUT",
+  "retracted": [
+    "B1_GENERIC_RVI.json R=2/B1_min=1",
+    "GENERIC-002 admission"
+  ],
+  "preserved_original": [
+    "W1 B1 necessary generic meaning",
+    "W2/W3/W4 original-wave necessary outcomes",
+    "PH02 IDs, history, recovery conditions"
+  ],
+  "b1_min": "UNRESOLVED until the real product need/source is named and B0 values are evidenced",
+  "no_fixed_counts": true,
+  "admission": "NONE",
+  "resume": "After B0 real source and C1-C8 evidence, recompute R/V/I from the restored Generic PLP meaning and admit at least one real remaining operation.",
+  "not_claimed": [
+    "B1 admission",
+    "W1 full wave",
+    "protected effect",
+    "S5",
+    "Release"
+  ]
+}

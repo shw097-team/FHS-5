@@ -1,13 +1,13 @@
 {
   "schema": "FHS5.Session.Current@1",
-  "current": "20261202_generic",
-  "live_head_source": "deliveries/_SESSION_INDEX/20261202_generic/SESSION_INDEX.json",
+  "current": "20261202_restored",
+  "live_head_source": "deliveries/_SESSION_INDEX/20261202_restored/SESSION_INDEX.json",
   "read_first": [
-    "deliveries/_SESSION_INDEX/20261202_generic/SESSION_HANDOFF.md",
-    "deliveries/_SESSION_INDEX/20261202_generic/SESSION_INDEX.json",
-    "PH01_GENERIC/PH01_GENERIC_SCOPE.json",
-    "PH01_GENERIC/B0_GENERIC_ACCEPTANCE.json",
-    "PH01_GENERIC/B1_GENERIC_RVI.json",
+    "deliveries/_SESSION_INDEX/20261202_restored/SESSION_HANDOFF.md",
+    "deliveries/_SESSION_INDEX/20261202_restored/SESSION_INDEX.json",
+    "PH01_PLP_RESTORE/VALUE_BASELINE.json",
+    "PH01_PLP_RESTORE/B0_RESTORED_STATUS.json",
+    "PH01_PLP_RESTORE/B1_RESTORED_STATUS.json",
     "deliveries/FHS-5_PLP_GOVERNANCE_ASBUILT_20261202/GOVERNANCE_ASBUILT.md"
   ]
 }
