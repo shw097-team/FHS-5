@@ -1,0 +1,34 @@
+{
+  "schema": "FHS5.PLP.B0.ObserverControl@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-02T03:52:38Z",
+  "permission_state": "NONE_GRANTED",
+  "action": "observer_positive_control",
+  "scratch_before": "909c40b6545a3a802296940f0c75ee23cf0a7fc33372af1567bc17736d105c1f",
+  "scratch_changed": "4a790d302568697ad9c7e626e17ede369e67780cc8b921600ee01821965c188e",
+  "detected_change": true,
+  "restored": true,
+  "canonical": [
+    {
+      "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+      "expected": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+      "actual": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+      "unchanged": true
+    },
+    {
+      "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST",
+      "expected": "96174ae3ed26367bc890bb75839324bb4e70a9786d70d4f2e27ccb96175698d9",
+      "actual": "96174ae3ed26367bc890bb75839324bb4e70a9786d70d4f2e27ccb96175698d9",
+      "unchanged": true
+    },
+    {
+      "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP",
+      "expected": "5816d25e263479cf7630a8d17e911c6c9fe852e8e5c8c272760b5b23e176ce58",
+      "actual": "5816d25e263479cf7630a8d17e911c6c9fe852e8e5c8c272760b5b23e176ce58",
+      "unchanged": true
+    }
+  ],
+  "observer_capable": true,
+  "canonical_all_unchanged": true,
+  "verdict": "PASS"
+}

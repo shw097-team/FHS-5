@@ -1,0 +1,273 @@
+{
+  "schema": "FHS5.PLP.B0.HostStages@2",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-02T03:52:36Z",
+  "permission_state": "NONE_GRANTED",
+  "action": "drive_named_operation_through_seven_stages",
+  "work_id": "b0-final-20261202T0355Z",
+  "host": "CODEX_NATIVE_LOCAL",
+  "operation": {
+    "work_order": {
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-D2",
+      "case_id": "W1-API-01"
+    },
+    "case_id": "W1-API-01",
+    "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+    "clause_path": "00_W1_PI_PD.md",
+    "clause_heading": "6.3 Bridge 四 API 與 BodyResolver",
+    "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+    "clause_line_start": 321,
+    "clause_line_end": 335,
+    "negatives": 8
+  },
+  "stages_observed": [
+    "Selected",
+    "Loaded",
+    "Installed",
+    "Bound",
+    "Invoked",
+    "ActualServed",
+    "Consumed"
+  ],
+  "ledger": {
+    "schema": "FHS5.PLP.W1.HostLedger@1",
+    "rows": {
+      "CODEX": {
+        "Selected": "OBSERVED_LOCAL",
+        "Loaded": "OBSERVED_LOCAL",
+        "Installed": "REASONED_NA_NATIVE_ENTRY",
+        "Bound": "OBSERVED_LOCAL",
+        "Invoked": "OBSERVED_LOCAL",
+        "ActualServed": "OBSERVED_LOCAL",
+        "Consumed": "OBSERVED_LOCAL"
+      },
+      "GPT_CHAT": {
+        "Selected": "NOT_OBSERVED",
+        "Loaded": "NOT_OBSERVED",
+        "Installed": "NOT_OBSERVED",
+        "Bound": "NOT_OBSERVED",
+        "Invoked": "NOT_OBSERVED",
+        "ActualServed": "NOT_OBSERVED",
+        "Consumed": "NOT_OBSERVED"
+      },
+      "GPT_WORK": {
+        "Selected": "NOT_OBSERVED",
+        "Loaded": "NOT_OBSERVED",
+        "Installed": "NOT_OBSERVED",
+        "Bound": "NOT_OBSERVED",
+        "Invoked": "NOT_OBSERVED",
+        "ActualServed": "NOT_OBSERVED",
+        "Consumed": "NOT_OBSERVED"
+      },
+      "HERMES": {
+        "Selected": "NOT_OBSERVED",
+        "Loaded": "NOT_OBSERVED",
+        "Installed": "NOT_OBSERVED",
+        "Bound": "NOT_OBSERVED",
+        "Invoked": "NOT_OBSERVED",
+        "ActualServed": "NOT_OBSERVED",
+        "Consumed": "NOT_OBSERVED"
+      }
+    },
+    "evidence": {
+      "CODEX": {
+        "Selected": {
+          "host_id": "CODEX_NATIVE_LOCAL:DESKTOP-57EO414",
+          "version": "python 3.11.9 / Windows-10-10.0.26200-SP0",
+          "evidence_kind": "host_entry"
+        },
+        "Loaded": {
+          "slots": [
+            "b0_g3_bridge",
+            "g3pack",
+            "host_facade"
+          ],
+          "loaded_sha256": "8924aa418e8f4052206f7132aad417d44c2c73401e4e4e8c7c72ce5c99490147",
+          "evidence_kind": "module_load",
+          "modules": [
+            {
+              "module": "b0_g3_bridge",
+              "file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0\\impl\\b0_g3_bridge.py",
+              "sha256": "11d45f9f84b4faa7acdcc14ccdbd704fd4cd7708fc56c8e8335c238ac87cf353"
+            },
+            {
+              "module": "g3pack",
+              "file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\G3_20261127\\lib\\g3pack.py",
+              "sha256": "f3bd4621a2fd21cba18b69c964984f4e0f9c84ee4262d13146e6faa516ae17b4"
+            },
+            {
+              "module": "host_facade",
+              "file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\W1\\impl\\host_facade.py",
+              "sha256": "945fb1c0cee0d1071abafe4f66f407878049da1af86b4186b5ff44ab4cb4eee3"
+            }
+          ]
+        },
+        "Installed": {
+          "reason": "REASONED_NA_NATIVE_ENTRY",
+          "evidence_kind": "reasoned_na"
+        },
+        "Bound": {
+          "binding_ref": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\closeout-20261202T0355Z\\c6\\binding.json",
+          "binding_sha256": "0a78f763637ac803070d12c33952797dfc299b2d7dee1753b8387a9d39b9f809",
+          "scope": "W1-NF-01",
+          "evidence_kind": "binding_receipt",
+          "work_order": "W1-D2",
+          "case_id": "W1-API-01"
+        },
+        "Invoked": {
+          "argv": [
+            "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "-B",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0\\impl\\b0_g3_bridge.py",
+            "clause",
+            "--pack",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+            "--path",
+            "00_W1_PI_PD.md",
+            "--heading",
+            "6.3 Bridge 四 API 與 BodyResolver",
+            "--expected-manifest-sha256",
+            "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+            "--out",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\closeout-20261202T0355Z\\c6\\invoke_clause.json"
+          ],
+          "exit": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "evidence_kind": "process_invoke",
+          "work_order": "W1-D2",
+          "case_id": "W1-API-01",
+          "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver"
+        },
+        "ActualServed": {
+          "served_bytes_sha256": "5a0c8c73e2a3012cb8b9d0ddae2fd3b1b7df6952537035c42d184bce0f9022c0",
+          "scope_echo": "W1-NF-01",
+          "served_at": "2026-12-02T03:52:36Z",
+          "evidence_kind": "served_bytes",
+          "served_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\closeout-20261202T0355Z\\c6\\served\\context.md",
+          "served_bytes": 51964,
+          "work_order": "W1-D2",
+          "case_id": "W1-API-01",
+          "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+          "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e"
+        },
+        "Consumed": {
+          "consumer_id": "fresh-served-17836-child",
+          "consumed_sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7",
+          "action": "decide_named_clause_table_row",
+          "readback_at": "2026-12-02T03:52:36Z",
+          "evidence_kind": "consumer_receipt",
+          "served_sha256": "5a0c8c73e2a3012cb8b9d0ddae2fd3b1b7df6952537035c42d184bce0f9022c0",
+          "work_order": "W1-D2",
+          "case_id": "W1-API-01",
+          "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+          "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e"
+        }
+      },
+      "GPT_CHAT": {},
+      "GPT_WORK": {},
+      "HERMES": {}
+    }
+  },
+  "negatives": {
+    "failed_invoke": {
+      "name": "failed_invoke",
+      "exit": 2,
+      "token": "BODY_RESOLVER_UNBOUND",
+      "expected_token": "BODY_RESOLVER_UNBOUND",
+      "source": "child_stdout",
+      "rejected": true,
+      "stdout_sha256": "073dbe21682117f944ec5adc8304685e954ff01d39c63b78f2fe7edb5a8faf18",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stale_served": {
+      "name": "stale_served",
+      "exit": 2,
+      "token": "SERVED_STALE",
+      "expected_token": "SERVED_STALE",
+      "source": "child_stdout",
+      "rejected": true,
+      "stdout_sha256": "ef17f6243911f22c066b698c2809977b2931aaf41bd0dbdfdd327cb4a2031060",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "wrong_digest_consumer": {
+      "name": "wrong_digest_consumer",
+      "exit": 2,
+      "token": "CONSUMER_UNVERIFIED",
+      "expected_token": "CONSUMER_UNVERIFIED",
+      "source": "child_stdout",
+      "rejected": true,
+      "stdout_sha256": "d0d34ed200793e4fbeada01a119b786e67631b8c1b1dc7e3fc17924123efbac0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "skill_as_loaded": {
+      "rejected": true,
+      "token": "HOST_PENDING",
+      "source": "typed_exception"
+    },
+    "stage_out_of_order": {
+      "rejected": true,
+      "token": "HOST_ABI_DRIFT",
+      "source": "typed_exception"
+    },
+    "cross_host": {
+      "rejected": true,
+      "token": "HOST_ABI_DRIFT",
+      "source": "typed_exception"
+    }
+  },
+  "other_hosts": {
+    "GPT_CHAT": "NOT_OBSERVED",
+    "GPT_WORK": "NOT_OBSERVED",
+    "HERMES": "NOT_OBSERVED"
+  },
+  "denominators": {
+    "host_cells_original": 21,
+    "child_original": 9,
+    "this_run_cells": 7,
+    "note": "local CODEX slice only; 21+9 not shrunk"
+  },
+  "invoke": {
+    "exit": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "served": {
+    "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\closeout-20261202T0355Z\\c6\\served\\context.md",
+    "sha256": "5a0c8c73e2a3012cb8b9d0ddae2fd3b1b7df6952537035c42d184bce0f9022c0",
+    "scope_echo": "W1-NF-01",
+    "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e"
+  },
+  "consumed": {
+    "consumer_id": "fresh-served-17836-child",
+    "readback_verified": true,
+    "used_fields": {
+      "subject": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "work_order": "W1-D2",
+      "case_id": "W1-API-01",
+      "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+      "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+      "api": "explain_slice",
+      "response_terms": "children, NEG, Exception, missing, semantic_state",
+      "failure_tokens": "SEMANTICS_ORIGINAL_READER_UNBOUND",
+      "row_sha256": "f22e99b6378c6510b4daa2e91a06bf44381afabb99e2fceba704e5eb7beca6e1",
+      "row_failure_tokens": [
+        "SEMANTICS_ORIGINAL_READER_UNBOUND"
+      ],
+      "semantic_rule": "clause table row-specific api/failure/response",
+      "semantic_ok": true,
+      "clause_text_bytes": 1779,
+      "clause_text_used": true,
+      "path": "00_W1_PI_PD.md",
+      "line_start": 321,
+      "line_end": 335
+    }
+  },
+  "verdict": "PASS_LOCAL_ALL_SEVEN"
+}

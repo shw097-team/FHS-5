@@ -1,0 +1,57 @@
+{
+  "schema": "FHS5.PLP.B0.Reconciliation@1",
+  "live": {
+    "repo": "https://github.com/shw097-team/FHS-5",
+    "branch": "codex/w1-b0-r2-20261201",
+    "head_before_closeout": "afaafafff6e7b69cc3e0e54cc7742dd508893148"
+  },
+  "adopted": {
+    "b0_mp_manifest_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd",
+    "state": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION"
+  },
+  "prior_actual": {
+    "r2": {
+      "manifest_sha256": "654d76d2c5a898f8cd6bb97631164f8e3521bb77f39edb24c580216b4ffc38da",
+      "verdicts": {
+        "Q1": "PASS",
+        "Q2": "PASS",
+        "Q3": "PASS",
+        "Q4": "PASS",
+        "Q5": "PASS",
+        "Q6": "PARTIAL_CODEX_SLICE_ONLY",
+        "Q7": "PARTIAL_UNBOUND_SOD_AND_HOST",
+        "Q8": "PASS",
+        "cases": null
+      }
+    },
+    "r5": {
+      "manifest_sha256": "c751e76c3cb236004ffcb3fa2b224f9a68212418ff63b221485852d71b21fbda",
+      "c6": "PASS_LOCAL_ALL_SEVEN",
+      "c7": "PASS_LOCAL"
+    }
+  },
+  "keep": [
+    "C1 W0 consume + 44 checklist",
+    "C2 Z1/Z2 TPM/reviewer",
+    "C3 four APIs + BodyResolver",
+    "C4 Guide two modes/nine keys",
+    "C5 six-file canonical + shadow parity/LastGood"
+  ],
+  "new_delta": [
+    "C3 real clause-table realization",
+    "C6 typed child FirstFail",
+    "C7 independent OFF/ON consumers",
+    "C8 exact-pin single-read containment + W2 minimal READ"
+  ],
+  "defer_candidates_not_adopted": [
+    "PH-D01 other Hosts complete fit",
+    "PH-D02/04 Legacy/FHS/3LM/HGK/Fabric/SBL carrier",
+    "PH-D07 15-file projection and full dual ABI",
+    "extra global Reader/Registry"
+  ],
+  "pc10": {
+    "rule": "same root cause across sessions max 2 substantive repairs with new material",
+    "ledger": "no separate canonical ledger found; reconstructed from r2-r5 results",
+    "k08_k12": "this run uses new material (independent consumers, typed child tokens, single-read exact-pin containment, clause-table claim binding), not a blind third retry"
+  }
+}

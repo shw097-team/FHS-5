@@ -156,11 +156,53 @@ digest SHALL be rejected.
 ### Requirement: Two product paths and honest controls
 
 The Native direct path and the Guide/Bridge path SHALL resolve the same clause
-with equal id, span and text digest, and a fresh consumer SHALL use it. Cold-off
-isolation and the OFF/ON gate are controls only and SHALL NOT be reported as the
-product positive result.
+with equal id, span and text digest. Each path SHALL produce its own served
+bytes and run its own consumer; the OFF path SHALL NOT consume Bridge-generated
+context. Each consumer SHALL decide the named clause-table row (API, response
+terms, failure token) and SHALL reject a wrong API/failure pair. Cold-off
+isolation and the OFF/ON gate are controls only and SHALL NOT be reported as
+the product positive result.
 
 #### Scenario: path disagreement
 
 - **WHEN** one path returns a different line span or text digest
 - **THEN** the two-path product result is not PASS
+
+#### Scenario: wrong api/failure pair
+
+- **WHEN** the served operation names an API that does not declare the
+  requested failure token on its own clause-table row
+- **THEN** the consumer rejects with `CONSUMER_UNVERIFIED`
+
+### Requirement: Strict formal B1 readback
+
+The formal B1 read entry SHALL require an external exact manifest pin and at
+least one allowed root; SHALL read the manifest once and parse the same bytes
+it hashes; SHALL resolve every member with link/reparse containment and bounded
+read; and SHALL bind each V_B0 claim to the case/predicate/token evidence in the
+verified member.
+
+#### Scenario: missing pin or root
+
+- **WHEN** the read is invoked without an exact pin or without an allowed root
+- **THEN** it rejects with `MANIFEST_PIN_REQUIRED` or
+  `ROOT_CONTAINMENT_REQUIRED`
+
+#### Scenario: claim without predicate support
+
+- **WHEN** a case claim points at a member whose case id, verdict or observed
+  token does not match the atom
+- **THEN** the read rejects with `CLAIM_UNSUPPORTED`
+
+### Requirement: W2 minimal READ honesty
+
+The W2 minimal consumer SHALL use the selected fixture's effect, child and
+requirement references, record the ISSUED grant and two independent periods as
+typed missing material, and SHALL NOT claim PARK or any protected effect from
+fixture shapes alone.
+
+#### Scenario: fixture shapes only
+
+- **WHEN** only the fixture shapes are available
+- **THEN** the receipt reports `effect_applied=false`, typed missing periods
+  and no PARK claim

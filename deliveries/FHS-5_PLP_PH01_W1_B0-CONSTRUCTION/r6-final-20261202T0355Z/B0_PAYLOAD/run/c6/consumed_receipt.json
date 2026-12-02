@@ -1,0 +1,66 @@
+{
+  "schema": "FHS5.PLP.B0.ServedConsumed@3",
+  "consumer_id": "fresh-served-17836-child",
+  "action": "decide_named_clause_table_row",
+  "target": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+  "used_fields": {
+    "subject": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "work_order": "W1-D2",
+    "case_id": "W1-API-01",
+    "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+    "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+    "api": "explain_slice",
+    "response_terms": "children, NEG, Exception, missing, semantic_state",
+    "failure_tokens": "SEMANTICS_ORIGINAL_READER_UNBOUND",
+    "row_sha256": "f22e99b6378c6510b4daa2e91a06bf44381afabb99e2fceba704e5eb7beca6e1",
+    "row_failure_tokens": [
+      "SEMANTICS_ORIGINAL_READER_UNBOUND"
+    ],
+    "semantic_rule": "clause table row-specific api/failure/response",
+    "semantic_ok": true,
+    "clause_text_bytes": 1779,
+    "clause_text_used": true,
+    "path": "00_W1_PI_PD.md",
+    "line_start": 321,
+    "line_end": 335
+  },
+  "served_sha256": "5a0c8c73e2a3012cb8b9d0ddae2fd3b1b7df6952537035c42d184bce0f9022c0",
+  "consumed_sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7",
+  "readback_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\closeout-20261202T0355Z\\c6\\consumed\\served_readback.md",
+  "readback_sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7",
+  "readback_verified": true,
+  "parsed_not_hashed_only": true,
+  "decision": {
+    "checks": {
+      "api_row_found": true,
+      "response_terms_declared": true,
+      "failure_tokens_declared": true,
+      "failure_token_exclusive": true
+    },
+    "api": "explain_slice",
+    "row_sha256": "f22e99b6378c6510b4daa2e91a06bf44381afabb99e2fceba704e5eb7beca6e1",
+    "row": "| `explain_slice(view, *, kinds=None)` | view/kinds → clause_refs、parent、children（含 NEG/Exception）、missing、semantic_state | `SEMANTICS_ORIGINAL_READER_UNBOUND`、heading-only |",
+    "row_failure_tokens": [
+      "SEMANTICS_ORIGINAL_READER_UNBOUND"
+    ],
+    "wanted_failure_tokens": [
+      "SEMANTICS_ORIGINAL_READER_UNBOUND"
+    ],
+    "wanted_response_terms": [
+      "children",
+      "NEG",
+      "Exception",
+      "missing",
+      "semantic_state"
+    ],
+    "rows_seen": [
+      "compare_context",
+      "explain_slice",
+      "inspect_package",
+      "render_agent_context"
+    ]
+  },
+  "permission_state": "NONE_GRANTED"
+}

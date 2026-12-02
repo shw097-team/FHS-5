@@ -153,6 +153,16 @@ def w2_read(pack: str, scope: str, expect_sha: str) -> dict:
         profile="GENERIC_CODEX_NATIVE_FIRST", wave="W2",
         operation_id="RUN-DELTA-01", case_id="W2-DELTA-01")
     case = p.case("W2-DELTA-01")
+    frel = case["fixture"]
+    fraw = c.read_bounded(c.resolve_inside(p.root, frel), frel)
+    fx = c.strict_json(fraw, frel)
+    if fx.get("effect") not in ("READ", "DRAFT"):
+        raise c.B0Error("FALSE_AUTHORITY",
+                        "selected row is not a READ/DRAFT action")
+    never_sufficient = (fx.get("inputs") or {}).get("fixture_never_sufficient")
+    if never_sufficient is not True:
+        raise c.B0Error("DELTA_UNVERIFIED",
+                        "fixture does not declare its own insufficiency")
     return c.receipt(
         "FHS5.PLP.W2.ReadReceipt@1",
         action="w2_minimal_read_select",
@@ -164,11 +174,24 @@ def w2_read(pack: str, scope: str, expect_sha: str) -> dict:
         selected_work_order=wo,
         selected_case={"case_id": case.get("case_id"), "fixture": case.get("fixture"),
                        "oracle": case.get("oracle"), "status": case.get("status")},
+        used_fields={
+            "case_id": fx.get("case_id"),
+            "effect": fx.get("effect"),
+            "child": fx.get("child"),
+            "requirement_refs": fx.get("requirement_refs"),
+            "fixture_sha256": c.sha256_bytes(fraw),
+            "fixture_status": fx.get("status"),
+            "fixture_never_sufficient": never_sufficient,
+        },
         typed_missing=[
             {"item": "W2-05/W2-06 ISSUED grant", "state": "ABSENT"},
             {"item": "protected effect", "state": "NOT_ADMITTED"},
+            {"item": "two independently produced nine-key periods",
+             "state": "NOT_PRODUCED_IN_THIS_READ"},
         ],
-        next_legal_action="READ/DRAFT only; obtain an ISSUED grant before any W2 effect",
+        next_legal_action=("READ/DRAFT only; two independent nine-key periods "
+                           "and an ISSUED grant are required before any W2 "
+                           "effect; no PARK is claimed from fixture shapes"),
         effect_applied=False,
         writes="none",
         host="CODEX_NATIVE_LOCAL",

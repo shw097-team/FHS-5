@@ -162,8 +162,8 @@ def build_catalog(z1: str, z2: str, b0_root: str, ecp_ledger: str) -> dict:
 
 
 # --------------------------------------------------------------- verification
-def _verify_payload(root: Path, manifest: Path) -> tuple[dict, dict, dict]:
-    man, mraw = c.load_json(manifest)
+def _verify_payload(root: Path, manifest_raw: bytes) -> tuple[dict, dict, dict]:
+    man = c.strict_json(manifest_raw, "PAYLOAD_MANIFEST.json")
     if man.get("schema") != "FHS5.PLP.B0.PayloadManifest@1":
         raise c.B0Error("UNKNOWN_SCHEMA", str(man.get("schema")))
     members = man.get("members") or []
@@ -175,18 +175,15 @@ def _verify_payload(root: Path, manifest: Path) -> tuple[dict, dict, dict]:
     by_path = {}
     for m in members:
         rel = m["path"]
-        c.check_relative(rel)
-        p = root / rel
-        if not p.is_file():
-            raise c.B0Error("HANDOFF_INCOMPLETE", "missing " + rel)
-        raw = p.read_bytes()
+        p = c.resolve_inside(root, rel)
+        raw = c.read_bounded(p, rel)
         if len(raw) != m.get("bytes") or c.sha256_bytes(raw) != m.get("sha256"):
             raise c.B0Error("CONSUMER_UNVERIFIED", "digest " + rel)
         by_path[rel] = {"entry": m, "raw": raw, "path": p}
     rows = [f"{m['path']}|{m['bytes']}|{m['sha256']}" for m in members]
     if c.sha256_bytes("\n".join(rows).encode("utf-8")) != man.get("member_set_sha256"):
         raise c.B0Error("CONSUMER_UNVERIFIED", "member_set_sha256")
-    return man, by_path, {"manifest_sha256": c.sha256_bytes(mraw)}
+    return man, by_path, {"manifest_sha256": c.sha256_bytes(manifest_raw)}
 
 
 def _pick(by_path: dict, names: list[str]) -> dict | None:
@@ -298,9 +295,34 @@ def _compute(catalog: dict, claims: dict, subject: str, scope: str,
 def _validate_claims(by_path: dict, claims: dict) -> None:
     for atom, claim in claims.items():
         ev = (claim or {}).get("evidence") or ""
-        rel = ev.split("#", 1)[0]
+        rel, _, frag = ev.partition("#")
         if not rel or rel not in by_path:
             raise c.B0Error("CLAIM_UNSUPPORTED", f"{atom}:{ev}")
+        obj = c.strict_json(by_path[rel]["raw"], rel)
+        if atom.startswith(("W1-CASE:", "W2-READ:")):
+            want = atom.split(":", 1)[1]
+            if obj.get("case_id") != want:
+                raise c.B0Error("CLAIM_UNSUPPORTED", f"{atom}:case")
+            if obj.get("verdict") != "PASS":
+                raise c.B0Error("CLAIM_UNSUPPORTED", f"{atom}:verdict")
+            if "expected_token" in obj and \
+                    obj.get("observed_token") != obj["expected_token"]:
+                raise c.B0Error("CLAIM_UNSUPPORTED", f"{atom}:token")
+            if "expected_tokens" in obj and \
+                    obj.get("observed_tokens") != obj["expected_tokens"]:
+                raise c.B0Error("CLAIM_UNSUPPORTED", f"{atom}:tokens")
+            if obj.get("effect_applied") is True:
+                raise c.B0Error("CLAIM_UNSUPPORTED", f"{atom}:effect")
+        elif atom.startswith("HOST:"):
+            if frag != "c6":
+                raise c.B0Error("CLAIM_UNSUPPORTED", f"{atom}:fragment")
+            c6 = obj.get("c6") or {}
+            stage = atom.rsplit(":", 1)[1]
+            if c6.get("verdict") != "PASS_LOCAL_ALL_SEVEN" or \
+                    stage not in (c6.get("stages") or []):
+                raise c.B0Error("CLAIM_UNSUPPORTED", f"{atom}:stage")
+        else:
+            raise c.B0Error("CLAIM_UNSUPPORTED", f"{atom}:unknown-kind")
 
 
 def _root_under(root: Path, allowed: list[Path]) -> bool:
@@ -431,13 +453,19 @@ def read(payload_root: str, manifest: str | None = None,
     mpath = Path(manifest) if manifest else root / "PAYLOAD_MANIFEST.json"
     raw_manifest = mpath.read_bytes()
     actual_manifest_sha = c.sha256_bytes(raw_manifest)
-    if expect_manifest_sha and actual_manifest_sha != expect_manifest_sha:
+    if not expect_manifest_sha:
+        raise c.B0Error("MANIFEST_PIN_REQUIRED",
+                        "formal read needs an external exact pin")
+    if actual_manifest_sha != expect_manifest_sha:
         raise c.B0Error("MANIFEST_PIN_MISMATCH",
                         f"{actual_manifest_sha} != {expect_manifest_sha}")
     roots = [c.canonical_root(p) for p in (allowed_roots or [])]
-    if roots and not _root_under(root, roots):
+    if not roots:
+        raise c.B0Error("ROOT_CONTAINMENT_REQUIRED",
+                        "formal read needs an allowed root")
+    if not _root_under(root, roots):
         raise c.B0Error("ROOT_OUTSIDE_ALLOWED", str(root))
-    man, by_path, vmeta = _verify_payload(root, mpath)
+    man, by_path, vmeta = _verify_payload(root, raw_manifest)
     cat_m = _pick(by_path, ["run/required_catalog.json", "required_catalog.json"])
     if not cat_m:
         raise c.B0Error("HANDOFF_INCOMPLETE", "required_catalog.json missing")
@@ -461,7 +489,7 @@ def read(payload_root: str, manifest: str | None = None,
         payload_root=str(root),
         payload_manifest_sha256=vmeta["manifest_sha256"],
         external_manifest_pin=expect_manifest_sha,
-        root_containment=("CHECKED" if roots else "NOT_PROVIDED"),
+        root_containment="CHECKED",
         expected_subject=expect_subject, expected_scope=expect_scope,
         invalidations={"I": sorted(inv["I"]), "changed_sources":
                        inv["changed_sources"], "computed": inv["computed"]},
@@ -511,10 +539,11 @@ def main(argv=None) -> int:
     d = sub.add_parser("read")
     d.add_argument("--payload-root", required=True)
     d.add_argument("--manifest")
-    d.add_argument("--expect-manifest-sha256")
+    d.add_argument("--expect-manifest-sha256", required=True)
     d.add_argument("--expect-subject", default="FHS-5_PLP/W1")
     d.add_argument("--expect-scope", default="W1-NF-01")
-    d.add_argument("--allowed-root", action="append", default=[])
+    d.add_argument("--allowed-root", action="append", default=[],
+                   required=True)
     d.add_argument("--z1")
     d.add_argument("--z2")
     d.add_argument("--b0-root")

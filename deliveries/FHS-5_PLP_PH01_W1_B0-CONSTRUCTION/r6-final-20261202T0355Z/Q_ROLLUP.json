@@ -1,0 +1,160 @@
+{
+  "schema": "FHS5.PLP.B0.QRollup@1",
+  "baseline": {
+    "r2": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r2-final-20261201T0242Z\\B0_PAYLOAD",
+    "r5": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r5-final-20261201T0520Z\\B0_PAYLOAD",
+    "r6": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\closeout-20261202T0355Z"
+  },
+  "Q1": {
+    "verdict": "PASS_REUSED",
+    "evidence": "r2 q1 + r6 c1_supplement (HANDOFF_INCOMPLETE)",
+    "new_negative": {
+      "ok": true,
+      "token": "HANDOFF_INCOMPLETE",
+      "detail": "missing handoff"
+    }
+  },
+  "Q2": {
+    "verdict": "PASS_REUSED",
+    "evidence": "r2 q2 contracts/review/tracegraph"
+  },
+  "Q3": {
+    "verdict": "REALIZATION_PASS_NEW",
+    "evidence": "r6 c3 + c6 served/consumed + c7 two paths",
+    "checks": {
+      "source_span_matches_clause_text": true,
+      "no_cross_scope_or_cross_host_substitution": true,
+      "no_fake_receipt_or_release": true,
+      "distinguishable_wrong_input_rejected": true,
+      "independent_consumers": true,
+      "off_clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+      "on_clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+      "api_row_sha256": "f22e99b6378c6510b4daa2e91a06bf44381afabb99e2fceba704e5eb7beca6e1",
+      "no_write": true
+    },
+    "not_original_acceptance": true
+  },
+  "Q4": {
+    "verdict": "PASS_REUSED",
+    "evidence": "r2 q4 verified pair + r6 q4 byte reproduction",
+    "reproduction": {
+      "match": true,
+      "expected": "f5867e041a1d45eacccab0f7ca4598480597e3ea77aed87c12f3f078d56313f1",
+      "observed": "f5867e041a1d45eacccab0f7ca4598480597e3ea77aed87c12f3f078d56313f1"
+    }
+  },
+  "Q5": {
+    "verdict": "PASS_REUSED",
+    "evidence": "r2 q5 parity + rollback; no S5 switch"
+  },
+  "Q6": {
+    "verdict": "PASS_LOCAL_NEW",
+    "evidence": "r6 c6 seven stages + typed child negatives",
+    "negatives": {
+      "failed_invoke": "BODY_RESOLVER_UNBOUND",
+      "stale_served": "SERVED_STALE",
+      "wrong_digest_consumer": "CONSUMER_UNVERIFIED",
+      "skill_as_loaded": "HOST_PENDING",
+      "stage_out_of_order": "HOST_ABI_DRIFT",
+      "cross_host": "HOST_ABI_DRIFT"
+    }
+  },
+  "Q7": {
+    "verdict": "PASS_LOCAL_NEW",
+    "evidence": "r6 c7 independent OFF/ON + observer + controls",
+    "product": {
+      "source_span_matches_clause_text": true,
+      "no_cross_scope_or_cross_host_substitution": true,
+      "no_fake_receipt_or_release": true,
+      "distinguishable_wrong_input_rejected": true
+    },
+    "controls": {
+      "cold_off": {
+        "cold_off": true,
+        "leaked": []
+      },
+      "positive_control": {
+        "imported": true,
+        "state": "OBSERVED"
+      },
+      "env_flag_only": {
+        "schema": "FHS5.W1.R03.OffIsolation.EnvFlagReject@1",
+        "rejected": true,
+        "token": "ENV_FLAG_NOT_EVIDENCE",
+        "marker": "FHS5_B0_EFFECT_ON",
+        "evidence": "none",
+        "env_read": false,
+        "env_written": false,
+        "reason": "A bare environment flag asserts a state; it carries no observation of a real process, path resolution, or byte digest, so it cannot discharge an isolation claim."
+      },
+      "gate": {
+        "off": {
+          "state": "NOT_ADMITTED",
+          "reason": "capability OFF",
+          "wrote": false
+        },
+        "on_test_only": {
+          "state": "APPLIED_TEST_ONLY",
+          "wrote": true,
+          "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\closeout-20261202T0355Z\\c7\\scratch\\on.txt",
+          "readback": true
+        },
+        "real_scope": {
+          "state": "SCOPE_MISMATCH",
+          "reason": "W1-NF-01",
+          "wrote": false
+        },
+        "canonical_target": {
+          "state": "PATH_OUTSIDE_ROOT",
+          "wrote": false
+        }
+      }
+    }
+  },
+  "Q8": {
+    "verdict": "PASS_LOCAL_NEW",
+    "evidence": "r6 c8 W2 minimal READ + fresh served consumer",
+    "w2": {
+      "target": "W2-DELTA-01",
+      "used_fields": {
+        "case_id": "W2-DELTA-01",
+        "effect": "READ",
+        "child": [
+          "GuideDelta"
+        ],
+        "requirement_refs": [
+          "J2-T05",
+          "J2-T06",
+          "W2-B10",
+          "GUIDE-NINE-KEYS"
+        ],
+        "fixture_sha256": "cb61b06f00559edcfa4d8fbc43c6fa812d4aa3cb1e19c65b1d5dac1bfe5e07ca",
+        "fixture_status": "AUTHOR_DESIGN_INPUT_NOT_PRODUCT_ORACLE",
+        "fixture_never_sufficient": true
+      },
+      "typed_missing": [
+        {
+          "item": "W2-05/W2-06 ISSUED grant",
+          "state": "ABSENT"
+        },
+        {
+          "item": "protected effect",
+          "state": "NOT_ADMITTED"
+        },
+        {
+          "item": "two independently produced nine-key periods",
+          "state": "NOT_PRODUCED_IN_THIS_READ"
+        }
+      ],
+      "next_legal_action": "READ/DRAFT only; two independent nine-key periods and an ISSUED grant are required before any W2 effect; no PARK is claimed from fixture shapes",
+      "effect_applied": false
+    }
+  },
+  "not_covered": [
+    "distinct Checker/Consumer principal",
+    "other Hosts 21 cells + 9 child",
+    "W2 ISSUED/protected effect",
+    "S5 switch",
+    "B1-MP adoption and full remaining 113 atoms"
+  ]
+}

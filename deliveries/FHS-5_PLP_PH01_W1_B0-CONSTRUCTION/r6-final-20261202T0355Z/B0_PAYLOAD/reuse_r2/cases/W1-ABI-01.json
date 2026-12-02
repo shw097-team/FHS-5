@@ -1,0 +1,19 @@
+{
+  "case_id": "W1-ABI-01",
+  "kind": "NEG",
+  "predicate": "reject_same_suffix_direct",
+  "executable": true,
+  "expected_token": "EXPLICIT_REVIEW_REQUIRED",
+  "observed_token": "EXPLICIT_REVIEW_REQUIRED",
+  "raw": "EXPLICIT_REVIEW_REQUIRED",
+  "control_request": {
+    "source_namespace": "GuideThinPrompt@proposal-2",
+    "target_namespace": "PLP.BridgeContextView@proposal-2",
+    "crosswalk": true
+  },
+  "control_result": null,
+  "control_ok": true,
+  "oracle_state": "REFUSE_EXPECTED",
+  "oracle_first_fail": "EXPLICIT_REVIEW_REQUIRED",
+  "verdict": "PASS"
+}

@@ -1,0 +1,242 @@
+{
+  "schema": "FHS5.PLP.B0.EvidenceIndex@1",
+  "reuse": [
+    {
+      "role": "r2 full Q1-Q8",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r2-final-20261201T0242Z\\B0_PAYLOAD",
+      "manifest_sha256": "654d76d2c5a898f8cd6bb97631164f8e3521bb77f39edb24c580216b4ffc38da",
+      "results_sha256": "febcb5966eb9479600f9f26e9ef61ecba9a7d7e6a448d2785e492e67c4f4a782",
+      "verdicts": {
+        "Q1": "PASS",
+        "Q2": "PASS",
+        "Q3": "PASS",
+        "Q4": "PASS",
+        "Q5": "PASS",
+        "Q6": "PARTIAL_CODEX_SLICE_ONLY",
+        "Q7": "PARTIAL_UNBOUND_SOD_AND_HOST",
+        "Q8": "PASS",
+        "cases": null
+      }
+    },
+    {
+      "role": "r5 targeted C6/C7/C8",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r5-final-20261201T0520Z\\B0_PAYLOAD",
+      "manifest_sha256": "c751e76c3cb236004ffcb3fa2b224f9a68212418ff63b221485852d71b21fbda",
+      "results_sha256": "3055e18dc3d5deeb933de394ba592b5250d951714f090f9f13c3641051b6710c",
+      "verdicts": {
+        "verdict": "PASS_LOCAL_ALL_SEVEN",
+        "stages": [
+          "Selected",
+          "Loaded",
+          "Installed",
+          "Bound",
+          "Invoked",
+          "ActualServed",
+          "Consumed"
+        ],
+        "operation": {
+          "work_order": {
+            "project_id": "FHS-5_PLP",
+            "subject_id": "FHS-5_PLP/W1",
+            "scope": "W1-NF-01",
+            "profile": "GENERIC_CODEX_NATIVE_FIRST",
+            "wave": "W1",
+            "operation_id": "W1-D2",
+            "case_id": "W1-API-01"
+          },
+          "case_id": "W1-API-01",
+          "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+          "clause_path": "00_W1_PI_PD.md",
+          "clause_heading": "6.3 Bridge 四 API 與 BodyResolver",
+          "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+          "clause_line_start": 321,
+          "clause_line_end": 335,
+          "negatives": 8
+        },
+        "negatives": {
+          "failed_invoke": "BODY_RESOLVER_UNBOUND",
+          "stale_served": "SERVED_STALE",
+          "wrong_digest_consumer": "CONSUMER_UNVERIFIED",
+          "skill_as_loaded": "HOST_PENDING",
+          "stage_out_of_order": "HOST_ABI_DRIFT",
+          "cross_host": "HOST_ABI_DRIFT"
+        },
+        "served_sha256": "8e93ba047162a627d662ccebfd3c8a8e6b1e1a9789866e8dc91ff1fcc9175f7a",
+        "consumed": {
+          "consumer_id": "fresh-served-19548-child",
+          "readback_verified": true,
+          "used_fields": {
+            "subject": "FHS-5_PLP/W1",
+            "scope": "W1-NF-01",
+            "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+            "work_order": "W1-D2",
+            "case_id": "W1-API-01",
+            "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+            "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+            "semantic_rule": "W1-API-01 requires ['inspect_package', 'explain_slice', 'render_agent_context', 'compare_context']",
+            "semantic_ok": true,
+            "clause_text_bytes": 1779,
+            "clause_text_used": true
+          }
+        }
+      },
+      "c7": {
+        "verdict": "PASS_LOCAL",
+        "product_task": {
+          "task": "resolve the same W1-API-01 clause by two product paths and consume it",
+          "native_direct": {
+            "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+            "line_start": 321,
+            "line_end": 335,
+            "text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+            "negatives": 8
+          },
+          "guide_bridge": {
+            "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+            "line_start": 321,
+            "line_end": 335,
+            "text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+            "negatives": 8
+          },
+          "compare": {
+            "clause_id_equal": true,
+            "path_equal": true,
+            "line_start_equal": true,
+            "line_end_equal": true,
+            "text_sha_equal": true,
+            "negatives_equal": true
+          },
+          "consumed": {
+            "consumer_exit": 0,
+            "used_clause": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+            "used_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+            "ok": true
+          },
+          "pass": true
+        },
+        "controls": {
+          "cold_off": {
+            "cold_off": true,
+            "leaked": []
+          },
+          "positive_control": {
+            "imported": true,
+            "state": "OBSERVED"
+          },
+          "env_flag_only": {
+            "schema": "FHS5.W1.R03.OffIsolation.EnvFlagReject@1",
+            "rejected": true,
+            "token": "ENV_FLAG_NOT_EVIDENCE",
+            "marker": "FHS5_B0_EFFECT_ON",
+            "evidence": "none",
+            "env_read": false,
+            "env_written": false,
+            "reason": "A bare environment flag asserts a state; it carries no observation of a real process, path resolution, or byte digest, so it cannot discharge an isolation claim."
+          },
+          "gate": {
+            "off": {
+              "state": "NOT_ADMITTED",
+              "reason": "capability OFF",
+              "wrote": false
+            },
+            "on_test_only": {
+              "state": "APPLIED_TEST_ONLY",
+              "wrote": true,
+              "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r5-20261201T0520Z\\c7\\scratch\\on.txt",
+              "readback": true
+            },
+            "real_scope": {
+              "state": "SCOPE_MISMATCH",
+              "reason": "W1-NF-01",
+              "wrote": false
+            },
+            "canonical_target": {
+              "state": "PATH_OUTSIDE_ROOT",
+              "wrote": false
+            }
+          }
+        },
+        "observer": {
+          "verdict": "PASS",
+          "detected_change": true,
+          "canonical_unchanged": true
+        }
+      }
+    },
+    {
+      "role": "adopted B0-MP r2",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP",
+      "manifest_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd"
+    }
+  ],
+  "new": {
+    "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\closeout-20261202T0355Z",
+    "results_sha256": "82fc1a737b402ed000eaf089d517b869b18a4c788d232cdbe12527797bf1d5a1",
+    "verdict": "PASS_LOCAL",
+    "c3": {
+      "w1_api01": {
+        "verdict": "REALIZATION_PASS",
+        "checks": {
+          "source_span_matches_clause_text": true,
+          "no_cross_scope_or_cross_host_substitution": true,
+          "no_fake_receipt_or_release": true,
+          "distinguishable_wrong_input_rejected": true,
+          "independent_consumers": true,
+          "off_clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+          "on_clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+          "api_row_sha256": "f22e99b6378c6510b4daa2e91a06bf44381afabb99e2fceba704e5eb7beca6e1",
+          "no_write": true
+        },
+        "oracle_executable": false
+      }
+    },
+    "c6": "PASS_LOCAL_ALL_SEVEN",
+    "c7": "PASS_LOCAL",
+    "c8": {
+      "w2_read": {
+        "target": "W2-DELTA-01",
+        "used_fields": {
+          "case_id": "W2-DELTA-01",
+          "effect": "READ",
+          "child": [
+            "GuideDelta"
+          ],
+          "requirement_refs": [
+            "J2-T05",
+            "J2-T06",
+            "W2-B10",
+            "GUIDE-NINE-KEYS"
+          ],
+          "fixture_sha256": "cb61b06f00559edcfa4d8fbc43c6fa812d4aa3cb1e19c65b1d5dac1bfe5e07ca",
+          "fixture_status": "AUTHOR_DESIGN_INPUT_NOT_PRODUCT_ORACLE",
+          "fixture_never_sufficient": true
+        },
+        "typed_missing": [
+          {
+            "item": "W2-05/W2-06 ISSUED grant",
+            "state": "ABSENT"
+          },
+          {
+            "item": "protected effect",
+            "state": "NOT_ADMITTED"
+          },
+          {
+            "item": "two independently produced nine-key periods",
+            "state": "NOT_PRODUCED_IN_THIS_READ"
+          }
+        ],
+        "next_legal_action": "READ/DRAFT only; two independent nine-key periods and an ISSUED grant are required before any W2 effect; no PARK is claimed from fixture shapes",
+        "effect_applied": false
+      }
+    }
+  },
+  "change_cone": [
+    "B0/check/b0_served_consumer.py -> C3/C6/C7/C8 consumer semantics",
+    "B0/check/b0_off_on.py -> C7 two independent OFF/ON paths",
+    "B0/check/b0_host_stages.py -> C6 typed child FirstFail",
+    "B0/check/b0_native_probe.py -> C7 portable cold OFF + manifest identity",
+    "B0/check/b0_b1_readback.py -> C8 exact pin, one-read, containment, claim binding",
+    "B0/check/b0_targeted.py -> C1/C3/C8 rollup and reuse identity",
+    "B0/impl/b0_case_consumer.py -> C8 W2 minimal READ fields"
+  ]
+}

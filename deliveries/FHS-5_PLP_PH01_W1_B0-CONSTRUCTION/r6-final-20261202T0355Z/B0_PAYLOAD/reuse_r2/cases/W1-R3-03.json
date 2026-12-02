@@ -1,0 +1,29 @@
+{
+  "case_id": "W1-R3-03",
+  "kind": "NEG",
+  "predicate": "reject_missing_effect_resume",
+  "executable": true,
+  "expected_token": "ABI_LOSSY_CROSSWALK",
+  "observed_token": "ABI_LOSSY_CROSSWALK",
+  "raw": "ABI_LOSSY_CROSSWALK",
+  "control_request": {
+    "present_fields": [
+      "effect",
+      "resume",
+      "goal",
+      "scope"
+    ],
+    "required_fields": [
+      "effect",
+      "resume",
+      "goal",
+      "scope"
+    ],
+    "claimed": "complete"
+  },
+  "control_result": null,
+  "control_ok": true,
+  "oracle_state": "REFUSE_EXPECTED",
+  "oracle_first_fail": "ABI_LOSSY_CROSSWALK",
+  "verdict": "PASS"
+}

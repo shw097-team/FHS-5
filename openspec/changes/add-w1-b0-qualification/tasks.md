@@ -29,6 +29,11 @@
 - [x] 2.12 Two product paths (Native direct vs Guide/Bridge) on one clause
 - [x] 2.13 HOST-01 supplemental realization (oracle stays executable=false)
 - [x] 2.14 Verified reuse criteria (manifest/members/results/schema/scope)
+- [x] 2.15 Clause-table served consumer replaces API-name-only check
+- [x] 2.16 Independent OFF and ON served production plus independent consumers
+- [x] 2.17 Child negative tokens read from child stdout, not wrapper-filled
+- [x] 2.18 Formal B1 read: required exact pin, single manifest read, member containment, claim binding
+- [x] 2.19 W2 minimal READ uses fixture effect/child/requirement fields and claims no PARK
 
 ## 3. Delivery
 

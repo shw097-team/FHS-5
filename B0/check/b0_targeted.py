@@ -57,8 +57,13 @@ def verify_reuse(payload_root: str, manifest_sha: str, results_sha: str) -> dict
         ("FHS5.PLP.B0.RunSummary@1", "FHS5.PLP.B0.TargetedSummary@2"),
         str(robj.get("schema")))
     pins = c.load_json(root / "PINS.json")[0] if (root / "PINS.json").is_file() else {}
-    add("pins_subject", pins.get("subject") == "FHS-5_PLP/W1")
-    add("pins_scope", pins.get("scope") == "W1-NF-01")
+    catp = root / "run" / "required_catalog.json"
+    cat = c.load_json(catp)[0] if catp.is_file() else {}
+    add("identity_subject", cat.get("subject") == "FHS-5_PLP/W1")
+    add("identity_scope", cat.get("scope") == "W1-NF-01")
+    add("pins_run_id_matches",
+        (not pins.get("run_id")) or pins.get("run_id") == robj.get("run_id"),
+        str(pins.get("run_id")))
     verdict = "REUSE_VERIFIED" if all(x["ok"] for x in crit) else "REUSE_STALE"
     return {"verdict": verdict, "criteria": crit,
             "failed": [x["criterion"] for x in crit if not x["ok"]],
@@ -177,6 +182,7 @@ def run(a) -> dict:
     import b0_observer
     import b0_host01
     import b0_b1_readback
+    import b0_case_consumer as cc
 
     (run_root / "c6").mkdir(exist_ok=True)
     host = b0_host_stages.run(a.z1, str(run_root / "c6"), a.z1_sha, a.work_id)
@@ -201,6 +207,45 @@ def run(a) -> dict:
 
     host01 = b0_host01.run(a.z1, a.z1_sha, str(run_root / "c6" / "host_stages.json"))
     c.write_json(run_root / "host01_realization.json", host01)
+
+    (run_root / "c3").mkdir(exist_ok=True)
+    product = offon["product_task"]
+    api01 = c.receipt(
+        "FHS5.PLP.W1.API01Realization@3",
+        case_id="W1-API-01",
+        oracle_state="PLANNED_NOT_EXECUTED",
+        oracle_executable=False,
+        realization="r6_two_independent_consumers",
+        checks={
+            "source_span_matches_clause_text":
+                product["oracle_observations"][
+                    "source_span_matches_clause_text"],
+            "no_cross_scope_or_cross_host_substitution":
+                product["oracle_observations"][
+                    "no_cross_scope_or_cross_host_substitution"],
+            "no_fake_receipt_or_release":
+                product["oracle_observations"]["no_fake_receipt_or_release"],
+            "distinguishable_wrong_input_rejected":
+                product["oracle_observations"][
+                    "distinguishable_wrong_input_rejected"],
+            "independent_consumers": product["independent_consumers"],
+            "off_clause_text_sha256":
+                product["off_native_direct"]["text_sha256"],
+            "on_clause_text_sha256":
+                product["on_guide_bridge"]["text_sha256"],
+            "api_row_sha256": product["off_native_direct"]["row_sha256"],
+            "no_write": True,
+        },
+        verdict=("REALIZATION_PASS" if product["pass"] else "PARTIAL"),
+        note=("original oracle executable=false is preserved; this is a "
+              "scoped realization awaiting Case Owner acceptance"),
+    )
+    c.write_json(run_root / "c3" / "w1_api01_realization.json", api01)
+
+    (run_root / "c8").mkdir(exist_ok=True)
+    w2 = cc.w2_read(a.z2, "W2-NF-01",
+                    c.sha256_file(Path(a.z2) / "05_W2_SOURCE_MANIFEST.json"))
+    c.write_json(run_root / "c8" / "w2_read.json", w2)
 
     c1_supp = None
     if a.w0_root:
@@ -264,6 +309,14 @@ def run(a) -> dict:
             "observer": {"verdict": obs["verdict"],
                          "detected_change": obs["detected_change"],
                          "canonical_unchanged": obs["canonical_all_unchanged"]}},
+        c3={"w1_api01": {"verdict": api01["verdict"],
+                         "checks": api01["checks"],
+                         "oracle_executable": False}},
+        c8={"w2_read": {"target": w2["target"],
+                        "used_fields": w2["used_fields"],
+                        "typed_missing": w2["typed_missing"],
+                        "next_legal_action": w2["next_legal_action"],
+                        "effect_applied": w2["effect_applied"]}},
         host01={"verdict": host01["verdict"],
                 "checks": host01["checks"],
                 "required_observations": host01["required_observations"]},
@@ -289,6 +342,7 @@ def run(a) -> dict:
         verdict=("PASS_LOCAL" if reuse["verdict"] == "REUSE_VERIFIED"
                  and host["verdict"] == "PASS_LOCAL_ALL_SEVEN"
                  and offon["verdict"] == "PASS_LOCAL"
+                 and api01["verdict"] == "REALIZATION_PASS"
                  and obs["verdict"] == "PASS"
                  and host01["verdict"] == "REALIZATION_PASS" else "PARTIAL"),
     )

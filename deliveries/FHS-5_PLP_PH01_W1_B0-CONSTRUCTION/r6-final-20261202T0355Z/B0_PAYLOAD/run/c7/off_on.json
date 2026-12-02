@@ -1,0 +1,102 @@
+{
+  "schema": "FHS5.PLP.B0.OffOn@2",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-02T03:52:37Z",
+  "permission_state": "NONE_GRANTED",
+  "action": "two_product_paths_plus_controls",
+  "product_task": {
+    "task": "resolve the same W1-API-01 clause and decide its API-table row by two independent product paths",
+    "off_native_direct": {
+      "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+      "line_start": 321,
+      "line_end": 335,
+      "text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+      "negatives": 8,
+      "served_sha256": "7d73e212e25d0a3ab29eee791b7facd327c55823dccef43002527719bb3cdce6",
+      "consumer_id": "off-native-17836",
+      "consumer_ok": true,
+      "used_api": "explain_slice",
+      "row_sha256": "f22e99b6378c6510b4daa2e91a06bf44381afabb99e2fceba704e5eb7beca6e1"
+    },
+    "on_guide_bridge": {
+      "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+      "line_start": 321,
+      "line_end": 335,
+      "text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+      "negatives": 8,
+      "served_sha256": "8754cc9102f3c5accf8b68cddaca1fd44f6f4147cbaea69758a839a2de355fdd",
+      "consumer_id": "on-bridge-17836",
+      "consumer_ok": true,
+      "used_api": "explain_slice",
+      "row_sha256": "f22e99b6378c6510b4daa2e91a06bf44381afabb99e2fceba704e5eb7beca6e1"
+    },
+    "compare": {
+      "clause_id_equal": true,
+      "path_equal": true,
+      "line_start_equal": true,
+      "line_end_equal": true,
+      "text_sha_equal": true,
+      "negatives_equal": true,
+      "api_row_equal": true
+    },
+    "oracle_observations": {
+      "source_span_matches_clause_text": true,
+      "no_cross_scope_or_cross_host_substitution": true,
+      "no_fake_receipt_or_release": true,
+      "distinguishable_wrong_input_rejected": true
+    },
+    "wrong_pair_rejected": {
+      "exit": 2,
+      "token": "CONSUMER_UNVERIFIED",
+      "receipt": {}
+    },
+    "independent_consumers": true,
+    "pass": true
+  },
+  "controls": {
+    "cold_off": {
+      "cold_off": true,
+      "leaked": []
+    },
+    "positive_control": {
+      "imported": true,
+      "state": "OBSERVED"
+    },
+    "env_flag_only": {
+      "schema": "FHS5.W1.R03.OffIsolation.EnvFlagReject@1",
+      "rejected": true,
+      "token": "ENV_FLAG_NOT_EVIDENCE",
+      "marker": "FHS5_B0_EFFECT_ON",
+      "evidence": "none",
+      "env_read": false,
+      "env_written": false,
+      "reason": "A bare environment flag asserts a state; it carries no observation of a real process, path resolution, or byte digest, so it cannot discharge an isolation claim."
+    },
+    "gate": {
+      "off": {
+        "state": "NOT_ADMITTED",
+        "reason": "capability OFF",
+        "wrote": false
+      },
+      "on_test_only": {
+        "state": "APPLIED_TEST_ONLY",
+        "wrote": true,
+        "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\closeout-20261202T0355Z\\c7\\scratch\\on.txt",
+        "readback": true
+      },
+      "real_scope": {
+        "state": "SCOPE_MISMATCH",
+        "reason": "W1-NF-01",
+        "wrote": false
+      },
+      "canonical_target": {
+        "state": "PATH_OUTSIDE_ROOT",
+        "wrote": false
+      }
+    }
+  },
+  "controls_meaning": "isolation/OFF/ON only; the product POS is the two-path clause result",
+  "product_effect": "NOT_ADMITTED",
+  "real_grant_present": false,
+  "verdict": "PASS_LOCAL"
+}

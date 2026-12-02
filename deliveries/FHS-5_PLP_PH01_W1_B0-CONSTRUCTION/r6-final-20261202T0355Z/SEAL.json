@@ -1,0 +1,14 @@
+{
+  "schema": "FHS5.PLP.B0.Seal@1",
+  "seal_kind": "AUTHOR_SELF_SEAL",
+  "independent": false,
+  "principal": "CODEX Native main agent (same principal as producer)",
+  "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+  "payload_member_count": 68,
+  "b1_readback_sha256": "581f6f0c399ec1d0c9fa62ef5da97e6e3a1305d7f0644ba643ec84d3ed276f36",
+  "closeout_sha256": "1cc0febac885bdfa11c824ea9e98348ec1f8ab632781186fcc56474c353aa0ce",
+  "handoff_sha256": "e446e5b90f8965955a79028657851ab8c3dfbaf3c72611073d718bdb0ccf49f5",
+  "b1_remaining": 113,
+  "b0_qualification": "PARTIAL_SCOPED",
+  "independent_acceptance": "NOT_ADMITTED"
+}

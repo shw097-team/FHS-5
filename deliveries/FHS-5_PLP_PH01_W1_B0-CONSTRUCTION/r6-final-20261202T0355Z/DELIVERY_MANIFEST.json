@@ -1,0 +1,55 @@
+{
+  "schema": "FHS5.PLP.B0.DeliveryManifest@1",
+  "run_id": "b0-final-20261202T0355Z",
+  "files": [
+    {
+      "path": "ACTIVE_SET.md",
+      "bytes": 367,
+      "sha256": "631e27c30243703650a25f36eb70bc68476dc7af0aa593a1ba62e88236e2766d"
+    },
+    {
+      "path": "B1_READBACK.json",
+      "bytes": 82925,
+      "sha256": "581f6f0c399ec1d0c9fa62ef5da97e6e3a1305d7f0644ba643ec84d3ed276f36"
+    },
+    {
+      "path": "BLOCKERS.json",
+      "bytes": 1104,
+      "sha256": "e43d6d4871cf09dc2e726853aa059732c0342c47e1b9266a22ead9d176f9f88c"
+    },
+    {
+      "path": "CLOSEOUT.md",
+      "bytes": 3461,
+      "sha256": "1cc0febac885bdfa11c824ea9e98348ec1f8ab632781186fcc56474c353aa0ce"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 3055,
+      "sha256": "e446e5b90f8965955a79028657851ab8c3dfbaf3c72611073d718bdb0ccf49f5"
+    },
+    {
+      "path": "Q_ROLLUP.json",
+      "bytes": 5354,
+      "sha256": "3db66eed7039e5781d7eee63ce6f1c0d2306d250c66d5948bffa53c029e56078"
+    },
+    {
+      "path": "r6-final-20261202T0355Z.zip",
+      "bytes": 222972,
+      "sha256": "907bafb817a4e6af2bf18dd350b74fabda4a550fab4afefcc0d2766645535e3e"
+    },
+    {
+      "path": "RECONCILIATION.json",
+      "bytes": 1966,
+      "sha256": "98bb6d152d6f1a1947b4f7accc059c72c2d0be0eebad2d58d0d7c055de4d9fd2"
+    },
+    {
+      "path": "SEAL.json",
+      "bytes": 670,
+      "sha256": "911d3650079d7e275773425590fb1a4fab93262d46412ed9bc69de98cd610464"
+    }
+  ],
+  "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+  "payload_member_count": 68,
+  "b1_remaining": 113,
+  "v_b0_count": 15
+}

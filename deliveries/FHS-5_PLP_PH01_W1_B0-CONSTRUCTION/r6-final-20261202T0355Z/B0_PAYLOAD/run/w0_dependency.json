@@ -1,0 +1,217 @@
+{
+  "schema": "FHS5.PLP.W0.B0DependencyAudit@1",
+  "generated_at": "2026-12-01T19:34:42+08:00",
+  "task": "FHS-5 / PH01 / W1 / B0 — are any W0 HOLDs a HARD dependency for the B0 active slice (C1-C8)?",
+  "mode": "READ_ONLY_ON_C_PROJECTS",
+  "verdict_rule": {
+    "HARD": "A C1-C8 operation cannot be executed or cannot meet its own stated exit predicate until this W0 HOLD is closed.",
+    "NOT_HARD": "The HOLD's predicate is not one B0's active slice must satisfy; at most it forbids a claim that B0 already excludes, or it is superseded/discharged by evidence produced inside C1."
+  },
+  "inputs": [
+    {
+      "role": "B0 contract index",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP\\00_ORSP_INDEX.md",
+      "anchors": ["§1 claim ceiling/INDEPENDENT_ACCEPTANCE=NOT_CLAIMED", "§4 W0_INPUT_PARTIAL", "§5.1 C1 exit", "§5.7 C7 exit", "§8 invariants", "§11 B0-U05/U09/U10/U11"]
+    },
+    {
+      "role": "B0 recipe",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP\\01_RECP.md",
+      "anchors": ["§1.3 row 'W0 partial … C1 只 reuse 44 checklist; 受影 claim HOLD'", "§3.1 O-A/C1", "§10 stop/resume"]
+    },
+    {
+      "role": "B0 frozen expectations",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r2-adopted-20261130\\FHS-5_PLP_PH01_W1_B0-MP\\02_OVQP.md",
+      "anchors": ["§1.2 C1 baseline (Q1)"]
+    },
+    {
+      "role": "canonical W0 HOLD text",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\FHS-5_PLP_PH01_W0-MP\\FHS-5_PLP_PH01_W0-MP_完整實質正文.md",
+      "anchors": ["02 §07.2 table rows W0MP-H01..H10", "04 D.1"]
+    },
+    {
+      "role": "B0 r2 payload run",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r2-20261201T0242Z\\q1\\q1_result.json",
+      "sha256": "a51bbcc70327673dbe9bb5f71bb277d26f971803eee680dbd61311b3de227eae",
+      "bytes": 4423
+    },
+    {
+      "role": "W0 inner handoff",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\g3-20261127\\G3_20261127\\runs\\w0_close_20261127\\13\\09_DELIVERY\\W0_HANDOFF.md",
+      "sha256": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+      "bytes": 3859
+    },
+    {
+      "role": "44-item checklist",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\g3-20261127\\G3_20261127\\runs\\w0_close_20261127\\w1_out_pos\\w1_checklist.json",
+      "sha256": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+      "bytes": 39439
+    },
+    {
+      "role": "44-item consume receipt",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\g3-20261127\\G3_20261127\\runs\\w0_close_20261127\\w1_out_pos\\consume_receipt.json",
+      "sha256": "cc872413ef62dde438efdc382994af83645693099d9986b53902a287e6d7166a",
+      "bytes": 5536
+    },
+    {
+      "role": "P8 consumer receipt (final cohort)",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\g3-20261127\\G3_20261127\\runs\\w0_close_20261127\\13\\07_CONSUMER\\runs\\20261128T000245-5dc3792c\\receipt.json",
+      "sha256": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+      "bytes": 136017
+    },
+    {
+      "role": "W1 named holds (no H01/H02/H03/H08 ids)",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\W1\\evidence\\12_W1_NAMED_HOLDS.json",
+      "sha256": "a0fef9299f9daf64997610f5b900b8d40ba17d096c605ed5e9400d802b0f7ca4",
+      "bytes": 2755
+    }
+  ],
+  "hash_readback": {
+    "method": "Get-FileHash SHA256 on local files, 2026-12-01",
+    "handoff": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5 MATCH contract pin",
+    "checklist": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318 MATCH contract pin",
+    "consume_receipt": "cc872413ef62dde438efdc382994af83645693099d9986b53902a287e6d7166a MATCH contract pin",
+    "p8_receipt": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c MATCH contract pin",
+    "p8_checks": "863 of 863 ok=true, consumed=true, validation_ok=true, cli.executed=true, pos_exit=0, neg_exit=2, semantics_ok=true"
+  },
+  "b0_c1_evidence_baseline": {
+    "positive": [
+      "handoff 3,859 B / 20b82d76… parsed; scope_echo=W0",
+      "P8 receipt 1b4bbcc9… re-read: 863/863 checks ok, consumed=true, validation_ok=true",
+      "checklist 96e66d6f…: 44 items; 34 items carry non-empty expected_first_fail; 10 items carry empty raw_refs",
+      "consume receipt cc872413…: 44 items, readback_ok=true",
+      "B0 item ledger re-derived: item_ledger_count=44, item_ledger_sha256=cee5d36bc786e0e4f4f5b9c0fb780159c6bba566cf081744f0deac669bd8a4f2",
+      "B0 readback 2,155 B / 043a27c8…, readback_verified=true, parsed_not_hashed_only=true"
+    ],
+    "typed_negative": [
+      "wrong_pin -> SOURCE_INTEGRITY_FAILED (detail EXPECTED_MANIFEST_SHA)",
+      "wrong_scope -> SCOPE_MISMATCH (detail W1 != W0)",
+      "outside_locator -> RECEIPT_LOCATOR_OUTSIDE (detail p8 locator pointed into 04_SOURCE_MANIFEST.json)",
+      "p8_tamper -> PIN_MISMATCH_ORACLE (detail p8 91514778… at the final cohort)"
+    ],
+    "note": "02_OVQP §1.2 lists five C1 negatives; Q1 executed four (HANDOFF_INCOMPLETE not run in Q1). The four executed negatives are the ones that touch pin/scope/locator/tamper; the missing fifth maps to no H01/H02/H03/H08 predicate and is not used as coverage below."
+  },
+  "holds": [
+    {
+      "id": "W0MP-H01",
+      "canonical_title": "CR003 final-cohort independent verification",
+      "hold_text": "T3 only verified the 702-file/811-check intermediate cohort; the final 754-file/863-check cohort has no separate 核銷; same principal.",
+      "release_condition": "Original Checker/Owner performs one distinct 核銷 of the final P8 cohort, or a competent authority accepts the same-principal limitation.",
+      "affected_claim": "C1 (and any C8 statement that the final W0 bytes were independently verified)",
+      "b0_operation_it_could_block": "None by itself. It could only block presenting the Q1 C1 receipt as an independent/Checker 核銷 of the final P8 cohort — an assertion B0 already forbids (00 §1 INDEPENDENT_ACCEPTANCE=NOT_CLAIMED; 00 §11 B0-U05).",
+      "c1_evidence_coverage": {
+        "verdict": "not_covered",
+        "predicates": [
+          "distinct principal (SoD) 核銷 of final cohort",
+          "same 754 files / 863 checks cohort identity"
+        ],
+        "covered_by_c1": [
+          "final-cohort identity: P8 receipt 1b4bbcc9…, 863/863 ok, consumed=true, validation_ok=true, cli pos0/neg2",
+          "final cohort byte integrity: handoff 20b82d76… and checklist/consume hashes re-read"
+        ],
+        "not_covered_by_c1": [
+          "distinct principal: Q1 ran as b0-q1-w0 / consumer_kind b0-g3-consumer on the same host principal; P8 itself records consumer_id 'W1-consumer/CODEX-Native-1 (separate process)', i.e. separate process, not separate principal"
+        ]
+      },
+      "verdict": "NOT_HARD",
+      "reason": "H01's predicate is who signs (distinct principal) the already-existing final cohort, not whether the final bytes are readable, parseable and usable. C1's exit is same-bytes parse/use/readback plus typed pin/scope/partial rejection (02_OVQP §1.2; 00 §5.1), all satisfied in Q1; independent acceptance is explicitly outside the B0 claim ceiling (00 §1) and is carried as B0-U05. 00 §4 states H01 stops only the affected C1 claim."
+    },
+    {
+      "id": "W0MP-H02",
+      "canonical_title": "CR002 observer calibration",
+      "hold_text": "G17 POS/byte-NEG are measured end-to-end downstream; there is no same-observer POS positive control and no zero-downstream checklist.",
+      "release_condition": "Under the same w1_min_consume.py/observer: POS calibration plus a byte NEG with zero necessary downstream.",
+      "affected_claim": "C1 negative-control claim if taken from G17; C7 observer positive-control claim",
+      "b0_operation_it_could_block": "Only a C1/C7 claim that G17's byte/locator NEG proves zero downstream effect on the w1_min_consume observer. B0 Q1 does not borrow those negatives: it reuses w1_min_consume products (checklist/consume) and runs its own typed negatives through b0-g3-consumer.",
+      "c1_evidence_coverage": {
+        "verdict": "not_covered",
+        "predicates": [
+          "same observer (w1_min_consume.py) POS calibration",
+          "zero necessary downstream for byte NEG under that observer"
+        ],
+        "covered_by_c1": [
+          "same-entry POS before NEG: Q1 c1_w0 ok=true, 863 checks, 44-item readback (2,155 B) — satisfies C1's own positive-control-before-negative rule",
+          "four single-variable typed rejections at that entry (wrong_pin / wrong_scope / outside_locator / p8_tamper), each returning a distinct token"
+        ],
+        "not_covered_by_c1": [
+          "the w1_min_consume observer's own byte NEG zero-downstream calibration: Q1's consumer_kind is b0-g3-consumer, not w1_min_consume, and Q1 records no audit/zero-downstream measurement",
+          "G17 POS cannot supply it either: g17_pos.json shows receipt_parsed=false, downstream_read=false, marker_written=true, so the POS never exercised a downstream read"
+        ]
+      },
+      "verdict": "NOT_HARD",
+      "reason": "H02's predicate is a property of the W0 G17 observer that B0 C1 does not consume: C1 requires a POS control plus typed rejection at its own entry, and Q1 supplies both (c1_w0 ok=true with 863 checks and 2,155 B readback; four typed negatives). Closing H02 would only upgrade the G17 observer story; C7 may record the zero-effect/observer item as a named NotCovered, which its exit permits (00 §5.7)."
+    },
+    {
+      "id": "W0MP-H03",
+      "canonical_title": "CR001 final-position wrong-pin",
+      "hold_text": "The historical wrong-pin raw was produced against the old handoff; the final cohort's guard ordering is unproven.",
+      "release_condition": "A legal isolated fixture makes PIN_MISMATCH_ORACLE reachable at the final cohort without changing the Oracle.",
+      "affected_claim": "C1 negative row for final-position pin rejection",
+      "b0_operation_it_could_block": "The C1 pin NEG row, if the only pin-negative evidence were the historical old-handoff raw.",
+      "c1_evidence_coverage": {
+        "verdict": "covered",
+        "predicates": [
+          "PIN_MISMATCH_ORACLE reachable at the final cohort",
+          "final-position guard ordering demonstrated (rejection precedes parse/consume)",
+          "Oracle unchanged"
+        ],
+        "covered_by_c1": [
+          "p8_tamper negative against the final P8 receipt (1b4bbcc9… -> 91514778…) returns exactly PIN_MISMATCH_ORACLE, with no positive path (ok=false)",
+          "independent of the old handoff: the vector is the final P8 bytes, and the expected Oracle bytes are not modified"
+        ],
+        "not_covered_by_c1": [
+          "the W0 release fixture's exact substitution form (Oracle-pin substitution instead of receipt-byte mutation); token and final-position reachability are identical, the injection vector differs"
+        ]
+      },
+      "verdict": "NOT_HARD",
+      "reason": "The literal H03 predicate — final cohort reaches PIN_MISMATCH_ORACLE under an isolated fixture without altering the Oracle — is satisfied by Q1's p8_tamper negative at the final cohort. H03's concern (historical raw was old-handoff) is therefore superseded by new final-cohort evidence, not merely deferred."
+    },
+    {
+      "id": "W0MP-H08",
+      "canonical_title": "CR014 Case Owner sufficiency",
+      "hold_text": "10 checklist rows have empty raw_refs; they carry receipt plus SHA, but whether that is sufficient is the Case Owner's call.",
+      "release_condition": "Original Case Owner decides each row, or supplies the missing raw.",
+      "affected_claim": "C1 44-item readback / D3 item evidence; C7 evidence integrity",
+      "b0_operation_it_could_block": "C1's 44-item readback only if non-empty raw_refs were a C1 predicate. It is not: C1 requires parse/use/readback of the 44 items and their receipt identity, which Q1 performed for all 44 including the 10 empty-raw_refs rows.",
+      "c1_evidence_coverage": {
+        "verdict": "partially_covered",
+        "predicates": [
+          "44 items parsed and used, not merely hashed",
+          "per-item receipt identity present",
+          "sufficiency of empty raw_refs ruled by Case Owner"
+        ],
+        "covered_by_c1": [
+          "item_ledger_count=44, item_ledger_sha256=cee5d36b…, each item exposes case_id/kind/verdict/receipt_sha256",
+          "readback 2,155 B with per-item id/kind/verdict lines, readback_verified=true, parsed_not_hashed_only=true",
+          "all 10 empty-raw_refs rows are present in the ledger and readback with PASS verdicts and receipt SHA"
+        ],
+        "not_covered_by_c1": [
+          "the Owner's sufficiency ruling itself; B0 has no Case Owner authority and C1's exit does not ask for one"
+        ]
+      },
+      "verdict": "NOT_HARD",
+      "reason": "H08 asks whether 10 receipt+SHA rows without raw_refs are evidentially sufficient — an original Case Owner judgement, not a B0 execution predicate. C1's frozen expectation is 44 items parsed/used/read back plus consume 44 readback, which Q1 meets (ledger 44, readback 2,155 B, all items present). Sufficiency stays a W0 governance residual."
+    }
+  ],
+  "named_holds_file_crosscheck": {
+    "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\W1\\evidence\\12_W1_NAMED_HOLDS.json",
+    "count": 14,
+    "contains_H01_H02_H03_H08_ids": false,
+    "finding": "The file carries 14 W1-scope named holds (W1_HOST_NINE_GRID, W1_PLUGIN_ALIAS, W1_ABI_BOUND, W1_W0_INPUT, W0_PRIMARY_RECEIPT_STALE, W0-A_CASE_SELECTION, W0-B_NOT_ADMITTED, ORIGINAL_READER_UNBOUND, ORACLE_FIXTURE_UNBOUND, HOST_CAPABILITY_UNBOUND, CHECKER_PUBLISHER_UNBOUND, SOURCE_REFERENCE_HASH_CONFLICT, W0C_DENOMINATOR_ID_LIST_UNBOUND, HOLD_CR-DOC04-STATE-MAP). None is the H01/H02/H03/H08 text, and none of the W0-prefixed ones gates C1: W1_W0_INPUT asks for Host raw (C1 needs no Host stage), W0_PRIMARY_RECEIPT_STALE concerns older 4222/6dbd vs 3986/18ad receipts (C1 pins are P8 1b4bbcc9… and consume cc872413…, both byte-matched), W0-A_CASE_SELECTION and W0C_DENOMINATOR_ID_LIST_UNBOUND are selection/denominator accounting, W0-B_NOT_ADMITTED is 13 prerequisites for a different admission path. They add no HARD edge to the B0 active slice."
+  },
+  "overall": {
+    "hard_dependency_for_B0_active": false,
+    "hard_holds": [],
+    "minimal_reasoning": "No H01/H02/H03/H08 removes an input, entry or predicate that C1-C8 needs. C1's exit predicates are byte-identical parse/use/readback (handoff 20b82d76/3,859 B; P8 1b4bbcc9/863 all-ok/consumed/validation_ok; checklist 96e66d6f/44; consume cc872413/44; Q1 44-item ledger and 2,155 B verified readback) plus typed rejection (four executed negatives), and Q1 already met them without W0 closure. The HOLDs instead concern (a) who independently signs the final W0 cohort (H01 — B0 already excludes that claim as B0-U05), (b) the G17 w1_min_consume observer's zero-downstream calibration (H02 — C1 uses its own entry's POS+NEG), (c) the historical old-handoff pin raw (H03 — superseded by the final-cohort p8_tamper PIN_MISMATCH_ORACLE), and (d) Case Owner sufficiency of 10 empty raw_refs (H08 — a governance ruling, not a C1 predicate). Per 00 §4 these HOLDs stop only the affected C1/C7 claim, so they sit on the W0/B1 side of the B0 boundary.",
+    "residual_b0_side_limits_not_covered_here": [
+      "B0-U05 distinct Checker/Consumer principal (independent acceptance) — B0's own accounting, still open",
+      "B0-U09/U10 SourceManifest@2 and B0MP@1 adapters — build-first, not W0",
+      "B0-U11 TraceGraph column missing in review — build-first, not W0"
+    ]
+  },
+  "not_claimed": [
+    "W0 closure, W0 acceptance, or W0 VERIFIED_SCOPED",
+    "any W1 wave, PH01 MVP, Checkpoint A, W2 effect, Release",
+    "any new product POS/NEG or B0 C/H beyond the q1_result already on disk",
+    "any H01/H02/H03/H08 closure; all four remain open on the W0 side"
+  ]
+}

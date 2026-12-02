@@ -1,0 +1,44 @@
+{
+  "schema": "FHS5.PLP.B0.Blockers@1",
+  "status": "PARTIAL_SCOPED",
+  "items": [
+    {
+      "id": "B0-K10-DISTINCT-PRINCIPAL",
+      "state": "HOLD",
+      "owner": "Human Owner",
+      "impact": "SCOPED_B0_QUALIFIED not upgraded",
+      "next": "distinct Checker/Consumer and Case Owner acceptance"
+    },
+    {
+      "id": "B0-K07-OTHER-HOSTS",
+      "state": "DEFER_CANDIDATE",
+      "owner": "PH-D01 Owner",
+      "impact": "21 cells + 9 child not observed",
+      "next": "adopt PH-D01 scope decision"
+    },
+    {
+      "id": "B1-MP-ADOPTION",
+      "state": "CANDIDATE_NOT_ADOPTED",
+      "owner": "B1 Owner",
+      "impact": "no B1 construction admission"
+    },
+    {
+      "id": "W2-ISSUED-EFFECT",
+      "state": "NOT_ADMITTED",
+      "owner": "Original Issuer",
+      "impact": "no protected effect"
+    },
+    {
+      "id": "S5-SWITCH",
+      "state": "NOT_EXECUTED",
+      "owner": "PLP Owner",
+      "impact": "no canonical switch"
+    },
+    {
+      "id": "B1-REMAINING",
+      "state": "113 atoms",
+      "owner": "B1 Owner",
+      "impact": "B1 minimum not fully closed"
+    }
+  ]
+}

@@ -6,8 +6,9 @@ import hashlib
 import json
 import os
 import sys
+from pathlib import Path
 
-WL = r"C:\Projects\Agent_Workspace\FHS-5_Workspace\worktrees\b0-r2-20261201\W1\impl"
+WL = str(Path(__file__).resolve().parents[2] / "W1" / "impl")
 sys.path.insert(0, WL)
 import body_resolver as br  # noqa: E402
 
@@ -27,6 +28,9 @@ def main():
     raw = br.read_bounded(p, a.path)
     text = br.decode_utf8(raw, a.path)
     clauses = br.parse_clauses(text, a.path, sha(raw))
+    mname = "05_W1_SOURCE_MANIFEST.json"
+    mraw = br.read_bounded(br.resolve_inside(root, mname), mname)
+    man = json.loads(mraw.decode("utf-8-sig"))
     best = None
     pool = [c for c in clauses if a.match in c["heading"]] if a.match else clauses
     for c in pool:
@@ -43,6 +47,8 @@ def main():
            "line_start": c["line_start"], "line_end": c["line_end"],
            "text_sha256": sha(c["text"].encode("utf-8")), "text": c["text"],
            "negatives": len(c["negatives"]), "cold": True,
+           "subject": man.get("subject_id"), "scope": man.get("scope"),
+           "manifest_sha256": sha(mraw),
            "python": sys.version.split()[0]}
     print(json.dumps(out, ensure_ascii=True))
 

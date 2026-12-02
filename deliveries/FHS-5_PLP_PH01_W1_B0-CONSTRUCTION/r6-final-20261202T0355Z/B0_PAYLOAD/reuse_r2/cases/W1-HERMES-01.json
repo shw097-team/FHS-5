@@ -1,0 +1,5 @@
+{
+  "case_id": "W1-HERMES-01",
+  "verdict": "NOT_RUN",
+  "reason": "original asset not copied into B0-MP; original ID/SHA retained"
+}

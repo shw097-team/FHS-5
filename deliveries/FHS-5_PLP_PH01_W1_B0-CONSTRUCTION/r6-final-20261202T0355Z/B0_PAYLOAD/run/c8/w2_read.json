@@ -1,0 +1,62 @@
+{
+  "schema": "FHS5.PLP.W2.ReadReceipt@1",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-02T03:52:38Z",
+  "permission_state": "NONE_GRANTED",
+  "action": "w2_minimal_read_select",
+  "target": "W2-DELTA-01",
+  "subject": "FHS-5_PLP/W2",
+  "scope": "W2-NF-01",
+  "scope_echo": "W2-NF-01",
+  "manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+  "selected_work_order": {
+    "project_id": "FHS-5_PLP",
+    "subject_id": "FHS-5_PLP/W2",
+    "scope": "W2-NF-01",
+    "profile": "GENERIC_CODEX_NATIVE_FIRST",
+    "wave": "W2",
+    "operation_id": "RUN-DELTA-01",
+    "case_id": "W2-DELTA-01"
+  },
+  "selected_case": {
+    "case_id": "W2-DELTA-01",
+    "fixture": "assets/fixtures/W2-DELTA-01.json",
+    "oracle": "assets/oracles/W2-DELTA-01.json",
+    "status": "NOT_RUN"
+  },
+  "used_fields": {
+    "case_id": "W2-DELTA-01",
+    "effect": "READ",
+    "child": [
+      "GuideDelta"
+    ],
+    "requirement_refs": [
+      "J2-T05",
+      "J2-T06",
+      "W2-B10",
+      "GUIDE-NINE-KEYS"
+    ],
+    "fixture_sha256": "cb61b06f00559edcfa4d8fbc43c6fa812d4aa3cb1e19c65b1d5dac1bfe5e07ca",
+    "fixture_status": "AUTHOR_DESIGN_INPUT_NOT_PRODUCT_ORACLE",
+    "fixture_never_sufficient": true
+  },
+  "typed_missing": [
+    {
+      "item": "W2-05/W2-06 ISSUED grant",
+      "state": "ABSENT"
+    },
+    {
+      "item": "protected effect",
+      "state": "NOT_ADMITTED"
+    },
+    {
+      "item": "two independently produced nine-key periods",
+      "state": "NOT_PRODUCED_IN_THIS_READ"
+    }
+  ],
+  "next_legal_action": "READ/DRAFT only; two independent nine-key periods and an ISSUED grant are required before any W2 effect; no PARK is claimed from fixture shapes",
+  "effect_applied": false,
+  "writes": "none",
+  "host": "CODEX_NATIVE_LOCAL",
+  "timestamp": "2026-12-02T03:52:38Z"
+}

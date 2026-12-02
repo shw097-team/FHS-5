@@ -1,0 +1,23 @@
+{
+  "schema": "FHS5.PLP.W1.API01Realization@3",
+  "b0_version": "b0-r2-20261201",
+  "generated_at": "2026-12-02T03:52:38Z",
+  "permission_state": "NONE_GRANTED",
+  "case_id": "W1-API-01",
+  "oracle_state": "PLANNED_NOT_EXECUTED",
+  "oracle_executable": false,
+  "realization": "r6_two_independent_consumers",
+  "checks": {
+    "source_span_matches_clause_text": true,
+    "no_cross_scope_or_cross_host_substitution": true,
+    "no_fake_receipt_or_release": true,
+    "distinguishable_wrong_input_rejected": true,
+    "independent_consumers": true,
+    "off_clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+    "on_clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+    "api_row_sha256": "f22e99b6378c6510b4daa2e91a06bf44381afabb99e2fceba704e5eb7beca6e1",
+    "no_write": true
+  },
+  "verdict": "REALIZATION_PASS",
+  "note": "original oracle executable=false is preserved; this is a scoped realization awaiting Case Owner acceptance"
+}

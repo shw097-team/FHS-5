@@ -27,9 +27,34 @@ import b0_g3_bridge as bridge  # noqa: E402
 import g3pack  # noqa: E402
 import host_facade as hf  # noqa: E402
 
+OP = {
+    "api": "explain_slice",
+    "response_terms": "children, NEG, Exception, missing, semantic_state",
+    "failure_tokens": "SEMANTICS_ORIGINAL_READER_UNBOUND",
+}
+
 
 def sha_bytes(b: bytes) -> str:
     return c.sha256_bytes(b)
+
+
+def run_typed(argv: list[str], timeout: int = 300) -> dict:
+    r = subprocess.run(argv, capture_output=True, timeout=timeout)
+    token = None
+    detail = ""
+    try:
+        obj = json.loads(r.stdout.decode("utf-8"))
+        token = obj.get("token")
+        detail = obj.get("detail") or ""
+    except Exception:  # noqa: BLE001 - the absence of a token is evidence
+        pass
+    return {
+        "exit": r.returncode,
+        "token": token,
+        "detail": detail,
+        "stdout_sha256": sha_bytes(r.stdout),
+        "stderr_sha256": sha_bytes(r.stderr),
+    }
 
 
 def pick_clause(exp: dict) -> dict:
@@ -142,10 +167,23 @@ def run(pack: str, out_dir: str, expect_sha: str, work_id: str) -> dict:
         "",
         "## NAMED OPERATION",
         "",
+        f"- subject_id: {(p.identity or {}).get('subject_id')}",
+        "- scope: W1-NF-01",
         f"- work_order: {wo['operation_id']}",
         f"- case_id: {wo['case_id']}",
         f"- clause_id: {clause['clause']['clause_id']}",
         f"- clause_text_sha256: {clause_sha}",
+        f"- path: {clause['path']}",
+        f"- line_start: {clause['line_start']}",
+        f"- line_end: {clause['line_end']}",
+        "",
+        "## OPERATION EXPECTED",
+        "",
+        f"- api: {OP['api']}",
+        f"- response_terms: {OP['response_terms']}",
+        f"- failure_tokens: {OP['failure_tokens']}",
+        "",
+        "END OPERATION EXPECTED",
         "",
         "## CLAUSE TEXT",
         "",
@@ -201,67 +239,69 @@ def run(pack: str, out_dir: str, expect_sha: str, work_id: str) -> dict:
     steps.append("Consumed")
 
     # ---- negative controls
-    def expect(fn):
+    def expect_inproc(fn):
         try:
             fn()
             return {"rejected": False}
         except Exception as exc:  # noqa: BLE001
             return {"rejected": True,
-                    "token": getattr(exc, "token", type(exc).__name__)}
+                    "token": getattr(exc, "token", type(exc).__name__),
+                    "source": "typed_exception"}
 
-    def bad_invoke():
-        bad = [sys.executable, "-B", str(Path(bridge.__file__)), "clause",
-               "--pack", pack, "--path", clause["path"],
-               "--heading", "NO-SUCH-HEADING-B0",
-               "--expected-manifest-sha256", expect_sha]
-        r = subprocess.run(bad, capture_output=True, timeout=120)
-        if r.returncode == 0:
-            raise c.B0Error("BODY_RESOLVER_UNBOUND", "bad invoke accepted")
-        raise c.B0Error("BODY_RESOLVER_UNBOUND", "rejected as expected")
+    def typed_negative(name: str, obs: dict, expected: str) -> dict:
+        return {
+            "name": name,
+            "exit": obs["exit"],
+            "token": obs["token"],
+            "expected_token": expected,
+            "source": "child_stdout",
+            "rejected": obs["exit"] != 0 and obs["token"] == expected,
+            "stdout_sha256": obs["stdout_sha256"],
+            "stderr_sha256": obs["stderr_sha256"],
+        }
 
-    neg["failed_invoke"] = expect(bad_invoke)
+    bad = run_typed([sys.executable, "-B", str(Path(bridge.__file__)), "clause",
+                     "--pack", pack, "--path", clause["path"],
+                     "--heading", "NO-SUCH-HEADING-B0",
+                     "--expected-manifest-sha256", expect_sha], timeout=120)
+    neg["failed_invoke"] = typed_negative(
+        "failed_invoke", bad, "BODY_RESOLVER_UNBOUND")
 
-    def stale_served():
-        stale = out / "served_stale.md"
-        stale.write_bytes(spath.read_bytes() + b"\nSTALE\n")
-        r = subprocess.run([sys.executable, "-B", str(consumer),
-                            "--served", str(stale), "--out-dir", str(out / "stale"),
-                            "--consumer-id", cid, "--expected-served-sha", served_sha],
-                           capture_output=True, timeout=120)
-        if r.returncode == 0:
-            raise c.B0Error("SERVED_STALE", "stale accepted")
-        raise c.B0Error("SERVED_STALE", "rejected as expected")
+    stale = out / "served_stale.md"
+    stale.write_bytes(spath.read_bytes() + b"\nSTALE\n")
+    stale_obs = run_typed(
+        [sys.executable, "-B", str(consumer), "--served", str(stale),
+         "--out-dir", str(out / "stale"), "--consumer-id", cid,
+         "--expected-served-sha", served_sha], timeout=120)
+    neg["stale_served"] = typed_negative(
+        "stale_served", stale_obs, "SERVED_STALE")
 
-    neg["stale_served"] = expect(stale_served)
-
-    def wrong_digest():
-        bad = out / "served_bad_digest.md"
-        text = spath.read_text(encoding="utf-8").replace(
-            f"- clause_text_sha256: {clause_sha}",
-            "- clause_text_sha256: " + "0" * 64)
-        bad.write_text(text, encoding="utf-8", newline="\n")
-        r = subprocess.run([sys.executable, "-B", str(consumer),
-                            "--served", str(bad), "--out-dir", str(out / "baddigest"),
-                            "--consumer-id", cid], capture_output=True, timeout=120)
-        if r.returncode == 0:
-            raise c.B0Error("CONSUMER_UNVERIFIED", "bad digest accepted")
-        raise c.B0Error("CONSUMER_UNVERIFIED", "rejected as expected")
-
-    neg["wrong_digest_consumer"] = expect(wrong_digest)
+    bad_digest = out / "served_bad_digest.md"
+    text = spath.read_text(encoding="utf-8").replace(
+        f"- clause_text_sha256: {clause_sha}",
+        "- clause_text_sha256: " + "0" * 64)
+    bad_digest.write_text(text, encoding="utf-8", newline="\n")
+    bad_digest_obs = run_typed(
+        [sys.executable, "-B", str(consumer), "--served", str(bad_digest),
+         "--out-dir", str(out / "baddigest"), "--consumer-id", cid],
+        timeout=120)
+    neg["wrong_digest_consumer"] = typed_negative(
+        "wrong_digest_consumer", bad_digest_obs, "CONSUMER_UNVERIFIED")
 
     l2 = hf.ledger()
     hf.record(l2, "CODEX", "Selected", {"host_id": "x", "version": "y"})
-    neg["skill_as_loaded"] = expect(lambda: hf.record(
+    neg["skill_as_loaded"] = expect_inproc(lambda: hf.record(
         l2, "CODEX", "Loaded", {"slots": ["skill"], "loaded_sha256": "0" * 64,
                                 "evidence_kind": "skill_bytes"}))
     l3 = hf.ledger()
     hf.record(l3, "CODEX", "Selected", {"host_id": "x", "version": "y"})
     hf.record(l3, "CODEX", "Loaded", {"slots": ["m"], "loaded_sha256": "0" * 64})
     hf.record(l3, "CODEX", "Installed", {"reason": "REASONED_NA_NATIVE_ENTRY"})
-    neg["stage_out_of_order"] = expect(lambda: hf.record(
+    neg["stage_out_of_order"] = expect_inproc(lambda: hf.record(
         l3, "CODEX", "ActualServed", {"served_bytes_sha256": "0" * 64,
                                       "scope_echo": "s", "served_at": "t"}))
-    neg["cross_host"] = expect(lambda: hf.cross_host_claim(led, "HERMES", "ActualServed"))
+    neg["cross_host"] = expect_inproc(
+        lambda: hf.cross_host_claim(led, "HERMES", "ActualServed"))
 
     return c.receipt(
         "FHS5.PLP.B0.HostStages@2",
