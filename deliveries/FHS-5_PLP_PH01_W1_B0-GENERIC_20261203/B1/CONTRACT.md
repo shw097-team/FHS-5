@@ -3,11 +3,11 @@
 ## 00 Identity
 - subject: `FHS-5_PLP/W1`; scope: `W1-NF-01`; profile: `GENERIC_CODEX_NATIVE_FIRST`
 - B0 candidate: `B0-GENERIC-20261203-01`
-- R/V/I: `b1/RVI.json`; B1_min=6
+- R/V/I: `b1/RVI.json`; B1_min=9
 
 ## 01 R/V/I
-- R_required: 11; V_B0: 5; V_existing: 0; I: 0
-- B1_min: W1-ABI-01, W1-ABI-02, W1-R3-02, W1-R3-03, W1-R3-04, W1-R3-05
+- R_required: 11; V_B0: 2; V_existing: 0; I: 0
+- B1_min: W1-ABI-01, W1-ABI-02, W1-HOST-02, W1-HOST-03, W1-R3-02, W1-R3-03, W1-R3-04, W1-R3-05, W1-SEC-01
 
 ## 02 First admission
 - operation: `W1-R3-02`; expected `HOST_PENDING`

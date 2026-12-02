@@ -14,14 +14,14 @@
 ## B0 acceptance
 
 - candidate: `B0-GENERIC-20261203-01`
-- files: 152
-- aggregate: `d5653e340b784033f5c7aa31657020055fa21116e949586c6cd54da1b98b75ef`
+- files: 166
+- aggregate: `a2c4029b8833a4fafe5ceeddd4b76e8c0d1fcd2759f03c3d5475f1aa66c5daa4`
 - status: `SCOPED_B0_QUALIFIED`
 - seal: `B0/SEAL.json` (external; independent=false)
 
 ## B1 first admission
 
-- B1_min: W1-ABI-01, W1-ABI-02, W1-R3-02, W1-R3-03, W1-R3-04, W1-R3-05
+- B1_min: W1-ABI-01, W1-ABI-02, W1-HOST-02, W1-HOST-03, W1-R3-02, W1-R3-03, W1-R3-04, W1-R3-05, W1-SEC-01
 - admitted: `W1-R3-02` / `HOST_PENDING` -> `HOST_PENDING`
 - effect_applied: false
 - full B1 construction is not claimed.

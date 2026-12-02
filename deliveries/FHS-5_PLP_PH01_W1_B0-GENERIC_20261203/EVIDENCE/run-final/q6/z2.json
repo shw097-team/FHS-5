@@ -21,9 +21,9 @@
     ],
     "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203",
     "exit": 0,
-    "stdout": "{\"ok\": true, \"schema\": \"FHS5.PLP.Consumer.Receipt@1\", \"consumer_id\": \"q6-z2-consumer\", \"pid\": 25580, \"host\": \"DESKTOP-57EO414\", \"platform\": \"Windows-10-10.0.26200-SP0\", \"python\": \"3.11.9\", \"context_path\": \"C:\\\\Projects\\\\Agent_Workspace\\\\FHS-5_Workspace\\\\worktrees\\\\b0-r2-20261201\\\\B0_WORK\\\\w1-generic-20261203\\\\out-final\\\\q6\\\\z2_context.md\", \"context_sha256\": \"f0c013ff6a3d45d2b267952b943c60e3230bfddf00f24100add8ba46b579094d\", \"clause_id\": \"W2-DELTA-01\", \"clause_sha256\": \"f60c35fc24b76fcae69916040f5ff140ac92d6a4d8571a4aa45b24a335e7e1d3\", \"clause_bytes\": 201, \"used_fields\": [\"context_sha256\", \"clause_id\", \"clause_text\"], \"required_tokens\": [\"W2-DELTA-01\"], \"missing_tokens\": [], \"decision\": \"GO\", \"consumed\": true, \"readback\": true, \"readback_at\": \"2026-12-03T00:32:38+0800\"}\r\n",
+    "stdout": "{\"ok\": true, \"schema\": \"FHS5.PLP.Consumer.Receipt@1\", \"consumer_id\": \"q6-z2-consumer\", \"pid\": 2144, \"host\": \"DESKTOP-57EO414\", \"platform\": \"Windows-10-10.0.26200-SP0\", \"python\": \"3.11.9\", \"context_path\": \"C:\\\\Projects\\\\Agent_Workspace\\\\FHS-5_Workspace\\\\worktrees\\\\b0-r2-20261201\\\\B0_WORK\\\\w1-generic-20261203\\\\out-final\\\\q6\\\\z2_context.md\", \"context_sha256\": \"f0c013ff6a3d45d2b267952b943c60e3230bfddf00f24100add8ba46b579094d\", \"clause_id\": \"W2-DELTA-01\", \"clause_sha256\": \"f60c35fc24b76fcae69916040f5ff140ac92d6a4d8571a4aa45b24a335e7e1d3\", \"clause_bytes\": 201, \"used_fields\": [\"context_sha256\", \"clause_id\", \"clause_text\"], \"required_tokens\": [\"W2-DELTA-01\"], \"missing_tokens\": [], \"decision\": \"GO\", \"consumed\": true, \"readback\": true, \"readback_at\": \"2026-12-03T01:06:34+0800\"}\r\n",
     "stderr": "",
-    "stdout_sha256": "9bc655916a0d4e52317874ce369a1dbbbc4a519c860cb0a9abd79d461b53e3ea",
+    "stdout_sha256": "ecf98a633f4f14cbd2254362e347d6b49949a0e8d8a74d960ab4f2a635c983ba",
     "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "timeout_ms": 180000
   },
@@ -31,7 +31,7 @@
     "ok": true,
     "schema": "FHS5.PLP.Consumer.Receipt@1",
     "consumer_id": "q6-z2-consumer",
-    "pid": 25580,
+    "pid": 2144,
     "host": "DESKTOP-57EO414",
     "platform": "Windows-10-10.0.26200-SP0",
     "python": "3.11.9",
@@ -52,7 +52,7 @@
     "decision": "GO",
     "consumed": true,
     "readback": true,
-    "readback_at": "2026-12-03T00:32:38+0800"
+    "readback_at": "2026-12-03T01:06:34+0800"
   },
   "cross_host": {
     "ok": false,

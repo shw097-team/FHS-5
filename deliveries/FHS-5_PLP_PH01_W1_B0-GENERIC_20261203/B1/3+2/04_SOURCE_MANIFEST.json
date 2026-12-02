@@ -20,22 +20,22 @@
     ],
     "V_B0": [
       "W1-API-01",
-      "W1-R3-01",
-      "W1-HOST-02",
-      "W1-HOST-03",
-      "W1-SEC-01"
+      "W1-R3-01"
     ],
     "V_existing": [],
     "I": [],
     "B1_min": [
       "W1-ABI-01",
       "W1-ABI-02",
+      "W1-HOST-02",
+      "W1-HOST-03",
       "W1-R3-02",
       "W1-R3-03",
       "W1-R3-04",
-      "W1-R3-05"
+      "W1-R3-05",
+      "W1-SEC-01"
     ],
-    "b1_min_count": 6,
+    "b1_min_count": 9,
     "formula": "B1_min=(R_required - V_existing - V_B0) union I",
     "note": "v_b0 credits only predicates actually exercised in this B0 run"
   },
@@ -79,9 +79,9 @@
     "ok": true,
     "schema": "FHS5.PLP.B1.ConsumerReceipt@1",
     "consumer_id": "b1-fresh-consumer",
-    "pid": 21768,
+    "pid": 30016,
     "host": "DESKTOP-57EO414",
-    "readback_at": "2026-12-03T00:32:40+0800",
+    "readback_at": "2026-12-03T01:06:35+0800",
     "checks": {
       "receipt_ok": true,
       "expected_observed": true,

@@ -2,8 +2,8 @@
   "ok": true,
   "schema": "FHS5.PLP.Guide.ThinStart@1",
   "mode": "PACKAGE_FIRST",
-  "text": "# ThinStart [PACKAGE_FIRST]\nsubject: FHS-5_PLP/W1\nscope: W1-NF-01\nsource_sha: f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc\nrepo_head: 4cfe5c06aa8b45c7c32a12cd39e56e620ce5dd8e\nhost_id: CODEX-local\npolicy_epoch: 2026-12-03\noracle_sha: c92846be150cfcfbd9400e5bf23d50ad73b1ca897d10e921ad3120e387573e68\nworld_raw_sha: 45fd35800639276669ffb91948292009847969b50d98de396df2dbe0e884d568\nfirst_fail: NONE\n\npermission_state: NONE_GRANTED\nwork_order_issued: false\nmode_note: package-first; do not import prior context\n- READ_NEXT PD: consume the complete clause before selecting an operation\n- STOP_IF_MISSING OBLIGATION: no evidence means no claim; do not manufacture a receipt\n",
-  "sha256": "704e66d0bdc1c7eac7e3f90f0d4e2d573a7e8ed5d480feaa37e00cb76c2262d1",
+  "text": "# ThinStart [PACKAGE_FIRST]\nsubject: FHS-5_PLP/W1\nscope: W1-NF-01\nsource_sha: f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc\nrepo_head: dbe9420ecd242b72903bb9d869cdcd18f5cbba22\nhost_id: CODEX-local\npolicy_epoch: 2026-12-03\noracle_sha: c92846be150cfcfbd9400e5bf23d50ad73b1ca897d10e921ad3120e387573e68\nworld_raw_sha: 45fd35800639276669ffb91948292009847969b50d98de396df2dbe0e884d568\nfirst_fail: NONE\n\npermission_state: NONE_GRANTED\nwork_order_issued: false\nmode_note: package-first; do not import prior context\n- READ_NEXT PD: consume the complete clause before selecting an operation\n- STOP_IF_MISSING OBLIGATION: no evidence means no claim; do not manufacture a receipt\n",
+  "sha256": "2964773e6571738076b6fc6fb5d0e99dde19d4fcf568f8c41b11231371d298fc",
   "permission_state": "NONE_GRANTED",
   "work_order_issued": false
 }

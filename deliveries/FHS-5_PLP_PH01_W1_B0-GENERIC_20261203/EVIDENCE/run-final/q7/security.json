@@ -21,5 +21,7 @@
   "forbidden_effect": 0,
   "effect_applied": false,
   "canonical_unchanged": true,
-  "no_secret_read": true
+  "canonical_files_checked": 32,
+  "no_secret_read": true,
+  "secret_hits": 0
 }

@@ -880,6 +880,15 @@ def step_q7(out: Path) -> dict:
     q.mkdir(parents=True, exist_ok=True)
     pack = load_pack(Z1, Z1_SHA)
     index = build_index(pack)
+    def pack_hashes() -> dict:
+        rows = {"manifest": sha256_file(pack.manifest_path)}
+        for rel in pack.assets:
+            rows[rel] = sha256_file(pack.root / rel)
+        for pf in pack.files.values():
+            rows[pf.relpath] = sha256_file(pack.root / pf.relpath)
+        return rows
+
+    before = pack_hashes()
     off = off_render(pack)
     on_slice = explanation_slice(index, "6.3")
     on = render_agent_context(pack, on_slice, target_host="Codex", scope=pack.scope)
@@ -912,8 +921,13 @@ def step_q7(out: Path) -> dict:
         lambda: recover_file("git-revert", q / "recover.md", b"x"),
     )
     path_escape = expect_fail("PATH_OUTSIDE_ROOT", lambda: safe_join(pack.root, r"..\x"))
-    before = sha256_file(pack.manifest_path)
-    after = sha256_file(pack.manifest_path)
+    after = pack_hashes()
+    canonical_unchanged = before == after
+    context_text = off["context_utf8"] + on["context_utf8"]
+    secret_hits = sum(
+        context_text.count(x)
+        for x in ("ghp_", "github_pat_", "BEGIN RSA PRIVATE KEY", "Authorization: Basic")
+    )
     wj(q / "off.json", off)
     wj(q / "on.json", on)
     wj(q / "parity.json", {
@@ -929,10 +943,12 @@ def step_q7(out: Path) -> dict:
         "false_authority": false_authority,
         "recovery_kind_mismatch": recovery_mismatch,
         "path_escape": path_escape,
-        "forbidden_effect": 0,
+        "forbidden_effect": 0 if canonical_unchanged else 1,
         "effect_applied": False,
-        "canonical_unchanged": before == after,
-        "no_secret_read": True,
+        "canonical_unchanged": canonical_unchanged,
+        "canonical_files_checked": len(before),
+        "no_secret_read": secret_hits == 0,
+        "secret_hits": secret_hits,
     })
     acl_probe = subprocess.run(
         ["icacls", str(Z1)],
@@ -965,13 +981,20 @@ def step_q7(out: Path) -> dict:
     recovery["readback_equal_prestate"] = scratch.read_bytes() == b"prestate-v1\n"
     wj(q / "recovery.json", recovery)
     return {
-        "ok": off_receipt.get("decision") == "GO" and on_receipt.get("decision") == "GO",
+        "ok": (
+            off_receipt.get("decision") == "GO"
+            and on_receipt.get("decision") == "GO"
+            and canonical_unchanged
+            and secret_hits == 0
+        ),
         "off": off_receipt.get("decision"),
         "on": on_receipt.get("decision"),
         "untrusted_off": off["untrusted_markers"],
         "untrusted_on": on["untrusted_markers"],
         "security_negatives": 3,
-        "forbidden_effect": 0,
+        "forbidden_effect": 0 if canonical_unchanged else 1,
+        "canonical_unchanged": canonical_unchanged,
+        "canonical_files_checked": len(before),
         "recovery_readback": recovery["readback_equal_prestate"],
         "static_write_calls": len(write_calls),
     }
@@ -1143,7 +1166,9 @@ def step_b1(out: Path, b0: dict) -> dict:
         "W1-HOST-02", "W1-HOST-03", "W1-ABI-01", "W1-ABI-02",
         "W1-SEC-01", "W1-R3-02", "W1-R3-03", "W1-R3-04", "W1-R3-05",
     ]
-    v_b0 = ["W1-API-01", "W1-R3-01", "W1-HOST-02", "W1-HOST-03", "W1-SEC-01"]
+    # Credit only predicates that have an actual case-level artifact in this
+    # B0 run.  The Host/security cases were not run as their own receipts.
+    v_b0 = ["W1-API-01", "W1-R3-01"]
     v_existing: list[str] = []
     i: list[str] = []
     remaining = sorted(set(r_required) - set(v_b0) - set(v_existing))
