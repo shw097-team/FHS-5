@@ -1,0 +1,17 @@
+{
+  "schema": "FHS5.PLP.PublicationReadback@1",
+  "generated_at": "2026-12-03",
+  "repo": "https://github.com/shw097-team/FHS-5",
+  "branch": "codex/w1-b0-r2-20261201",
+  "content_commit": "f2d8a7345ebd5506340d734481c55d7b0cb51cda",
+  "remote_head": "f2d8a7345ebd5506340d734481c55d7b0cb51cda",
+  "local_tree": "4cbc209e13b681a1a8291f6b98675b0c27b83b70",
+  "remote_tree": "4cbc209e13b681a1a8291f6b98675b0c27b83b70",
+  "candidate": "B0-GENERIC-20261203-01",
+  "candidate_files": 152,
+  "candidate_aggregate": "2134dd44199a9a49df18210fdacd6bc00eab54387489470b739c7ab3dfa8815d",
+  "force": false,
+  "main_untouched": true,
+  "credential": "temporary GCM store; erased after push; token not printed or committed",
+  "result": "PUSHED_AND_READBACK_VERIFIED"
+}
