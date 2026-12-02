@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-m",
+    "plp_generic.cli",
+    "inspect",
+    "--pack",
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+    "--expect-manifest",
+    "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "--out",
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203\\out-final\\q6\\inspect.json"
+  ],
+  "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203",
+  "exit": 0,
+  "stdout": "{\"ok\": true, \"cmd\": \"inspect\"}\r\n",
+  "stderr": "",
+  "stdout_sha256": "c37c7ad6617f8c394827a9a71cce5aae7883901107a222986514a130adbc3b1c",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timeout_ms": 180000
+}

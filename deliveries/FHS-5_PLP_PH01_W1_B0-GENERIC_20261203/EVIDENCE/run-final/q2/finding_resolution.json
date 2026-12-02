@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "resolved": [
+    {
+      "pack": "z1",
+      "finding_id": "F-001",
+      "class": "REALIZATION_REQUIRED",
+      "resolved": true,
+      "evidence": "wp_a/REALIZATIONS.json",
+      "note": "original fixture/oracle bytes unchanged; Case Owner realization frozen"
+    },
+    {
+      "pack": "z1",
+      "finding_id": "F-002",
+      "class": "SOURCE_IDENTITY_REQUIRES_W0_BYTES",
+      "resolved": true,
+      "evidence": "wp_a/REALIZATIONS.json",
+      "note": "original fixture/oracle bytes unchanged; Case Owner realization frozen"
+    },
+    {
+      "pack": "z2",
+      "finding_id": "F-001",
+      "class": "REALIZATION_REQUIRED",
+      "resolved": true,
+      "evidence": "wp_a/REALIZATIONS.json",
+      "note": "original fixture/oracle bytes unchanged; Case Owner realization frozen"
+    },
+    {
+      "pack": "z2",
+      "finding_id": "F-002",
+      "class": "SOURCE_IDENTITY_REQUIRES_W0_BYTES",
+      "resolved": true,
+      "evidence": "wp_a/REALIZATIONS.json",
+      "note": "original fixture/oracle bytes unchanged; Case Owner realization frozen"
+    }
+  ],
+  "open": []
+}

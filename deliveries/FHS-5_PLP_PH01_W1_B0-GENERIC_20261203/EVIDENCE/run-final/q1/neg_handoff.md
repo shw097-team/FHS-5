@@ -1,0 +1,2 @@
+# partial
+scope: W0

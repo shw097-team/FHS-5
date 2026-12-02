@@ -1,0 +1,73 @@
+{
+  "schema": "FHS5.PLP.SourceApplicability@1",
+  "authority": "OWNER-W1B0-B1-20261203-01",
+  "decision": "APPLICABLE_FOR_THIS_ROUND",
+  "rule": "PH01 §01.6 real source / owner / before-after / reversible / callable / negative / low cost",
+  "interpretation": "S-C 'Generic-only' and the restore blocker are read with DMP §1.3/§05.3: the selected source must be a real Generic-profile control pack and the product must not depend on the retired original-domain execution carrier. The synthetic PH02_HISTORICAL/PH01_GENERIC_SPIKE is not used.",
+  "candidates": [
+    {
+      "id": "Z1",
+      "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "real_need": "a real authorized W1 control pack must be consumable by a fresh executor with complete clauses and contracts",
+      "source_owner": "FHS-5_PLP W1 pack authority; manifest authority block",
+      "acl": "read-only by product policy and by the static write scan; product never opens pack paths for write",
+      "before_after": "pack bytes and manifest identity before; selected contract/context/consumer readback after",
+      "reversible": true,
+      "callable": [
+        "inspect_package",
+        "explain_slice",
+        "render_agent_context",
+        "compare_context"
+      ],
+      "negative": [
+        "wrong pin",
+        "path escape",
+        "scope mismatch",
+        "missing child"
+      ],
+      "distinct_from": "Z2 has a different manifest, subject, scope and case set"
+    },
+    {
+      "id": "Z2",
+      "manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "real_need": "a genuinely distinct second pack for the two-pack and second-consumer requirement",
+      "source_owner": "FHS-5_PLP W2 pack authority; manifest authority block",
+      "acl": "read-only by product policy and static write scan",
+      "before_after": "pack bytes and manifest identity before; selected contract/context/consumer readback after",
+      "reversible": true,
+      "callable": [
+        "inspect_package",
+        "explain_slice",
+        "render_agent_context"
+      ],
+      "negative": [
+        "wrong scope",
+        "cross-host source-set mismatch"
+      ],
+      "distinct_from": "Z1 has a different manifest, subject, scope and case set"
+    }
+  ],
+  "not_selected": [
+    {
+      "id": "PH02_HISTORICAL/PH01_GENERIC_SPIKE",
+      "reason": "retired synthetic spike; not a real product need and not used as evidence"
+    },
+    {
+      "id": "SQS-THC",
+      "reason": "real non-FHS product, but not the DMP's exact Z1/Z2 candidate and not needed for the two-pack requirement; remains a PH02 candidate"
+    }
+  ],
+  "w0": {
+    "receipt_sha256": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+    "checklist_sha256": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+    "status": "real C1 input; 44 items and 863 checks verified"
+  },
+  "residual_risk": "If the Owner intended 'non-original-domain' to require a source outside the FHS-5_PLP program itself, this round's Z1/Z2 selection would not satisfy that reading. The adopted DMP §1.3/§05.3 names Z1/Z2 as the original candidates and requires proof of Generic applicability; this record documents that decision.",
+  "claim_ceiling": "SCOPED_B0_QUALIFIED; not W1 full wave/PH01 completion/protected effect/release"
+}

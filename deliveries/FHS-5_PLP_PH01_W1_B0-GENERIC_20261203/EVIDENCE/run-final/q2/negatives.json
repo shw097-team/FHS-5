@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "cases": {
+    "missing_child": {
+      "ok": true,
+      "rejected": true,
+      "token": "PACKAGE_INCOMPLETE_LOCAL",
+      "detail": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203\\out-final\\q2\\bad_missing\\03_W1_TQAEP.md"
+    },
+    "wrong_digest": {
+      "ok": true,
+      "rejected": true,
+      "token": "SOURCE_DIGEST_MISMATCH",
+      "detail": "00_W1_PI_PD.md"
+    },
+    "false_authority": {
+      "ok": true,
+      "rejected": true,
+      "token": "IDENTITY_MISMATCH",
+      "detail": "subject_id"
+    }
+  }
+}

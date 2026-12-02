@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "source": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+  "exit": 0,
+  "acl_text": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_�ĤT�NNative-first_���汱��]_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST DESKTOP-57EO414\\CodexSandboxUsers:(I)(OI)(CI)(M)\n                                                                                                                          S-1-5-21-2939360458-3831534895-2828434169-1755235887:(I)(OI)(CI)(M)\n                                                                                                                          BUILTIN\\Administrators:(I)(OI)(CI)(F)\n                                                                                                                          NT AUTHORITY\\SYSTEM:(I)(OI)(CI)(F)\n                                                                                                                          BUILTIN\\Users:(I)(OI)(CI)(RX)\n                                                                                                                          NT AUTHORITY\\Authenticated Users:(I)(M)\n                                                                                                                          NT AUTHORITY\\Authenticated Users:(I)(OI)(CI)(IO)(M)\n\nSuccessfully processed 1 files; Failed processing 0 files\r\n",
+  "note": "OS ACL read; product policy still treats the source as read-only"
+}

@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.Guide.Receive@1",
+  "identity": {
+    "project_id": "FHS-5_PLP",
+    "subject_id": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "profile": "GENERIC_CODEX_NATIVE_FIRST",
+    "wave": "W1",
+    "batch_id": "FHS-5/W1",
+    "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "source_set_sha256": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+    "package_tree_sha256": "45fd35800639276669ffb91948292009847969b50d98de396df2dbe0e884d568"
+  },
+  "keys": {
+    "subject": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "source_sha": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "repo_head": "4cfe5c06aa8b45c7c32a12cd39e56e620ce5dd8e",
+    "host_id": "CODEX-local",
+    "policy_epoch": "2026-12-03",
+    "oracle_sha": "c92846be150cfcfbd9400e5bf23d50ad73b1ca897d10e921ad3120e387573e68",
+    "world_raw_sha": "45fd35800639276669ffb91948292009847969b50d98de396df2dbe0e884d568",
+    "first_fail": "NONE"
+  },
+  "nine_key_count": 9,
+  "package_bytes": 113127,
+  "package_sha256": "26661c106e65132520f8dd097a3d2a27933488f1d6c20027f9a6bf582546c8aa",
+  "permission_state": "NONE_GRANTED",
+  "work_order_issued": false,
+  "period_id": "B"
+}

@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.Guide.MaterialDelta@1",
+  "decision": "PARK_NO_DELTA",
+  "diffs": [],
+  "before_period": "A",
+  "after_period": "B",
+  "verifier": {
+    "verified": true,
+    "token": "OK",
+    "detail": "two independent periods"
+  },
+  "permission_state": "NONE_GRANTED",
+  "work_order_issued": false
+}

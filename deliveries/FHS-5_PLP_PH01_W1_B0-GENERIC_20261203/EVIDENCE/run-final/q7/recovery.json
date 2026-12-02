@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "method": "file-restore",
+  "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203\\out-final\\q7\\recovery.txt",
+  "sha256": "5ae18084127e73369728f0f862ad5a3c39cd45c603a03b2a99a709df5f217f27",
+  "readback": true,
+  "readback_equal_prestate": true
+}

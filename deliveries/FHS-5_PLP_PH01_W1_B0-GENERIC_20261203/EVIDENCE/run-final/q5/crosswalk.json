@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "source_field": "project_id",
+      "target_field": "identity.project_id",
+      "required": true,
+      "loss": false,
+      "unknown": false,
+      "readback": true
+    },
+    {
+      "source_field": "subject_id",
+      "target_field": "identity.subject_id",
+      "required": true,
+      "loss": false,
+      "unknown": false,
+      "readback": true
+    },
+    {
+      "source_field": "scope",
+      "target_field": "identity.scope",
+      "required": true,
+      "loss": false,
+      "unknown": false,
+      "readback": true
+    },
+    {
+      "source_field": "profile",
+      "target_field": "identity.profile",
+      "required": true,
+      "loss": false,
+      "unknown": false,
+      "readback": true
+    },
+    {
+      "source_field": "wave_id",
+      "target_field": "identity.wave",
+      "required": true,
+      "loss": false,
+      "unknown": false,
+      "readback": true
+    },
+    {
+      "source_field": "pack_files",
+      "target_field": "source_refs",
+      "required": true,
+      "loss": false,
+      "unknown": false,
+      "readback": true
+    },
+    {
+      "source_field": "assets",
+      "target_field": "verification_refs",
+      "required": true,
+      "loss": false,
+      "unknown": false,
+      "readback": true
+    },
+    {
+      "source_field": "cases",
+      "target_field": "requirements",
+      "required": true,
+      "loss": false,
+      "unknown": false,
+      "readback": true
+    },
+    {
+      "source_field": "holds",
+      "target_field": "unresolved_refs",
+      "required": true,
+      "loss": false,
+      "unknown": true,
+      "readback": true
+    }
+  ],
+  "loss": []
+}

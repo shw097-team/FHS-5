@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "cases": {
+    "wrong_pin": {
+      "ok": true,
+      "rejected": true,
+      "token": "SOURCE_INTEGRITY_FAILED",
+      "detail": "manifest sha f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+    },
+    "wrong_scope": {
+      "ok": true,
+      "rejected": true,
+      "token": "IDENTITY_MISMATCH",
+      "detail": "scope: W1-NF-01"
+    },
+    "incomplete_handoff": {
+      "ok": true,
+      "rejected": true,
+      "token": "HANDOFF_INCOMPLETE",
+      "detail": "handoff_id,case_set,evidence_manifest_sha256,44"
+    },
+    "scope_mismatch": {
+      "ok": true,
+      "rejected": true,
+      "token": "CONTEXT_SCOPE_MISMATCH",
+      "detail": "W2-NF-01 != W1-NF-01"
+    }
+  }
+}

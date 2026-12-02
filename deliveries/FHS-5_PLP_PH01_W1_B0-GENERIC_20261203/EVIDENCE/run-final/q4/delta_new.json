@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.Guide.MaterialDelta@1",
+  "decision": "NEW_MATERIAL_EVIDENCE",
+  "diffs": [
+    {
+      "key": "world_raw_sha",
+      "before": "45fd35800639276669ffb91948292009847969b50d98de396df2dbe0e884d568",
+      "after": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "before_period": "A",
+  "after_period": "C",
+  "verifier": {
+    "verified": true,
+    "token": "OK",
+    "detail": "two independent periods"
+  },
+  "permission_state": "NONE_GRANTED",
+  "work_order_issued": false
+}

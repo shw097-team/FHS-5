@@ -1,0 +1,49 @@
+{
+  "schema": "FHS5.PLP.Realizations@1",
+  "authority": "OWNER-W1B0-B1-20261203-01",
+  "original_bytes_unchanged": true,
+  "cases": [
+    {
+      "case_id": "W1-API-01",
+      "original_fixture": "assets/fixtures/W1-API-01.json",
+      "original_fixture_sha256": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745",
+      "original_oracle": "assets/oracles/W1-API-01.json",
+      "original_oracle_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "state": "CASE_OWNER_REALIZED",
+      "request": {
+        "api": "all",
+        "clause": "6.3",
+        "target_host": "Codex",
+        "scope": "W1-NF-01"
+      },
+      "expected": {
+        "required_tokens": [
+          "inspect_package",
+          "explain_slice",
+          "render_agent_context",
+          "compare_context"
+        ],
+        "semantic_state": "BOUND"
+      }
+    },
+    {
+      "case_id": "W1-R3-01",
+      "original_fixture": "assets/fixtures/W1-R3-01.json",
+      "original_fixture_sha256": "c786785e330bf09060b60fe9e8767f637345331f51ab512f1e00a59d210d54bf",
+      "original_oracle": "assets/oracles/W1-R3-01.json",
+      "original_oracle_sha256": "6f256ac33dafe2a7c21d7cb5a39c099578ba60427d03d280c6923277877d4be3",
+      "state": "CASE_OWNER_REALIZED",
+      "request": {
+        "w0_receipt_sha256": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+        "w0_checklist_sha256": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+        "expected_items": 44,
+        "expected_checks": 863
+      },
+      "expected": {
+        "checklist_items": 44,
+        "receipt_checks": 863,
+        "source_refs": 5
+      }
+    }
+  ]
+}

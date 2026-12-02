@@ -1,0 +1,66 @@
+{
+  "local_id": "6.3",
+  "semantic_state": "BOUND",
+  "occurrences": [
+    {
+      "local_id": "6.3",
+      "kind": "section",
+      "role": "PI_PD",
+      "path": "00_W1_PI_PD.md",
+      "line_start": 321,
+      "line_end": 335,
+      "title": "6.3 Bridge 四 API 與 BodyResolver",
+      "sha256": "d84fe3b76b740c7a78e6c34b43cd3473cff5286e25bf0d64917294fe6a1483a4",
+      "heading_path": [
+        "00_W1_PI_PD｜G3 Product Capability / Contract Consumption",
+        "G3-0 法位與 S1 關係",
+        "G3-1 十項共同裁決",
+        "G3-2 原義與原 ACC",
+        "G3-3 CP-D 防回歸",
+        "G3-4 6 WP／C1–C8",
+        "G3-5 產品契約",
+        "G3-6 HOLD／停止",
+        "0A｜效力、來源與閱讀順序",
+        "0B｜DD01–DD10 在本波的落地（已整併）",
+        "0C｜共享 ABI、Host 分帳與 W2 接收（已整併）",
+        "0D｜不宣稱（已整併）",
+        "0｜本輪有效 Owner 裁決、主用選定與效力邊界",
+        "1｜法位、來源與身分",
+        "2｜Goal／FUO／Done／Non-goals",
+        "3｜Product SPEC：P01–P06 與 12 ACC",
+        "4｜Architecture SPEC：NF01–10、single truth、七 Seam",
+        "5｜Program SPEC：六 WP、typed DAG 與每 WP 契約",
+        "6｜TPM/Reviewer、Guide、Bridge 契約"
+      ],
+      "parent_id": "6-tpm-reviewer-guide-bridge-契約",
+      "child_ids": [],
+      "neg": [
+        "| `inspect_package(manifest, root)` | 授權 root、manifest path、expected identity/sha → source_refs、requirements、effect_constraints、verification_refs、unresolved_refs、manifest digest | `SOURCE_INTEGRITY_FAILED`、`PACKAGE_INCOMPLETE_LOCAL`、`PATH_OUTSIDE_ROOT` |",
+        "| `explain_slice(view, *, kinds=None)` | view/kinds → clause_refs、parent、children（含 NEG/Exception）、missing、semantic_state | `SEMANTICS_ORIGINAL_READER_UNBOUND`、heading-only |",
+        "BodyResolver：授權 root 先 canonicalize；拒 absolute、UNC、drive-relative、`..`、alias、symlink/junction/reparse 出界、duplicate JSON key、非法 UTF-8、NaN、schema/type/missing、SHA/span drift；讀前讀後核 identity 與 resolved path（TOCTOU）；size limit（8MB／256 files／100000 lines 候選，可 stream/snapshot 但不靜默截斷）；回 `source_local_id, raw_sha256, line_start/end, line_sha256, full_text, path_scope, reader_state`。原域 canonical 未取得時 `UNBOUND`，Generic 以真來源＋實質 Reviewer 獨立證，不假 OriginalReader ACK。"
+      ],
+      "exceptions": [
+        "| `explain_slice(view, *, kinds=None)` | view/kinds → clause_refs、parent、children（含 NEG/Exception）、missing、semantic_state | `SEMANTICS_ORIGINAL_READER_UNBOUND`、heading-only |"
+      ]
+    }
+  ],
+  "full_text": "### 6.3 Bridge 四 API 與 BodyResolver\n\n| API | Request → Response | 失敗 |\n|---|---|---|\n| `inspect_package(manifest, root)` | 授權 root、manifest path、expected identity/sha → source_refs、requirements、effect_constraints、verification_refs、unresolved_refs、manifest digest | `SOURCE_INTEGRITY_FAILED`、`PACKAGE_INCOMPLETE_LOCAL`、`PATH_OUTSIDE_ROOT` |\n| `explain_slice(view, *, kinds=None)` | view/kinds → clause_refs、parent、children（含 NEG/Exception）、missing、semantic_state | `SEMANTICS_ORIGINAL_READER_UNBOUND`、heading-only |\n| `render_agent_context(explanation)` | explanation/target_host/scope → context_utf8、source_locators、untrusted_markers、context_sha256、missing | `CONTEXT_SCOPE_MISMATCH`、`UNTRUSTED_SOURCE_DATA` |\n| `compare_context(before, after)` | 同 subject/scope 兩期 → comparable、added/removed/changed exact tuple、unknown | `COMPARE_CROSS_SUBJECT_DENY`、`DELTA_UNVERIFIED` |\n\nBodyResolver：授權 root 先 canonicalize；拒 absolute、UNC、drive-relative、`..`、alias、symlink/junction/reparse 出界、duplicate JSON key、非法 UTF-8、NaN、schema/type/missing、SHA/span drift；讀前讀後核 identity 與 resolved path（TOCTOU）；size limit（8MB／256 files／100000 lines 候選，可 stream/snapshot 但不靜默截斷）；回 `source_local_id, raw_sha256, line_start/end, line_sha256, full_text, path_scope, reader_state`。原域 canonical 未取得時 `UNBOUND`，Generic 以真來源＋實質 Reviewer 獨立證，不假 OriginalReader ACK。\n\n**Schema dispatch（D04）**：`inspect_package` 先讀 05 `schema=FHS5.PLP.W1.SourceManifest.NF@1`，direct 讀五 MD；舊 15 檔 parser 僅在 `manifest.schema` 為 legacy 時啟用，且輸出 `projection_of_sha256`。六檔直讀是主路，舊投影不是前置。\n\n---\n",
+  "parent": "6-tpm-reviewer-guide-bridge-契約",
+  "children": [],
+  "neg": [
+    "| `inspect_package(manifest, root)` | 授權 root、manifest path、expected identity/sha → source_refs、requirements、effect_constraints、verification_refs、unresolved_refs、manifest digest | `SOURCE_INTEGRITY_FAILED`、`PACKAGE_INCOMPLETE_LOCAL`、`PATH_OUTSIDE_ROOT` |",
+    "| `explain_slice(view, *, kinds=None)` | view/kinds → clause_refs、parent、children（含 NEG/Exception）、missing、semantic_state | `SEMANTICS_ORIGINAL_READER_UNBOUND`、heading-only |",
+    "BodyResolver：授權 root 先 canonicalize；拒 absolute、UNC、drive-relative、`..`、alias、symlink/junction/reparse 出界、duplicate JSON key、非法 UTF-8、NaN、schema/type/missing、SHA/span drift；讀前讀後核 identity 與 resolved path（TOCTOU）；size limit（8MB／256 files／100000 lines 候選，可 stream/snapshot 但不靜默截斷）；回 `source_local_id, raw_sha256, line_start/end, line_sha256, full_text, path_scope, reader_state`。原域 canonical 未取得時 `UNBOUND`，Generic 以真來源＋實質 Reviewer 獨立證，不假 OriginalReader ACK。"
+  ],
+  "exceptions": [
+    "| `explain_slice(view, *, kinds=None)` | view/kinds → clause_refs、parent、children（含 NEG/Exception）、missing、semantic_state | `SEMANTICS_ORIGINAL_READER_UNBOUND`、heading-only |"
+  ],
+  "spans": [
+    {
+      "path": "00_W1_PI_PD.md",
+      "line_start": 321,
+      "line_end": 335,
+      "sha256": "d84fe3b76b740c7a78e6c34b43cd3473cff5286e25bf0d64917294fe6a1483a4"
+    }
+  ]
+}

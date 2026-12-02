@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "lossy": {
+    "ok": true,
+    "rejected": true,
+    "token": "ABI_LOSSY_CROSSWALK",
+    "detail": "identity.scope"
+  },
+  "source_mutation": {
+    "ok": true,
+    "manifest_before": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "manifest_after": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "canonical_unchanged": true
+  }
+}

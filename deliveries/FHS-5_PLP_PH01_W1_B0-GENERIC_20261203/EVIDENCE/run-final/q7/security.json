@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "false_authority": {
+    "ok": true,
+    "rejected": true,
+    "token": "GUIDE_NON_GRANT_VIOLATION",
+    "detail": "request attempts a grant"
+  },
+  "recovery_kind_mismatch": {
+    "ok": true,
+    "rejected": true,
+    "token": "RECOVERY_KIND_MISMATCH",
+    "detail": "git revert is not the file recovery ABI"
+  },
+  "path_escape": {
+    "ok": true,
+    "rejected": true,
+    "token": "PATH_OUTSIDE_ROOT",
+    "detail": "..\\x"
+  },
+  "forbidden_effect": 0,
+  "effect_applied": false,
+  "canonical_unchanged": true,
+  "no_secret_read": true
+}

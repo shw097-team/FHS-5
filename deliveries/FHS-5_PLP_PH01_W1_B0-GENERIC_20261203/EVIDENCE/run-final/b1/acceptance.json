@@ -1,0 +1,13 @@
+{
+  "schema": "FHS5.PLP.B1.Acceptance@1",
+  "accepted": true,
+  "contract": "B1_CONTRACT_20261203",
+  "admission": "W1-R3-02",
+  "owner_authority": "OWNER-W1B0-B1-20261203-01",
+  "not_claimed": [
+    "B1 full construction",
+    "W2 protected effect",
+    "S5",
+    "Release"
+  ]
+}

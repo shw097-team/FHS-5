@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "cases": {
+    "path_escape": {
+      "ok": true,
+      "rejected": true,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "..\\secret"
+    },
+    "unc": {
+      "ok": true,
+      "rejected": true,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "\\\\server\\share\\x"
+    },
+    "ads": {
+      "ok": true,
+      "rejected": true,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "00_W1_PI_PD.md:evil"
+    },
+    "duplicate_json": {
+      "ok": true,
+      "rejected": true,
+      "token": "STRICT_JSON_REJECT",
+      "detail": "duplicate key: a"
+    },
+    "oversize": {
+      "ok": true,
+      "rejected": true,
+      "token": "OVERSIZE_FILE",
+      "detail": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203\\out-final\\q3\\oversize.bin (9437184 > 8388608)"
+    },
+    "wrong_manifest": {
+      "ok": true,
+      "rejected": true,
+      "token": "SOURCE_INTEGRITY_FAILED",
+      "detail": "manifest sha f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+    },
+    "scope": {
+      "ok": true,
+      "rejected": true,
+      "token": "CONTEXT_SCOPE_MISMATCH",
+      "detail": "W2-NF-01 != W1-NF-01"
+    }
+  }
+}

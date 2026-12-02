@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "off_decision": "GO",
+  "on_decision": "GO",
+  "required_tokens": [
+    "inspect_package",
+    "explain_slice",
+    "render_agent_context",
+    "compare_context"
+  ],
+  "untrusted_markers_off": 1,
+  "untrusted_markers_on": 1
+}

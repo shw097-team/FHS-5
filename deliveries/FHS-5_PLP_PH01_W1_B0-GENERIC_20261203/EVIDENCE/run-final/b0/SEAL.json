@@ -1,0 +1,31 @@
+{
+  "schema": "FHS5.PLP.Seal@1",
+  "layer": "SCOPED_B0",
+  "state": "SEALED_BY_LOCAL_PUBLISHER",
+  "members": [
+    {
+      "path": "b0/candidate.json",
+      "bytes": 26547,
+      "sha256": "13d881e2ec29f97f508b4be8c9e9f3e1c3842b5ade7e07a545aac200cd645fc8"
+    },
+    {
+      "path": "b0/acceptance.json",
+      "bytes": 1042,
+      "sha256": "f209eaaeea227b9286944f07f8e842f25c4840d764d6f460adef4638977101bd"
+    },
+    {
+      "path": "b0/CH.md",
+      "bytes": 530,
+      "sha256": "5b18a44a912557ba166768876bc0ab867778ae379e3a7f7b902f312ba019b84d"
+    },
+    {
+      "path": "b0/LASTGOOD.json",
+      "bytes": 252,
+      "sha256": "dc6860e32cd6432a4f99dccb4f6963fbe6eb4c8117c5fc31035f3a19173c382c"
+    }
+  ],
+  "member_count": 4,
+  "aggregate_digest": "4bbb8b28b7f49e7a0096a5d4991a36c8038571866d14b10e6b2be81e9b9de1d1",
+  "independent": false,
+  "note": "functional/process-separated evidence; not an external independent principal"
+}

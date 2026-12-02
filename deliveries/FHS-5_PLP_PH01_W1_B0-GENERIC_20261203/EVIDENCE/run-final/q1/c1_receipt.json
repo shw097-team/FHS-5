@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B0.C1Receipt@1",
+  "identity": {
+    "project_id": "FHS-5_PLP",
+    "subject_id": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "profile": "GENERIC_CODEX_NATIVE_FIRST",
+    "wave": "W1",
+    "batch_id": "FHS-5/W1",
+    "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "source_set_sha256": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+    "package_tree_sha256": "45fd35800639276669ffb91948292009847969b50d98de396df2dbe0e884d568"
+  },
+  "work_order": {
+    "project_id": "FHS-5_PLP",
+    "subject_id": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "profile": "GENERIC_CODEX_NATIVE_FIRST",
+    "wave": "W1",
+    "operation_id": "W1-O3",
+    "case_id": "W1-R3-01"
+  },
+  "inspect": {
+    "source_refs": 5,
+    "source_ref_count": 6,
+    "asset_count": 26,
+    "requirements": 13,
+    "unresolved": 14,
+    "manifest_identity_sha256": "976615d84cdb1da4ece22f9c8141493852dd9c8124b2f55fbf876e1d4481a6e2"
+  },
+  "clause_occurrences": 2,
+  "clause_spans": [
+    {
+      "path": "03_W1_TQAEP.md",
+      "line_start": 21,
+      "line_end": 21,
+      "sha256": "71f18fee3723b8478dae25a47f362b34cd8ecf5c0e16586057db08252e259649"
+    },
+    {
+      "path": "03_W1_TQAEP.md",
+      "line_start": 130,
+      "line_end": 130,
+      "sha256": "71b35106fb57172a1b95081218b3309d3077368e0a8b87fa99470bd7027433bf"
+    }
+  ],
+  "w0_checklist_items": 44,
+  "w0_receipt_checks": 863,
+  "context_sha256": "99d7f2ed0779e5d73db98e7323102a9361e94f53f1a49822572abbefdaf5f70c",
+  "context_bytes": 1288,
+  "consumed": true,
+  "readback": true,
+  "effect_applied": false
+}

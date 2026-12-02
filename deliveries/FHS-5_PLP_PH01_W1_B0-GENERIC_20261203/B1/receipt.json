@@ -1,0 +1,40 @@
+{
+  "schema": "FHS5.PLP.B1.OperationReceipt@1",
+  "case_id": "W1-R3-02",
+  "pack_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "source_set_sha256": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+  "fixture": "assets/fixtures/W1-R3-02.json",
+  "oracle": "assets/oracles/W1-R3-02.json",
+  "fixture_sha256": "52a2009c258c18faa016c8a4a813ca6ac10c2f3b8dc9dcdb60064ed5be0c5f3d",
+  "oracle_sha256": "6c3b0182b44a2fc850eac9773c85047fb7ba38aae9b533bf04228c5677853aac",
+  "argv": [
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203\\plp_generic\\b1.py",
+    "--pack",
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+    "--expect-manifest",
+    "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "--case",
+    "W1-R3-02",
+    "--out",
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203\\out-final\\b1\\receipt.json"
+  ],
+  "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203",
+  "host": "DESKTOP-57EO414",
+  "pid": 21788,
+  "timestamp": "2026-12-03T00:32:40+0800",
+  "result": {
+    "ok": true,
+    "case_id": "W1-R3-02",
+    "kind": "NEG",
+    "expected": "HOST_PENDING",
+    "observed": "HOST_PENDING",
+    "predicate": "reject_skill_bytes_as_loaded",
+    "executed": true,
+    "effect_applied": false,
+    "subject_writes": []
+  },
+  "effect_applied": false,
+  "write_set": [
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203\\out-final\\b1\\receipt.json"
+  ]
+}

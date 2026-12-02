@@ -1,0 +1,39 @@
+{
+  "schema": "FHS5.PLP.B0.Acceptance@1",
+  "accepted": true,
+  "status": "SCOPED_B0_QUALIFIED",
+  "candidate": "B0-GENERIC-20261203-01",
+  "owner_authority": "OWNER-W1B0-B1-20261203-01",
+  "five_dimensions": {
+    "Outcome": "real Z1/Z2 pack use and four Bridge APIs",
+    "Requirements": "C1-C5 applicable plus C6-C8 necessary; Q1-Q8 evidence",
+    "Implementation": "real entry/argv, read-only product, recovery",
+    "Governance": "separate checker/consumer processes, no self-signed independent",
+    "Evidence": "raw JSON per step, external seal, LastGood"
+  },
+  "checks": {
+    "wp_a": true,
+    "q1": true,
+    "q2": true,
+    "q3": true,
+    "q4": true,
+    "q5": true,
+    "q6": true,
+    "q7": true,
+    "q8": true
+  },
+  "review_findings_resolved": {
+    "resolved": 4,
+    "open": 0,
+    "evidence": "q2/finding_resolution.json"
+  },
+  "not_claimed": [
+    "W1 full wave",
+    "PH01 completion",
+    "protected effect",
+    "S5",
+    "W3/W4",
+    "Release",
+    "external independent"
+  ]
+}

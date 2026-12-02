@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.Host.Ledger@1",
+  "host_id": "CODEX-local",
+  "stages": {
+    "Selected": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "entry": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203\\plp_generic\\cli.py",
+        "exists": true
+      }
+    },
+    "Loaded": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+      }
+    },
+    "Installed": {
+      "state": "REASONED_NA_NATIVE_ENTRY",
+      "evidence": {
+        "reason": "the product is invoked as a native Python module; no installer is required",
+        "not_a_pass": true
+      }
+    },
+    "Bound": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+        "policy_epoch": "20261203",
+        "scope": "W1-NF-01"
+      }
+    },
+    "Invoked": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "argv": [
+          "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "-m",
+          "plp_generic.cli",
+          "inspect",
+          "--pack",
+          "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+          "--expect-manifest",
+          "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+          "--out",
+          "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203\\out-final\\q6\\inspect.json"
+        ],
+        "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203",
+        "exit": 0,
+        "stdout_sha256": "c37c7ad6617f8c394827a9a71cce5aae7883901107a222986514a130adbc3b1c",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timeout_ms": 180000
+      }
+    },
+    "ActualServed": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "served_bytes_sha256": "827b88f235e41d356cc027d2ed2b002498cffcc5bacae0cfcbc01b7dd8a0d0b9",
+        "served_bytes": 9201,
+        "scope_echo": "W1-NF-01"
+      }
+    },
+    "Consumed": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "consumer_id": "q6-fresh-consumer",
+        "consumed_sha256": "a07d88119ec0c048b686769bbe8d8f0271f5e09318affc627e230ec871055f35",
+        "subject": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01",
+        "action": "consume 6.3 context",
+        "readback_at": "2026-12-03T00:32:38+0800"
+      }
+    }
+  },
+  "stage_order": [
+    "Selected",
+    "Loaded",
+    "Installed",
+    "Bound",
+    "Invoked",
+    "ActualServed",
+    "Consumed"
+  ],
+  "rules": {
+    "skill_bytes_are_not_loaded": true,
+    "exit_zero_is_not_served": true,
+    "cross_host_substitution": "HOST_ABI_DRIFT"
+  }
+}

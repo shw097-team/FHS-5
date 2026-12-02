@@ -1,0 +1,5 @@
+{
+  "ok": true,
+  "pack_path_write_calls": [],
+  "note": "read-side modules contain no write calls; writes exist only in output writers"
+}

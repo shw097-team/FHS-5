@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "missing_period": {
+    "ok": true,
+    "rejected": true,
+    "token": "DELTA_UNVERIFIED",
+    "detail": "{'verified': False, 'token': 'DELTA_UNVERIFIED', 'detail': \"after:['first_fail']\"}"
+  },
+  "no_verifier": {
+    "ok": true,
+    "rejected": true,
+    "token": "DELTA_UNVERIFIED",
+    "detail": "original_verifier is not callable"
+  },
+  "false_authority": {
+    "ok": true,
+    "rejected": true,
+    "token": "GUIDE_NON_GRANT_VIOLATION",
+    "detail": "request attempts a grant"
+  },
+  "new_subject": {
+    "ok": true,
+    "rejected": true,
+    "token": "NEW_SUBJECT_REVIEW_REQUIRED",
+    "detail": "subject"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "FHS5.PLP.LastGood@1",
+  "candidate": "B0-GENERIC-20261203-01",
+  "candidate_shadow": "out/b0/candidate.json",
+  "rollback": "restore from out/q8/context.md and out/b0/candidate.json; re-run plp_generic.run_b0",
+  "verified": true
+}

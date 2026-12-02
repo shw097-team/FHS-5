@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "members": {
+    "checklist": {
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\G3_20261127\\runs\\w0_close_20261127\\w1_out_pos\\w1_checklist.json",
+      "sha256": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+      "expected": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+      "ok": true
+    },
+    "receipt": {
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\G3_20261127\\runs\\w0_close_20261127\\13\\07_CONSUMER\\runs\\20261128T000245-5dc3792c\\receipt.json",
+      "sha256": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+      "expected": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+      "ok": true
+    },
+    "handoff": {
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\G3_20261127\\runs\\w0_close_20261127\\13\\09_DELIVERY\\W0_HANDOFF.md",
+      "sha256": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+      "expected": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+      "ok": true
+    },
+    "checklist_items": 44,
+    "receipt_checks": 863,
+    "receipt_consumed": true
+  }
+}

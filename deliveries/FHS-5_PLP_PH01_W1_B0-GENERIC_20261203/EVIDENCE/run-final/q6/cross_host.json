@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "schema": "FHS5.PLP.Consumer.Receipt@1",
+  "token": "PACK_PIN_MISMATCH",
+  "expected_source_set": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+  "source_line": "source_set_sha256: baba9dd3b36fa6be47545220e71d7f1cbd9ff4abd5b85191d79c714f3c1c021f",
+  "consumed": false
+}

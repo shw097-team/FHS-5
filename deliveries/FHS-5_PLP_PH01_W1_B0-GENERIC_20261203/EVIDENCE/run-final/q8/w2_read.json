@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.W2.MinimalRead@1",
+  "selected_case": "W2-DELTA-01",
+  "fixture": "assets/fixtures/W2-DELTA-01.json",
+  "oracle": "assets/oracles/W2-DELTA-01.json",
+  "used_fields": [
+    "periods",
+    "verifier",
+    "expected_decision"
+  ],
+  "fixture_keys": [
+    "case_id",
+    "child",
+    "effect",
+    "forbidden_actions",
+    "inputs",
+    "kind",
+    "not_covered",
+    "note",
+    "preconditions",
+    "profile",
+    "requirement_refs",
+    "schema",
+    "scope",
+    "status",
+    "subject"
+  ],
+  "oracle_keys": [
+    "case_id",
+    "checker_route",
+    "expected_tokens",
+    "fail_if",
+    "forbidden_tokens",
+    "frozen_before_run",
+    "kind",
+    "not_covered",
+    "pass_predicate",
+    "raw_schema",
+    "required_observations",
+    "schema",
+    "scope",
+    "status",
+    "subject"
+  ],
+  "typed_next": "W2 protected effect remains NOT_ADMITTED in this batch",
+  "effect_applied": false,
+  "protected_effect": false
+}

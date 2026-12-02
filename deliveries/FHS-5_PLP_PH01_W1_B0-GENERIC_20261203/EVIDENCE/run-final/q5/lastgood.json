@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "before": "fd518be05352665f031961be9ce258d2eff60eb9b821730f86429061e7e1da1b",
+  "readback": "fd518be05352665f031961be9ce258d2eff60eb9b821730f86429061e7e1da1b",
+  "recovery": {
+    "ok": true,
+    "method": "file-restore",
+    "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203\\out-final\\q5\\lastgood.md",
+    "sha256": "fd518be05352665f031961be9ce258d2eff60eb9b821730f86429061e7e1da1b",
+    "readback": true
+  }
+}

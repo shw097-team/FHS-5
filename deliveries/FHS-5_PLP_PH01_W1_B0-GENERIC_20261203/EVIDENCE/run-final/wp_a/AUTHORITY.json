@@ -1,0 +1,29 @@
+{
+  "schema": "FHS5.PLP.Authority@1",
+  "authority_id": "OWNER-W1B0-B1-20261203-01",
+  "owner": "Human Owner (this task user)",
+  "adoption": "ADOPTED_FOR_THIS_ROUND",
+  "dmp": {
+    "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\FHS-5_PLP_PH01_W1_B0-DMP-r02.md",
+    "sha256": "15817c89151c83ea9519f6f53d729f2d78dcc4edaf228698472c3f32c771701d",
+    "expected_sha256": "15817c89151c83ea9519f6f53d729f2d78dcc4edaf228698472c3f32c771701d"
+  },
+  "prompt": {
+    "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\FHS-5_PLP_PH01_W1_B0-DMP-r02_啟動薄PROMPT.md",
+    "sha256": "5711873c0730c0f7f136f1320e61c170504df7c925ee2499fce96c66b8702d59"
+  },
+  "scope": [
+    "W1_B0 Generic-only qualification",
+    "B1 contract and first admission"
+  ],
+  "validity": "this task and named legal resume; ends on completion, withdrawal, or scope breach",
+  "not_granted": [
+    "protected effect",
+    "S5",
+    "Release",
+    "external independent"
+  ],
+  "case_owner": "functional Case Owner under this delegation",
+  "checker_consumer": "separate process; not self-signed independent",
+  "publisher": "authorized Publisher for the named branch only"
+}

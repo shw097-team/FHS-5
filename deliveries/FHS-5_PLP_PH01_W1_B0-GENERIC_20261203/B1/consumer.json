@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B1.ConsumerReceipt@1",
+  "consumer_id": "b1-fresh-consumer",
+  "pid": 21768,
+  "host": "DESKTOP-57EO414",
+  "readback_at": "2026-12-03T00:32:40+0800",
+  "checks": {
+    "receipt_ok": true,
+    "expected_observed": true,
+    "effect_false": true,
+    "op_in_b1_min": true,
+    "rvi_has_formula": true
+  },
+  "used_fields": [
+    "case_id",
+    "result.expected",
+    "result.observed",
+    "effect_applied",
+    "B1_min"
+  ],
+  "effect_applied": false
+}
