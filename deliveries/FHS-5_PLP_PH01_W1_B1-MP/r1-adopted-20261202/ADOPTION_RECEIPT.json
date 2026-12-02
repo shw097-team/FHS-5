@@ -31,12 +31,12 @@
   "pack": {
     "path": "deliveries/FHS-5_PLP_PH01_W1_B1-MP/r1-adopted-20261202/FHS-5_PLP_PH01_W1_B1-MP",
     "files": [
-      {"path": "00_ORSP_INDEX.md", "bytes": 3032, "sha256": "eadf4dc804d780a4bebda881672f88a429a0ce665996c9a6cd485ccff833cc06"},
+      {"path": "00_ORSP_INDEX.md", "bytes": 3375, "sha256": "97e629605008e4514f593dfcb0ae45a7a43e9b187977ce8e8a16c1e7605bde79"},
       {"path": "01_RECP.md", "bytes": 3253, "sha256": "de3eed7abdb8bc49e5c6c315ebbe9e0a7af8203fe33ecfeb5d334dd6eb7d9ac8"},
-      {"path": "02_OVQP.md", "bytes": 2311, "sha256": "0ba8d3879dfbbaeb9d433dc99940d656c54c3c3d0f18214bc141299df7b29374"},
-      {"path": "03_START_THIN_PROMPT.md", "bytes": 1909, "sha256": "9a7a0b4d3c96eaaf678cd4a1855c69426a030ae274bf19d04143d1cc9d846e16"},
-      {"path": "RVI.json", "bytes": 49866, "sha256": "672fa741c1f5d70599b70f7a521fb4859d0536846e9df325c87c22f0b3d03c91"},
-      {"path": "04_SOURCE_MANIFEST.json", "bytes": 3033, "sha256": "4f8a7ae54c1f0c14f86c7fa276bdf073f1e48836e01030f44c0ad8180c9f680c"}
+      {"path": "02_OVQP.md", "bytes": 2391, "sha256": "f36d00f8716264cf4425da75fb99d2e18b27dfd5e2094f1e1754fc50dcefe733"},
+      {"path": "03_START_THIN_PROMPT.md", "bytes": 2005, "sha256": "e714365410edc6e86f5088a7c9ac355134b38ef31ff12ba3543d66b2b6bd2ad2"},
+      {"path": "RVI.json", "bytes": 56648, "sha256": "e3d0d3ebb4d32f72c37cc91629260ae8a5011eb7c576d33574afa353e7e9990b"},
+      {"path": "04_SOURCE_MANIFEST.json", "bytes": 3130, "sha256": "7c61c62afa21f61b2fb0a616c8a26057668cbb5e95e8adae4c2db92a8ba46fe6"}
     ]
   },
   "verification": {

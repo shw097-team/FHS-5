@@ -1,0 +1,57 @@
+{
+  "schema": "FHS5.PLP.ChangeSet@2",
+  "change_id": "B0-B1-REQUAL-20261202-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "generated_at": "2026-12-02",
+  "b0": {
+    "status": "PARTIAL_SCOPED_GOVERNANCE_HOLD",
+    "requalification": "B0-REQUAL-20261202-01",
+    "new_evidence": [
+      "R3_01_W0_PRIMARY.json",
+      "HOST01_FIELDS.json",
+      "PORTABLE_PINS.json",
+      "B0_REQUALIFICATION_20261202.json",
+      "C_H_REQUALIFIED.json"
+    ],
+    "preserved": ["r6 68-member payload", "original Oracle/fixture", "Z1/Z2", "LastGood"]
+  },
+  "b1": {
+    "contract": "B1MP-ADOPT-20261202-R1",
+    "admission_state": "PROVISIONAL_PENDING_B0_REQUALIFICATION",
+    "new_entries": [
+      "B1/check/b1_probes.py",
+      "B1/check/b1_ecp_review.py",
+      "B1/check/b1_preflight.py",
+      "B1/check/b1_rvi_patch.py"
+    ],
+    "new_evidence": [
+      "r1/probes/r3_02.json",
+      "r1/probes/r3_04.json",
+      "r1/ECP_BINDING.json",
+      "r1/preflight/PREFLIGHT.json",
+      "r1/PENDING_ADMISSION.json"
+    ],
+    "corrections": [
+      "RVI 88 rows re-bound to real entries",
+      "run_cases_nf @2 SCHEMA_UNSUPPORTED recorded",
+      "131/114/17 marked historical regression"
+    ]
+  },
+  "asbuilt": {
+    "path": "deliveries/FHS-5_PLP_GOVERNANCE_ASBUILT_20261202",
+    "adoption": "GOV-ASBUILT-20261202-01",
+    "security_hold": "PH-D03 preserved, not lowered"
+  },
+  "not_claimed": [
+    "SCOPED_B0_QUALIFIED",
+    "W1 full wave",
+    "PH01 completion",
+    "other Host PASS",
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release",
+    "external independent acceptance"
+  ],
+  "commit": "PENDING_PUSH"
+}

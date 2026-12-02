@@ -38,6 +38,7 @@ python -B B0\check\b0_b1_readback.py read `
 逐 op 產 raw／receipt；fresh consumer；Case Owner 裁 realization。
 
 其後 81 atoms：先綁 entry／expected，再逐 op 准入；63 ECP 不得批次假勾。
+R3-02／R3-04 的 probe 已 PASS，但仍是 `IMPLEMENTED_NOT_ADMITTED`，不得口頭升格。
 
 ## STOP
 

@@ -1,0 +1,55 @@
+{
+  "schema": "FHS5.Session.Index@3",
+  "audited_at": "2026-12-02",
+  "repo": {
+    "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
+    "branch": "codex/w1-b0-r2-20261201",
+    "previous_head": "5f41e3d7cba8b996d7a647a4eea0057ad39dc247"
+  },
+  "authority": {
+    "owner_authority": "OWNER-AUTH-20261202-01",
+    "ph_d_adoption": "PH-D-ADOPT-20261202-01",
+    "b0_mp": "B0MP-ADOPT-20261202-R3",
+    "b1_mp": "B1MP-ADOPT-20261202-R1",
+    "b0_requalification": "B0-REQUAL-20261202-01",
+    "governance_asbuilt": "GOV-ASBUILT-20261202-01"
+  },
+  "b0": {
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "status": "PARTIAL_SCOPED_GOVERNANCE_HOLD",
+    "qualification": "PARTIAL_SCOPED",
+    "prior_acceptance_status": "WITHDRAWN_BY_REQUALIFICATION",
+    "hard_gap": "PH-D03 real distinct principal / ACL enforcement"
+  },
+  "b1": {
+    "contract": "B1MP-ADOPT-20261202-R1",
+    "rvi": "101/100/1; V_B0 14; V_existing 3 provisional; I 0; B1_min 83 provisional (86 if no V_existing)",
+    "first_batch": 5,
+    "implemented_pending": 2,
+    "remaining": 81,
+    "entry_correction": "run_cases_nf @2 invalid; b0_case_runner / b1_probes / b1_ecp_review / b1_preflight"
+  },
+  "requalified_evidence": [
+    "R3_01_W0_PRIMARY.json: 34/36/27/13; stale receipt AUTHOR_REVIEW_PARTIAL",
+    "HOST01_FIELDS.json: served 5a0c / readback a996 / clause a91a",
+    "B1/check/b1_probes.py: R3-02/R3-04 PASS",
+    "B1/check/b1_ecp_review.py: 63 ECP per-ID binding",
+    "B1/check/b1_preflight.py: 19/19 PASS"
+  ],
+  "asbuilt": {
+    "path": "deliveries/FHS-5_PLP_GOVERNANCE_ASBUILT_20261202",
+    "state": "ADOPTED_FOR_GOVERNANCE_ASBUILT",
+    "security_hold": true
+  },
+  "not_claimed": [
+    "SCOPED_B0_QUALIFIED",
+    "external independent acceptance",
+    "W1 full wave",
+    "PH01 completion",
+    "other Host PASS",
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release"
+  ]
+}

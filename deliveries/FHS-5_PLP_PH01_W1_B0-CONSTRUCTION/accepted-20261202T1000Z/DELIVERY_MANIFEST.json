@@ -18,7 +18,17 @@
       "sha256": "f60e4bb92cc29771d0a082f400bfb2d6c956330cdf84a3f9eb46ed91ec8391bd"
     },
     {
+      "path": "B0_REQUALIFICATION_20261202.json",
+      "bytes": 3979,
+      "sha256": "35f9f5f4b42c984ca45537d60906b3482c4b36efcdaec795175f8758955e1354"
+    },
+    {
       "path": "B1_READBACK.json",
+      "bytes": 82925,
+      "sha256": "581f6f0c399ec1d0c9fa62ef5da97e6e3a1305d7f0644ba643ec84d3ed276f36"
+    },
+    {
+      "path": "B1_READBACK_FRESH.json",
       "bytes": 82925,
       "sha256": "d5bed339df250229010e93255269f61c7f6fbf67fadf290aad28c282698d1f2f"
     },
@@ -33,6 +43,11 @@
       "sha256": "2bee275c21ad93633ecada29cbcdfe09b892425e4cf8efe9ff79bd0d2a8ab127"
     },
     {
+      "path": "CHANGESET_REQUALIFIED.json",
+      "bytes": 1621,
+      "sha256": "878b3da9626175287bfa948d90157bccce35643372cc2f61d6b11c829c5c0a58"
+    },
+    {
       "path": "CHECKER_RECEIPT.json",
       "bytes": 8142,
       "sha256": "780ee0dfe905c25c2bf13a8cdf522b15dc370bce834e23ad0700f5eaa05b72b7"
@@ -43,14 +58,24 @@
       "sha256": "a7c0683777390196eedf2087101f066466dcc62a416c4fbc3d2d33ba6a7adcdb"
     },
     {
+      "path": "CLOSEOUT_REQUALIFIED.md",
+      "bytes": 1608,
+      "sha256": "1fbdaa7944b20ae257ba4234bc4a455a2a0a8f9ae4940acae476c49d5ff75492"
+    },
+    {
       "path": "CONSUMER_RECEIPT.json",
       "bytes": 4918,
       "sha256": "11fdda105b36ab828077a5fa15726a90b3617832faca8bd0f6412dabc3865550"
     },
     {
       "path": "C_H.json",
-      "bytes": 5147,
-      "sha256": "ff6a22e428ae98f7398bbfaf42fa48204eb7542686c0c1ce07ea0749f30b56ad"
+      "bytes": 5258,
+      "sha256": "65b8bf8b73a9d98a7504485342aa743c0690748e42acd3bd902f5562f74a181b"
+    },
+    {
+      "path": "C_H_REQUALIFIED.json",
+      "bytes": 2760,
+      "sha256": "c1a6d3cd53b37a0a1c717fc16a51ad012cd72664fe64aa44d3f84b46e1e9625a"
     },
     {
       "path": "EVIDENCE_PATHS.json",
@@ -63,9 +88,19 @@
       "sha256": "617f6c0412fae10cb434b6fbdc70369c80ccaa7b5e2d54c98da6185dc61371ee"
     },
     {
+      "path": "HANDOFF_REQUALIFIED.md",
+      "bytes": 1178,
+      "sha256": "49882e0884bb06dc02a76fbde1dfdb74bf96fb5bb3c0991a73bf3531ad8173cc"
+    },
+    {
       "path": "HOST01_CONSUME.json",
       "bytes": 2703,
       "sha256": "b79c1cf4c41509e1a3f97a0b0bca3ac687ee626bc49a966cddbe6ac30bb822e4"
+    },
+    {
+      "path": "HOST01_FIELDS.json",
+      "bytes": 978,
+      "sha256": "1033b19a7258663980789902100a8a8a94ad3673219761566f3c8458a1df29f7"
     },
     {
       "path": "HOST01_READBACK.md",
@@ -73,9 +108,24 @@
       "sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7"
     },
     {
+      "path": "PH02_RESTORE.json",
+      "bytes": 1155,
+      "sha256": "29d9155f777ab1a535077c614f4a2895ebab39f8c7b9606863e06154a7501302"
+    },
+    {
+      "path": "PORTABLE_PINS.json",
+      "bytes": 3727,
+      "sha256": "75663542f47eb7d9cecbceb3d32570619590ad8cf5f4a4e74866ee7805521eb4"
+    },
+    {
       "path": "PUBLISH_RECORD.json",
       "bytes": 1211,
       "sha256": "e7fb1abeda55edd66a7e89571f16cb7e9eb5597d22a67f56012e6e8c4ad73c3d"
+    },
+    {
+      "path": "R3_01_W0_PRIMARY.json",
+      "bytes": 960,
+      "sha256": "e018007cd473839539bf655483a33f9e6b5f16928aa5a4e265232106b3255d4f"
     },
     {
       "path": "R3_ASSETS.json",
@@ -93,6 +143,6 @@
       "sha256": "826febf60853d1be6535d4b26d94b58638bd988da16cb41993f76d4b28e7f882"
     }
   ],
-  "member_count": 18,
-  "aggregate_digest": "0cafe62053a0c8c7d30062cfee3a3082f87a4f330a72a35f44cfbebff94b6cfb"
+  "member_count": 28,
+  "aggregate_digest": "da0742f16fab1bcd8dd9cf3ab6df0e240cf22a680182c5228a28cb331e650ff8"
 }

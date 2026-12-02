@@ -89,8 +89,9 @@
     "revision": "r1-adopted-20261202",
     "path": "../../FHS-5_PLP_PH01_W1_B1-MP/r1-adopted-20261202/FHS-5_PLP_PH01_W1_B1-MP",
     "rvi": "101 total / 100 applicable / 1 N/A / V_B0 14 / V_existing 3 / I 0 / B1_min 83",
-    "first_batch": "W1-API-01, W1-R3-01, W1-HOST-01, W1-R3-02, W1-R3-04, functional SoD, W2-DELTA-01 READ",
-    "not_admitted": "W2 protected effect, S5, W3/W4, Release; 81 remaining B1 atoms execute in the next round"
+    "first_batch_admitted": "5 ops: W1-API-01, W1-R3-01, W1-HOST-01, functional SoD, W2-DELTA-01 READ",
+    "implemented_pending": "W1-R3-02 and W1-R3-04 probes PASS; not admitted; see PENDING_ADMISSION.json",
+    "not_admitted": "W2 protected effect, S5, W3/W4, Release; 81 remaining B1 atoms (including R3-02/R3-04 and 63 ECP)"
   },
   "ph02_restore": {
     "count": 28,

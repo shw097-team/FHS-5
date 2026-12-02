@@ -1,0 +1,62 @@
+{
+  "schema": "FHS5.PLP.Seal@1",
+  "layer": "ADOPTED",
+  "state": "SEALED_BY_LOCAL_PUBLISHER",
+  "members": [
+    {
+      "path": "ASBUILT_ADOPTION.json",
+      "bytes": 2136,
+      "sha256": "7dc43cd2cbfa008ad2f296c91970f7ce4b9f15637f2256a05f4d7c1423bccfda"
+    },
+    {
+      "path": "DELTAS/ADR.md",
+      "bytes": 1322,
+      "sha256": "dda97a9c7373f33d9c1b0a87f964be5f81fafa573a164cd555219d5dc3d034ca"
+    },
+    {
+      "path": "DELTAS/B0MP.md",
+      "bytes": 633,
+      "sha256": "628924fe4271ae7cb986f2e657d0580b5c7d62ff0c052229a3a522101edf387c"
+    },
+    {
+      "path": "DELTAS/B1MP.md",
+      "bytes": 865,
+      "sha256": "22d38943e52b74829470ff26ee25f2f73fcdf4f85753b3800e3fbacc608e4c64"
+    },
+    {
+      "path": "DELTAS/GEN4.md",
+      "bytes": 1842,
+      "sha256": "f826990c54478b8fd4232083d4a8c1f1731c3d32da9cf33b03165e1a559d1ae6"
+    },
+    {
+      "path": "DELTAS/PH01.md",
+      "bytes": 1166,
+      "sha256": "44e0e39aa9c40f30c9eccee9c614b84904538d6eab1d7ba28d404f7bfc04b9e3"
+    },
+    {
+      "path": "DELTAS/W0MP.md",
+      "bytes": 775,
+      "sha256": "1ebe77d249540485220e27a356f429009960530fee81e4e2eef6d7669652ecf5"
+    },
+    {
+      "path": "DELTAS/W1M.md",
+      "bytes": 1397,
+      "sha256": "b9d48162ac3aa1d1c890642295116f7ccc0c84da6ffb6a8cab0694c153e65308"
+    },
+    {
+      "path": "GOVERNANCE_ASBUILT.md",
+      "bytes": 4421,
+      "sha256": "91a3e70e30605e150d3a44b3aa512dc46eb50b1bdd0ea10564759498fdcc53c6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 780,
+      "sha256": "5defdbdef4d11c3765a9f3cd34afbbba8ce63647b84dd1d5cb8e11788c8c2ddb"
+    }
+  ],
+  "member_count": 10,
+  "evidence_digest": "e373c27922e6c8aba66f00e9fff66a753e9035268282bb384580fb1193ffe816",
+  "aggregate_digest": "e373c27922e6c8aba66f00e9fff66a753e9035268282bb384580fb1193ffe816",
+  "independent": false,
+  "note": "Functional/process-separated evidence; not an external independent principal."
+}

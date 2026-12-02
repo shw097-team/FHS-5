@@ -1,0 +1,72 @@
+{
+  "schema": "FHS5.PLP.B0.Requalification@1",
+  "requalification_id": "B0-REQUAL-20261202-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "supersedes_status_of": "B0-ACCEPT-20261202-01",
+  "generated_at": "2026-12-02",
+  "status": "PARTIAL_SCOPED_GOVERNANCE_HOLD",
+  "qualification": "PARTIAL_SCOPED",
+  "scope": "W1-NF-01",
+  "reason": "A substantive counterexample was found after acceptance: PH-D03 requires real OS enforcement / necessary distinct principal, and explicitly says process separation does not substitute principal. The accepted evidence has process separation and OS share-mode exclusion only; no distinct principal or ACL principal isolation. The prior SCOPED_B0_QUALIFIED cannot be maintained.",
+  "findings": [
+    {
+      "id": "REQ-PHD03-PRINCIPAL",
+      "severity": "HARD",
+      "state": "CR_OPEN",
+      "detail": "No real distinct Checker/Consumer principal; no ACL principal isolation. OS share-mode exclusion is real OS enforcement but not ACL/principal. PH-D03 and ADR PC06#5 require CR_OPEN/STOP_SCOPED when the original policy requires a distinct principal.",
+      "required_resume": "Provide a real controlled principal/ACL environment, or formally adopt a policy change that preserves the required security; then re-run the affected governance predicates."
+    },
+    {
+      "id": "R3-01-SUBJECT",
+      "severity": "MEDIUM",
+      "state": "EVIDENCE_IMPROVED",
+      "detail": "The accepted R3-01 used Z1 5+1+26, while the original W1M R3-01 expects W0 PRIMARY 34/36/27/13. A new W0 PRIMARY inspection verifies 34 manifest / 36 physical / 27 pack / 13 sources, with PRIMARY_RECEIPT.json stale -> AUTHOR_REVIEW_PARTIAL. The realization is now aligned, but governance remains hard.",
+      "evidence": "R3_01_W0_PRIMARY.json"
+    },
+    {
+      "id": "API01-NEG-DEPTH",
+      "severity": "MEDIUM",
+      "state": "PARTIAL",
+      "detail": "API-01 positive span/context is real; children=0 is legal for clause 6.3 (no 6.3.x), but the parent is heading-only, the exception may be table text, and the 8 NEG are failure tokens rather than a full executed NEG suite. A full schema/type/missing/span/UTF8/dup/oversize/ADS/symlink/junction/TOCTOU suite is not yet complete.",
+      "required_resume": "Add the full NEG suite and a child-bearing clause."
+    },
+    {
+      "id": "HOST01-DIGEST-SEMANTICS",
+      "severity": "MEDIUM",
+      "state": "DOCUMENTED",
+      "detail": "served input sha=5a0c8c73 (51,964 B context); readback/consumed sha=a99612b0 (839 B); clause sha=a91a0674. The old r6 host01_realization.json consumed=a91a is historical and is superseded by the accepted fresh consume a996. Installed is REASONED_NA_NATIVE_ENTRY for the local CODEX entry, not a Host product PASS.",
+      "evidence": "HOST01_CONSUME.json + HOST01_READBACK.md + HOST01_FIELDS.json"
+    },
+    {
+      "id": "PORTABLE-PATHS",
+      "severity": "LOW",
+      "state": "OPEN",
+      "detail": "Several receipts retain execution-time absolute paths. A portable pins file and delivery manifest are needed for a clean receive.",
+      "required_resume": "Use PORTABLE_PINS.json and repo-relative paths."
+    }
+  ],
+  "retained": [
+    "r6 payload fcfbc9d5… / 68 members",
+    "28/28 functional checker (technical assertions)",
+    "fresh consumer context 8b47c371… / 130,603 B",
+    "W2 READ effect_applied=false",
+    "B1 readback 113/15/8",
+    "B1 r1 contract, ECP binding, R3-02/R3-04 probes, preflight"
+  ],
+  "not_claimed": [
+    "SCOPED_B0_QUALIFIED",
+    "external independent acceptance",
+    "W1 full wave",
+    "PH01 completion",
+    "other Host PASS",
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release"
+  ],
+  "resume": {
+    "owner": "Human Owner / PH-D03 security owner",
+    "condition": "real principal + ACL environment or a formally adopted policy change that preserves required security",
+    "then": "re-run the affected governance predicates; if PASS, issue a new acceptance receipt; do not rewrite r6 history"
+  }
+}

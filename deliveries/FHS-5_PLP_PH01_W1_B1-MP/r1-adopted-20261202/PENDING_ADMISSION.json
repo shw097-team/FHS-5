@@ -1,0 +1,32 @@
+{
+  "schema": "FHS5.PLP.B1.PendingAdmission@1",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "b1_adoption_ref": "B1MP-ADOPT-20261202-R1",
+  "note": "Implemented and probed in this round, but NOT admitted by the authoritative 5-op admission receipt. A later Owner/admission round may promote them.",
+  "items": [
+    {
+      "op": "W1-R3-02",
+      "entry": "B1/check/b1_probes.py",
+      "expected": "skill bytes as Installed -> HOST_PENDING; real Loaded positive control",
+      "authority": "W1 read/test under Owner delegation",
+      "preflight": "Z1 pin; W1/impl/host_facade.py importable",
+      "write_set": "R\\B1_WORK\\<run>",
+      "recovery": "discard scratch; no canonical change",
+      "evidence": "deliveries/FHS-5_PLP_PH01_W1_B1-MP/r1-adopted-20261202/probes/r3_02.json",
+      "probe_verdict": "PASS",
+      "admission_state": "IMPLEMENTED_NOT_ADMITTED"
+    },
+    {
+      "op": "W1-R3-04",
+      "entry": "B1/check/b1_probes.py",
+      "expected": "unrelated drift leaves manifest unchanged; manifest mutation -> WORKSPACE_DRIFT_BOUNDED",
+      "authority": "W1 read/test under Owner delegation",
+      "preflight": "Z1 pin; scratch copy only",
+      "write_set": "R\\B1_WORK\\<run>",
+      "recovery": "discard scratch; no canonical change",
+      "evidence": "deliveries/FHS-5_PLP_PH01_W1_B1-MP/r1-adopted-20261202/probes/r3_04.json",
+      "probe_verdict": "PASS",
+      "admission_state": "IMPLEMENTED_NOT_ADMITTED"
+    }
+  ]
+}

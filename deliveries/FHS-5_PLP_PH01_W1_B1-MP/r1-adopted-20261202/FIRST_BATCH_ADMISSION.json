@@ -3,6 +3,8 @@
   "admission_id": "B1-FIRST-20261202-01",
   "authority_ref": "OWNER-AUTH-20261202-01",
   "b1_adoption_ref": "B1MP-ADOPT-20261202-R1",
+  "admission_state": "PROVISIONAL_PENDING_B0_REQUALIFICATION",
+  "admission_note": "The 5 ops are technically preflighted; final admission is suspended until B0 PH-D03 requalification. R3-02/R3-04 are implemented-pending, not admitted.",
   "b0_acceptance_ref": "B0-ACCEPT-20261202-01",
   "subject_id": "FHS-5_PLP/W1",
   "scope": "W1-NF-01",

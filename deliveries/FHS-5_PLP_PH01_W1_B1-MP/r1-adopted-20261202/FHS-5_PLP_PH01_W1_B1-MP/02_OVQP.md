@@ -23,7 +23,7 @@
 | group | 必要 expected | 本輪狀態 |
 |---|---|---|
 | ECP 63 | 原 clause／span／expected／Oracle；同入口 POS＋單變量 NEG | 未全跑；逐 atom 綁 entry；不得假勾 |
-| Cases 2 | R3-02 `HOST_PENDING`；R3-04 `WORKSPACE_DRIFT_BOUNDED` | `NOT_RUN`；列 NEXT |
+| Cases 2 | R3-02 `HOST_PENDING`；R3-04 `WORKSPACE_DRIFT_BOUNDED` | probe PASS；`IMPLEMENTED_NOT_ADMITTED`，列 pending |
 | SOD 1 | checker ≠ producer；process separation；no self-sign | 本輪 28/28＋consumer 成立 |
 | W2 READ 1 | selected WO、typed missing、effect_applied=false、scope `W2-NF-01` | 本輪成立 |
 | ACC 5 | A01／A02／A04／A05／A06 原義；A03 PH02 | 由 B0／B1 evidence 逐項核 |
@@ -44,7 +44,7 @@
 
 - `run_cases_nf.py` 對 @2 = `SCHEMA_UNSUPPORTED`；不得作 B1 entry。
 - 63 ECP 未綁 entry 前，`executable=false`；不得以文件或 count 代 PASS。
-- R3-02／R3-04 未實作 predicate，維持 `NOT_RUN`。
+- R3-02／R3-04 已實作並 probe PASS，但未在 5-op admission 內；列 `PENDING_ADMISSION.json`。
 - W2 effect／S5／W3／W4／Release 不在本期；不得以預設值准入。
 
 ## 5｜ACC 雙視角

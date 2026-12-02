@@ -1,0 +1,17 @@
+{
+  "schema": "FHS5.PLP.B0.Host01Fields@1",
+  "case_id": "W1-HOST-01",
+  "host": "CODEX_NATIVE_LOCAL",
+  "consumer_id": "functional-consumer-20261202T1",
+  "readback_at": "2026-12-02T09:46:01Z",
+  "served_input_sha256": "5a0c8c73e2a3012cb8b9d0ddae2fd3b1b7df6952537035c42d184bce0f9022c0",
+  "served_input_bytes": 51964,
+  "readback_sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7",
+  "readback_bytes": 839,
+  "consumed_sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7",
+  "consumed_semantics": "digest of the consumed readback; not the served input digest",
+  "clause_text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+  "installed": "REASONED_NA_NATIVE_ENTRY",
+  "installed_note": "local CODEX native process (python 3.11.9); no separate install stage; not a Host product PASS",
+  "historical_note": "r6 host01_realization.json consumed=a91a is historical and superseded by this field split"
+}

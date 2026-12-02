@@ -1,0 +1,54 @@
+{
+  "schema": "FHS5.PLP.GovernanceAsBuiltAdoption@1",
+  "adoption_id": "GOV-ASBUILT-20261202-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "ph_d_ref": "PH-D-ADOPT-20261202-01",
+  "decision_time": "2026-12-02 Asia/Taipei",
+  "state": "ADOPTED_FOR_GOVERNANCE_ASBUILT",
+  "scope": "Affected governance clauses only; original bytes of unaffected sections are preserved.",
+  "security_hold": {
+    "ph_d03": "PRESERVED_NOT_LOWERED",
+    "b0_status": "PARTIAL_SCOPED_GOVERNANCE_HOLD",
+    "reason": "No real distinct principal or ACL principal isolation; process separation and OS share-mode do not substitute."
+  },
+  "as_built": [
+    "single Human Owner",
+    "functional roles where the original policy permits",
+    "conditional acceptance with frozen criteria and Owner authority",
+    "process-separated Checker / Fresh Consumer evidence",
+    "per-op admission with entry/expected/authority/preflight/WriteSet/recovery",
+    "PH02 restore ledger",
+    "PC10 limited convergence and exception stop",
+    "B1/check/b1_probes.py and b1_ecp_review.py bindings"
+  ],
+  "to_be": [
+    "real distinct principal / ACL enforcement for PH-D03",
+    "63 ECP full execution",
+    "API01 full NEG suite",
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release",
+    "other Host full fit",
+    "external independent acceptance"
+  ],
+  "sources": {
+    "GEN4": "6e58407b8e53042c1c5ee2308f92d98c2eb0b27f76992b0c557fb6f3e34c0edd",
+    "ADR": "235e6ac23221909dec510d46f805308856912a53c4a515fee8383710cb95b3ee",
+    "PH01": "0e075721d85b53f167cc43b58666a28684b3ec81d9e1d8855142539d4b3c9735",
+    "W0-MP": "086b170b0ed2f38c45884cb9fc157b8646fead97e63393a53424b01264547d9c",
+    "W1M": "c1f46c8aaa0faf9d621931b7856c300864ff1c4e7cfe6ed4fc0cd768c14d1a51",
+    "B0-MP r3": "B0MP-ADOPT-20261202-R3",
+    "B1-MP r1": "B1MP-ADOPT-20261202-R1"
+  },
+  "rollback": "Revert this adoption id; keep original S bytes and all historical receipts.",
+  "limits": [
+    "No W1 full wave",
+    "No PH01 completion",
+    "No other Host PASS",
+    "No W2 protected effect",
+    "No S5",
+    "No W3/W4 or Release",
+    "No external independent acceptance"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "FHS5.PLP.B0.ClaimHandoff@3",
+  "claim_id": "B0-CH-20261202-REQUAL-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "requalification_ref": "B0-REQUAL-20261202-01",
+  "supersedes_status_of": "B0-ACCEPT-20261202-01",
+  "identity": {
+    "project_id": "FHS-5_PLP",
+    "subject_id": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "phase": "PH01",
+    "wave": "W1",
+    "batch": "B0"
+  },
+  "candidate": {
+    "final": "r6-final-20261202T0355Z",
+    "commit": "e915c72f19763b5104193e96e4b7c576d0ab2265",
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "members": 68
+  },
+  "status": "PARTIAL_SCOPED_GOVERNANCE_HOLD",
+  "qualification": "PARTIAL_SCOPED",
+  "dimensions": {
+    "outcome": "PASS",
+    "requirements": "PASS_BOUNDED",
+    "implementation": "PASS_LOCAL",
+    "governance": "HOLD_PH_D03_PRINCIPAL_ACL",
+    "evidence": "PASS_TECHNICAL / ACCEPTANCE_WITHDRAWN"
+  },
+  "reason": "PH-D03 requires real OS enforcement and necessary distinct principal; process separation and OS share-mode do not substitute. No real distinct principal/ACL evidence is available in this environment.",
+  "retained": [
+    "r6 68-member payload fcfbc9d5…",
+    "28/28 functional checker (technical)",
+    "fresh consumer context 8b47c371… / 130,603 B",
+    "API01 clause 321-335 / text a91a0674… / zero write",
+    "W0 PRIMARY 34 manifest / 36 physical / 27 pack / 13 sources; PRIMARY_RECEIPT stale -> AUTHOR_REVIEW_PARTIAL",
+    "HOST01 served 5a0c… / readback a996… / clause a91a…",
+    "W2 READ effect_applied=false",
+    "B1 readback 113/15/8"
+  ],
+  "open_findings": [
+    "REQ-PHD03-PRINCIPAL: CR_OPEN",
+    "API01-NEG-DEPTH: full NEG suite not complete",
+    "PORTABLE-PATHS: portable pins added; receipts retain historical absolute paths"
+  ],
+  "b1": {
+    "contract": "B1MP-ADOPT-20261202-R1",
+    "b1_min": 83,
+    "b1_min_if_v_existing_not_accepted": 86,
+    "v_existing": 3,
+    "v_existing_state": "PROVISIONAL_PENDING_B0_REQUALIFICATION",
+    "first_batch": 5,
+    "implemented_pending": 2,
+    "remaining": 81,
+    "note": "Entry corrections, ECP binding, R3-02/R3-04 probes, and 19-check preflight are retained; final admission is suspended."
+  },
+  "not_claimed": [
+    "SCOPED_B0_QUALIFIED",
+    "external independent acceptance",
+    "W1 full wave",
+    "PH01 completion",
+    "other Host PASS",
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release"
+  ],
+  "resume": {
+    "owner": "Human Owner / PH-D03 security owner",
+    "condition": "real distinct principal + ACL environment, or a formally adopted policy change that preserves required security",
+    "then": "re-run affected governance predicates and issue a new acceptance; do not rewrite r6 history"
+  }
+}

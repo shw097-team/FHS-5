@@ -139,11 +139,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-ADP-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-ADP-01",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-ADP-02",
@@ -151,11 +153,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-ADP-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-ADP-02",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-ADP-03",
@@ -163,11 +167,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-ADP-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-ADP-03",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-ADP-04",
@@ -175,11 +181,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-ADP-04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-ADP-04",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-APP-01",
@@ -187,11 +195,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-APP-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-APP-01",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-EFF-01",
@@ -199,11 +209,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-EFF-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_NAMED_HOLD",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_NAMED",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-IDEM-01",
@@ -211,11 +223,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-IDEM-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-IDEM-01",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-IDEM-02",
@@ -223,11 +237,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-IDEM-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-IDEM-02",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-IDEM-03",
@@ -235,11 +251,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-IDEM-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-IDEM-03",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-OP-01",
@@ -247,11 +265,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-OP-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-OP-02",
@@ -259,11 +279,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-OP-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-OP-03",
@@ -271,11 +293,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-OP-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-OP-04",
@@ -283,11 +307,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-OP-04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-OP-05",
@@ -295,11 +321,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-OP-05",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-OP-05",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-OP-06",
@@ -307,11 +335,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-OP-06",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-PERM-01",
@@ -319,11 +349,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-PERM-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B0/impl/b0_case_runner.py",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "EXECUTABLE_BOUND",
+      "admitted_executable": true
     },
     {
       "id": "W1-ECP:DEV-POST-01",
@@ -331,11 +363,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-POST-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-POST-01",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-POST-02",
@@ -343,11 +377,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-POST-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-POST-02",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-POST-03",
@@ -355,11 +391,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-POST-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-POST-03",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-POST-04",
@@ -367,11 +405,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-POST-04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-POST-04",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-POST-05",
@@ -379,11 +419,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-POST-05",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-POST-05",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-PRE-01",
@@ -391,11 +433,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-PRE-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-PRE-02",
@@ -403,11 +447,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-PRE-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-PRE-03",
@@ -415,11 +461,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-PRE-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-PRE-04",
@@ -427,11 +475,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-PRE-04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-PRE-05",
@@ -439,11 +489,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-PRE-05",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-PRE-05",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-PROH-01",
@@ -451,11 +503,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-PROH-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-PROH-01",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-PROH-02",
@@ -463,11 +517,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-PROH-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-PROH-02",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-PROH-03",
@@ -475,11 +531,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-PROH-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-PROH-03",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-PROH-04",
@@ -487,11 +545,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-PROH-04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-PROH-04",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-RB-01",
@@ -499,11 +559,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-RB-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-RB-01",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-RB-02",
@@ -511,11 +573,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-RB-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-RB-02",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-RB-03",
@@ -523,11 +587,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-RB-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-RB-03",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-RB-04",
@@ -535,11 +601,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-RB-04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-RB-04",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-WS-01",
@@ -547,11 +615,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-WS-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-WS-01",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-WS-02",
@@ -559,11 +629,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-WS-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-WS-02",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-WS-03",
@@ -571,11 +643,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-WS-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-WS-03",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:DEV-WS-04",
@@ -583,11 +657,13 @@
       "phase": "B1_NOW",
       "predicate": "DEV-WS-04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#DEV-WS-04",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-APP-01",
@@ -595,11 +671,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-APP-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#OPS-APP-01",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-CON-01",
@@ -619,11 +697,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-CON-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-CON-03",
@@ -643,11 +723,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-EFF-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_NAMED_HOLD",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_NAMED",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-OP-01",
@@ -655,11 +737,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-OP-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-OP-02",
@@ -667,11 +751,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-OP-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-OP-03",
@@ -679,11 +765,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-OP-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-OP-04",
@@ -691,11 +779,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-OP-04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-OP-05",
@@ -703,11 +793,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-OP-05",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-OP-06",
@@ -715,11 +807,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-OP-06",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-POST-01",
@@ -727,11 +821,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-POST-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#OPS-POST-01",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-POST-02",
@@ -739,11 +835,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-POST-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#OPS-POST-02",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-POST-03",
@@ -751,11 +849,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-POST-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B0/impl/b0_case_runner.py",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "EXECUTABLE_BOUND",
+      "admitted_executable": true
     },
     {
       "id": "W1-ECP:OPS-POST-05",
@@ -763,11 +863,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-POST-05",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#OPS-POST-05",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-PRE-01",
@@ -775,11 +877,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-PRE-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-PRE-02",
@@ -787,11 +891,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-PRE-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-PRE-03",
@@ -799,11 +905,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-PRE-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-PRE-04",
@@ -811,11 +919,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-PRE-04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-PRE-05",
@@ -823,11 +933,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-PRE-05",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#OPS-PRE-05",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-RB-02",
@@ -835,11 +947,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-RB-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-REC-01",
@@ -847,11 +961,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-REC-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-REC-02",
@@ -859,11 +975,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-REC-02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-REC-03",
@@ -871,11 +989,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-REC-03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-REC-04",
@@ -883,11 +1003,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-REC-04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "PENDING_ORIGINAL_DOMAIN_ENTRY",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "HOLD_ORIGINAL_DOMAIN",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-RESUME-01",
@@ -895,11 +1017,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-RESUME-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#OPS-RESUME-01",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-ECP:OPS-STOP-01",
@@ -907,11 +1031,13 @@
       "phase": "B1_NOW",
       "predicate": "OPS-STOP-01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "W1/evidence/10_W1_ECP_TQAEP_CLOSURE_MATRIX.json#OPS-STOP-01",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "ecp_binding": "REVIEW_BOUND_AUTHOR_LOCAL",
+      "admitted_executable": false
     },
     {
       "id": "W1-CASE:W1-HOST-01",
@@ -919,7 +1045,7 @@
       "phase": "B1_NOW",
       "predicate": "W1-HOST-01",
       "owner": "W1 Case Owner",
-      "entry": "B0/impl/b0_case_runner.py",
+      "entry": "B0/check/b0_served_consumer.py",
       "disposition": "KEEP_CREDITED",
       "v_existing": true,
       "v_b0": false,
@@ -943,7 +1069,7 @@
       "phase": "B1_NOW",
       "predicate": "W1-API-01",
       "owner": "W1 Case Owner",
-      "entry": "B0/impl/b0_case_runner.py",
+      "entry": "B0/impl/b0_g3_bridge.py",
       "disposition": "KEEP_CREDITED",
       "v_existing": true,
       "v_b0": false,
@@ -955,7 +1081,7 @@
       "phase": "B1_NOW",
       "predicate": "W1-R3-01",
       "owner": "W1 Case Owner",
-      "entry": "B0/impl/b0_case_runner.py",
+      "entry": "B0/impl/b0_g3_consumer.py",
       "disposition": "KEEP_CREDITED",
       "v_existing": true,
       "v_b0": false,
@@ -967,7 +1093,7 @@
       "phase": "B1_NOW",
       "predicate": "W1-R3-02",
       "owner": "W1 Case Owner",
-      "entry": "B0/impl/b0_case_runner.py",
+      "entry": "B1/check/b1_probes.py",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -979,7 +1105,7 @@
       "phase": "B1_NOW",
       "predicate": "W1-R3-04",
       "owner": "W1 Case Owner",
-      "entry": "B0/impl/b0_case_runner.py",
+      "entry": "B1/check/b1_probes.py",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1267,7 +1393,7 @@
       "phase": "B1_NOW",
       "predicate": "distinct Checker/Consumer principal",
       "owner": "Human Owner",
-      "entry": "B0/check/b0_harness.py",
+      "entry": "b0_checker + b0_consumer",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1495,7 +1621,7 @@
       "phase": "B1_NOW",
       "predicate": "W1-A01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1507,7 +1633,7 @@
       "phase": "B1_NOW",
       "predicate": "P01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1519,7 +1645,7 @@
       "phase": "B1_NOW",
       "predicate": "WM1-P01",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1531,7 +1657,7 @@
       "phase": "B1_NOW",
       "predicate": "W1-A02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1543,7 +1669,7 @@
       "phase": "B1_NOW",
       "predicate": "P02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1555,7 +1681,7 @@
       "phase": "B1_NOW",
       "predicate": "WM1-P02",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1567,7 +1693,7 @@
       "phase": "B1_NOW",
       "predicate": "W1-A03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "PH02_DEFER",
       "v_existing": false,
       "v_b0": false,
@@ -1579,7 +1705,7 @@
       "phase": "B1_NOW",
       "predicate": "P03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1591,7 +1717,7 @@
       "phase": "B1_NOW",
       "predicate": "WM1-P03",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1603,7 +1729,7 @@
       "phase": "B1_NOW",
       "predicate": "W1-A04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1615,7 +1741,7 @@
       "phase": "B1_NOW",
       "predicate": "P04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1627,7 +1753,7 @@
       "phase": "B1_NOW",
       "predicate": "WM1-P04",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1639,7 +1765,7 @@
       "phase": "B1_NOW",
       "predicate": "W1-A05",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1651,7 +1777,7 @@
       "phase": "B1_NOW",
       "predicate": "P05",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1663,7 +1789,7 @@
       "phase": "B1_NOW",
       "predicate": "WM1-P05",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1675,7 +1801,7 @@
       "phase": "B1_NOW",
       "predicate": "W1-A06",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
@@ -1687,7 +1813,7 @@
       "phase": "B1_NOW",
       "predicate": "P06",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "PH02_DEFER",
       "v_existing": false,
       "v_b0": false,
@@ -1699,11 +1825,17 @@
       "phase": "B1_NOW",
       "predicate": "WM1-P06",
       "owner": "W1 Case Owner",
-      "entry": "W1/check/run_cases_nf.py",
+      "entry": "B1 acceptance review",
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
       "reason": "remaining B1 active atom"
     }
-  ]
+  ],
+  "entry_correction": {
+    "changed_rows": 88,
+    "basis": "B1/check/b1_ecp_review.py + real B0/B1 entries",
+    "run_cases_nf_on_at2": "SCHEMA_UNSUPPORTED; not used",
+    "rvi_unchanged": true
+  }
 }

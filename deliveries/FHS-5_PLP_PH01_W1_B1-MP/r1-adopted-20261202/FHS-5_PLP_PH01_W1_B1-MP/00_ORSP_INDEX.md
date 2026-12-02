@@ -2,6 +2,9 @@
 
 `FHS5-PLP/PH01/W1/B1-MP` · `r1-adopted-20261202` · `ADOPTED_FOR_B1_CONSTRUCTION`
 
+> **狀態：** B1 合同已採納；`V_existing 3` 與 5-op admission 標 `PROVISIONAL_PENDING_B0_REQUALIFICATION`。
+> B0 因 PH-D03 缺真 principal／ACL，現為 `PARTIAL_SCOPED_GOVERNANCE_HOLD`。若 B0 V_existing 不成立，B1_min 回到 **86**（不改原 131／148 歷史）。
+
 ## 1｜身份
 
 | 欄 | 值 |
@@ -50,7 +53,7 @@ PH02 不是 PASS、不是 N/A；other wave 回原 Owner。
 4. functional SoD — 分離 process＋獨立 assertion，entry `b0_checker`／`b0_consumer`。
 5. `W2-DELTA-01` — READ only，entry `B0/impl/b0_case_consumer.py w2-read`。
 
-`W1-R3-02`／`W1-R3-04` 保持 `NOT_RUN`（predicate not implemented），列 NEXT，不計入首批。
+`W1-R3-02`／`W1-R3-04` 已以 `B1/check/b1_probes.py` 實作並 probe PASS；依 `PENDING_ADMISSION.json` 列 **implemented-pending**，不計入首批 5。
 
 首批 5 ops 中，API-01／R3-01／HOST-01 是 V_existing；B1 的 83 中已准入 SOD 與 W2 READ 兩項。
 其餘 **81** atoms（63 ECP、2 cases、5 ACC、5 FUO、6 WP）仍在本合同，逐 op 另核 entry／preflight／expected；不得以文件採納代替真施工。

@@ -58,10 +58,12 @@
       functional checker 28/28; fresh consumer used; security probe 6/6
 - [x] 5.2 B0-MP r3 adopted contract bound to r6 payload `fcfbc9d5…`;
       `B0MP-ADOPT-20261202-R3`
-- [x] 5.3 B0 acceptance `B0-ACCEPT-20261202-01`, `SCOPED_B0_QUALIFIED`,
-      C/H and external seal
-- [x] 5.4 B1 R/V/I recomputed from adopted scope: 101/100/1, V_B0 14,
-      V_existing 3, I 0, B1_min 83; PH02 28; other-wave 17
-- [x] 5.5 B1-MP r1 adopted; first-batch 5 ops admitted; entry correction
-      `run_cases_nf` -> `b0_case_runner` recorded
-- [ ] 5.6 B1 remaining 78 atoms execution (next round; not B0)
+- [x] 5.3 B0 acceptance issued, then requalified: `B0-REQUAL-20261202-01`
+      sets `PARTIAL_SCOPED_GOVERNANCE_HOLD`; PH-D03 principal/ACL is CR_OPEN
+- [x] 5.4 B1 R/V/I computed: 101/100/1, V_B0 14, V_existing 3 provisional,
+      I 0, B1_min 83 provisional (86 if no V_existing); PH02 28; other-wave 17
+- [x] 5.5 B1-MP r1 adopted; 5-op admission provisional; R3-02/R3-04
+      implemented-pending; entry correction `run_cases_nf` -> `b0_case_runner`
+- [x] 5.6 Governance AsBuilt `GOV-ASBUILT-20261202-01` with PH-D03 preserved
+- [ ] 5.7 B1 remaining 81 atoms execution (next round; not B0)
+- [ ] 5.8 Real distinct principal/ACL environment for B0 requalification
