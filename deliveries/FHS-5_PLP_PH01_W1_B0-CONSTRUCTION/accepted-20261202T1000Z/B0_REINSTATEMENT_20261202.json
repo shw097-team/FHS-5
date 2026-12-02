@@ -21,7 +21,7 @@
     "evidence": "PASS"
   },
   "governance_basis": "Owner-adopted PH-D03 applicability A: non-protected B0 read/draft/isolated reversible test uses real Windows mandatory-integrity + Native sandbox + observer + no-forbidden + recovery; no ACL principal claim. Protected effects still require real distinct principal/ACL and exact grant.",
-  "api01_neg_suite": "API01_NEG_SUITE.json: 17 checks; PASS with one environment SKIP (reparse/junction), not counted as PASS",
+  "api01_neg_suite": "API01_NEG_SUITE.json: 18 checks; all PASS; junction was created and rejected with PATH_OUTSIDE_ROOT",
   "protected_effects": {
     "distinct_principal_required": true,
     "state": "HOLD_OUTSIDE_B0_ACTIVE_SET",

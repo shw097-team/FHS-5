@@ -5,7 +5,7 @@
 - PH-D03：`PH-D03-ADOPT-20261202-01`，適用性 A 正式採納。
 - B0：`SCOPED_B0_QUALIFIED` / `ACCEPTED`（`B0-REINSTATE-20261202-01`）。
 - B0 安全：Medium producer vs Low consumer 的 Windows mandatory-integrity 真邊界；不宣 ACL/principal。
-- API-01：17 項 NEG suite PASS；junction/reparse 為環境 SKIP。
+- API-01：18 項 NEG suite PASS；junction 真建立並被 PATH_OUTSIDE_ROOT 拒。
 - R3-01：W0 PRIMARY 34/36/27/13；stale receipt `AUTHOR_REVIEW_PARTIAL`。
 - HOST-01：served `5a0c…`／readback `a996…`／clause `a91a…`。
 - B1：`B1MP-ADOPT-20261202-R1`；RVI 101/100/1、V_B0 14、V_existing 3、I 0、**B1_min 83**；完整候選 138=83+3+35+17；PH02 35；other-wave 17。

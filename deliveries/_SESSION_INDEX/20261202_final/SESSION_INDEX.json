@@ -34,7 +34,7 @@
   },
   "evidence": [
     "OS_INTEGRITY_PROBE.json: Medium producer read/write/delete; Low consumer read only",
-    "API01_NEG_SUITE.json: 17 checks PASS; junction SKIP_NOT_AVAILABLE",
+    "API01_NEG_SUITE.json: 18 checks PASS; junction rejected PATH_OUTSIDE_ROOT",
     "R3_01_W0_PRIMARY.json: 34/36/27/13",
     "B1/check/b1_preflight.py: final preflight",
     "RVI_RECONCILIATION.json: APPLIED 138/35/17"

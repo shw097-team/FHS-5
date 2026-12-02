@@ -40,7 +40,7 @@
   ],
   "open_findings": [
     "REQ-PHD03-PRINCIPAL: CR_OPEN",
-    "API01-NEG-DEPTH: CLOSED (17/17; reparse/junction SKIP_NOT_AVAILABLE)",
+    "API01-NEG-DEPTH: CLOSED (18/18; junction rejected PATH_OUTSIDE_ROOT)",
     "PORTABLE-PATHS: portable pins added; receipts retain historical absolute paths"
   ],
   "b1": {

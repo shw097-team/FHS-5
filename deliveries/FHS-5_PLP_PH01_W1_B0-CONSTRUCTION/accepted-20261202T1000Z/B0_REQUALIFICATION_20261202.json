@@ -34,7 +34,7 @@
       "id": "API01-NEG-DEPTH",
       "severity": "MEDIUM",
       "state": "CLOSED",
-      "detail": "API-01 positive span/context is real; children=0 is legal for clause 6.3 (no 6.3.x). A 17-check NEG suite now covers path dotdot/ADS/UNC/absolute/backslash/dot-segment, oversize, dup/NaN/invalid UTF-8, heading-only, wrong heading, wrong scope, schema mutation, child-bearing clause and typed exception. Reparse/junction creation was unavailable in the sandbox and is recorded as SKIP_NOT_AVAILABLE, not PASS.",
+      "detail": "API-01 positive span/context is real; children=0 is legal for clause 6.3 (no 6.3.x). An 18-check NEG suite covers path dotdot/ADS/UNC/absolute/backslash/dot-segment, oversize, dup/NaN/invalid UTF-8, heading-only, wrong heading, wrong scope, schema mutation, parent, child-bearing clause, typed exception, and a junction that was created and rejected with PATH_OUTSIDE_ROOT.",
       "evidence": "API01_NEG_SUITE.json"
     },
     {
