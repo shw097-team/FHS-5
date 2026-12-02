@@ -74,6 +74,11 @@
       "sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7"
     },
     {
+      "path": "PUBLISH_RECORD.json",
+      "bytes": 1211,
+      "sha256": "e7fb1abeda55edd66a7e89571f16cb7e9eb5597d22a67f56012e6e8c4ad73c3d"
+    },
+    {
       "path": "R3_ASSETS.json",
       "bytes": 6275,
       "sha256": "fb810e6b801f154353677d1a8f0bd4a90e04fbbd577c25540fe3f93cfa2cdf8c"
@@ -89,9 +94,9 @@
       "sha256": "826febf60853d1be6535d4b26d94b58638bd988da16cb41993f76d4b28e7f882"
     }
   ],
-  "member_count": 17,
-  "evidence_digest": "64b5a23aad6b3ebf8fb06c68e43d92c31f0567b66c6d42963711d192fe4fa87a",
-  "aggregate_digest": "64b5a23aad6b3ebf8fb06c68e43d92c31f0567b66c6d42963711d192fe4fa87a",
+  "member_count": 18,
+  "evidence_digest": "5fe55843b5dfc75af0fb72bf766d0ad6ff8fa2400261c8062caf4f48f536f1e8",
+  "aggregate_digest": "5fe55843b5dfc75af0fb72bf766d0ad6ff8fa2400261c8062caf4f48f536f1e8",
   "independent": false,
   "note": "Functional/process-separated evidence; not an external independent principal."
 }

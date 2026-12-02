@@ -1,0 +1,27 @@
+{
+  "schema": "FHS5.PLP.PublishRecord@2",
+  "branch": "codex/w1-b0-r2-20261201",
+  "commit": "73fbe733735466b233c81aa40ba1edf5aedf74ef",
+  "tree": "4632c30eaa40e676a84a10553c4dd12869587606",
+  "remote_head": "73fbe733735466b233c81aa40ba1edf5aedf74ef",
+  "local_head": "73fbe733735466b233c81aa40ba1edf5aedf74ef",
+  "push_result": "success: 582509f..73fbe73",
+  "force": false,
+  "main_unchanged": "307f88367d4e93ccea66db0f253fff2b995437c4",
+  "remote_readback": {
+    "ls_remote_head": "73fbe733735466b233c81aa40ba1edf5aedf74ef",
+    "tracking_ref": "73fbe733735466b233c81aa40ba1edf5aedf74ef",
+    "files_present": [
+      "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/B0_ACCEPTANCE_RECEIPT.json",
+      "deliveries/FHS-5_PLP_PH01_W1_B0-MP/r3-adopted-20261202/FHS-5_PLP_PH01_W1_B0-MP/04_SOURCE_MANIFEST.json",
+      "deliveries/FHS-5_PLP_PH01_W1_B1-MP/r1-adopted-20261202/FHS-5_PLP_PH01_W1_B1-MP/04_SOURCE_MANIFEST.json"
+    ]
+  },
+  "credential": {
+    "method": "non-persistent credential helper reading the Owner-designated file at call time",
+    "token_printed": false,
+    "token_in_repo": false,
+    "token_in_commit": false
+  },
+  "note": "Branch delivery only; not a Release."
+}
