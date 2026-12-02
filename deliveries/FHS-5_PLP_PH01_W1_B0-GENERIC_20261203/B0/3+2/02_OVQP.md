@@ -14,8 +14,8 @@
 ## B0 acceptance
 
 - candidate: `B0-GENERIC-20261203-01`
-- files: 166
-- aggregate: `a2c4029b8833a4fafe5ceeddd4b76e8c0d1fcd2759f03c3d5475f1aa66c5daa4`
+- files: 152
+- aggregate: `2134dd44199a9a49df18210fdacd6bc00eab54387489470b739c7ab3dfa8815d`
 - status: `SCOPED_B0_QUALIFIED`
 - seal: `B0/SEAL.json` (external; independent=false)
 

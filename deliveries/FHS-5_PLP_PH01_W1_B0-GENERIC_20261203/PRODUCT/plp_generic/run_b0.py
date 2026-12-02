@@ -1066,7 +1066,15 @@ def digest_tree(root: Path) -> list[dict]:
 def step_b0_close(out: Path, summary: dict) -> dict:
     q = out / "b0"
     q.mkdir(parents=True, exist_ok=True)
-    candidate_files = digest_tree(out)
+    # The candidate is the pre-acceptance evidence tree.  Exclude the
+    # post-acceptance B0/B1 files and the final summary/closeout so the
+    # manifest cannot include itself or a later receipt.
+    candidate_files = [
+        row
+        for row in digest_tree(out)
+        if not row["path"].startswith(("b0/", "b1/"))
+        and row["path"] not in ("CLOSEOUT.md", "HANDOFF.md", "summary.json")
+    ]
     candidate = {
         "schema": "FHS5.PLP.B0.Candidate@1",
         "generated_at": "2026-12-03",

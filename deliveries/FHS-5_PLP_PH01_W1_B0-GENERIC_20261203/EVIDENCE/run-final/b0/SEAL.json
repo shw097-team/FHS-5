@@ -5,8 +5,8 @@
   "members": [
     {
       "path": "b0/candidate.json",
-      "bytes": 28696,
-      "sha256": "247f91ec28fb90a230c4a2d59a3d696e95ba4f1fc7148dd25e1ad6aa7997a60f"
+      "bytes": 26547,
+      "sha256": "731098cac02ae5e2f8d6cb854ea517b8478259b6739fe04077429426172e972f"
     },
     {
       "path": "b0/acceptance.json",
@@ -25,7 +25,7 @@
     }
   ],
   "member_count": 4,
-  "aggregate_digest": "bdb1edfc8437a5d5b9921340e96cf9355636082fbd27e7d9622c16caa759b9c0",
+  "aggregate_digest": "82235562e8198f5d311e614dbaeeb2127e88d387b6a239c92044de9664b4a6f3",
   "independent": false,
   "note": "functional/process-separated evidence; not an external independent principal"
 }

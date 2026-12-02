@@ -2,9 +2,9 @@
   "ok": true,
   "schema": "FHS5.PLP.B1.ConsumerReceipt@1",
   "consumer_id": "b1-fresh-consumer",
-  "pid": 30016,
+  "pid": 25552,
   "host": "DESKTOP-57EO414",
-  "readback_at": "2026-12-03T01:06:35+0800",
+  "readback_at": "2026-12-03T01:11:01+0800",
   "checks": {
     "receipt_ok": true,
     "expected_observed": true,
