@@ -102,6 +102,7 @@ def main() -> int:
         "negative_manifest_after": nafter,
         "verdict": "PASS" if (before == after and nbefore != nafter) else "FAIL",
     }
+    shutil.rmtree(base, ignore_errors=True)
     (out / "r3_04.json").write_text(json.dumps(r304, ensure_ascii=False, indent=2) + "\n",
                                     encoding="utf-8")
     print(json.dumps({"r3_02": r302["verdict"], "r3_04": r304["verdict"]},
