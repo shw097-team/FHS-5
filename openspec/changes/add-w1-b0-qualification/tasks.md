@@ -37,10 +37,10 @@
 
 ## 3. Delivery
 
-- [x] 3.1 frozen payload + 77/77 B1 readback
+- [x] 3.1 frozen payload + B1 readback (historical r2 count superseded by 5.1)
 - [x] 3.2 CLOSEOUT / HANDOFF / SEAL / ZIP
 - [x] 3.3 branch push + remote commit/tree readback
-- [x] 3.4 B1 v2 set algebra: 130 atoms, 90 applicable, 75 remaining
+- [x] 3.4 B1 v2 set algebra: historical r5 baseline 130/128/2, remaining 113
 - [x] 3.5 B1 counter-tests: add/invalidate/empty/wrong scope/wrong namespace
 
 ## 4. Acceptance / PH-D / B1 true remaining
@@ -51,3 +51,17 @@
 - [x] 4.4 12 ACC crosswalk (M1 ACC-01..12 vs Z1 A01..06 + CODEX-01..06; no 24 atoms)
 - [ ] 4.5 Case Owner / distinct Checker / Consumer signatures
 - [ ] 4.6 PH-D adoption and B1 A5/A6
+
+## 5. Owner-authorised closeout (2026-12-02)
+
+- [x] 5.1 `OWNER-AUTH-20261202-01` and `PH-D-ADOPT-20261202-01` materialised;
+      functional checker 28/28; fresh consumer used; security probe 6/6
+- [x] 5.2 B0-MP r3 adopted contract bound to r6 payload `fcfbc9d5…`;
+      `B0MP-ADOPT-20261202-R3`
+- [x] 5.3 B0 acceptance `B0-ACCEPT-20261202-01`, `SCOPED_B0_QUALIFIED`,
+      C/H and external seal
+- [x] 5.4 B1 R/V/I recomputed from adopted scope: 101/100/1, V_B0 14,
+      V_existing 3, I 0, B1_min 83; PH02 28; other-wave 17
+- [x] 5.5 B1-MP r1 adopted; first-batch 5 ops admitted; entry correction
+      `run_cases_nf` -> `b0_case_runner` recorded
+- [ ] 5.6 B1 remaining 78 atoms execution (next round; not B0)

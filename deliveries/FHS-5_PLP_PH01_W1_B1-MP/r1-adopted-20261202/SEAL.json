@@ -1,0 +1,52 @@
+{
+  "schema": "FHS5.PLP.Seal@1",
+  "layer": "ADOPTED",
+  "state": "SEALED_BY_LOCAL_PUBLISHER",
+  "members": [
+    {
+      "path": "ADOPTION_RECEIPT.json",
+      "bytes": 2501,
+      "sha256": "fe4f7bcfd40ef7f33ad3e2777a94fb2397410d437da37448bbf6f9c41db68d61"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/00_ORSP_INDEX.md",
+      "bytes": 2873,
+      "sha256": "677c97507ea4a9bfef5bfa5da7c9b354c9687d3f94f9d0f4cca2994fd8934f36"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/01_RECP.md",
+      "bytes": 3253,
+      "sha256": "de3eed7abdb8bc49e5c6c315ebbe9e0a7af8203fe33ecfeb5d334dd6eb7d9ac8"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/02_OVQP.md",
+      "bytes": 2311,
+      "sha256": "b3891e6176087afa63515a021dfdc9b183ddb78f31df60d67ff13892d029cefc"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/03_START_THIN_PROMPT.md",
+      "bytes": 1909,
+      "sha256": "67f5a69166c511c32975ce5da68adc0493c017dd29fe49c801e8ca605704e928"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/04_SOURCE_MANIFEST.json",
+      "bytes": 3033,
+      "sha256": "7e84f8bdf279d8eb5fc4a719f813e3741e046f868738a2ff0e4fe786dc00fd28"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/RVI.json",
+      "bytes": 49866,
+      "sha256": "672fa741c1f5d70599b70f7a521fb4859d0536846e9df325c87c22f0b3d03c91"
+    },
+    {
+      "path": "FIRST_BATCH_ADMISSION.json",
+      "bytes": 4627,
+      "sha256": "59d074902d875a0fcd6f7168e36c6073e2c5b206f742b93bcaaa886171bb8637"
+    }
+  ],
+  "member_count": 8,
+  "evidence_digest": "537f5a1846966a267dbdcd275a0948935ae0d877698faafac823111f8f70cc14",
+  "aggregate_digest": "537f5a1846966a267dbdcd275a0948935ae0d877698faafac823111f8f70cc14",
+  "independent": false,
+  "note": "Functional/process-separated evidence; not an external independent principal."
+}

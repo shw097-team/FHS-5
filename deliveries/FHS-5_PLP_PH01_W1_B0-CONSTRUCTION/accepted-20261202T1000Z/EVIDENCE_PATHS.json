@@ -1,0 +1,19 @@
+{
+  "schema": "FHS5.PLP.EvidencePaths@1",
+  "note": "Original receipts keep their execution-time absolute paths; these repo-relative copies are the durable delivery paths.",
+  "paths": {
+    "checker": "CHECKER_RECEIPT.json",
+    "consumer": "CONSUMER_RECEIPT.json",
+    "security": "SECURITY_PROBE.json",
+    "case_owner": "CASE_OWNER_REVIEW.json",
+    "b1_readback": "B1_READBACK.json",
+    "case_runner": "CASE_RUNNER_SUMMARY.json",
+    "api01_context": "API01_CONTEXT.md",
+    "api01_clause": "API01_CLAUSE.json",
+    "r3_assets": "R3_ASSETS.json",
+    "host01_consume": "HOST01_CONSUME.json",
+    "host01_readback": "HOST01_READBACK.md",
+    "w2_read": "W2_READ.json"
+  },
+  "host01_readback_sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7"
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "FHS5.PLP.PhdAdoption@1",
+  "decision_id": "PH-D-ADOPT-20261202-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "issuer": "Human Owner (single-owner model)",
+  "decision_time": "2026-12-02 Asia/Taipei",
+  "base_register": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/acceptance-20261202/PH_D_REGISTER.json",
+  "items": [
+    {
+      "decision_id": "PH-D01",
+      "disposition": "ADOPTED_LIMITED",
+      "original_ids": [
+        "W1-CODEX-06",
+        "W1-ACC-09",
+        "W1-HERMES-01",
+        "OPS-CON-01",
+        "OPS-CON-03",
+        "OPS-POST-04",
+        "HOST-CHILD-01..09",
+        "W4 non-essential other-Host fit"
+      ],
+      "affected": [
+        "B1-W1-HOST 23 atoms -> PH02",
+        "B1-W1-CASES HERMES-01 -> PH02",
+        "B1-W1-ECP OPS-CON-01/03 -> PH02",
+        "B1-W1-ACC A03 and B1-W1-FUO P06 -> PH02"
+      ],
+      "preserved": [
+        "CODEX seven stages and real child",
+        "per-Host real legal position and recovery",
+        "W1-CODEX-01..05 necessary slice"
+      ],
+      "ph02_restore": "Real Host entry, per-stage raw, consumer, Host Owner acceptance",
+      "rollback": "Restore the original other-Host atoms to the active set",
+      "state": "ADOPTED"
+    },
+    {
+      "decision_id": "PH-D02",
+      "disposition": "ADOPTED_LIMITED",
+      "original_ids": [
+        "N00 NF02",
+        "W4-CODEX-01/02 necessary slice",
+        "non-essential full 22/36/50/39/96/192/485/1011 carrier"
+      ],
+      "affected": [
+        "non-essential full FHS/3LM carrier only"
+      ],
+      "preserved": [
+        "Generic E2E",
+        "original necessary FHS slice",
+        "real profile/source/reader/case/owner"
+      ],
+      "ph02_restore": "Real profile, source/reader/WO/Case/Owner, license/tool fit",
+      "rollback": "Restore the original full carrier requirement",
+      "state": "ADOPTED"
+    },
+    {
+      "decision_id": "PH-D04",
+      "disposition": "ADOPTED_LIMITED",
+      "original_ids": [
+        "T07 Legacy half",
+        "T24 485 half",
+        "non-essential FHS/3LM/SBL/HGK/Fabric/PIPD/Registry/Reader expansion"
+      ],
+      "affected": [
+        "non-essential Legacy/Fabric/SBL/HGK/PIPD/Registry/Reader expansion"
+      ],
+      "preserved": [
+        "T07/T24 existing exact defer",
+        "necessary core and FHS interface",
+        "real equivalent replacement before removal"
+      ],
+      "ph02_restore": "Named need, source/meaning, external consumer, version/license, security and fit",
+      "rollback": "Restore the original legacy/registry/reader obligation",
+      "state": "ADOPTED"
+    },
+    {
+      "decision_id": "PH-D07",
+      "disposition": "ADOPTED_LIMITED",
+      "original_ids": [
+        "Batch 3+2 / Wave-MP six files preserved",
+        "original product six files preserved",
+        "15-file projection",
+        "full dual ABI sync",
+        "S5"
+      ],
+      "affected": [
+        "B1-W1-PROJ S5-switch -> S5 other wave",
+        "15-file projection and full dual ABI -> PH02"
+      ],
+      "preserved": [
+        "C5 parity and LastGood rollback",
+        "necessary consumer",
+        "no second canonical"
+      ],
+      "ph02_restore": "Real external consumer, Owner exact scope, parity, rollback",
+      "rollback": "Restore the original projection/ABI obligation",
+      "state": "ADOPTED"
+    }
+  ],
+  "not_adopted": [
+    {"decision_id": "PH-D03", "reason": "necessary security/SoD retained"},
+    {"decision_id": "PH-D05", "reason": "W2 true effects need an ISSUED grant"},
+    {"decision_id": "PH-D06", "reason": "external Release remains Owner/Publisher"},
+    {"decision_id": "PH-D08", "reason": "PC10/DMP remains in force"}
+  ],
+  "effect": "Supersedes only the named affected scope. PH02 is not PASS and not N/A; original IDs, recovery and rollback are preserved."
+}

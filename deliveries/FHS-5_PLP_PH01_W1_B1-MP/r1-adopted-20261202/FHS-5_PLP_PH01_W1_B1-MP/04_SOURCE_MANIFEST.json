@@ -1,0 +1,70 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B1MP.SourceManifest@2",
+  "revision": "r1-adopted-20261202",
+  "state": "ADOPTED_FOR_B1_CONSTRUCTION",
+  "adoption_id": "B1MP-ADOPT-20261202-R1",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "ph_d_ref": "PH-D-ADOPT-20261202-01",
+  "b0_ref": {
+    "revision": "r3-adopted-20261202",
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "commit": "e915c72f19763b5104193e96e4b7c576d0ab2265",
+    "acceptance": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/B0_ACCEPTANCE_RECEIPT.json",
+    "qualification": "SCOPED_B0_QUALIFIED"
+  },
+  "supersedes": {
+    "revision": "candidate-20261201",
+    "aggregate_digest": "df5459780de3394fc2ce87dd5056e13ac94578e0c9d5d6631b24c7077bab1abe",
+    "correction": "correction-20261202/B1_RECEIPT_RECONCILIATION.json",
+    "note": "The old 146/144 declaration and the old 131 live minimum are retained only as historical regression."
+  },
+  "pack_files": [
+    {"path": "00_ORSP_INDEX.md", "bytes": 2873, "sha256": "677c97507ea4a9bfef5bfa5da7c9b354c9687d3f94f9d0f4cca2994fd8934f36"},
+    {"path": "01_RECP.md", "bytes": 3253, "sha256": "de3eed7abdb8bc49e5c6c315ebbe9e0a7af8203fe33ecfeb5d334dd6eb7d9ac8"},
+    {"path": "02_OVQP.md", "bytes": 2311, "sha256": "b3891e6176087afa63515a021dfdc9b183ddb78f31df60d67ff13892d029cefc"},
+    {"path": "03_START_THIN_PROMPT.md", "bytes": 1909, "sha256": "67f5a69166c511c32975ce5da68adc0493c017dd29fe49c801e8ca605704e928"},
+    {"path": "RVI.json", "bytes": 49866, "sha256": "672fa741c1f5d70599b70f7a521fb4859d0536846e9df325c87c22f0b3d03c91"}
+  ],
+  "rvi": {
+    "r_total": 101,
+    "applicable": 100,
+    "reasoned_na": ["HOST:CODEX:Installed"],
+    "v_b0_identities": 15,
+    "v_b0_applicable": 14,
+    "v_existing": 3,
+    "v_existing_ids": ["W1-CASE:W1-API-01", "W1-CASE:W1-R3-01", "W1-CASE:W1-HOST-01"],
+    "i": 0,
+    "b1_min": 83,
+    "phase": {"B1_NOW": 83, "B1_LATER": 0},
+    "ph02": 28,
+    "other_wave": 17
+  },
+  "frozen_sources": {
+    "z1_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "z2_manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+    "oracle_executable": false,
+    "oracle_state": "PLANNED_NOT_EXECUTED"
+  },
+  "first_batch": {
+    "count": 5,
+    "ops": ["W1-API-01", "W1-R3-01", "W1-HOST-01", "functional-SoD", "W2-DELTA-01-READ"],
+    "admission": "FIRST_BATCH_ADMISSION.json",
+    "excluded": ["W2 protected effect", "S5", "W3/W4", "Release", "R3-02/R3-04 (NOT_RUN)", "63 ECP unbound"]
+  },
+  "entry_corrections": {
+    "run_cases_nf_on_at2": "SCHEMA_UNSUPPORTED; not a valid B1 entry",
+    "cases_entry": "B0/impl/b0_case_runner.py",
+    "host_23": "PH02",
+    "w2_effect_10": "W2 other wave"
+  },
+  "limits": [
+    "No W1 full wave",
+    "No PH01 MVP completion",
+    "No other Host PASS",
+    "No W2 protected effect",
+    "No S5",
+    "No W3/W4 or Release",
+    "No external independent acceptance"
+  ],
+  "self_hash": "EXTERNAL_RECORD_ONLY"
+}

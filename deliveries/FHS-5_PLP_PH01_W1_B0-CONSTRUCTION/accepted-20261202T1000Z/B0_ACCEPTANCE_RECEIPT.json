@@ -1,0 +1,76 @@
+{
+  "schema": "FHS5.PLP.B0.AcceptanceReceipt@2",
+  "receipt_id": "B0-ACCEPT-20261202-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "ph_d_ref": "PH-D-ADOPT-20261202-01",
+  "b0mp_ref": "B0MP-ADOPT-20261202-R3",
+  "candidate": {
+    "final": "r6-final-20261202T0355Z",
+    "commit": "e915c72f19763b5104193e96e4b7c576d0ab2265",
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "payload_members": 68
+  },
+  "status": "ACCEPTED",
+  "qualification": "SCOPED_B0_QUALIFIED",
+  "dimensions": {
+    "outcome": {
+      "verdict": "PASS",
+      "evidence": "fresh consumer used four APIs, rendered context 130,603 B / 8b47c371…, W2 READ effect_applied=false"
+    },
+    "requirements": {
+      "verdict": "PASS",
+      "evidence": "adopted active C1-C8; PH02 28 atoms do not flow back; original IDs preserved"
+    },
+    "implementation": {
+      "verdict": "PASS",
+      "evidence": "callable four APIs; span 321-335; three identities; seven CODEX stages; 6 typed child negatives; parity/rollback reused"
+    },
+    "governance": {
+      "verdict": "PASS_BOUNDED",
+      "evidence": "Owner authority; scope W1-NF-01; no forbidden effect; OS share-mode exclusion; ACL principal isolation NOT claimed"
+    },
+    "evidence": {
+      "verdict": "PASS",
+      "evidence": "same candidate; exact pins; checker 28/28; consumer; security 6/6; C/H; LastGood"
+    }
+  },
+  "realizations": {
+    "W1-API-01": "PASS (four APIs, full clause/span/parent/children=0/NEG=8/Exception=1, three identities, zero write)",
+    "W1-R3-01": "PASS (5 files / 26 assets / 13 cases / 13 WOs, every hash match)",
+    "W1-HOST-01": "PASS (seven stages, fresh consume, served 5a0c8c73…, consumed/readback a99612b0…, readback_at present)"
+  },
+  "roles": {
+    "case_owner": "functional-case-owner-process-20261202T1",
+    "checker": "functional-checker-process-20261202T1",
+    "consumer": "functional-consumer-20261202T1",
+    "owner": "Human Owner (single-owner model)"
+  },
+  "signatures": {
+    "case_owner": "FUNCTIONAL_ROLE_ACCEPTED",
+    "checker": "CHECKER_PASS_28_OF_28",
+    "consumer": "CONSUMER_USED",
+    "owner": "OWNER_ACCEPTED_2026-12-02_DIRECT_MESSAGE"
+  },
+  "independence_statement": "Checker and consumer are process-separated functional roles, not distinct human principals. No external independent acceptance is claimed.",
+  "conditions": [
+    "Same frozen r6 candidate and exact payload pin",
+    "Original Oracle executable=false preserved",
+    "PH-D01/02/04/07 adopted scope; PH02 not PASS and not N/A",
+    "No observed-to-expected rewrite",
+    "No secret in R, repo, logs or receipts"
+  ],
+  "not_claimed": [
+    "W1 full wave",
+    "PH01 MVP completion",
+    "other Host PASS",
+    "W2 protected effect",
+    "S5 canonical switch",
+    "W3/W4 or Release",
+    "external independent acceptance"
+  ],
+  "reasoned_na": [
+    "HOST:CODEX:Installed (REASONED_NA_NATIVE_ENTRY; not a PASS)",
+    "W0MP-H01/H02/H03/H08 historical non-dependency (original W0 account; not N/A)"
+  ],
+  "rollback": "Withdraw this receipt; r6 returns to PARTIAL_SCOPED; all history remains immutable."
+}

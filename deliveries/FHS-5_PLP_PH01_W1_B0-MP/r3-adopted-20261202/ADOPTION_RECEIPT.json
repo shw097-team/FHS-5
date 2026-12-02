@@ -1,0 +1,56 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B0MP.AdoptionReceipt@2",
+  "receipt_id": "B0MP-ADOPT-20261202-R3",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "phase": "PH01",
+  "wave": "W1",
+  "batch": "B0",
+  "revision": "r3-adopted-20261202",
+  "decision_source": "Human Owner direct message in this session, 2026-12-02, confirming OWNER-AUTH-20261202-01 and PH-D-ADOPT-20261202-01 and authorising B0 acceptance, B0-MP r3, B1-MP r1 and first-batch per-op admission",
+  "decision_time": "2026-12-02 Asia/Taipei",
+  "adoption_state": "ADOPTED_PRIMARY_FOR_B0_CLOSEOUT",
+  "scope_grant": [
+    "B0 document contract primary use",
+    "B0 closeout and acceptance",
+    "B1 contract preparation and first-batch admission reference"
+  ],
+  "not_granted": [
+    "W1 full wave",
+    "PH01 MVP completion",
+    "other Host PASS",
+    "W2 protected effect",
+    "S5 canonical switch",
+    "W3/W4 or Release",
+    "external independent acceptance"
+  ],
+  "supersedes": {
+    "revision": "r2-adopted-20261130",
+    "adoption_id": "B0MP-ADOPT-20261130-R2",
+    "source_manifest_sha256": "d4b62b16bc2dded2dadaf2028376c90727e00a479d2ce545beb2d23f2d418fdd"
+  },
+  "pack": {
+    "path": "deliveries/FHS-5_PLP_PH01_W1_B0-MP/r3-adopted-20261202/FHS-5_PLP_PH01_W1_B0-MP",
+    "files": [
+      {"path": "00_ORSP_INDEX.md", "bytes": 4342, "sha256": "fc1402dcbe210d5ed9756d22ce48402b608e2ea7ec3ab07040d461404c95249f"},
+      {"path": "01_RECP.md", "bytes": 3966, "sha256": "0af1e1eef666bb8a215e6f7cb363049d37884cf5e0e05f4571ee6395e8016790"},
+      {"path": "02_OVQP.md", "bytes": 3718, "sha256": "09896fc4b847e80aa21961fce1585c2f19076cc44d179764b52a6b36ab1350f1"},
+      {"path": "03_START_THIN_PROMPT.md", "bytes": 1948, "sha256": "8fccbfa38c1d811b027562389427f63e789e904c74ade5549bcec14714f1a0aa"},
+      {"path": "04_SOURCE_MANIFEST.json", "bytes": 4944, "sha256": "ba45b52a2d6c6697e7c9d0f4bc0f2c9d6886b3b5ca7757797315e88303617192"}
+    ]
+  },
+  "verification": {
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "payload_members": 68,
+    "checker": "28/28 PASS",
+    "consumer": "CONSUMER_USED; context 8b47c371…; host consumed a99612b0…",
+    "security": "6/6 controls; ACL not claimed; OS share-mode exclusion",
+    "case_runner": "8 PASS / 2 REALIZATION_PASS / 0 FAIL / 4 NOT_RUN",
+    "b1_readback": "verified=true; remaining 113; V_B0 15; 8/8 counter-tests"
+  },
+  "publisher": {
+    "kind": "local CODEX Publisher under DMP 4.3",
+    "remote": "PENDING_PUSH"
+  },
+  "rollback": "Revert this adoption id; keep r2 and r6 immutable; B0 remains PARTIAL_SCOPED until a new accepted revision."
+}

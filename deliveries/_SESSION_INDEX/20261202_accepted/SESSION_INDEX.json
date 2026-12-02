@@ -1,0 +1,54 @@
+{
+  "schema": "FHS5.Session.Index@2",
+  "audited_at": "2026-12-02",
+  "repo": {
+    "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
+    "branch": "codex/w1-b0-r2-20261201",
+    "previous_head": "582509f273f2bbc678cb383430f3c363d65fc057"
+  },
+  "authority": {
+    "owner_authority": "OWNER-AUTH-20261202-01",
+    "ph_d_adoption": "PH-D-ADOPT-20261202-01",
+    "b0_mp": "B0MP-ADOPT-20261202-R3",
+    "b0_acceptance": "B0-ACCEPT-20261202-01",
+    "b1_mp": "B1MP-ADOPT-20261202-R1"
+  },
+  "layers": {
+    "PRIMARY_ADOPTED": [
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B0-MP/r3-adopted-20261202", "state": "ADOPTED_PRIMARY_FOR_B0_CLOSEOUT"},
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B1-MP/r1-adopted-20261202", "state": "ADOPTED_FOR_B1_CONSTRUCTION"}
+    ],
+    "ACCEPTED": [
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z", "state": "SCOPED_B0_QUALIFIED"}
+    ],
+    "HISTORICAL": [
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/r6-final-20261202T0355Z", "state": "PARTIAL_SCOPED_HISTORY"},
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B0-MP/r2-adopted-20261130", "state": "ADOPTED_BASE_ON_MAIN"}
+    ],
+    "CANDIDATE_SUPERSEDED": [
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B1-MP/candidate-20261201", "state": "SUPERSEDED_BY_R1"}
+    ]
+  },
+  "b0": {
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "members": 68,
+    "checker": "28/28",
+    "qualification": "SCOPED_B0_QUALIFIED"
+  },
+  "b1": {
+    "rvi": "101/100/1; V_B0 14; V_existing 3; I 0; B1_min 83",
+    "ph02": 28,
+    "other_wave": 17,
+    "first_batch": 5,
+    "remaining_atoms": 78
+  },
+  "not_claimed": [
+    "W1 full wave",
+    "PH01 MVP completion",
+    "other Host PASS",
+    "W2 protected effect",
+    "S5",
+    "W3/W4 or Release",
+    "external independent acceptance"
+  ]
+}

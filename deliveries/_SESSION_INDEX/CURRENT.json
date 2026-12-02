@@ -1,10 +1,10 @@
 {
   "schema": "FHS5.Session.Current@1",
-  "current": "20261202_r6",
-  "live_head_source": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\_session_20261202\\PUBLISH_RECORD.json",
+  "current": "20261202_accepted",
+  "live_head_source": "deliveries/_SESSION_INDEX/20261202_accepted/SESSION_INDEX.json",
   "read_first": [
-    "deliveries/_SESSION_INDEX/20261202_r6/SESSION_HANDOFF.md",
-    "deliveries/_SESSION_INDEX/20261202_r6/SESSION_INDEX.json",
-    "deliveries/_SESSION_INDEX/20261202_r6/HYGIENE_AUDIT.json"
+    "deliveries/_SESSION_INDEX/20261202_accepted/SESSION_HANDOFF.md",
+    "deliveries/_SESSION_INDEX/20261202_accepted/SESSION_INDEX.json",
+    "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/HANDOFF.md"
   ]
 }

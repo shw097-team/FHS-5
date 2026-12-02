@@ -1,0 +1,53 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B1MP.AdoptionReceipt@1",
+  "receipt_id": "B1MP-ADOPT-20261202-R1",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "phase": "PH01",
+  "wave": "W1",
+  "batch": "B1",
+  "revision": "r1-adopted-20261202",
+  "decision_source": "Human Owner direct message 2026-12-02 confirming OWNER-AUTH-20261202-01 and authorising B1-MP r1 and first-batch per-op admission",
+  "decision_time": "2026-12-02 Asia/Taipei",
+  "adoption_state": "ADOPTED_FOR_B1_CONSTRUCTION",
+  "scope_grant": [
+    "B1 contract primary use",
+    "first-batch per-op admission (5 ops)",
+    "remaining 83 atoms may be prepared but not claimed complete"
+  ],
+  "not_granted": [
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release",
+    "W1 full wave",
+    "external independent acceptance",
+    "blanket admission of 63 unbound ECP atoms"
+  ],
+  "supersedes": {
+    "revision": "candidate-20261201",
+    "aggregate_digest": "df5459780de3394fc2ce87dd5056e13ac94578e0c9d5d6631b24c7077bab1abe"
+  },
+  "pack": {
+    "path": "deliveries/FHS-5_PLP_PH01_W1_B1-MP/r1-adopted-20261202/FHS-5_PLP_PH01_W1_B1-MP",
+    "files": [
+      {"path": "00_ORSP_INDEX.md", "bytes": 2873, "sha256": "677c97507ea4a9bfef5bfa5da7c9b354c9687d3f94f9d0f4cca2994fd8934f36"},
+      {"path": "01_RECP.md", "bytes": 3253, "sha256": "de3eed7abdb8bc49e5c6c315ebbe9e0a7af8203fe33ecfeb5d334dd6eb7d9ac8"},
+      {"path": "02_OVQP.md", "bytes": 2311, "sha256": "b3891e6176087afa63515a021dfdc9b183ddb78f31df60d67ff13892d029cefc"},
+      {"path": "03_START_THIN_PROMPT.md", "bytes": 1909, "sha256": "67f5a69166c511c32975ce5da68adc0493c017dd29fe49c801e8ca605704e928"},
+      {"path": "RVI.json", "bytes": 49866, "sha256": "672fa741c1f5d70599b70f7a521fb4859d0536846e9df325c87c22f0b3d03c91"},
+      {"path": "04_SOURCE_MANIFEST.json", "bytes": 3033, "sha256": "7e84f8bdf279d8eb5fc4a719f813e3741e046f868738a2ff0e4fe786dc00fd28"}
+    ]
+  },
+  "verification": {
+    "rvi": "101 total / 100 applicable / 1 N/A / V_B0 14 / V_existing 3 / I 0 / B1_min 83",
+    "first_batch": "5 ops admitted with real entries and B0 accepted evidence",
+    "entry_defect": "W1/check/run_cases_nf.py rejects @2 with SCHEMA_UNSUPPORTED; corrected to B0/impl/b0_case_runner.py for cases",
+    "unbound": "63 ECP and R3-02/R3-04 remain not admitted"
+  },
+  "publisher": {
+    "kind": "local CODEX Publisher under DMP 4.3",
+    "remote": "PENDING_PUSH"
+  },
+  "rollback": "Revert this adoption; B1 returns to candidate-20261201; B0 acceptance is unaffected."
+}

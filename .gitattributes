@@ -22,4 +22,7 @@ G3_20261127/** -text
 G3_CURRENT.json -text
 B0/** -text
 deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/** -text
+deliveries/FHS-5_PLP_PH01_W1_B0-MP/** -text
+deliveries/FHS-5_PLP_PH01_W1_B1-MP/** -text
+deliveries/_SESSION_INDEX/** -text
 openspec/changes/add-w1-b0-qualification/** -text

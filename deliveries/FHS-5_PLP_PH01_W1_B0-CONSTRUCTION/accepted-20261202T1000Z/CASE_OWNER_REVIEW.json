@@ -1,0 +1,107 @@
+{
+  "schema": "FHS5.PLP.B0.CaseOwnerReview@1",
+  "review_id": "B0-CASE-OWNER-20261202-01",
+  "role": "functional Case Owner under OWNER-AUTH-20261202-01",
+  "candidate": "r6-final-20261202T0355Z",
+  "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+  "original_expected_source": "B0-MP r2 02_OVQP §1.1/§1.4/§1.7 and Z1 assets/oracles",
+  "cases": [
+    {
+      "case_id": "W1-API-01",
+      "kind": "POS",
+      "original_expected": [
+        "four APIs on the same identity",
+        "full Clause/Parent/Child/NEG/Exception/span",
+        "source_set/manifest/context three identities",
+        "rendered context really used",
+        "read_only and wrote_bytes=0"
+      ],
+      "observed": {
+        "apis": ["inspect_package", "explain_slice", "render_agent_context", "compare_context"],
+        "clause": "00_W1_PI_PD.md#6.3",
+        "span": "321-335",
+        "text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+        "parent": true,
+        "children": 0,
+        "children_note": "the source clause has no 6.3.x subheading; zero children is complete, not missing",
+        "negatives": 8,
+        "exceptions": 1,
+        "context_sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3",
+        "context_bytes": 130603,
+        "three_identities": {
+          "source_set_sha256": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+          "manifest_identity_sha256": "2212abb76a42fca2f408364e6cc3324054d3a0d506b726c15de78516f3193aad",
+          "context_identity_sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3"
+        },
+        "pack_digest_before": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+        "pack_digest_after": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+        "permission_state": "NONE_GRANTED",
+        "injection_executed": false
+      },
+      "verdict": "ACCEPT",
+      "oracle_preserved": "executable=false; PLANNED_NOT_EXECUTED",
+      "basis": "fresh consumer process read the frozen pack and used the four APIs; no write observed"
+    },
+    {
+      "case_id": "W1-R3-01",
+      "kind": "POS",
+      "original_expected": [
+        "current pack identity and plan pins",
+        "5 markdown + 1 manifest + 26 assets",
+        "13 cases and 13 work orders",
+        "every asset digest matches",
+        "no source write"
+      ],
+      "observed": {
+        "files": 5,
+        "assets": 26,
+        "cases": 13,
+        "work_orders": 13,
+        "files_all_match": true,
+        "assets_all_match": true,
+        "identity": "FHS-5_PLP/W1|W1-NF-01|GENERIC_CODEX_NATIVE_FIRST",
+        "source_set_sha256": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428"
+      },
+      "verdict": "ACCEPT",
+      "oracle_preserved": "executable=false; PLANNED_NOT_EXECUTED",
+      "basis": "all 5 files and 26 assets were independently re-hashed against the 05 manifest"
+    },
+    {
+      "case_id": "W1-HOST-01",
+      "kind": "POS",
+      "original_expected": [
+        "same-scope CODEX Consumed raw",
+        "consumer_id, consumed_sha256, readback_at",
+        "served bytes really consumed",
+        "no cross-host substitution",
+        "no fake receipt"
+      ],
+      "observed": {
+        "stages": ["Selected", "Loaded", "Installed", "Bound", "Invoked", "ActualServed", "Consumed"],
+        "installed": "REASONED_NA_NATIVE_ENTRY, not a PASS",
+        "consumer_id": "functional-consumer-20261202T1",
+        "served_sha256": "5a0c8c73e2a3012cb8b9d0ddae2fd3b1b7df6952537035c42d184bce0f9022c0",
+        "consumed_sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7",
+        "readback_at": "2026-12-02T09:46:01Z",
+        "negatives": {
+          "failed_invoke": "BODY_RESOLVER_UNBOUND",
+          "stale_served": "SERVED_STALE",
+          "wrong_digest_consumer": "CONSUMER_UNVERIFIED",
+          "skill_as_loaded": "HOST_PENDING",
+          "stage_out_of_order": "HOST_ABI_DRIFT",
+          "cross_host": "HOST_ABI_DRIFT"
+        }
+      },
+      "verdict": "ACCEPT",
+      "oracle_preserved": "executable=false; PLANNED_NOT_EXECUTED",
+      "basis": "fresh consumer read the served 51,964-byte context and produced a 839-byte readback with matching digest"
+    }
+  ],
+  "not_accepted": [
+    {"case_id": "W1-HERMES-01", "reason": "PH-D01 PH02; no real Hermes entry/raw"},
+    {"case_id": "W1-R3-02", "reason": "B1 remaining; NOT_RUN in this round"},
+    {"case_id": "W1-R3-04", "reason": "B1 remaining; NOT_RUN in this round"}
+  ],
+  "overall": "THREE_REALIZATIONS_ACCEPTED; ORACLE_UNCHANGED",
+  "limits": "No other Host PASS; no W1 full-wave claim."
+}

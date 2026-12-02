@@ -1,0 +1,97 @@
+{
+  "schema": "FHS5.PLP.Seal@1",
+  "layer": "ACCEPTED",
+  "state": "SEALED_BY_LOCAL_PUBLISHER",
+  "members": [
+    {
+      "path": "API01_CLAUSE.json",
+      "bytes": 3390,
+      "sha256": "751ca75e3c85972bff0f2c8209808a138ee8dfe0c578fcbabf5d9be56e122622"
+    },
+    {
+      "path": "API01_CONTEXT.md",
+      "bytes": 130603,
+      "sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3"
+    },
+    {
+      "path": "B0_ACCEPTANCE_RECEIPT.json",
+      "bytes": 3133,
+      "sha256": "f60e4bb92cc29771d0a082f400bfb2d6c956330cdf84a3f9eb46ed91ec8391bd"
+    },
+    {
+      "path": "B1_READBACK.json",
+      "bytes": 82925,
+      "sha256": "d5bed339df250229010e93255269f61c7f6fbf67fadf290aad28c282698d1f2f"
+    },
+    {
+      "path": "CASE_OWNER_REVIEW.json",
+      "bytes": 4726,
+      "sha256": "534b4fd30302af85e19afa671b9ef7263645336a64d59e4dfeebcf1f682fc659"
+    },
+    {
+      "path": "CASE_RUNNER_SUMMARY.json",
+      "bytes": 31631,
+      "sha256": "2bee275c21ad93633ecada29cbcdfe09b892425e4cf8efe9ff79bd0d2a8ab127"
+    },
+    {
+      "path": "CHECKER_RECEIPT.json",
+      "bytes": 8142,
+      "sha256": "780ee0dfe905c25c2bf13a8cdf522b15dc370bce834e23ad0700f5eaa05b72b7"
+    },
+    {
+      "path": "CLOSEOUT.md",
+      "bytes": 1589,
+      "sha256": "a7c0683777390196eedf2087101f066466dcc62a416c4fbc3d2d33ba6a7adcdb"
+    },
+    {
+      "path": "CONSUMER_RECEIPT.json",
+      "bytes": 4918,
+      "sha256": "11fdda105b36ab828077a5fa15726a90b3617832faca8bd0f6412dabc3865550"
+    },
+    {
+      "path": "C_H.json",
+      "bytes": 5144,
+      "sha256": "71b396565a61835a703fa2128244db1a3cc566e34eebce817a334faad320fac6"
+    },
+    {
+      "path": "EVIDENCE_PATHS.json",
+      "bytes": 775,
+      "sha256": "766f090718d5e1a31651f77d010f321d7f1d2fe7aded0314a2ed1a83832ba600"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 1756,
+      "sha256": "0a5fe7238d940b23b6332fcc8c4054375101ba0bf6f12611378871e9d8dfb3e5"
+    },
+    {
+      "path": "HOST01_CONSUME.json",
+      "bytes": 2703,
+      "sha256": "b79c1cf4c41509e1a3f97a0b0bca3ac687ee626bc49a966cddbe6ac30bb822e4"
+    },
+    {
+      "path": "HOST01_READBACK.md",
+      "bytes": 839,
+      "sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7"
+    },
+    {
+      "path": "R3_ASSETS.json",
+      "bytes": 6275,
+      "sha256": "fb810e6b801f154353677d1a8f0bd4a90e04fbbd577c25540fe3f93cfa2cdf8c"
+    },
+    {
+      "path": "SECURITY_PROBE.json",
+      "bytes": 1609,
+      "sha256": "b6a440a04a5879f0cbef5c8436eee69aaad1bb46a8e662b2be20e8c5f9df5dd2"
+    },
+    {
+      "path": "W2_READ.json",
+      "bytes": 1883,
+      "sha256": "826febf60853d1be6535d4b26d94b58638bd988da16cb41993f76d4b28e7f882"
+    }
+  ],
+  "member_count": 17,
+  "evidence_digest": "64b5a23aad6b3ebf8fb06c68e43d92c31f0567b66c6d42963711d192fe4fa87a",
+  "aggregate_digest": "64b5a23aad6b3ebf8fb06c68e43d92c31f0567b66c6d42963711d192fe4fa87a",
+  "independent": false,
+  "note": "Functional/process-separated evidence; not an external independent principal."
+}

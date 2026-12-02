@@ -207,18 +207,25 @@ fixture shapes alone.
 - **THEN** the receipt reports `effect_applied=false`, typed missing periods
   and no PARK claim
 
-### Requirement: B0 stage closeout is not acceptance
+### Requirement: B0 acceptance requires owner-authorized functional evidence
 
-The B0 closeout receipt SHALL separate PASS, REALIZATION_PASS, REASONED_NA and
-NotCovered, SHALL remain `PARTIAL_SCOPED` while the distinct Case Owner /
-Checker / Consumer signatures are absent, and SHALL NOT self-sign
-`SCOPED_B0_QUALIFIED`.
+The B0 closeout SHALL separate PASS, REALIZATION_PASS, REASONED_NA and
+NotCovered. It SHALL remain `PARTIAL_SCOPED` until owner-authorized functional
+Case Owner / Checker / Consumer evidence and an acceptance receipt exist, and
+SHALL NOT self-sign `SCOPED_B0_QUALIFIED`.
 
-#### Scenario: unsigned acceptance
+#### Scenario: evidence without acceptance
 
 - **WHEN** only the producer principal is available
 - **THEN** the receipt is `NOT_ADMITTED`, the signature block is empty, and
   `SCOPED_B0_QUALIFIED` is not claimed
+
+#### Scenario: delegated functional acceptance
+
+- **WHEN** the Owner has adopted the functional-role delegation and the
+  process-separated checker, fresh consumer and Case Owner evidence all pass
+- **THEN** the acceptance receipt may be `ACCEPTED` with `SCOPED_B0_QUALIFIED`,
+  and SHALL record the delegation reference and the non-human-principal limit
 
 ### Requirement: PH-D register is not adoption
 
@@ -231,23 +238,32 @@ defer necessary security, true effects, release or PC10/DMP.
 - **WHEN** the Owner has not adopted a PH-D item
 - **THEN** the item remains `DEFER_CANDIDATE`, not N/A and not adopted
 
-### Requirement: B1 true remaining from union R
+### Requirement: B1 R/V/I from adopted scope
 
 The B1 receipt SHALL compute `B1_min=(R_required−V_existing−V_B0)∪I` from the
-union R SHALL record 148 total / 146 applicable / 2 N/A / V_B0 15 / I 0 /
-B1_min 131, and SHALL prove that the candidate's 131 rows equal that true set.
-The r5 113 SHALL remain a B0 historical baseline, not the B1 minimum.
+adopted scope, not from a fixed count. The live receipt SHALL record the
+adopted PH-D01/02/04/07 result and route deferred atoms to PH02 or their
+original wave.
 
-#### Scenario: candidate rows equal true minimum
+#### Scenario: adopted scope changes R
 
-- **WHEN** the candidate's 131 rows are compared with `(R_applicable − V_B0)`
-- **THEN** the sets are equal with no missing or extra atom
+- **WHEN** PH-D01/02/04/07 defer non-essential other-Host, Legacy/FHS carrier,
+  projection and S5 atoms
+- **THEN** those atoms leave the live R and are recorded as PH02 or other-wave,
+  not as PASS and not as N/A
 
-#### Scenario: declared 146/144
+#### Scenario: live receipt after adoption
 
-- **WHEN** the candidate declares 146 total / 144 applicable
-- **THEN** the receipt records the corrected 148/146 (or 146/146 when N/A is
-  outside R) and does not repeat the double subtraction
+- **WHEN** the 2026-12-02 adoption is applied
+- **THEN** the live receipt records 101 total / 100 applicable / 1 N/A /
+  15 V_B0 identities (14 applicable) / 3 V_existing / 0 I / B1_min 83,
+  with 28 PH02 and 17 other-wave atoms
+
+#### Scenario: candidate 131 is historical
+
+- **WHEN** the old 131 rows are compared with the live 83-atom minimum
+- **THEN** the difference is explained by 28 PH02 atoms, 17 other-wave atoms and
+  3 V_existing cases, with no missing or extra live atom
 
 ### Requirement: 12 ACC double-view crosswalk
 

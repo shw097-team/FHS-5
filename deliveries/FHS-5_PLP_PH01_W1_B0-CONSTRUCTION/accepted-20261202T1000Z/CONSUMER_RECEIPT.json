@@ -1,0 +1,138 @@
+{
+  "schema": "FHS5.PLP.B0.FreshConsumer@1",
+  "consumer_id": "functional-consumer-20261202T1",
+  "consumer_kind": "fresh_process_functional_consumer",
+  "generated_at": "2026-12-02T09:46:01Z",
+  "payload": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r6-final-20261202T0355Z\\B0_PAYLOAD",
+  "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+  "z1_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "z2_manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+  "api01": {
+    "case_id": "W1-API-01",
+    "apis_called": [
+      "inspect_package",
+      "explain_slice",
+      "render_agent_context",
+      "compare_context"
+    ],
+    "clause": {
+      "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+      "path": "00_W1_PI_PD.md",
+      "heading": "6.3 Bridge 四 API 與 BodyResolver",
+      "line_start": 321,
+      "line_end": 335,
+      "text_sha256": "a91a0674c780cd7c8e35c4a7a662f2e84a8475de994dfa9184fe32009a604c2e",
+      "is_heading_only": false,
+      "has_parent": true,
+      "children": 0,
+      "negatives": 8,
+      "exceptions": 1
+    },
+    "explain_sections": 83,
+    "span_checked": true,
+    "context_sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3",
+    "context_bytes": 130603,
+    "permission_state": "NONE_GRANTED",
+    "injection_executed": false,
+    "compare_state": "PARK_NO_DELTA_CANDIDATE",
+    "three_identities": {
+      "source_set_sha256": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+      "manifest_identity_sha256": "2212abb76a42fca2f408364e6cc3324054d3a0d506b726c15de78516f3193aad",
+      "context_identity_sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3"
+    },
+    "pack_digest_before": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+    "pack_digest_after": "5fc08f000a73c89966f19560310581b342894ab4b75e3dcae50e316edba17dcd",
+    "wrote_bytes": 0
+  },
+  "r3_01": {
+    "case_id": "W1-R3-01",
+    "counts": {
+      "files": 5,
+      "assets": 26,
+      "cases": 13,
+      "work_orders": 13
+    },
+    "case_count": 13,
+    "work_orders": 13,
+    "files_all_match": true,
+    "assets_all_match": true,
+    "asset_count": 26,
+    "identity": "FHS-5_PLP/W1|W1-NF-01|GENERIC_CODEX_NATIVE_FIRST",
+    "three_identities": {
+      "source_set_sha256": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+      "manifest_identity_sha256": "2212abb76a42fca2f408364e6cc3324054d3a0d506b726c15de78516f3193aad",
+      "context_identity_sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3"
+    }
+  },
+  "host01": {
+    "case_id": "W1-HOST-01",
+    "host": "CODEX_NATIVE_LOCAL",
+    "stages_observed": [
+      "Selected",
+      "Loaded",
+      "Installed",
+      "Bound",
+      "Invoked",
+      "ActualServed",
+      "Consumed"
+    ],
+    "negatives": {
+      "failed_invoke": "BODY_RESOLVER_UNBOUND",
+      "stale_served": "SERVED_STALE",
+      "wrong_digest_consumer": "CONSUMER_UNVERIFIED",
+      "skill_as_loaded": "HOST_PENDING",
+      "stage_out_of_order": "HOST_ABI_DRIFT",
+      "cross_host": "HOST_ABI_DRIFT"
+    },
+    "consumer_id": "functional-consumer-20261202T1",
+    "served_sha256": "5a0c8c73e2a3012cb8b9d0ddae2fd3b1b7df6952537035c42d184bce0f9022c0",
+    "consumed_sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7",
+    "readback_at": "2026-12-02T09:46:01Z",
+    "readback_verified": true
+  },
+  "w2_read": {
+    "target": "W2-DELTA-01",
+    "scope": "W2-NF-01",
+    "effect_applied": false,
+    "used_fields": {
+      "case_id": "W2-DELTA-01",
+      "effect": "READ",
+      "child": [
+        "GuideDelta"
+      ],
+      "requirement_refs": [
+        "J2-T05",
+        "J2-T06",
+        "W2-B10",
+        "GUIDE-NINE-KEYS"
+      ],
+      "fixture_sha256": "cb61b06f00559edcfa4d8fbc43c6fa812d4aa3cb1e19c65b1d5dac1bfe5e07ca",
+      "fixture_status": "AUTHOR_DESIGN_INPUT_NOT_PRODUCT_ORACLE",
+      "fixture_never_sufficient": true
+    },
+    "typed_missing": [
+      {
+        "item": "W2-05/W2-06 ISSUED grant",
+        "state": "ABSENT"
+      },
+      {
+        "item": "protected effect",
+        "state": "NOT_ADMITTED"
+      },
+      {
+        "item": "two independently produced nine-key periods",
+        "state": "NOT_PRODUCED_IN_THIS_READ"
+      }
+    ],
+    "selected_work_order": {
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-DELTA-01",
+      "case_id": "W2-DELTA-01"
+    }
+  },
+  "verdict": "CONSUMER_USED"
+}

@@ -1,0 +1,114 @@
+{
+  "schema": "FHS5.PLP.B1.FirstBatchAdmission@1",
+  "admission_id": "B1-FIRST-20261202-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "b1_adoption_ref": "B1MP-ADOPT-20261202-R1",
+  "b0_acceptance_ref": "B0-ACCEPT-20261202-01",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "candidate": {
+    "b0_payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "b1_rvi": "B1_min 83",
+    "z1": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "z2": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0"
+  },
+  "admitted": [
+    {
+      "op": "W1-API-01",
+      "entry": "B0/impl/b0_g3_bridge.py",
+      "argv": ["inspect_package", "explain_slice", "render_agent_context", "compare_context"],
+      "expected": "clause 00_W1_PI_PD.md#6.3 L321-335, text a91a0674…, parent, 8 NEG, 1 Exception, three identities, zero write",
+      "authority": "W1 read under B0 acceptance",
+      "preflight": "exact Z1 pin f00b4…; scope W1-NF-01",
+      "write_set": "R\\B1_WORK\\<run>",
+      "recovery": "re-read original pack; no canonical change",
+      "evidence": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/CONSUMER_RECEIPT.json",
+      "verdict": "ADMITTED_AND_EVIDENCED"
+    },
+    {
+      "op": "W1-R3-01",
+      "entry": "B0/impl/b0_g3_consumer.py",
+      "argv": ["inspect_package"],
+      "expected": "5 files / 26 assets / 13 cases / 13 WOs; every hash match; identity FHS-5_PLP/W1|W1-NF-01",
+      "authority": "W1 read under B0 acceptance",
+      "preflight": "Z1 05 pin; no source write",
+      "write_set": "R\\B1_WORK\\<run>",
+      "recovery": "recompute assets",
+      "evidence": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/R3_ASSETS.json",
+      "verdict": "ADMITTED_AND_EVIDENCED"
+    },
+    {
+      "op": "W1-HOST-01",
+      "entry": "B0/check/b0_served_consumer.py",
+      "argv": ["--served", "r6 c6 served/context.md"],
+      "expected": "served 5a0c8c73…; consumed/readback a99612b0…; consumer_id; readback_at; scope W1-NF-01",
+      "authority": "CODEX host local consume",
+      "preflight": "same scope; served pin",
+      "write_set": "R\\B1_WORK\\<run>",
+      "recovery": "re-read served; no cross-host",
+      "evidence": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/HOST01_CONSUME.json",
+      "verdict": "ADMITTED_AND_EVIDENCED"
+    },
+    {
+      "op": "functional-SoD",
+      "entry": "b0_checker + b0_consumer",
+      "argv": ["checker 28 assertions", "fresh consumer"],
+      "expected": "checker != producer; process separation; no self-sign",
+      "authority": "Owner functional-role delegation",
+      "preflight": "same candidate pin",
+      "write_set": "[]",
+      "recovery": "rerun checker",
+      "evidence": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/CHECKER_RECEIPT.json",
+      "verdict": "ADMITTED_AND_EVIDENCED"
+    },
+    {
+      "op": "W2-DELTA-01-READ",
+      "entry": "B0/impl/b0_case_consumer.py w2-read",
+      "argv": ["--pack", "Z2", "--scope", "W2-NF-01"],
+      "expected": "effect READ; selected WO; typed missing; effect_applied=false",
+      "authority": "W2 READ/DRAFT only",
+      "preflight": "Z2 pin 7bdc…; scope W2-NF-01",
+      "write_set": "R\\B1_WORK\\<run>",
+      "recovery": "no protected effect retry",
+      "evidence": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/W2_READ.json",
+      "verdict": "ADMITTED_AND_EVIDENCED"
+    }
+  ],
+  "not_admitted": [
+    {
+      "op": "W1-R3-02",
+      "reason": "predicate not implemented; case runner NOT_RUN",
+      "owner": "W1 Case Owner",
+      "resume": "implement skill-bytes negative and rerun"
+    },
+    {
+      "op": "W1-R3-04",
+      "reason": "predicate not implemented; case runner NOT_RUN",
+      "owner": "W1 Case Owner",
+      "resume": "implement workspace-drift bounded and rerun"
+    },
+    {
+      "op": "63 ECP",
+      "reason": "no verified per-atom entry; run_cases_nf rejects @2",
+      "owner": "W1 Case Owner",
+      "resume": "bind each atom to an existing runner or minimal adapter; no batch check"
+    },
+    {
+      "op": "W2-EFFECT 10",
+      "reason": "no ISSUED grant",
+      "owner": "Original Issuer",
+      "resume": "exact grant/target/prestate/recovery"
+    },
+    {
+      "op": "S5 / W3 / W4 / Release",
+      "reason": "outside this admission",
+      "owner": "PLP/Release Owner",
+      "resume": "original wave admission"
+    }
+  ],
+  "counts": {
+    "admitted": 5,
+    "not_admitted": "2 cases + 63 ECP + 10 W2 effects + 2 W34 + S5",
+    "b1_min": 83
+  }
+}

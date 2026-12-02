@@ -1,0 +1,49 @@
+{
+  "schema": "FHS5.PLP.OwnerAuthority@1",
+  "decision_id": "OWNER-AUTH-20261202-01",
+  "issuer": "Human Owner (single-owner model)",
+  "issuer_kind": "human_owner",
+  "decision_time": "2026-12-02 Asia/Taipei",
+  "source": "User message in the current session (page snapshot): FHS-5 PH01 W1 B0 closeout / B1 admission continuation prompt",
+  "scope": {
+    "subject_id": "FHS-5_PLP/W1",
+    "phase": "PH01",
+    "wave": "W1",
+    "batch": "B0/B1"
+  },
+  "quoted_authority": [
+    "本人以本案唯一 Human Owner 身份，在實際權限內作以下採納及委派",
+    "全系統單一單人 Owner；其他 Owner／Case Owner／Checker／Consumer／Publisher 為功能權責，不預設新增自然人",
+    "採納 DMP §1.1 的 PH-D01／02／04／07 受界取捨；非必要承載經真硬依賴核對後移入 PH02，保留原必要核心及恢復條件。PH-D03／05／06／08 原必要責任維持",
+    "採納條件式自動接受：依原凍結判準、可信 Checker、Fresh Consumer 及必要安全實證，全部適用必要條件成立後，於本次有效委派範圍內形成正式接受及准入。不得自改判準、自授權或偽造獨立"
+  ],
+  "delegated_roles": {
+    "owner": "Human Owner (single-owner)",
+    "case_owner": "functional role; may be process-separated, not a new natural person",
+    "checker": "functional role; separate process and assertion code; not claimed as a distinct human principal",
+    "fresh_consumer": "fresh process; real parse/use/readback",
+    "publisher": "authorised local Publisher under DMP 4.3"
+  },
+  "adopted_ph_d": {
+    "PH-D01": "adopted_limited",
+    "PH-D02": "adopted_limited",
+    "PH-D04": "adopted_limited",
+    "PH-D07": "adopted_limited",
+    "PH-D03": "retained_original",
+    "PH-D05": "retained_original",
+    "PH-D06": "retained_original",
+    "PH-D08": "retained_original"
+  },
+  "delegation_limits": [
+    "No change to frozen expected/Oracle/fixture; no observed-to-expected rewrite",
+    "No claim of a distinct human principal or external independent acceptance",
+    "No W2 protected effect without an ISSUED grant",
+    "No S5 canonical switch",
+    "No W3/W4 or Release claim",
+    "No W1 full-wave or PH01 MVP claim from B0 alone",
+    "No secret in R, the repository, logs, receipts or the prompt"
+  ],
+  "rollback": "Withdraw this decision id; revert to the r6 PARTIAL_SCOPED / B1 candidate state; keep all history immutable.",
+  "state": "ACTIVE_FOR_THIS_ROUND",
+  "materialized_by": "CODEX Native main agent; the authority is the human Owner message, not a self-signature"
+}
