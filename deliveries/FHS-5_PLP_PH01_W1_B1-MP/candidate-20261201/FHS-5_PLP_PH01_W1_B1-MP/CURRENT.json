@@ -1,0 +1,39 @@
+{
+ "package": "FHS-5_PLP_PH01_W1_B1-MP",
+ "revision": "candidate-20261201",
+ "layer": "CANDIDATE_FINAL",
+ "state": "CANDIDATE_NOT_ADOPTED",
+ "counts": {
+  "R_total": 146,
+  "applicable": 144,
+  "B1_NOW_remaining": 114,
+  "B1_LATER_remaining": 17,
+  "B1_LATER": 17,
+  "V_B0": 15,
+  "remaining_total": 131,
+  "groups": {
+   "B1-W1-ECP": 65,
+   "B1-W1-CASES": 6,
+   "B1-W1-HOST": 23,
+   "B1-W1-SOD": 1,
+   "B1-W1-PROJ": 1,
+   "B1-W2-EFFECT": 10,
+   "B1-W2-READ": 1,
+   "B1-W0-HOLDS": 4,
+   "B1-W34": 2,
+   "B1-W1-ACC": 6,
+   "B1-W1-FUO": 6,
+   "B1-W1-WP": 6
+  }
+ },
+ "b1_now": 114,
+ "b1_later": 17,
+ "required_for_promotion": [
+  "same-candidate A5",
+  "bounded A6 with B1_CONSTRUCTION_AUTHORISED",
+  "distinct Checker/Consumer principal",
+  "Host served raw / W2 ISSUED / W0 HOLD as applicable"
+ ],
+ "main_head_at_audit": "307f88367d4e93ccea66db0f253fff2b995437c4",
+ "branch": "codex/w1-b0-r2-20261201"
+}

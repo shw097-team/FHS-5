@@ -109,5 +109,23 @@
   "b1_adopted": false,
   "product_effect": false,
   "release": false
+ },
+ "annex_files": [
+  {
+   "path": "A5_A6_DECISION_REQUEST.md",
+   "bytes": 927,
+   "sha256": "6a39550eb76eb5b0a7efdab22019447a922da65ca5ff2706b7b04695a97a0908"
+  },
+  {
+   "path": "B1_MP_RECEIVE_APPENDIX.md",
+   "bytes": 575,
+   "sha256": "61ee1750558d92c018b4fff2eb30497506d17a13a5bb977fca124b9cc111dfc9"
+  }
+ ],
+ "layer": "CANDIDATE_FINAL",
+ "promotion": {
+  "state": "NOT_PROMOTED",
+  "main_head": "307f88367d4e93ccea66db0f253fff2b995437c4",
+  "reason": "A5/A6 and B1 construction grant absent"
  }
 }

@@ -1,0 +1,11 @@
+{
+ "commit": "2180a0a6d1941e08e7ef38dc5c0fba865c06f4a7",
+ "remote": "2180a0a6d1941e08e7ef38dc5c0fba865c06f4a7",
+ "match": true,
+ "members": 11,
+ "digest": "98266510c288bd7191057102a7b75d6c10e44d62323a676fbeebbcd189f767e5",
+ "zip": {
+  "bytes": 27283,
+  "sha256": "37d5d810f69facd0bcd742d788893bba467212a09e51cf9fefd90f29b6f0810d"
+ }
+}
