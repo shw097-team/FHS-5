@@ -1,0 +1,71 @@
+{
+  "schema": "FHS5.Session.Index/2",
+  "audited_at": "2026-12-02",
+  "repo": {
+    "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
+    "branch": "codex/w1-b0-r2-20261201",
+    "branch_head": "2d60ed950f8a127a43d107d027f6d59250d2807d",
+    "ahead_of_main": 74,
+    "behind_main": 6
+  },
+  "layers": {
+    "PRIMARY_ADOPTED": [
+      {
+        "path": "deliveries/FHS-5_PLP_PH01_W1_B0-MP/r2-adopted-20261130",
+        "state": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION",
+        "on_main": true
+      }
+    ],
+    "DELIVERY_HISTORY": [
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/r2-final-20261201T0242Z", "state": "B0_PARTIAL"},
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/r3-targeted-20261201T0320Z", "state": "B0_PARTIAL"},
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/r4-final-20261201T0440Z", "state": "B0_PARTIAL_SCOPED"},
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/r5-final-20261201T0520Z", "state": "B0_PARTIAL_SCOPED", "payload": "c751e76c3cb236004ffcb3fa2b224f9a68212418ff63b221485852d71b21fbda"},
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/r6-final-20261202T0355Z", "state": "B0_PARTIAL_SCOPED", "payload": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca", "commit": "e915c72"},
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/acceptance-20261202", "state": "ACCEPTANCE_MATERIAL_NOT_SIGNED", "commit": "d3abb0e"}
+    ],
+    "CANDIDATE_FINAL": [
+      {
+        "path": "deliveries/FHS-5_PLP_PH01_W1_B1-MP/candidate-20261201/FHS-5_PLP_PH01_W1_B1-MP",
+        "state": "CANDIDATE_NOT_ADOPTED",
+        "aggregate": "df5459780de3394fc2ce87dd5056e13ac94578e0c9d5d6631b24c7077bab1abe",
+        "true_b1_min": 131,
+        "now": 114,
+        "later": 17
+      },
+      {
+        "path": "deliveries/FHS-5_PLP_PH01_W1_B1-MP/correction-20261202",
+        "state": "CORRECTION_RECEIPT_NOT_ADOPTED",
+        "commit": "c37a2e0"
+      }
+    ],
+    "ARCHIVE_SUPERSEDED": [
+      {"path": "B0_WORK/_archive_superseded", "reason": "failed/superseded intermediate runs; indexed", "on_main": false},
+      {"path": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/_archive_superseded", "reason": "historical tracked failed-run copies", "on_main": false}
+    ]
+  },
+  "promotion_audit": {
+    "main_contains_r6": false,
+    "main_contains_b1_mp": false,
+    "main_contains_acceptance": false,
+    "promotion_correct": true,
+    "reason": "B0 is PARTIAL_SCOPED with independent acceptance NOT_ADMITTED; B1-MP has no A5/A6. Neither is eligible for main/primary.",
+    "wrongly_discarded": false,
+    "wrongly_candidate": false,
+    "stale_index": "deliveries/_SESSION_INDEX/20261202 is a pre-r6 snapshot; this index supersedes it."
+  },
+  "hygiene": {
+    "session_folder": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\_session_20261202",
+    "cleanup_actions_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\_session_20261202\\CLEANUP_ACTIONS.json",
+    "scratch_removed": true,
+    "older_bundles_removed": true,
+    "credential_files_removed": true,
+    "historical_r2_r5_runs_kept": true
+  },
+  "next": [
+    "Case Owner/Checker/Consumer sign B0_ACCEPTANCE_RECEIPT.json",
+    "PH-D Owner adopts/rejects PH_D_REGISTER.json",
+    "B1 A5 uses B1_TRUE_REMAINING.json 148/146/131, then A6 for NOW 114",
+    "No B0 r7, no B1-MP re-authoring, no W2 effect/S5/Release"
+  ]
+}

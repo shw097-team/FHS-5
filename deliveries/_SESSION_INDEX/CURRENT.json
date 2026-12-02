@@ -1,0 +1,10 @@
+{
+  "schema": "FHS5.Session.Current@1",
+  "current": "20261202_r6",
+  "branch_head": "2d60ed950f8a127a43d107d027f6d59250d2807d",
+  "read_first": [
+    "deliveries/_SESSION_INDEX/20261202_r6/SESSION_HANDOFF.md",
+    "deliveries/_SESSION_INDEX/20261202_r6/SESSION_INDEX.json",
+    "deliveries/_SESSION_INDEX/20261202_r6/HYGIENE_AUDIT.json"
+  ]
+}

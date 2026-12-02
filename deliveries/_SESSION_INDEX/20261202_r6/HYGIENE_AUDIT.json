@@ -1,0 +1,47 @@
+{
+  "schema": "FHS5.Session.HygieneAudit@1",
+  "audited_at": "2026-12-02",
+  "branch": "codex/w1-b0-r2-20261201",
+  "head": "2d60ed950f8a127a43d107d027f6d59250d2807d",
+  "checks": [
+    {
+      "id": "H1-main-promotion",
+      "question": "Were r6/B1 promoted to main or primary without acceptance?",
+      "answer": "No. main is 307f883; r6 is not on main; B1-MP is not on main.",
+      "result": "PASS"
+    },
+    {
+      "id": "H2-wrong-layer",
+      "question": "Was an approved item put in discard/candidate?",
+      "answer": "No approved item exists beyond the B0-MP adopted baseline. r6 is delivery; B1 is candidate; pre-final r6 is archived.",
+      "result": "PASS"
+    },
+    {
+      "id": "H3-stale-index",
+      "question": "Was the session index stale?",
+      "answer": "Yes. 20261202 pointed at 2180a0a and 146/144. Superseded by 20261202_r6 and CURRENT.json.",
+      "result": "FIXED"
+    },
+    {
+      "id": "H4-scratch",
+      "question": "Was session scratch left in B0_WORK?",
+      "answer": "Yes: baseline runs, pre-final run, duplicate receipts, old bundles, temp readbacks. Consolidated or deleted.",
+      "result": "FIXED"
+    },
+    {
+      "id": "H5-credentials",
+      "question": "Any credential-store file left?",
+      "answer": "No. Temporary stores deleted; workspace scan by filename is empty; no git-cred objects in history.",
+      "result": "PASS"
+    },
+    {
+      "id": "H6-historical-evidence",
+      "question": "Were historical r2-r5 roots deleted?",
+      "answer": "No. r2/r3/r4/r5 final run roots remain outside git for lineage; only superseded intermediate runs are archived.",
+      "result": "PASS"
+    }
+  ],
+  "cleanup_actions": 28,
+  "cleanup_file": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\_session_20261202\\CLEANUP_ACTIONS.json",
+  "result": "PASS_WITH_FIXES"
+}
