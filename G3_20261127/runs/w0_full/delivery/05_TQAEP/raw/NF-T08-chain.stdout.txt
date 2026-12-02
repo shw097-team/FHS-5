@@ -1,6 +1,0 @@
-{
-  "verdict": "COMBINED_OK",
-  "failure": null,
-  "checks": 22,
-  "failed": []
-}

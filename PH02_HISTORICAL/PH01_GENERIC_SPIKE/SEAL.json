@@ -1,0 +1,142 @@
+{
+  "schema": "FHS5.PLP.Seal@1",
+  "layer": "ADOPTED",
+  "state": "SEALED_BY_LOCAL_PUBLISHER",
+  "members": [
+    {
+      "path": "B0_GENERIC_ACCEPTANCE.json",
+      "bytes": 1671,
+      "sha256": "0a1cc7a5e3c80c47d29ebf3792c46ebf8016cae13c6d7f0bee8cd8a479ec448b"
+    },
+    {
+      "path": "B1_GENERIC_ADMISSION.json",
+      "bytes": 1713,
+      "sha256": "da07e9f123ce5d29d6c9ddfa1b9150966b64303ecb49aa9dbd14c444b6f7212f"
+    },
+    {
+      "path": "B1_GENERIC_RVI.json",
+      "bytes": 1159,
+      "sha256": "2a8ebcaf5dafe856beae35142c2567b3519654734f3bebf29e8de96d6fa590ed"
+    },
+    {
+      "path": "CLOSEOUT.md",
+      "bytes": 986,
+      "sha256": "5fe9ef15efd0ba34537c80360f8783cf0b34da14b6d4a4901466454a9c1f2cd4"
+    },
+    {
+      "path": "DEPENDENCY_SCAN.json",
+      "bytes": 857,
+      "sha256": "139f6bd97b9e40539914437240a61223dee058ea1bb67801b2c914bcfe7130fd"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 670,
+      "sha256": "3face17655afe4ad214fedb0c9b41efd50963b961b41d51ea8616ab229367f90"
+    },
+    {
+      "path": "PH01_GENERIC_SCOPE.json",
+      "bytes": 1863,
+      "sha256": "27bd785cc237ee37217f49815a6c88b9a531e758f6765c892f2db7a5d3a32df9"
+    },
+    {
+      "path": "PH02_SPIKE_STATUS.json",
+      "bytes": 665,
+      "sha256": "4d71cc74a7797a4a76598cfb97949f46da71dea15c348aaae90a86cfd1f19b45"
+    },
+    {
+      "path": "b1/GENERIC-002/B1_GENERIC_ADMISSION.json",
+      "bytes": 1713,
+      "sha256": "da07e9f123ce5d29d6c9ddfa1b9150966b64303ecb49aa9dbd14c444b6f7212f"
+    },
+    {
+      "path": "b1/GENERIC-002/consumer_receipt.json",
+      "bytes": 386,
+      "sha256": "16cdc1a5b4d906a6e6ca3b45edf2276efca6b01d28146491691a375412ad378b"
+    },
+    {
+      "path": "b1/GENERIC-002/output.json",
+      "bytes": 182,
+      "sha256": "c9a01807fc1af2e661e867f8811aed6729b41cc7cc0691cebc22776f3e48f6be"
+    },
+    {
+      "path": "contract.json",
+      "bytes": 645,
+      "sha256": "e2995e7c159c1a393b515959797608e9db089b2d87efcebebbd836f1002d7d1b"
+    },
+    {
+      "path": "contract_002.json",
+      "bytes": 645,
+      "sha256": "5c0e6dd886aa27e0a5674021650d9b8e17849ecb31809e9da2d4815ea2a8f06d"
+    },
+    {
+      "path": "generic_consumer.py",
+      "bytes": 1345,
+      "sha256": "bc5b1f737dab7fd26f95b67e47d6afc52b34f4d2970d56c83cfc8a61f105fefc"
+    },
+    {
+      "path": "generic_product.py",
+      "bytes": 5102,
+      "sha256": "f793cb119632863ae5bd96bebb3b36c3148c75be15d8f8ac4760db46bebc9968"
+    },
+    {
+      "path": "request_002.json",
+      "bytes": 143,
+      "sha256": "8fb7f0fae18176509f010589b206f2aeee6c30f702e74cf83772030a28631cd8"
+    },
+    {
+      "path": "run/GENERIC_E2E.json",
+      "bytes": 3096,
+      "sha256": "3a4050f10caa11220206e0bae01b9782697962da32d1ffd1acef7e99c9edc098"
+    },
+    {
+      "path": "run/consumer_receipt.json",
+      "bytes": 385,
+      "sha256": "c77d73cf4fbe38c008da0a78bca9423283717617ee2519bef1b7703f1f0a9770"
+    },
+    {
+      "path": "run/extra_field.json",
+      "bytes": 140,
+      "sha256": "5b13ceaae660bfd61cc4d088d078d46db6017d8525a57e90420217bfd290a868"
+    },
+    {
+      "path": "run/forbidden_effect.json",
+      "bytes": 126,
+      "sha256": "81cb3a71195417196c39c0b778f2ba7e36c5dc138ffae2db99f04c6475ac854b"
+    },
+    {
+      "path": "run/missing_field.json",
+      "bytes": 99,
+      "sha256": "c00d498ff5c4b5b567038a078e8d12fa126e187eeb109126b5c5fc241d9867a3"
+    },
+    {
+      "path": "run/request.json",
+      "bytes": 128,
+      "sha256": "f1bc06661a9c66b0587d2ded5581bef3e1b673d2efc08e49a10065496cac6d02"
+    },
+    {
+      "path": "run/run/output.json",
+      "bytes": 181,
+      "sha256": "be4ef89ce1108cdfea78ea101841420a9f9eca469de6db05c275218b58bf43d3"
+    },
+    {
+      "path": "run/wrong_scope.json",
+      "bytes": 124,
+      "sha256": "2e97c55f75ce256b6f1a89aca865089130c7afaa0501e6e00a309bf27b79360a"
+    },
+    {
+      "path": "run_generic_b1.py",
+      "bytes": 2564,
+      "sha256": "35e02b47ed8267c2d311cdd25974058a94164fbeb1c96b2d38aa42e40c37fedc"
+    },
+    {
+      "path": "run_generic_e2e.py",
+      "bytes": 4868,
+      "sha256": "548eadea8af2a2f063325a1c533d9d7df865607ac6226cf5b22f7d0dd7c65a0d"
+    }
+  ],
+  "member_count": 26,
+  "evidence_digest": "a5411cf57310b7ed8f431f42dd53df0a849ea4fb13d761ff7bd2bef2ca984fa4",
+  "aggregate_digest": "a5411cf57310b7ed8f431f42dd53df0a849ea4fb13d761ff7bd2bef2ca984fa4",
+  "independent": false,
+  "note": "Functional/process-separated evidence; not an external independent principal."
+}

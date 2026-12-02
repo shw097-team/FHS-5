@@ -1,0 +1,16 @@
+{
+  "schema": "FHS5.PLP.B1.CaseProbe@1",
+  "case_id": "W1-R3-04",
+  "kind": "EDGE",
+  "entry": "b1_probes.py (copytree + manifest digest)",
+  "generated_at": "2026-12-02T12:12:56Z",
+  "bounded": true,
+  "manifest_before": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "manifest_after_unrelated_drift": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "negative_token": "WORKSPACE_DRIFT_BOUNDED",
+  "token_source": "minimal_adapter_semantic",
+  "product_entry": "W1/check/run_cases_nf.py rejects @2; no product entry",
+  "negative_manifest_before": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "negative_manifest_after": "2dd3e13ea678f5d5b1ffa674876885643d63c9d865c862e41d895321b406767e",
+  "verdict": "PASS"
+}

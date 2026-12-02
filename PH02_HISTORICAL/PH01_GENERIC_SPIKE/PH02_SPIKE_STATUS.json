@@ -1,0 +1,14 @@
+{
+  "schema": "FHS5.PH01.GenericSpikeStatus@1",
+  "state": "PH02_HISTORICAL_SPIKE",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "reason": "The Owner determined PH02_HISTORICAL/PH01_GENERIC_SPIKE is a synthetic example product, not the original PLP value. Its 10/10, R=2, B1_min=1 and acceptance are not valid PH01 evidence.",
+  "not_valid_for": [
+    "B0-GENERIC-ACCEPT-20261202-01",
+    "B1_GENERIC_RVI.json",
+    "B1_GENERIC_ADMISSION.json",
+    "PH01 completion"
+  ],
+  "preserved": "Files remain as PH02 historical spike; no execution or fallback in PH01.",
+  "restored_value_baseline": "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202/VALUE_BASELINE.json"
+}

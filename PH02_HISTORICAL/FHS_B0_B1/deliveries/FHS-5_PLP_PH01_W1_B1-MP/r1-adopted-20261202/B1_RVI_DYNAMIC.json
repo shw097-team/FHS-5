@@ -1,0 +1,34 @@
+{
+  "schema": "FHS5.PLP.B1.RviDynamic@1",
+  "generated_at": "2026-12-02",
+  "inputs": {
+    "keep": 83,
+    "v_existing": 3,
+    "ph02": 35,
+    "other_wave": 17,
+    "v_b0": 15,
+    "v_b0_applicable": 14,
+    "i": 0
+  },
+  "equations": {
+    "candidate_complete": 138,
+    "candidate_equation": "138 = 83 + 3 + 35 + 17",
+    "r_applicable": 100,
+    "b1_min": 83,
+    "b1_equation": "83 = 100 - 3 - 14 + 0"
+  },
+  "checks": {
+    "b0_accepted": true,
+    "v_b0_overlap": [],
+    "w2_auth_in_vb0": true,
+    "w2_delta_in_b1": true,
+    "sod": "non-protected functional Checker/Consumer; protected distinct principal HOLD"
+  },
+  "counter_tests": {
+    "revoke_reinstatement": 86,
+    "invalidate_one_vb0": 84,
+    "same_count_different_id": "CHECK",
+    "provisional_rejection": "ACCEPT"
+  },
+  "verdict": "PASS"
+}

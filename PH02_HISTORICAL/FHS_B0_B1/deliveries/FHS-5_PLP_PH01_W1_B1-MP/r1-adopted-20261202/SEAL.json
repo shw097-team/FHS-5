@@ -1,0 +1,92 @@
+{
+  "schema": "FHS5.PLP.Seal@1",
+  "layer": "ADOPTED",
+  "state": "SEALED_BY_LOCAL_PUBLISHER",
+  "members": [
+    {
+      "path": "ADOPTION_RECEIPT.json",
+      "bytes": 2501,
+      "sha256": "b973b4e2c71a3ea2e517ba094f871059f8ffa8b7465ccf95097f4804a6b473a3"
+    },
+    {
+      "path": "B1_REMAINING_ADMISSION.json",
+      "bytes": 1882,
+      "sha256": "b9fdabac8d247c4d3aa5a23271dbd5dcb9f4ae39682bd9c25fc943fce9c1bbe9"
+    },
+    {
+      "path": "B1_RVI_DYNAMIC.json",
+      "bytes": 849,
+      "sha256": "021509dcaf613f7b05e55a3b9e12d136f9686187b3338e0229c2ba77a6cc939c"
+    },
+    {
+      "path": "ECP_BINDING.json",
+      "bytes": 23830,
+      "sha256": "42cfd3b6ac84d46ca74d40b87aa78b21bb44dda24ba948895a7a077f09bf4e79"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/00_ORSP_INDEX.md",
+      "bytes": 3441,
+      "sha256": "d0105b94eaf91cbde17c6d50ec3012424a91663893aa277860d30a30aa294c9d"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/01_RECP.md",
+      "bytes": 3289,
+      "sha256": "1366dac14f57654afc2f24db5390e2b0238302ac0e0675b527082a6df8e7b61c"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/02_OVQP.md",
+      "bytes": 2464,
+      "sha256": "d95721623a7d9a8d4d20af92147b31a16361fa6baa34b6dcba2f266c326c0e95"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/03_START_THIN_PROMPT.md",
+      "bytes": 2005,
+      "sha256": "e714365410edc6e86f5088a7c9ac355134b38ef31ff12ba3543d66b2b6bd2ad2"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/04_SOURCE_MANIFEST.json",
+      "bytes": 3230,
+      "sha256": "168d77e601c4eec1b6a5ec2cfaf6909049c8a4a7a6d048f3a02374c6868e9615"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B1-MP/RVI.json",
+      "bytes": 61937,
+      "sha256": "da5056c1f13f26b71342951113cb087b3c8aa7cee6079e99f30d0ab9b8e8e61b"
+    },
+    {
+      "path": "FIRST_BATCH_ADMISSION.json",
+      "bytes": 4837,
+      "sha256": "71465464ee624aa58cfeb5aa074c82d5ac87586562d56036d715239ad8cb92b9"
+    },
+    {
+      "path": "PENDING_ADMISSION.json",
+      "bytes": 1452,
+      "sha256": "97eaaa53bc2d466f8997faed08b3d346aef6e3fb39dfe3fb0a571f16b518861f"
+    },
+    {
+      "path": "RVI_RECONCILIATION.json",
+      "bytes": 2608,
+      "sha256": "37bf39cec1490c2e7de573de230a87e41e1ad09babc9ceac173f816f5f44d98d"
+    },
+    {
+      "path": "preflight/PREFLIGHT.json",
+      "bytes": 7426,
+      "sha256": "065c04fb0d3ad9b5b1c7bab57fa3f7c684f7c2ab3c84ca6fdbd0ca4b21144c1a"
+    },
+    {
+      "path": "probes/r3_02.json",
+      "bytes": 444,
+      "sha256": "0687d68f0cc97af56d303b1cd86d0dd4432b5b074d0daa08d65c6b7cb4f4a494"
+    },
+    {
+      "path": "probes/r3_04.json",
+      "bytes": 796,
+      "sha256": "fb791d8e2a90462730ac9ef1ba918159a33095fbdd32326d3a14848fc623ce64"
+    }
+  ],
+  "member_count": 16,
+  "evidence_digest": "23389a0efd761fd031e025e61a1b1c360d47612cda910a7fcc8034fb9819648b",
+  "aggregate_digest": "23389a0efd761fd031e025e61a1b1c360d47612cda910a7fcc8034fb9819648b",
+  "independent": false,
+  "note": "Functional/process-separated evidence; not an external independent principal."
+}

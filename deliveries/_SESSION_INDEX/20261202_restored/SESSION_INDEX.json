@@ -9,7 +9,7 @@
   "authority": {
     "owner": "OWNER-AUTH-20261202-01",
     "scope": "PH01 Generic-only implementation replacement, value preserved",
-    "restore": "PH01_PLP_RESTORE"
+    "restore": "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202"
   },
   "state": {
     "b0": "BLOCKED_INPUT / PARTIAL_SCOPED",
@@ -21,7 +21,7 @@
     "No real non-original-domain product need/source is specified",
     "Old FHS evidence cannot be reused as Generic PLP evidence"
   ],
-  "native_equivalence": "PH01_PLP_RESTORE/EQUIVALENCE_MATRIX.json",
+  "native_equivalence": "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202/EQUIVALENCE_MATRIX.json",
   "not_claimed": [
     "SCOPED_B0_QUALIFIED",
     "B1 admission",

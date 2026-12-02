@@ -62,8 +62,8 @@ PH02 是受界後置，不是 PASS、不是 N/A。每一列保留 original ID、
 
 只把本輪已實證的能力標為 **AsBuilt**；未證設計維持 **To-Be／HOLD**。
 
-- AsBuilt：PH01 value baseline restored (`PH01_PLP_RESTORE`); Generic-only is an implementation replacement, not value removal. Native equivalence matrix shows TPM/Reviewer, Bridge/Context, Guide, Challenge, FAR, security have native/mature carriers.
-- PH02_HISTORICAL：`PH01_GENERIC` synthetic spike, old FHS B0/B1, g3pack/bridge/host facade/legacy reader/registry, W1 138, 63 ECP, protected effects, W2/S5/W3/W4/Release, other Host.
+- AsBuilt：PH01 value baseline restored (`deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202`); Generic-only is an implementation replacement, not value removal. Native equivalence matrix shows TPM/Reviewer, Bridge/Context, Guide, Challenge, FAR, security have native/mature carriers.
+- PH02_HISTORICAL：`PH02_HISTORICAL/PH01_GENERIC_SPIKE` synthetic spike, old FHS B0/B1, g3pack/bridge/host facade/legacy reader/registry, W1 138, 63 ECP, protected effects, W2/S5/W3/W4/Release, other Host.
 
 ## G-09 上游單一真源
 

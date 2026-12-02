@@ -1,0 +1,78 @@
+{
+  "schema": "FHS5.Hygiene.Ph02Index@1",
+  "generated_at": "2026-12-02",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "layer": "PH02_HISTORICAL",
+  "rule": "Not executable, not testable, not admissible, not acceptance-relevant for PH01. Preserved for history and recovery only.",
+  "items": [
+    {
+      "path": "PH02_HISTORICAL/FHS_B0_B1/B0",
+      "original_path": "B0",
+      "reason": "FHS-specific B0 code; retired by Generic-only/PH-D04"
+    },
+    {
+      "path": "PH02_HISTORICAL/FHS_B0_B1/B1",
+      "original_path": "B1",
+      "reason": "FHS-specific B1 code; retired"
+    },
+    {
+      "path": "PH02_HISTORICAL/FHS_B0_B1/W1",
+      "original_path": "W1",
+      "reason": "FHS-specific W1 pack/readers; retired"
+    },
+    {
+      "path": "PH02_HISTORICAL/FHS_B0_B1/G3_20261127",
+      "original_path": "G3_20261127",
+      "reason": "FHS-specific G3/g3pack carrier; retired"
+    },
+    {
+      "path": "PH02_HISTORICAL/FHS_B0_B1/deliveries/FHS-5_PLP_PH01_W1_B0-MP",
+      "original_path": "deliveries/FHS-5_PLP_PH01_W1_B0-MP",
+      "reason": "FHS B0-MP r3 is historical after restore; not current B0 contract"
+    },
+    {
+      "path": "PH02_HISTORICAL/FHS_B0_B1/deliveries/FHS-5_PLP_PH01_W1_B1-MP",
+      "original_path": "deliveries/FHS-5_PLP_PH01_W1_B1-MP",
+      "reason": "FHS B1-MP r1 is historical"
+    },
+    {
+      "path": "PH02_HISTORICAL/FHS_B0_B1/deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION",
+      "original_path": "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION",
+      "reason": "FHS B0 accepted/requalified/reinstated history; no longer active"
+    },
+    {
+      "path": "PH02_HISTORICAL/PH01_GENERIC_SPIKE",
+      "original_path": "PH01_GENERIC",
+      "reason": "Synthetic Generic example product; Owner retired it; 10/10/R=2/B1_min=1 not valid PH01 evidence"
+    },
+    {
+      "path": "openspec/changes/archive/2026-12-02-add-w1-b0-qualification-historical",
+      "original_path": "openspec/changes/add-w1-b0-qualification",
+      "reason": "FHS B0 OpenSpec change; historical after restore"
+    }
+  ],
+  "restore": "Only by explicit Owner decision; restore original IDs, seals, hashes and scope; never silently reactivate.",
+  "legacy_root_not_moved": [
+    "primary",
+    "S1_PACKS",
+    "12_B0_NF_CODEX",
+    "13_W0_NF_CODEX_20261125",
+    "16_W1_NF_CODEX_20261125T222954",
+    "17_W1_NF_CODEX_20261125T232008",
+    "18_W1_NF_CODEX_20261126T000627",
+    "19_W2_NF_CODEX_20261126",
+    "20_W2_PACK_HERMES_FINAL_20261126",
+    "21..36 W2/Hermes session dirs",
+    "G3_CURRENT.json",
+    "W2_CURRENT.json",
+    "W1_PUBLICATION_RECEIPT_NF-r4.json",
+    "W1_PUBLICATION_RECEIPT_NF-r5.json",
+    "W2_PUBLICATION_RECEIPT.json"
+  ],
+  "legacy_root_reason": "Pre-existing historical session/project material. Not imported or executed by PH01; labeled PH02_HISTORICAL by this index. No active product depends on it.",
+  "active": [
+    "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202",
+    "deliveries/FHS-5_PLP_GOVERNANCE_ASBUILT_20261202",
+    "deliveries/_SESSION_INDEX/20261202_restored"
+  ]
+}
