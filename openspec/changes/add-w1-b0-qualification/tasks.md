@@ -42,3 +42,12 @@
 - [x] 3.3 branch push + remote commit/tree readback
 - [x] 3.4 B1 v2 set algebra: 130 atoms, 90 applicable, 75 remaining
 - [x] 3.5 B1 counter-tests: add/invalidate/empty/wrong scope/wrong namespace
+
+## 4. Acceptance / PH-D / B1 true remaining
+
+- [x] 4.1 B0 stage closeout and unsigned acceptance receipt
+- [x] 4.2 PH-D register with DEFER_CANDIDATE (no adoption)
+- [x] 4.3 B1 true remaining from union R: 148/146/2, V_B0 15, B1_min 131
+- [x] 4.4 12 ACC crosswalk (M1 ACC-01..12 vs Z1 A01..06 + CODEX-01..06; no 24 atoms)
+- [ ] 4.5 Case Owner / distinct Checker / Consumer signatures
+- [ ] 4.6 PH-D adoption and B1 A5/A6

@@ -206,3 +206,57 @@ fixture shapes alone.
 - **WHEN** only the fixture shapes are available
 - **THEN** the receipt reports `effect_applied=false`, typed missing periods
   and no PARK claim
+
+### Requirement: B0 stage closeout is not acceptance
+
+The B0 closeout receipt SHALL separate PASS, REALIZATION_PASS, REASONED_NA and
+NotCovered, SHALL remain `PARTIAL_SCOPED` while the distinct Case Owner /
+Checker / Consumer signatures are absent, and SHALL NOT self-sign
+`SCOPED_B0_QUALIFIED`.
+
+#### Scenario: unsigned acceptance
+
+- **WHEN** only the producer principal is available
+- **THEN** the receipt is `NOT_ADMITTED`, the signature block is empty, and
+  `SCOPED_B0_QUALIFIED` is not claimed
+
+### Requirement: PH-D register is not adoption
+
+The PH-D register SHALL preserve original IDs, meaning, source and recovery
+preconditions; SHALL mark unadopted items `DEFER_CANDIDATE`; and SHALL NOT
+defer necessary security, true effects, release or PC10/DMP.
+
+#### Scenario: no owner decision
+
+- **WHEN** the Owner has not adopted a PH-D item
+- **THEN** the item remains `DEFER_CANDIDATE`, not N/A and not adopted
+
+### Requirement: B1 true remaining from union R
+
+The B1 receipt SHALL compute `B1_min=(R_required−V_existing−V_B0)∪I` from the
+union R SHALL record 148 total / 146 applicable / 2 N/A / V_B0 15 / I 0 /
+B1_min 131, and SHALL prove that the candidate's 131 rows equal that true set.
+The r5 113 SHALL remain a B0 historical baseline, not the B1 minimum.
+
+#### Scenario: candidate rows equal true minimum
+
+- **WHEN** the candidate's 131 rows are compared with `(R_applicable − V_B0)`
+- **THEN** the sets are equal with no missing or extra atom
+
+#### Scenario: declared 146/144
+
+- **WHEN** the candidate declares 146 total / 144 applicable
+- **THEN** the receipt records the corrected 148/146 (or 146/146 when N/A is
+  outside R) and does not repeat the double subtraction
+
+### Requirement: 12 ACC double-view crosswalk
+
+The crosswalk SHALL preserve M1 `W1-ACC-01..12` and Z1 `W1-A01..06` +
+`W1-CODEX-01..06` as two views of the same 12 items, SHALL NOT synthesize 24
+atoms, and SHALL show each item's B0 disposition and B1 remaining slice.
+
+#### Scenario: no 24-atom denominator
+
+- **WHEN** the crosswalk is read
+- **THEN** it reports 12 M1 ACC, 12 Z1 names and 6+6 candidate ACC/FUO slices,
+  not 24 independent atoms
