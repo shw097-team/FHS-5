@@ -11,13 +11,13 @@
 ## 真值邊界
 
 - PH02 28、other-wave 17；不是 PASS、不是 N/A。
-- B1 仍有 78 atoms；63 ECP 無通用 per-item entry，`run_cases_nf.py` 對 @2 無效。
+- B1 仍有 81 atoms；63 ECP 無通用 per-item entry，`run_cases_nf.py` 對 @2 無效。
 - W2 protected effect／S5／W3／W4／Release 未授。
 - Checker／Consumer 是 functional／process-separated，不是 distinct human principal。
 
 ## 下一輪
 
-1. 只做 B1 78 atoms，逐 op 綁 entry／expected／preflight；先做 R3-02／R3-04 的 predicate。
+1. 只做 B1 81 atoms，逐 op 綁 entry／expected／preflight；先做 R3-02／R3-04 的 predicate。
 2. 63 ECP 逐 atom 綁 runner 或最小 adapter；不得批次假勾。
 3. W2 effect 等 Original Issuer 的 ISSUED grant；S5／Release 各自原 Owner。
 

@@ -49,8 +49,8 @@
     },
     {
       "path": "C_H.json",
-      "bytes": 5144,
-      "sha256": "71b396565a61835a703fa2128244db1a3cc566e34eebce817a334faad320fac6"
+      "bytes": 5147,
+      "sha256": "ff6a22e428ae98f7398bbfaf42fa48204eb7542686c0c1ce07ea0749f30b56ad"
     },
     {
       "path": "EVIDENCE_PATHS.json",
@@ -59,8 +59,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 1756,
-      "sha256": "0a5fe7238d940b23b6332fcc8c4054375101ba0bf6f12611378871e9d8dfb3e5"
+      "bytes": 1766,
+      "sha256": "617f6c0412fae10cb434b6fbdc70369c80ccaa7b5e2d54c98da6185dc61371ee"
     },
     {
       "path": "HOST01_CONSUME.json",
@@ -94,5 +94,5 @@
     }
   ],
   "member_count": 18,
-  "aggregate_digest": "5fe55843b5dfc75af0fb72bf766d0ad6ff8fa2400261c8062caf4f48f536f1e8"
+  "aggregate_digest": "0cafe62053a0c8c7d30062cfee3a3082f87a4f330a72a35f44cfbebff94b6cfb"
 }

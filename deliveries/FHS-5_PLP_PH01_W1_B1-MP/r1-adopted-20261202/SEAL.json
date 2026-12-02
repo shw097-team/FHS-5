@@ -6,12 +6,12 @@
     {
       "path": "ADOPTION_RECEIPT.json",
       "bytes": 2501,
-      "sha256": "fe4f7bcfd40ef7f33ad3e2777a94fb2397410d437da37448bbf6f9c41db68d61"
+      "sha256": "ce2c11da65353949812f3ece54c96e91bba9fe6e49ded674d96074978251daa1"
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/00_ORSP_INDEX.md",
-      "bytes": 2873,
-      "sha256": "677c97507ea4a9bfef5bfa5da7c9b354c9687d3f94f9d0f4cca2994fd8934f36"
+      "bytes": 3032,
+      "sha256": "eadf4dc804d780a4bebda881672f88a429a0ce665996c9a6cd485ccff833cc06"
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/01_RECP.md",
@@ -21,17 +21,17 @@
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/02_OVQP.md",
       "bytes": 2311,
-      "sha256": "b3891e6176087afa63515a021dfdc9b183ddb78f31df60d67ff13892d029cefc"
+      "sha256": "0ba8d3879dfbbaeb9d433dc99940d656c54c3c3d0f18214bc141299df7b29374"
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/03_START_THIN_PROMPT.md",
       "bytes": 1909,
-      "sha256": "67f5a69166c511c32975ce5da68adc0493c017dd29fe49c801e8ca605704e928"
+      "sha256": "9a7a0b4d3c96eaaf678cd4a1855c69426a030ae274bf19d04143d1cc9d846e16"
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/04_SOURCE_MANIFEST.json",
       "bytes": 3033,
-      "sha256": "7e84f8bdf279d8eb5fc4a719f813e3741e046f868738a2ff0e4fe786dc00fd28"
+      "sha256": "4f8a7ae54c1f0c14f86c7fa276bdf073f1e48836e01030f44c0ad8180c9f680c"
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/RVI.json",
@@ -45,8 +45,8 @@
     }
   ],
   "member_count": 8,
-  "evidence_digest": "537f5a1846966a267dbdcd275a0948935ae0d877698faafac823111f8f70cc14",
-  "aggregate_digest": "537f5a1846966a267dbdcd275a0948935ae0d877698faafac823111f8f70cc14",
+  "evidence_digest": "9611cc11be4d9be1c1029b42d0a58e8904e4049a2f4437789f928ec8c2686e36",
+  "aggregate_digest": "9611cc11be4d9be1c1029b42d0a58e8904e4049a2f4437789f928ec8c2686e36",
   "independent": false,
   "note": "Functional/process-separated evidence; not an external independent principal."
 }

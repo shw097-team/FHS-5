@@ -54,5 +54,5 @@
 ## 6｜B1 接受條件
 
 - 首批 5 op 的 entry／expected／raw／consumer 成立。
-- 其餘 78 atoms 有具名 entry／owner／resume，不得宣完成。
+- 其餘 81 atoms 有具名 entry／owner／resume，不得宣完成。
 - 不改 B0 payload、Oracle、fixture；不宣 W1 全波。

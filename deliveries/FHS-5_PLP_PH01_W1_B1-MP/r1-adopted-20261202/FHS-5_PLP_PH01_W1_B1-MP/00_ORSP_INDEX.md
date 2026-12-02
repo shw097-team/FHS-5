@@ -51,7 +51,9 @@ PH02 不是 PASS、不是 N/A；other wave 回原 Owner。
 5. `W2-DELTA-01` — READ only，entry `B0/impl/b0_case_consumer.py w2-read`。
 
 `W1-R3-02`／`W1-R3-04` 保持 `NOT_RUN`（predicate not implemented），列 NEXT，不計入首批。
-其餘 78 atoms 仍在本合同，逐 op 另核 entry／preflight／expected；不得以文件採納代替真施工。
+
+首批 5 ops 中，API-01／R3-01／HOST-01 是 V_existing；B1 的 83 中已准入 SOD 與 W2 READ 兩項。
+其餘 **81** atoms（63 ECP、2 cases、5 ACC、5 FUO、6 WP）仍在本合同，逐 op 另核 entry／preflight／expected；不得以文件採納代替真施工。
 
 ## 5｜Entry 修正
 

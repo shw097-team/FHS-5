@@ -30,7 +30,7 @@ python -B B0\check\b0_b1_readback.py read `
 
 ## 下一輪
 
-1. 只做 B1 r1 的 83 atoms，逐 op entry／preflight／expected；不重派 B0。
+1. 只做 B1 r1 的 81 remaining atoms，逐 op entry／preflight／expected；不重派 B0。
 2. W2 effect 需 Original Issuer 的 ISSUED grant；S5／W3／W4／Release 各自原 Owner。
 3. PH02 28 atoms 只在真 Host entry／raw／Owner 恢復後重資格。
 4. 不改 r6 payload、Oracle、fixture、Z1／Z2。
