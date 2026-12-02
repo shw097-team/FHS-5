@@ -3,8 +3,33 @@
   "delivery": "FHS-5_PLP_PH01_W1_B0-GENERIC_20261203",
   "candidate": "B0-GENERIC-20261203-01",
   "generated_at": "2026-12-03",
-  "member_count": 202,
+  "member_count": 213,
   "members": [
+    {
+      "path": "B0/3+2/00_ORSP.md",
+      "bytes": 1897,
+      "sha256": "ccceb5e55f285e655170e7c39d2f049d0e2e7a5680afb84a525184131faebe76"
+    },
+    {
+      "path": "B0/3+2/01_RECP.md",
+      "bytes": 1591,
+      "sha256": "2d3278946037c0d97aa242c487e6703334267b22adc76738f5bf014a9b921245"
+    },
+    {
+      "path": "B0/3+2/02_OVQP.md",
+      "bytes": 1022,
+      "sha256": "960e110aa432a49b79459192f37b80669da99c712d355c7e53a0ddce8a0eebde"
+    },
+    {
+      "path": "B0/3+2/03_START_THIN_PROMPT.md",
+      "bytes": 433,
+      "sha256": "fefa7e6845d438cc74e755bc08d871fd9cacc9bca35c36053a6a8abf72cd0a4e"
+    },
+    {
+      "path": "B0/3+2/04_SOURCE_MANIFEST.json",
+      "bytes": 35928,
+      "sha256": "0de48458cd3d89bc91117c7c9ed88a16039e0c253f6ab5a81f228dcde30c7be9"
+    },
     {
       "path": "B0/acceptance.json",
       "bytes": 1042,
@@ -29,6 +54,31 @@
       "path": "B0/SEAL.json",
       "bytes": 969,
       "sha256": "b34406b1437ba5d60e424381a3ee6ac4b42d5659b54ffc54946832b1d7e8d8c7"
+    },
+    {
+      "path": "B1/3+2/00_ORSP.md",
+      "bytes": 416,
+      "sha256": "6c17360dc790d8963bcb30ae8909ff2a507c6dd8830f7e0d4477446e807f1993"
+    },
+    {
+      "path": "B1/3+2/01_RECP.md",
+      "bytes": 639,
+      "sha256": "13979442e9bba88d956dfa54b3e874ccdce6208f2d89ef613e3e10dc54b5241c"
+    },
+    {
+      "path": "B1/3+2/02_OVQP.md",
+      "bytes": 383,
+      "sha256": "a2a66bd98836d6c62aef64221e01b752fc341de6325f5600cf01a9525d45f711"
+    },
+    {
+      "path": "B1/3+2/03_START.md",
+      "bytes": 301,
+      "sha256": "b4dab24319558f5264b9d271653b349b1671dfe87fb0a951d74194b9d979d4d3"
+    },
+    {
+      "path": "B1/3+2/04_SOURCE_MANIFEST.json",
+      "bytes": 3066,
+      "sha256": "07b6f34aed557e3f0f7aab32aa271da0d9d7297564c7681c8df87ed86ea91bdc"
     },
     {
       "path": "B1/acceptance.json",
@@ -991,9 +1041,14 @@
       "sha256": "cb009dcd5453b30eaeb7c7a3c03d252910eb69a1314dc026b5a892c4583dd498"
     },
     {
+      "path": "PUBLICATION_READBACK.json",
+      "bytes": 637,
+      "sha256": "0fd473cddcfc89805deac857c78cf84138d25add234f7422ff1533a890bc284c"
+    },
+    {
       "path": "README.md",
-      "bytes": 654,
-      "sha256": "bf7c8a004ed61678a58e918dd7022b5e381ca59dfe5c0c8aa2b60f01a7de3675"
+      "bytes": 891,
+      "sha256": "decf20d05f37661b1352250a142999b575c33ab6470093cfcdf69397192d6ca1"
     },
     {
       "path": "summary.json",
@@ -1016,6 +1071,6 @@
       "sha256": "afe6f25f99c5d2241ed6841aef7360c451e5b9a416a6c23b22635325b24449af"
     }
   ],
-  "aggregate_sha256": "f5721648e7c7255832f3b097fc7bdb8814c116220d2f722e49cce11a33b90c90",
+  "aggregate_sha256": "503071b79c7fe875dff40dc3af2e733d59e3ad3433d5125f76a5f09610a5207b",
   "claim_ceiling": "SCOPED_B0_QUALIFIED + one B1 admission; no release/protected effect"
 }

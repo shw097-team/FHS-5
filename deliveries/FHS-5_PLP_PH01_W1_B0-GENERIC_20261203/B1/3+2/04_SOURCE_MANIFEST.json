@@ -1,0 +1,103 @@
+{
+  "schema": "FHS5.PLP.B1.Generic.SourceManifest@1",
+  "contract": "B1-GENERIC-20261203",
+  "b0_candidate": "B0-GENERIC-20261203-01",
+  "RVI": {
+    "schema": "FHS5.PLP.B1.RVI@1",
+    "generated_at": "2026-12-03",
+    "R_required": [
+      "W1-API-01",
+      "W1-R3-01",
+      "W1-HOST-02",
+      "W1-HOST-03",
+      "W1-ABI-01",
+      "W1-ABI-02",
+      "W1-SEC-01",
+      "W1-R3-02",
+      "W1-R3-03",
+      "W1-R3-04",
+      "W1-R3-05"
+    ],
+    "V_B0": [
+      "W1-API-01",
+      "W1-R3-01",
+      "W1-HOST-02",
+      "W1-HOST-03",
+      "W1-SEC-01"
+    ],
+    "V_existing": [],
+    "I": [],
+    "B1_min": [
+      "W1-ABI-01",
+      "W1-ABI-02",
+      "W1-R3-02",
+      "W1-R3-03",
+      "W1-R3-04",
+      "W1-R3-05"
+    ],
+    "b1_min_count": 6,
+    "formula": "B1_min=(R_required - V_existing - V_B0) union I",
+    "note": "v_b0 credits only predicates actually exercised in this B0 run"
+  },
+  "admission": {
+    "schema": "FHS5.PLP.B1.Admission@1",
+    "admitted": true,
+    "operation_id": "W1-R3-02",
+    "kind": "NEG",
+    "entry": "python -m plp_generic.b1",
+    "argv": [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "-m",
+      "plp_generic.b1",
+      "--pack",
+      "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+      "--expect-manifest",
+      "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "--case",
+      "W1-R3-02",
+      "--out",
+      "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203\\out-final\\b1\\receipt.json"
+    ],
+    "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\B0_WORK\\w1-generic-20261203",
+    "exit": 0,
+    "expected": "HOST_PENDING",
+    "observed": "HOST_PENDING",
+    "raw": "b1/receipt.json",
+    "effect_applied": false,
+    "write_set": [
+      "b1/receipt.json"
+    ],
+    "preflight": {
+      "pack_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "case": "W1-R3-02",
+      "fixture": "assets/fixtures/W1-R3-02.json",
+      "oracle": "assets/oracles/W1-R3-02.json"
+    },
+    "owner_authority": "OWNER-W1B0-B1-20261203-01"
+  },
+  "consumer": {
+    "ok": true,
+    "schema": "FHS5.PLP.B1.ConsumerReceipt@1",
+    "consumer_id": "b1-fresh-consumer",
+    "pid": 21768,
+    "host": "DESKTOP-57EO414",
+    "readback_at": "2026-12-03T00:32:40+0800",
+    "checks": {
+      "receipt_ok": true,
+      "expected_observed": true,
+      "effect_false": true,
+      "op_in_b1_min": true,
+      "rvi_has_formula": true
+    },
+    "used_fields": [
+      "case_id",
+      "result.expected",
+      "result.observed",
+      "effect_applied",
+      "B1_min"
+    ],
+    "effect_applied": false
+  },
+  "authority": "OWNER-W1B0-B1-20261203-01",
+  "claim_ceiling": "one B1 admission; no B1 full construction/protected effect/release"
+}
