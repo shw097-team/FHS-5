@@ -2,7 +2,8 @@
   "schema": "FHS5.Session.HygieneAudit@1",
   "audited_at": "2026-12-02",
   "branch": "codex/w1-b0-r2-20261201",
-  "head": "2d60ed950f8a127a43d107d027f6d59250d2807d",
+  "head_at_audit": "a5e48b43769818012fef42f3cad543c7f8e63d09",
+  "live_head_source": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\_session_20261202\\PUBLISH_RECORD.json",
   "checks": [
     {
       "id": "H1-main-promotion",

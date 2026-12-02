@@ -5,7 +5,8 @@
 - Repo: `shw097-team/FHS-5`
 - Main: `307f88367d4e93ccea66db0f253fff2b995437c4` (unchanged)
 - Branch: `codex/w1-b0-r2-20261201`
-- Remote/local HEAD: `2d60ed950f8a127a43d107d027f6d59250d2807d`
+- Remote/local HEAD at index audit: `a5e48b43769818012fef42f3cad543c7f8e63d09`
+- Live tip source: `B0_WORK/_session_20261202/PUBLISH_RECORD.json`
 - Branch is 74 ahead / 6 behind main
 
 ## 2｜Layer truth

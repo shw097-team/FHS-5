@@ -1,7 +1,7 @@
 {
   "schema": "FHS5.Session.Current@1",
   "current": "20261202_r6",
-  "branch_head": "2d60ed950f8a127a43d107d027f6d59250d2807d",
+  "live_head_source": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\_session_20261202\\PUBLISH_RECORD.json",
   "read_first": [
     "deliveries/_SESSION_INDEX/20261202_r6/SESSION_HANDOFF.md",
     "deliveries/_SESSION_INDEX/20261202_r6/SESSION_INDEX.json",
