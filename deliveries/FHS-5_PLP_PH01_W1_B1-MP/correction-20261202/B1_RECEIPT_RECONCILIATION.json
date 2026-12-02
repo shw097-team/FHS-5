@@ -1,0 +1,205 @@
+{
+  "schema": "FHS5.PLP.B1.ReceiptReconciliation@1",
+  "generated_at": "2026-12-02T04:11:43Z",
+  "r5_baseline": {
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "catalog_total": 130,
+    "applicable": 128,
+    "reasoned_na": [
+      "W1-ECP:OPS-POST-04",
+      "W1-ECP:OPS-RB-01"
+    ],
+    "V_B0": 15,
+    "remaining": 113,
+    "v_b0_ids": [
+      "HOST:CODEX:ActualServed",
+      "HOST:CODEX:Bound",
+      "HOST:CODEX:Consumed",
+      "HOST:CODEX:Installed",
+      "HOST:CODEX:Invoked",
+      "HOST:CODEX:Loaded",
+      "HOST:CODEX:Selected",
+      "W1-CASE:W1-ABI-01",
+      "W1-CASE:W1-ABI-02",
+      "W1-CASE:W1-HOST-02",
+      "W1-CASE:W1-HOST-03",
+      "W1-CASE:W1-R3-03",
+      "W1-CASE:W1-R3-05",
+      "W1-CASE:W1-SEC-01",
+      "W2-READ:W2-AUTH-01"
+    ]
+  },
+  "b1_candidate": {
+    "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B1-MP\\candidate-20261201\\FHS-5_PLP_PH01_W1_B1-MP",
+    "manifest_sha256": "86393c43b3c3f23683a3486dde1696aea5966839d086f12f38508567b301e4a4",
+    "aggregate": "df5459780de3394fc2ce87dd5056e13ac94578e0c9d5d6631b24c7077bab1abe",
+    "rows": 131,
+    "unique_rows": 131,
+    "applicable_rows": 131,
+    "now": 114,
+    "later": 17,
+    "declared": {
+      "R_total": 146,
+      "applicable": 144,
+      "B1_NOW_remaining": 114,
+      "B1_LATER_remaining": 17,
+      "B1_LATER": 17,
+      "V_B0": 15,
+      "remaining_total": 131,
+      "groups": {
+        "B1-W1-ECP": 65,
+        "B1-W1-CASES": 6,
+        "B1-W1-HOST": 23,
+        "B1-W1-SOD": 1,
+        "B1-W1-PROJ": 1,
+        "B1-W2-EFFECT": 10,
+        "B1-W2-READ": 1,
+        "B1-W0-HOLDS": 4,
+        "B1-W34": 2,
+        "B1-W1-ACC": 6,
+        "B1-W1-FUO": 6,
+        "B1-W1-WP": 6
+      }
+    }
+  },
+  "arithmetic": {
+    "candidate_declared": {
+      "R_total": 146,
+      "applicable": 144,
+      "B1_NOW_remaining": 114,
+      "B1_LATER_remaining": 17,
+      "B1_LATER": 17,
+      "V_B0": 15,
+      "remaining_total": 131,
+      "groups": {
+        "B1-W1-ECP": 65,
+        "B1-W1-CASES": 6,
+        "B1-W1-HOST": 23,
+        "B1-W1-SOD": 1,
+        "B1-W1-PROJ": 1,
+        "B1-W2-EFFECT": 10,
+        "B1-W2-READ": 1,
+        "B1-W0-HOLDS": 4,
+        "B1-W34": 2,
+        "B1-W1-ACC": 6,
+        "B1-W1-FUO": 6,
+        "B1-W1-WP": 6
+      }
+    },
+    "candidate_self_consistent": false,
+    "reason": "131 remaining rows + 15 V_B0 = 146 rows, and every one of the 131 rows has applies=true. The candidate declares applicable=144, which subtracts the 2 N/A rows a second time even though they are not in its 146-row set. If the 2 N/A are excluded from R, applicable must be 146; if they are included, total must be 148.",
+    "corrected_candidate_if_na_excluded": {
+      "R_total": 146,
+      "applicable": 146,
+      "reasoned_na_outside_R": 2,
+      "remaining": 131,
+      "V_B0": 15
+    },
+    "corrected_union_with_r5_catalog": {
+      "R_total": 148,
+      "applicable": 146,
+      "reasoned_na": 2,
+      "remaining": 131,
+      "V_B0": 15
+    },
+    "remaining_delta_131_vs_113": {
+      "r5_remaining": 113,
+      "b1_remaining": 131,
+      "difference": 18,
+      "new_ids": [
+        "W1-ACC:W1-A01",
+        "W1-ACC:W1-A02",
+        "W1-ACC:W1-A03",
+        "W1-ACC:W1-A04",
+        "W1-ACC:W1-A05",
+        "W1-ACC:W1-A06",
+        "W1-FUO:P01",
+        "W1-FUO:P02",
+        "W1-FUO:P03",
+        "W1-FUO:P04",
+        "W1-FUO:P05",
+        "W1-FUO:P06",
+        "W1-WP:WM1-P01",
+        "W1-WP:WM1-P02",
+        "W1-WP:WM1-P03",
+        "W1-WP:WM1-P04",
+        "W1-WP:WM1-P05",
+        "W1-WP:WM1-P06"
+      ],
+      "explanation": "The 18 added IDs are the W1 ACC/FUO/WP denominator atoms, not a correction of the r5 113. 131 is a different, broader B1 denominator and must not be presented as the B0 r5 remainder."
+    }
+  },
+  "id_delta": {
+    "intersection": 113,
+    "union": 148,
+    "b1_added": [
+      "W1-ACC:W1-A01",
+      "W1-ACC:W1-A02",
+      "W1-ACC:W1-A03",
+      "W1-ACC:W1-A04",
+      "W1-ACC:W1-A05",
+      "W1-ACC:W1-A06",
+      "W1-FUO:P01",
+      "W1-FUO:P02",
+      "W1-FUO:P03",
+      "W1-FUO:P04",
+      "W1-FUO:P05",
+      "W1-FUO:P06",
+      "W1-WP:WM1-P01",
+      "W1-WP:WM1-P02",
+      "W1-WP:WM1-P03",
+      "W1-WP:WM1-P04",
+      "W1-WP:WM1-P05",
+      "W1-WP:WM1-P06"
+    ],
+    "r5_omitted": [
+      "HOST:CODEX:ActualServed",
+      "HOST:CODEX:Bound",
+      "HOST:CODEX:Consumed",
+      "HOST:CODEX:Installed",
+      "HOST:CODEX:Invoked",
+      "HOST:CODEX:Loaded",
+      "HOST:CODEX:Selected",
+      "W1-CASE:W1-ABI-01",
+      "W1-CASE:W1-ABI-02",
+      "W1-CASE:W1-HOST-02",
+      "W1-CASE:W1-HOST-03",
+      "W1-CASE:W1-R3-03",
+      "W1-CASE:W1-R3-05",
+      "W1-CASE:W1-SEC-01",
+      "W1-ECP:OPS-POST-04",
+      "W1-ECP:OPS-RB-01",
+      "W2-READ:W2-AUTH-01"
+    ],
+    "r5_omitted_v_b0": [
+      "HOST:CODEX:ActualServed",
+      "HOST:CODEX:Bound",
+      "HOST:CODEX:Consumed",
+      "HOST:CODEX:Installed",
+      "HOST:CODEX:Invoked",
+      "HOST:CODEX:Loaded",
+      "HOST:CODEX:Selected",
+      "W1-CASE:W1-ABI-01",
+      "W1-CASE:W1-ABI-02",
+      "W1-CASE:W1-HOST-02",
+      "W1-CASE:W1-HOST-03",
+      "W1-CASE:W1-R3-03",
+      "W1-CASE:W1-R3-05",
+      "W1-CASE:W1-SEC-01",
+      "W2-READ:W2-AUTH-01"
+    ],
+    "r5_omitted_na": [
+      "W1-ECP:OPS-POST-04",
+      "W1-ECP:OPS-RB-01"
+    ],
+    "note": "The candidate omits the 15 r5 V_B0 identities and the 2 r5 N/A identities from its row list; it carries V_B0 only as a count."
+  },
+  "verdict": {
+    "b1_candidate_state": "CANDIDATE_NOT_ADOPTED",
+    "receipt_state": "COUNTS_CORRECTED_NOT_ADOPTED",
+    "a5_a6": "NOT_SIGNED",
+    "b1_construction_admission": "NOT_ADMITTED",
+    "r5_113_is_b0_baseline": true,
+    "131_is_not_corrected_113": true
+  }
+}

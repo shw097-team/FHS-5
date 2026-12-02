@@ -1,0 +1,65 @@
+{
+  "schema": "FHS5.PLP.B0.FinalAnchor@1",
+  "anchored_at": "2026-12-02",
+  "b0": {
+    "final": "r6-final-20261202T0355Z",
+    "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r6-final-20261202T0355Z",
+    "local_commit": "e915c72f19763b5104193e96e4b7c576d0ab2265",
+    "parent": "afaafafff6e7b69cc3e0e54cc7742dd508893148",
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "payload_members": 68,
+    "b1_readback_sha256": "581f6f0c399ec1d0c9fa62ef5da97e6e3a1305d7f0644ba643ec84d3ed276f36",
+    "b1_remaining": 113,
+    "v_b0": 15,
+    "r5_catalog": "130 total / 128 applicable / 2 N/A",
+    "qualification": "PARTIAL_SCOPED",
+    "independent_acceptance": "NOT_ADMITTED",
+    "q_rollup": {
+      "Q1": "PASS_REUSED",
+      "Q2": "PASS_REUSED",
+      "Q3": "REALIZATION_PASS_NEW",
+      "Q4": "PASS_REUSED",
+      "Q5": "PASS_REUSED",
+      "Q6": "PASS_LOCAL_NEW",
+      "Q7": "PASS_LOCAL_NEW",
+      "Q8": "PASS_LOCAL_NEW"
+    }
+  },
+  "b1_candidate": {
+    "aggregate": "df5459780de3394fc2ce87dd5056e13ac94578e0c9d5d6631b24c7077bab1abe",
+    "state": "CANDIDATE_NOT_ADOPTED",
+    "declared": "146 total / 144 applicable / 131 remaining / 114 NOW / 17 LATER",
+    "actual_rows": "131 unique applicable rows",
+    "corrected_self": "146 total / 146 applicable when the 2 N/A are outside R",
+    "corrected_union_with_r5": "148 total / 146 applicable / 2 N/A",
+    "delta_vs_r5": "131 = 113 r5 remaining + 18 new ACC/FUO/WP atoms",
+    "receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\b1-receipt-20261202\\B1_RECEIPT_RECONCILIATION.json"
+  },
+  "publish": {
+    "remote_head": "afaafafff6e7b69cc3e0e54cc7742dd508893148",
+    "local_ahead": 2,
+    "pushed": false,
+    "attempt": "git push origin HEAD:codex/w1-b0-r2-20261201",
+    "result": "fatal: unable to get password from user",
+    "bundle": "See R\\B0_WORK\\PUBLISH_RECORD.json (created from the final branch tip)",
+    "bundle_sha256": "Recorded in R\\B0_WORK\\PUBLISH_RECORD.json",
+    "bundle_contains": "e915c72f19763b5104193e96e4b7c576d0ab2265 plus the correction commit",
+    "owner_action": "authorized Publisher push or explicit non-echo credential channel"
+  },
+  "acceptance": {
+    "b0": "PARTIAL_SCOPED",
+    "independent": "NOT_ADMITTED",
+    "b1_mp_adoption": "CANDIDATE_NOT_ADOPTED",
+    "b1_construction": "NOT_ADMITTED",
+    "w2_effect": "NOT_ADMITTED",
+    "s5": "NOT_EXECUTED",
+    "release": false
+  },
+  "defer_candidates": [
+    "PH-D01 other Hosts complete fit",
+    "PH-D02/04 Legacy/FHS/3LM/HGK/Fabric/SBL carrier",
+    "PH-D07 15-file projection and full dual ABI",
+    "extra global Reader/Registry"
+  ],
+  "owner_decision_request": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\b1-receipt-20261202\\OWNER_DECISION_REQUEST.md"
+}
