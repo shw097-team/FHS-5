@@ -1,0 +1,192 @@
+{
+  "schema": "FHS5.PLP.B1.AccCrosswalk@1",
+  "note": "M1 W1-ACC-01..12 and Z1 W1-A01..06 + W1-CODEX-01..06 are two views of the same 12 items, not 24 atoms. B1's six W1-ACC:A01..A06 and six W1-FUO:P01..P06 are the candidate slices; exact P0x-CODEX0x label confirmation remains part of A5.",
+  "rows": [
+    {
+      "m1_id": "W1-ACC-01",
+      "meaning": "Source／pack identity",
+      "z1_ids": [
+        "W1-A01",
+        "W1-A05"
+      ],
+      "b0_status": "PASS_REUSED",
+      "b0_evidence": "C1/Q1 + r6 final",
+      "b1_atoms": [
+        "W1-ACC:W1-A01",
+        "W1-ACC:W1-A05"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "B0 source identity exists; B1 atoms not promoted to V_existing."
+    },
+    {
+      "m1_id": "W1-ACC-02",
+      "meaning": "三 SPEC 實質",
+      "z1_ids": [
+        "W1-A02"
+      ],
+      "b0_status": "PASS_REUSED",
+      "b0_evidence": "C2/Q2 + r6 final",
+      "b1_atoms": [
+        "W1-ACC:W1-A02"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "C2 evidence exists; B1 A02 remains a distinct acceptance slice."
+    },
+    {
+      "m1_id": "W1-ACC-03",
+      "meaning": "四契約",
+      "z1_ids": [
+        "W1-A05",
+        "W1-CODEX-04"
+      ],
+      "b0_status": "PASS_REUSED",
+      "b0_evidence": "C2/Q2 + r6 final",
+      "b1_atoms": [
+        "W1-ACC:W1-A05",
+        "W1-FUO:P04"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "Contract evidence exists; B1 A05/P04 remain."
+    },
+    {
+      "m1_id": "W1-ACC-04",
+      "meaning": "Reviewer TraceGraph",
+      "z1_ids": [
+        "W1-CODEX-04"
+      ],
+      "b0_status": "PASS_REUSED",
+      "b0_evidence": "C2/Q2 tracegraph",
+      "b1_atoms": [
+        "W1-FUO:P04"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "TraceGraph built in r2; B1 P04 remains."
+    },
+    {
+      "m1_id": "W1-ACC-05",
+      "meaning": "Guide 四函式",
+      "z1_ids": [
+        "W1-A05",
+        "W1-CODEX-02"
+      ],
+      "b0_status": "PASS_REUSED",
+      "b0_evidence": "C4/Q4 + r6 final",
+      "b1_atoms": [
+        "W1-ACC:W1-A05",
+        "W1-FUO:P02"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "Guide functions tested; B1 A05/P02 remain."
+    },
+    {
+      "m1_id": "W1-ACC-06",
+      "meaning": "Guide 九鍵",
+      "z1_ids": [
+        "W1-CODEX-02"
+      ],
+      "b0_status": "PASS_REUSED",
+      "b0_evidence": "C4/Q4 + r6 final",
+      "b1_atoms": [
+        "W1-FUO:P02"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "Nine-key pair reused; B1 P02 remains."
+    },
+    {
+      "m1_id": "W1-ACC-07",
+      "meaning": "Bridge 四 API",
+      "z1_ids": [
+        "W1-A02",
+        "W1-CODEX-03"
+      ],
+      "b0_status": "REALIZATION_PASS",
+      "b0_evidence": "C3/Q3 + r6 final",
+      "b1_atoms": [
+        "W1-ACC:W1-A02",
+        "W1-FUO:P03"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "r6 realization is scoped; original oracle executable=false."
+    },
+    {
+      "m1_id": "W1-ACC-08",
+      "meaning": "ABI lossless",
+      "z1_ids": [
+        "W1-A04"
+      ],
+      "b0_status": "PASS_REUSED",
+      "b0_evidence": "C5/Q5 parity + rollback",
+      "b1_atoms": [
+        "W1-ACC:W1-A04"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "Parity exists; no S5 switch; B1 A04 remains."
+    },
+    {
+      "m1_id": "W1-ACC-09",
+      "meaning": "Host 七階段",
+      "z1_ids": [
+        "W1-A03",
+        "W1-CODEX-06"
+      ],
+      "b0_status": "PASS_LOCAL_CODEX_ONLY",
+      "b0_evidence": "C6/Q6 + r6 final",
+      "b1_atoms": [
+        "W1-ACC:W1-A03",
+        "W1-FUO:P06"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "Other Hosts NOT_OBSERVED; not N/A."
+    },
+    {
+      "m1_id": "W1-ACC-10",
+      "meaning": "67 逐義",
+      "z1_ids": [
+        "W1-CODEX-01"
+      ],
+      "b0_status": "PARTIAL_STRUCTURAL_ONLY",
+      "b0_evidence": "67-row ECP ledger, 0 observed fields",
+      "b1_atoms": [
+        "B1-W1-ECP"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "65 ECP rows remain; 2 N/A excluded."
+    },
+    {
+      "m1_id": "W1-ACC-11",
+      "meaning": "13 原案",
+      "z1_ids": [
+        "W1-A02",
+        "W1-A03"
+      ],
+      "b0_status": "PARTIAL",
+      "b0_evidence": "7 PASS + 3 REALIZATION_PASS + 3 NOT_RUN",
+      "b1_atoms": [
+        "B1-W1-CASES"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "6 cases remain; no full 13 PASS."
+    },
+    {
+      "m1_id": "W1-ACC-12",
+      "meaning": "W2 minimal consumer",
+      "z1_ids": [
+        "W1-CODEX-01"
+      ],
+      "b0_status": "PASS_LOCAL_REALIZATION",
+      "b0_evidence": "C8/Q8 W2-DELTA-01 READ",
+      "b1_atoms": [
+        "W2-READ:W2-DELTA-01"
+      ],
+      "b1_disposition": "REMAINING",
+      "note": "READ only; no ISSUED/effect/PARK."
+    }
+  ],
+  "counts": {
+    "m1_acc": 12,
+    "z1_acc_names": 12,
+    "b1_acc_atoms": 6,
+    "b1_fuo_atoms": 6,
+    "synthesized_24": false
+  }
+}

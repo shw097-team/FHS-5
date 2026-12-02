@@ -1,0 +1,42 @@
+{
+  "schema": "FHS5.PLP.B0.AcceptanceReceipt@1",
+  "candidate": {
+    "final": "r6-final-20261202T0355Z",
+    "commit": "e915c72f19763b5104193e96e4b7c576d0ab2265",
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca"
+  },
+  "status": "NOT_ADMITTED",
+  "dimensions": {
+    "outcome": "PASS_LOCAL for affected seams; Q1-Q5 reused",
+    "requirements": "C1-C5 kept; C3 realization; C6/C7/C8 local",
+    "implementation": "r6 code + evidence; no new product build",
+    "governance": "distinct Checker/Consumer/Case Owner absent",
+    "evidence": "68-member payload; B1 113/15; fresh readback verified"
+  },
+  "realizations": {
+    "W1-API-01": "REALIZATION_PASS; original oracle executable=false",
+    "W1-R3-01": "REALIZATION_PASS; original oracle untouched",
+    "W1-HOST-01": "REALIZATION_PASS; original oracle untouched"
+  },
+  "reasoned_na": [
+    "W0MP-H01",
+    "W0MP-H02",
+    "W0MP-H03",
+    "W0MP-H08",
+    "CODEX Installed (REASONED_NA_NATIVE_ENTRY)"
+  ],
+  "not_covered": [
+    "other Hosts 21 cells + 9 child",
+    "distinct principal",
+    "W2 ISSUED/effect",
+    "S5 switch",
+    "B1 remaining 131"
+  ],
+  "signatures": {
+    "case_owner": null,
+    "checker": null,
+    "consumer": null,
+    "owner": null
+  },
+  "claim": "CODEX is producer; this receipt is unsigned and cannot self-accept."
+}

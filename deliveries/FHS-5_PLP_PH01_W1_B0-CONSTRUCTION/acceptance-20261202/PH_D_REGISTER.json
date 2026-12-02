@@ -1,0 +1,110 @@
+{
+  "schema": "FHS5.PLP.PH01.PhdRegister@1",
+  "note": "Register only; no PH-D item is adopted by this receipt.",
+  "items": [
+    {
+      "id": "PH-D01",
+      "area": "Other Host full fit",
+      "original_ids": [
+        "W1-CODEX-06",
+        "W1-ACC-09",
+        "W1-HERMES-01",
+        "OPS-CON-01",
+        "OPS-CON-03",
+        "OPS-POST-04",
+        "9 child",
+        "W4"
+      ],
+      "source": "PH01 §02.4 PH-D01",
+      "meaning": "local CODEX/Windows first; other Host full fit candidate",
+      "retained_now": "CODEX local seven-stage slice; other Hosts NOT_OBSERVED",
+      "not_n_a": true,
+      "recovery": [
+        "real Host entry",
+        "per-stage raw/served",
+        "Owner acceptance"
+      ],
+      "state": "DEFER_CANDIDATE",
+      "adopted": false
+    },
+    {
+      "id": "PH-D02",
+      "area": "Generic E2E + original FHS slice",
+      "original_ids": [
+        "N00 NF02",
+        "M4 W4-CODEX-01/02",
+        "22/36/50/39/96/192/485/1011"
+      ],
+      "source": "PH01 §02.4 PH-D02",
+      "meaning": "Generic E2E plus original W4 FHS slice",
+      "retained_now": "original required FHS slice remains; only non-essential full carrier is candidate",
+      "not_n_a": true,
+      "recovery": [
+        "profile explicit",
+        "true FHS source/reader/case/owner",
+        "Owner scope decision"
+      ],
+      "state": "DEFER_CANDIDATE_PARTIAL",
+      "adopted": false
+    },
+    {
+      "id": "PH-D04",
+      "area": "Non-essential Legacy/Fabric expansion",
+      "original_ids": [
+        "T07 Legacy half",
+        "T24 485 half"
+      ],
+      "source": "PH01 §02.4 PH-D04",
+      "meaning": "non-required Legacy/Fabric expansion",
+      "retained_now": "required core remains; expansion is candidate",
+      "not_n_a": true,
+      "recovery": [
+        "hard-dependency proof",
+        "true equivalent replacement",
+        "Owner scope change"
+      ],
+      "state": "DEFER_CANDIDATE",
+      "adopted": false
+    },
+    {
+      "id": "PH-D07",
+      "area": "3+2 / Wave-MP / ABI projection",
+      "original_ids": [
+        "W1-B0 C5",
+        "Batch 3+2",
+        "Wave-MP six files",
+        "15-file projection",
+        "S5"
+      ],
+      "source": "PH01 §02.4 PH-D07",
+      "meaning": "ABI migration and full projection",
+      "retained_now": "r6 C5 parity/LastGood retained; S5 not executed",
+      "not_n_a": true,
+      "recovery": [
+        "real external consumer",
+        "Owner exact-scope adoption",
+        "rollback readback"
+      ],
+      "state": "DEFER_CANDIDATE_PARTIAL",
+      "adopted": false
+    }
+  ],
+  "not_deferred": [
+    {
+      "id": "PH-D03",
+      "reason": "necessary security/SoD remains hard"
+    },
+    {
+      "id": "PH-D05",
+      "reason": "true effects need ISSUED grant"
+    },
+    {
+      "id": "PH-D06",
+      "reason": "external Release remains Owner/Publisher"
+    },
+    {
+      "id": "PH-D08",
+      "reason": "PC10/DMP remains in force"
+    }
+  ]
+}

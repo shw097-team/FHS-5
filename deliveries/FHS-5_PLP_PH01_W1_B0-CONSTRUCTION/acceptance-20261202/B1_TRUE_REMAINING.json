@@ -1,0 +1,142 @@
+{
+  "schema": "FHS5.PLP.B1.TrueRemaining@1",
+  "generated_at": "2026-12-02T04:41:50Z",
+  "inputs": {
+    "r6_final": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\deliveries\\FHS-5_PLP_PH01_W1_B0-CONSTRUCTION\\r6-final-20261202T0355Z",
+    "r6_payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "b1_candidate": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B1-MP\\candidate-20261201\\FHS-5_PLP_PH01_W1_B1-MP",
+    "b1_candidate_aggregate": "df5459780de3394fc2ce87dd5056e13ac94578e0c9d5d6631b24c7077bab1abe"
+  },
+  "r5_baseline": {
+    "R_total": 130,
+    "applicable": 128,
+    "reasoned_na": [
+      "W1-ECP:OPS-POST-04",
+      "W1-ECP:OPS-RB-01"
+    ],
+    "V_B0": 15,
+    "remaining": 113,
+    "note": "B0 historical baseline; 113 is not the B1 minimum."
+  },
+  "b1_candidate": {
+    "rows": 131,
+    "applicable_rows": 131,
+    "NOW": 114,
+    "LATER": 17,
+    "declared": {
+      "R_total": 146,
+      "applicable": 144,
+      "B1_NOW_remaining": 114,
+      "B1_LATER_remaining": 17,
+      "B1_LATER": 17,
+      "V_B0": 15,
+      "remaining_total": 131,
+      "groups": {
+        "B1-W1-ECP": 65,
+        "B1-W1-CASES": 6,
+        "B1-W1-HOST": 23,
+        "B1-W1-SOD": 1,
+        "B1-W1-PROJ": 1,
+        "B1-W2-EFFECT": 10,
+        "B1-W2-READ": 1,
+        "B1-W0-HOLDS": 4,
+        "B1-W34": 2,
+        "B1-W1-ACC": 6,
+        "B1-W1-FUO": 6,
+        "B1-W1-WP": 6
+      }
+    }
+  },
+  "union_R": {
+    "R_total": 148,
+    "applicable": 146,
+    "reasoned_na": [
+      "W1-ECP:OPS-POST-04",
+      "W1-ECP:OPS-RB-01"
+    ]
+  },
+  "formula": {
+    "expression": "B1_min = (R_required - V_existing - V_B0) union I",
+    "R_required_applicable": 146,
+    "V_existing": 0,
+    "V_B0": 15,
+    "I": 0,
+    "B1_min": 131
+  },
+  "set_proof": {
+    "candidate_rows_equal_true_min": true,
+    "missing_from_candidate": [],
+    "extra_in_candidate": []
+  },
+  "phase": {
+    "B1_NOW": 114,
+    "B1_LATER": 17
+  },
+  "added_vs_r5": {
+    "count": 18,
+    "groups": {
+      "W1-ACC": 6,
+      "W1-FUO": 6,
+      "W1-WP": 6
+    },
+    "ids": [
+      "W1-ACC:W1-A01",
+      "W1-ACC:W1-A02",
+      "W1-ACC:W1-A03",
+      "W1-ACC:W1-A04",
+      "W1-ACC:W1-A05",
+      "W1-ACC:W1-A06",
+      "W1-FUO:P01",
+      "W1-FUO:P02",
+      "W1-FUO:P03",
+      "W1-FUO:P04",
+      "W1-FUO:P05",
+      "W1-FUO:P06",
+      "W1-WP:WM1-P01",
+      "W1-WP:WM1-P02",
+      "W1-WP:WM1-P03",
+      "W1-WP:WM1-P04",
+      "W1-WP:WM1-P05",
+      "W1-WP:WM1-P06"
+    ]
+  },
+  "omitted_from_candidate": {
+    "count": 17,
+    "v_b0": [
+      "HOST:CODEX:ActualServed",
+      "HOST:CODEX:Bound",
+      "HOST:CODEX:Consumed",
+      "HOST:CODEX:Installed",
+      "HOST:CODEX:Invoked",
+      "HOST:CODEX:Loaded",
+      "HOST:CODEX:Selected",
+      "W1-CASE:W1-ABI-01",
+      "W1-CASE:W1-ABI-02",
+      "W1-CASE:W1-HOST-02",
+      "W1-CASE:W1-HOST-03",
+      "W1-CASE:W1-R3-03",
+      "W1-CASE:W1-R3-05",
+      "W1-CASE:W1-SEC-01",
+      "W2-READ:W2-AUTH-01"
+    ],
+    "reasoned_na": [
+      "W1-ECP:OPS-POST-04",
+      "W1-ECP:OPS-RB-01"
+    ]
+  },
+  "label_correction": {
+    "declared": "146 total / 144 applicable",
+    "correct_union": "148 total / 146 applicable / 2 N/A",
+    "correct_self_if_na_outside": "146 total / 146 applicable",
+    "remaining_unchanged": 131,
+    "explanation": "131 rows + 15 V_B0 = 146; all 131 rows apply. Declared applicable=144 double-subtracts the 2 N/A."
+  },
+  "verdict": {
+    "b1_minimum": 131,
+    "b1_now": 114,
+    "b1_later": 17,
+    "state": "B1MIN_CONFIRMED_CANDIDATE_NOT_ADOPTED",
+    "a5_a6": "NOT_SIGNED",
+    "b1_construction": "NOT_ADMITTED"
+  }
+}
