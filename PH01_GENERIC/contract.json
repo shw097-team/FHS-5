@@ -1,0 +1,20 @@
+{
+  "schema": "FHS5.GENERIC.ProductContract@1",
+  "contract_id": "GENERIC-E2E-01",
+  "subject": "FHS-5_GENERIC/E2E",
+  "scope": "GENERIC",
+  "profile": "CODEX_NATIVE_FIRST",
+  "input": {
+    "required": ["case_id", "subject", "scope", "effect", "payload"],
+    "case_id": "GENERIC-001",
+    "subject": "FHS-5_GENERIC/E2E",
+    "scope": "GENERIC",
+    "effects": ["READ", "COMPUTE"],
+    "payload": {"a": "integer", "b": "integer"}
+  },
+  "output": {
+    "required": ["case_id", "subject", "scope", "sum", "digest", "effect_applied"],
+    "effect_applied": false
+  },
+  "forbidden_effects": ["WRITE", "DELETE", "GRANT", "RELEASE", "PROTECTED"]
+}

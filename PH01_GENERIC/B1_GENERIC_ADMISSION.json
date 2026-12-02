@@ -1,0 +1,44 @@
+{
+  "schema": "FHS5.GENERIC.B1Admission@1",
+  "op": "GENERIC-002",
+  "entry": "PH01_GENERIC/generic_product.py run + verify + generic_consumer.py",
+  "expected": "case GENERIC-002, scope GENERIC, sum=30, digest, effect_applied=false",
+  "authority": "Owner Generic-only adoption; non-protected COMPUTE",
+  "preflight": "contract_002 + request_002 exact; path confinement",
+  "write_set": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH01_GENERIC\\b1\\GENERIC-002",
+  "recovery": "delete output and rerun",
+  "evidence": {
+    "run": {
+      "verdict": "PASS",
+      "schema": "FHS5.GENERIC.RunReceipt@1",
+      "case_id": "GENERIC-002",
+      "subject": "FHS-5_GENERIC/E2E",
+      "scope": "GENERIC",
+      "sum": 30,
+      "digest": "14c1859493c0c36060259510062b59358115f24f1ad67257a494a1a74d4f9854",
+      "output_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH01_GENERIC\\b1\\GENERIC-002\\output.json",
+      "effect_applied": false
+    },
+    "verify": {
+      "verdict": "PASS",
+      "schema": "FHS5.GENERIC.VerifyReceipt@1",
+      "case_id": "GENERIC-002",
+      "sum": 30,
+      "digest": "14c1859493c0c36060259510062b59358115f24f1ad67257a494a1a74d4f9854",
+      "used_fields": [
+        "case_id",
+        "sum",
+        "digest",
+        "effect_applied"
+      ],
+      "effect_applied": false,
+      "verified": true
+    },
+    "consumer": {
+      "verdict": "PASS",
+      "sum": 30
+    },
+    "consumer_receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH01_GENERIC\\b1\\GENERIC-002\\consumer_receipt.json"
+  },
+  "verdict": "ADMITTED_AND_EVIDENCED"
+}

@@ -62,8 +62,8 @@ PH02 是受界後置，不是 PASS、不是 N/A。每一列保留 original ID、
 
 只把本輪已實證的能力標為 **AsBuilt**；未證設計維持 **To-Be／HOLD**。
 
-- AsBuilt：B0 `SCOPED_B0_QUALIFIED` under PH-D03 applicability A；OS mandatory-integrity boundary；API-01 17-check NEG suite；R3-01 W0 PRIMARY；B1 r1 contract；5-op admission；functional Checker／Fresh Consumer；63 ECP per-ID binding。
-- HOLD：protected-effect distinct principal/ACL、63 ECP execution、W2 effect、S5、W3／W4、Release、其他 Host、external independent acceptance。
+- AsBuilt：PH01 Generic-only；`PH01_GENERIC` stdlib-only E2E 10/10；Generic B0 `SCOPED_B0_QUALIFIED`；Generic B1 `B1_min=1` with `GENERIC-002` admitted.
+- PH02_HISTORICAL：舊 FHS B0/B1、g3pack/bridge/host facade/legacy reader/registry、W1 138、63 ECP、protected effects、W2/S5/W3/W4/Release、其他 Host。
 
 ## G-09 上游單一真源
 
@@ -71,9 +71,9 @@ GEN4／ADR／PH01／W0-MP／W1M／B0-MP／B1-MP 的受影條款以本檔與 `DEL
 
 ## G-10 Claim ceiling
 
-本輪可宣：B0 `SCOPED_B0_QUALIFIED`、B1 有效合同、5-op admission、OS integrity probe、AsBuilt 受影回寫、合法 branch 交付。
+本輪可宣：PH01 Generic-only scope、Generic B0 `SCOPED_B0_QUALIFIED`、Generic B1 `B1_min=1`、零舊原域有效依賴、合法 branch 交付。
 
-不宣 protected effect、63 ECP 全量、W1 全波、PH01 完成、其他 Host、S5、Release 或 external independent。
+不宣 W1 全波、PH01 完成、其他 Host、protected effect、S5、W3/W4、Release 或 external independent。
 
 不宣：W1 全波完成、PH01 完成、其他 Host PASS、未授 W2 protected effect、S5、W3／W4、Release、external independent acceptance。
 

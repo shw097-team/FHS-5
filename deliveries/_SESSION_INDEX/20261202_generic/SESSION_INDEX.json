@@ -1,0 +1,50 @@
+{
+  "schema": "FHS5.Session.Index@5",
+  "audited_at": "2026-12-02",
+  "repo": {
+    "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
+    "branch": "codex/w1-b0-r2-20261201",
+    "previous_head": "d714ba516de996df0540731555de33a5f142d491"
+  },
+  "authority": {
+    "owner": "OWNER-AUTH-20261202-01",
+    "ph_d02": "S-C Generic-only",
+    "ph_d04": "old-domain carriers exit PH01",
+    "b0_generic": "B0-GENERIC-ACCEPT-20261202-01",
+    "b1_generic": "B1_GENERIC_RVI.json",
+    "scope": "PH01-GENERIC-20261202-01"
+  },
+  "b0": {
+    "scope": "GENERIC",
+    "status": "ACCEPTED",
+    "qualification": "SCOPED_B0_QUALIFIED",
+    "candidate": "PH01_GENERIC",
+    "e2e": "10/10 PASS",
+    "old_fhs_b0": "PH02_HISTORICAL"
+  },
+  "b1": {
+    "scope": "GENERIC",
+    "contracts": ["GENERIC-E2E-01", "GENERIC-E2E-02"],
+    "r_applicable": 2,
+    "v_b0": 1,
+    "v_existing": 0,
+    "i": 0,
+    "b1_min": 1,
+    "admitted": ["GENERIC-002"],
+    "old_fhs_b1": "PH02_HISTORICAL"
+  },
+  "dependency_scan": "DEPENDENCY_SCAN.json: 4 files, 0 forbidden imports",
+  "asbuilt": {
+    "state": "GENERIC_ONLY_ASBUILT",
+    "old_fhs": "PH02_HISTORICAL"
+  },
+  "not_claimed": [
+    "W1 full wave",
+    "PH01 complete",
+    "other Host",
+    "protected effect",
+    "S5",
+    "W3/W4",
+    "Release"
+  ]
+}

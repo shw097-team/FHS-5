@@ -1,0 +1,41 @@
+{
+  "schema": "FHS5.PH01.GenericB1RVI@1",
+  "generated_at": "2026-12-02",
+  "scope_ref": "PH01-GENERIC-20261202-01",
+  "contracts": ["GENERIC-E2E-01", "GENERIC-E2E-02"],
+  "r_applicable": 2,
+  "v_b0": 1,
+  "v_existing": 0,
+  "i": 0,
+  "b1_min": 1,
+  "equation": "1 = 2 - 0 - 1 + 0",
+  "phase": {"B1_NOW": 1, "B1_LATER": 0},
+  "remaining": [
+    {
+      "id": "GENERIC-002",
+      "entry": "PH01_GENERIC/run_generic_b1.py",
+      "expected": "sum=30, digest, effect_applied=false",
+      "authority": "non-protected COMPUTE",
+      "preflight": "contract_002/request_002 exact",
+      "write_set": "PH01_GENERIC/b1/GENERIC-002",
+      "recovery": "delete output and rerun",
+      "evidence": "PH01_GENERIC/b1/GENERIC-002/B1_GENERIC_ADMISSION.json",
+      "admission": "ADMITTED_AND_EVIDENCED"
+    }
+  ],
+  "ph02_old_fhs": {
+    "old_candidate": 138,
+    "old_ph02": 35,
+    "old_other_wave": 17,
+    "state": "PH02_HISTORICAL",
+    "note": "Old FHS B1 atoms are not part of Generic PH01 R; no 83/81/138/35 fixed value is used."
+  },
+  "not_claimed": [
+    "W1 full wave",
+    "PH01 complete",
+    "protected effect",
+    "S5",
+    "W3/W4",
+    "Release"
+  ]
+}

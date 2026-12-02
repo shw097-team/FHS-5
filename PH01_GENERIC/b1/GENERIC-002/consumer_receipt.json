@@ -1,0 +1,16 @@
+{
+  "schema": "FHS5.GENERIC.ConsumerReceipt@1",
+  "consumer_kind": "fresh_process",
+  "action": "read_and_use_sum",
+  "used_fields": [
+    "case_id",
+    "sum",
+    "digest",
+    "effect_applied"
+  ],
+  "case_id": "GENERIC-002",
+  "sum": 30,
+  "digest": "14c1859493c0c36060259510062b59358115f24f1ad67257a494a1a74d4f9854",
+  "effect_applied": false,
+  "verified": true
+}

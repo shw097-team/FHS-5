@@ -1,0 +1,120 @@
+{
+  "schema": "FHS5.GENERIC.E2E@1",
+  "generated_at": "2026-12-02",
+  "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH01_GENERIC",
+  "results": [
+    {
+      "name": "pos_run",
+      "ok": true,
+      "detail": {
+        "verdict": "PASS",
+        "schema": "FHS5.GENERIC.RunReceipt@1",
+        "case_id": "GENERIC-001",
+        "subject": "FHS-5_GENERIC/E2E",
+        "scope": "GENERIC",
+        "sum": 5,
+        "digest": "86fa008db14e9c9370ca958c0b2abf8026ba064e198de1c58b9df7e7037ac39c",
+        "output_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH01_GENERIC\\run\\run\\output.json",
+        "effect_applied": false
+      }
+    },
+    {
+      "name": "pos_verify",
+      "ok": true,
+      "detail": {
+        "verdict": "PASS",
+        "schema": "FHS5.GENERIC.VerifyReceipt@1",
+        "case_id": "GENERIC-001",
+        "sum": 5,
+        "digest": "86fa008db14e9c9370ca958c0b2abf8026ba064e198de1c58b9df7e7037ac39c",
+        "used_fields": [
+          "case_id",
+          "sum",
+          "digest",
+          "effect_applied"
+        ],
+        "effect_applied": false,
+        "verified": true
+      }
+    },
+    {
+      "name": "pos_consumer",
+      "ok": true,
+      "detail": {
+        "verdict": "PASS",
+        "sum": 5
+      }
+    },
+    {
+      "name": "extra_field",
+      "ok": true,
+      "detail": {
+        "verdict": "FAIL",
+        "token": "SCHEMA_REJECT",
+        "detail": "fields ['extra']"
+      }
+    },
+    {
+      "name": "missing_field",
+      "ok": true,
+      "detail": {
+        "verdict": "FAIL",
+        "token": "SCHEMA_REJECT",
+        "detail": "fields ['payload']"
+      }
+    },
+    {
+      "name": "wrong_scope",
+      "ok": true,
+      "detail": {
+        "verdict": "FAIL",
+        "token": "SCOPE_MISMATCH",
+        "detail": "subject/scope"
+      }
+    },
+    {
+      "name": "forbidden_effect",
+      "ok": true,
+      "detail": {
+        "verdict": "FAIL",
+        "token": "FORBIDDEN_EFFECT",
+        "detail": "WRITE"
+      }
+    },
+    {
+      "name": "path_escape",
+      "ok": true,
+      "detail": "PATH_OUTSIDE_ROOT"
+    },
+    {
+      "name": "stale_digest",
+      "ok": true,
+      "detail": {
+        "verdict": "FAIL",
+        "token": "DIGEST_MISMATCH",
+        "detail": "86fa008db14e9c9370ca958c0b2abf8026ba064e198de1c58b9df7e7037ac39c!=86fa008db14e9c9370ca958c0b2abf8026ba064e198de1c58b9df7e7037ac39c"
+      }
+    },
+    {
+      "name": "recovery",
+      "ok": true,
+      "detail": {
+        "verdict": "PASS",
+        "schema": "FHS5.GENERIC.VerifyReceipt@1",
+        "case_id": "GENERIC-001",
+        "sum": 5,
+        "digest": "86fa008db14e9c9370ca958c0b2abf8026ba064e198de1c58b9df7e7037ac39c",
+        "used_fields": [
+          "case_id",
+          "sum",
+          "digest",
+          "effect_applied"
+        ],
+        "effect_applied": false,
+        "verified": true
+      }
+    }
+  ],
+  "failed": [],
+  "verdict": "PASS"
+}

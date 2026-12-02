@@ -1,0 +1,46 @@
+{
+  "schema": "FHS5.PH01.GenericDependencyScan@1",
+  "files": [
+    "generic_consumer.py",
+    "generic_product.py",
+    "run_generic_b1.py",
+    "run_generic_e2e.py"
+  ],
+  "imports": {
+    "generic_consumer.py": [
+      "__future__",
+      "argparse",
+      "generic_product",
+      "json",
+      "pathlib"
+    ],
+    "generic_product.py": [
+      "__future__",
+      "argparse",
+      "hashlib",
+      "json",
+      "pathlib",
+      "sys"
+    ],
+    "run_generic_b1.py": [
+      "__future__",
+      "argparse",
+      "json",
+      "pathlib",
+      "subprocess",
+      "sys"
+    ],
+    "run_generic_e2e.py": [
+      "__future__",
+      "argparse",
+      "generic_product",
+      "json",
+      "pathlib",
+      "shutil",
+      "subprocess",
+      "sys"
+    ]
+  },
+  "forbidden_hits": [],
+  "verdict": "PASS"
+}

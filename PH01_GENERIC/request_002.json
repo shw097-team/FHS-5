@@ -1,0 +1,7 @@
+{
+  "case_id": "GENERIC-002",
+  "subject": "FHS-5_GENERIC/E2E",
+  "scope": "GENERIC",
+  "effect": "COMPUTE",
+  "payload": {"a": 10, "b": 20}
+}

@@ -8,8 +8,8 @@
   "scope": "Affected governance clauses only; original bytes of unaffected sections are preserved.",
   "security_hold": {
     "ph_d03": "PRESERVED_NOT_LOWERED",
-    "b0_status": "SCOPED_B0_QUALIFIED",
-    "reason": "PH-D03 applicability A adopted: non-protected B0 uses real Windows mandatory-integrity + Native sandbox + observer + no-forbidden + recovery. Protected effects still require real distinct principal/ACL and exact grant."
+    "b0_status": "SCOPED_B0_QUALIFIED_GENERIC",
+    "reason": "PH-D02 S-C Generic-only and PH-D04 old-domain exit adopted. Generic B0 is PH01_GENERIC; old FHS B0/B1 are PH02_HISTORICAL. Protected effects still require real distinct principal/ACL and exact grant."
   },
   "as_built": [
     "single Human Owner",

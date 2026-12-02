@@ -1,0 +1,47 @@
+{
+  "schema": "FHS5.PH01.GenericScope@1",
+  "scope_id": "PH01-GENERIC-20261202-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "owner_decision": "PH-D02 S-C Generic-only; PH-D04 all old-domain-specific carriers exit PH01 to PH02.",
+  "active_generic": {
+    "contracts": ["GENERIC-E2E-01", "GENERIC-E2E-02"],
+    "product": "PH01_GENERIC/generic_product.py",
+    "consumer": "PH01_GENERIC/generic_consumer.py",
+    "tests": "PH01_GENERIC/run_generic_e2e.py",
+    "profile": "CODEX_NATIVE_FIRST",
+    "subject": "FHS-5_GENERIC/E2E",
+    "scope": "GENERIC",
+    "forbidden_effects": ["WRITE", "DELETE", "GRANT", "RELEASE", "PROTECTED"]
+  },
+  "ph02_exit": {
+    "note": "Historical only; not executable, testable, admissible or acceptance-relevant for PH01.",
+    "categories": [
+      "FHS W1 pack and g3pack/bridge/case runner",
+      "FHS B0 C1-C8 evidence and acceptance as active PH01 path",
+      "FHS B1 138 candidate atoms and 63 ECP",
+      "SBL/3LM/HGK/Fabric-specific carriers",
+      "legacy W1 readers, host facade, guide verifier, RVI/registry",
+      "custom harness/checker/consumer/preflight that duplicates Native tools",
+      "W2/W3/W4/S5/Release scope"
+    ],
+    "preserved": "Original IDs, sources, hashes, history, recovery conditions"
+  },
+  "native_only": {
+    "scheduler": "CODEX Native sessions / multi-agent",
+    "spec": "OpenSpec",
+    "versioning": "Git/GitHub",
+    "security": "CODEX Native sandbox + Windows OS",
+    "tests": "stdlib unittest / pytest",
+    "no_custom_runtime": true,
+    "no_custom_registry": true,
+    "no_fhs_import": true
+  },
+  "effective_import_rule": "PH01_GENERIC must run with only Python stdlib; no import of B0/W1/G3/g3pack/SBL/3LM/HGK/Fabric.",
+  "claim_ceiling": [
+    "Generic E2E only",
+    "No W1 full wave",
+    "No PH01 complete",
+    "No protected effect",
+    "No S5/W3/W4/Release"
+  ]
+}

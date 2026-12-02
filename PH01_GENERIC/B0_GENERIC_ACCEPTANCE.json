@@ -1,0 +1,43 @@
+{
+  "schema": "FHS5.PH01.GenericB0Acceptance@1",
+  "receipt_id": "B0-GENERIC-ACCEPT-20261202-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "scope_ref": "PH01-GENERIC-20261202-01",
+  "candidate": "PH01_GENERIC",
+  "status": "ACCEPTED",
+  "qualification": "SCOPED_B0_QUALIFIED",
+  "dimensions": {
+    "outcome": "PASS: GENERIC-001 product output sum=5 used by fresh consumer",
+    "requirements": "PASS: generic contract fields, scope GENERIC, forbidden effects",
+    "implementation": "PASS: 10/10 E2E checks (POS/NEG/SEC/EDGE/recovery)",
+    "governance": "PASS: native OS mandatory integrity + pinned contract/output; no ACL claim",
+    "evidence": "PASS: contract/request/output/consumer/raw"
+  },
+  "e2e": {
+    "root": "PH01_GENERIC",
+    "receipt": "PH01_GENERIC/run/GENERIC_E2E.json",
+    "verdict": "PASS",
+    "checks": 10,
+    "positive": {"case_id": "GENERIC-001", "sum": 5, "effect_applied": false},
+    "negatives": ["extra_field", "missing_field", "wrong_scope", "forbidden_effect", "stale_digest", "path_escape"],
+    "recovery": "delete output and rerun; verify PASS"
+  },
+  "native_only": {
+    "imports": ["argparse", "hashlib", "json", "sys", "pathlib", "subprocess"],
+    "fhs_imports": [],
+    "custom_runtime": false,
+    "custom_registry": false
+  },
+  "ph02_history": "Prior FHS B0 acceptance and C1-C8 evidence are PH02_HISTORICAL, not active PH01 acceptance.",
+  "not_claimed": [
+    "W1 full wave",
+    "PH01 complete",
+    "other Host PASS",
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release",
+    "external independent acceptance"
+  ],
+  "rollback": "Withdraw this receipt; PH01 returns to no-effective-Generic-B0 state."
+}
