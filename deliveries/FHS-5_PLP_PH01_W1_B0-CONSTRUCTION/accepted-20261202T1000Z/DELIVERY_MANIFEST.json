@@ -13,11 +13,6 @@
       "sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3"
     },
     {
-      "path": "API01_NEG/API01_NEG_SUITE.json",
-      "bytes": 3676,
-      "sha256": "366d9e8081f2befacb70479d93a4217d35f1bd45c05ad54eedf06664932461d9"
-    },
-    {
       "path": "API01_NEG_SUITE.json",
       "bytes": 3676,
       "sha256": "366d9e8081f2befacb70479d93a4217d35f1bd45c05ad54eedf06664932461d9"
@@ -173,6 +168,6 @@
       "sha256": "826febf60853d1be6535d4b26d94b58638bd988da16cb41993f76d4b28e7f882"
     }
   ],
-  "member_count": 34,
-  "aggregate_digest": "153e615a315cb6c0022776940d289491fd120d9f521bbddb52b62343e47fbcd7"
+  "member_count": 33,
+  "aggregate_digest": "113cba31ca6b48dd7cfa66918de8fa6f3970904c5965b1e3c5ee8cbf9b7535f5"
 }
