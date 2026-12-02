@@ -1,0 +1,57 @@
+{
+  "schema": "FHS5.Session.Index@4",
+  "audited_at": "2026-12-02",
+  "repo": {
+    "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
+    "branch": "codex/w1-b0-r2-20261201",
+    "previous_head": "b09ac2ba170f84804b6360090b6add9b1f0d2ec3"
+  },
+  "authority": {
+    "owner_authority": "OWNER-AUTH-20261202-01",
+    "ph_d03": "PH-D03-ADOPT-20261202-01",
+    "b0_mp": "B0MP-ADOPT-20261202-R3",
+    "b0_acceptance": "B0-REINSTATE-20261202-01",
+    "b1_mp": "B1MP-ADOPT-20261202-R1",
+    "asbuilt": "GOV-ASBUILT-20261202-01"
+  },
+  "b0": {
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "status": "ACCEPTED",
+    "qualification": "SCOPED_B0_QUALIFIED",
+    "governance": "PASS_OS_INTEGRITY_BOUNDED",
+    "ph_d03": "ADOPTED_APPLICABILITY_A"
+  },
+  "b1": {
+    "contract": "B1MP-ADOPT-20261202-R1",
+    "rvi": "101/100/1; V_B0 14; V_existing 3; I 0; B1_min 83",
+    "candidate_complete": 138,
+    "ph02": 35,
+    "other_wave": 17,
+    "first_batch": 5,
+    "admission_state": "ADMITTED_UNDER_B0_FINAL_ACCEPTANCE",
+    "implemented_pending": 2,
+    "remaining": 81
+  },
+  "evidence": [
+    "OS_INTEGRITY_PROBE.json: Medium producer read/write/delete; Low consumer read only",
+    "API01_NEG_SUITE.json: 17 checks PASS; junction SKIP_NOT_AVAILABLE",
+    "R3_01_W0_PRIMARY.json: 34/36/27/13",
+    "B1/check/b1_preflight.py: final preflight",
+    "RVI_RECONCILIATION.json: APPLIED 138/35/17"
+  ],
+  "asbuilt": {
+    "path": "deliveries/FHS-5_PLP_GOVERNANCE_ASBUILT_20261202",
+    "state": "ADOPTED_FOR_GOVERNANCE_ASBUILT",
+    "security_hold": "protected effects only"
+  },
+  "not_claimed": [
+    "W1 full wave",
+    "PH01 completion",
+    "other Host PASS",
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release",
+    "external independent acceptance"
+  ]
+}

@@ -2,8 +2,8 @@
 
 `FHS5-PLP/PH01/W1/B1-MP` · `r1-adopted-20261202` · `ADOPTED_FOR_B1_CONSTRUCTION`
 
-> **狀態：** B1 合同已採納；`V_existing 3` 與 5-op admission 標 `PROVISIONAL_PENDING_B0_REQUALIFICATION`。
-> B0 因 PH-D03 缺真 principal／ACL，現為 `PARTIAL_SCOPED_GOVERNANCE_HOLD`。若 B0 V_existing 不成立，B1_min 回到 **86**（不改原 131／148 歷史）。
+> **狀態：** B1 合同已採納；B0 已依 `PH-D03-ADOPT-20261202-01` 恢復 `SCOPED_B0_QUALIFIED`，`V_existing 3` 有效。
+> 5-op admission 為受界准入；protected effect 仍 HOLD。
 
 ## 1｜身份
 
@@ -30,7 +30,7 @@
 | B1_NOW | **83** |
 | B1_LATER | **0** |
 
-歷史候選 **131**（union 148／146／2 N/A；NOW 114／LATER 17）只作 regression fixture，不是 live minimum。
+歷史候選 **131** 只作 regression；補 7 個 GPT_WORK PH02 後的完整候選為 **138**（union 148／146／2 N/A；NOW 114／LATER 17）。
 
 ## 3｜分流
 
@@ -38,7 +38,7 @@
 |---|---:|---|
 | KEEP / remaining | 83 | 63 ECP、2 cases（R3-02／R3-04）、1 SOD、1 W2 READ、5 ACC、5 FUO、6 WP |
 | V_existing | 3 | API-01、R3-01、HOST-01 |
-| PH02 | 28 | 其他 Host 21＋9、HERMES-01、OPS-CON-01/03、OPS-POST-04、ACC A03、FUO P06、15 檔 projection、全量雙 ABI |
+| PH02 | 35 | 其他 Host 21（ChatGPT 7＋GPT_WORK 7＋Hermes 7）＋9 child、HERMES-01、OPS-CON-01/03、ACC A03、FUO P06；OPS-POST-04 為 PH02 non-applicable |
 | other wave | 17 | W2 effect 10、W0 HOLD 4、W3、W4、S5 |
 
 PH02 不是 PASS、不是 N/A；other wave 回原 Owner。
@@ -62,7 +62,7 @@ PH02 不是 PASS、不是 N/A；other wave 回原 Owner。
 
 - 舊 `W1/check/run_cases_nf.py` 對 `@2` pack 回 `SCHEMA_UNSUPPORTED`，**不是** B1 cases／ECP 的有效 entry。
 - B1 cases 改用 `B0/impl/b0_case_runner.py`；本輪真跑得 8 PASS／2 REALIZATION／4 NOT_RUN。
-- Host 23 atoms 已 PH02；`W1/impl/host_facade.py` 不再是本期 Host entry。
+- Host 30 atoms（21 other-host cells＋9 child）已 PH02；候選原先漏 GPT_WORK 7，已由 `RVI_RECONCILIATION` 修正；`W1/impl/host_facade.py` 不再是本期 Host entry。
 - W2 effect 10 atoms 回 W2；`W1/check/w2_receiver.py` 不在本期。
 
 ## 6｜不宣

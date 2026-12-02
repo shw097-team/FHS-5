@@ -1,9 +1,10 @@
 {
   "schema": "FHS5.PLP.Phd03Applicability@1",
   "decision_id": "PH-D03-APPL-20261202-01",
-  "state": "PROPOSED_NOT_SUFFICIENT_FOR_B0_ACCEPTANCE",
+  "adoption_id": "PH-D03-ADOPT-20261202-01",
+  "state": "ADOPTED",
   "authority_ref": "OWNER-AUTH-20261202-01",
-  "owner_instruction": "解除無原義依據的全域 principal 硬門，保留真必要隔離；優先 Native 自治及原生機器安全承載；不以 process separation 冒充 distinct principal，不降低原必要安全。",
+  "owner_instruction": "正式採納 PH-D03 適用性 A 修正版：非保護 B0 的 READ／DRAFT／隔離可逆工程及受界核證，允許符合原政策的 Windows mandatory integrity、Native sandbox 及成熟 OS 原生安全控制，不一律要求額外 distinct principal；保留可信 Oracle／Checker／接受證據不受 Maker 任意改寫、必要 SoD、作用面限制、禁止效果及恢復；原政策確實要求 distinct principal／ACL 時仍須真實成立；未授 protected effect 維持 HOLD。",
   "decision": {
     "B0_w1_non_protected": {
       "scope": "W1-NF-01 read/draft/isolated reversible test in the B0 active set",
@@ -34,9 +35,8 @@
   ],
   "not_lowered": "The required security for protected effects remains hard; only the non-protected B0 applicability is determined.",
   "remaining": [
-    "API-01 full NEG suite",
-    "protected-effect distinct principal evidence",
-    "B0 five-dimension re-acceptance after the above"
+    "protected-effect distinct principal / exact grant remains HOLD outside B0",
+    "B1 63 ECP execution and B1 full-wave acceptance remain outside B0"
   ],
   "rollback": "Withdraw this applicability decision; B0 returns to PARTIAL_SCOPED_GOVERNANCE_HOLD."
 }

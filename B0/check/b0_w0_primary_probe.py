@@ -20,9 +20,13 @@ def sha(p: Path) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--primary", required=True)
+    ap.add_argument("--expect-primary-sha", required=True)
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
     root = Path(args.primary)
+    if sha(root / "PRIMARY_MANIFEST.json") != args.expect_primary_sha:
+        raise SystemExit(json.dumps({"verdict": "FAIL", "token": "PIN_MISMATCH"},
+                                    ensure_ascii=False))
     man = json.loads((root / "PRIMARY_MANIFEST.json").read_text(encoding="utf-8"))
     src = json.loads((root / "SOURCE_MANIFEST.json").read_text(encoding="utf-8"))
     pack = json.loads((root / "PACKAGE_FILE_MANIFEST.json").read_text(encoding="utf-8"))

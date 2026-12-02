@@ -6,7 +6,7 @@
     {
       "path": "ADOPTION_RECEIPT.json",
       "bytes": 2501,
-      "sha256": "1dfff54ee27aa3f36e3844696fe8b903399e74bcba610b18f1ea1c02bd224233"
+      "sha256": "461ea4f6e1c439826ebcce0ac7dcacdf087ba101c4599e1b07a89e9f0f744657"
     },
     {
       "path": "ECP_BINDING.json",
@@ -15,18 +15,18 @@
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/00_ORSP_INDEX.md",
-      "bytes": 3375,
-      "sha256": "97e629605008e4514f593dfcb0ae45a7a43e9b187977ce8e8a16c1e7605bde79"
+      "bytes": 3441,
+      "sha256": "d0105b94eaf91cbde17c6d50ec3012424a91663893aa277860d30a30aa294c9d"
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/01_RECP.md",
-      "bytes": 3253,
-      "sha256": "de3eed7abdb8bc49e5c6c315ebbe9e0a7af8203fe33ecfeb5d334dd6eb7d9ac8"
+      "bytes": 3289,
+      "sha256": "1366dac14f57654afc2f24db5390e2b0238302ac0e0675b527082a6df8e7b61c"
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/02_OVQP.md",
-      "bytes": 2391,
-      "sha256": "f36d00f8716264cf4425da75fb99d2e18b27dfd5e2094f1e1754fc50dcefe733"
+      "bytes": 2464,
+      "sha256": "d95721623a7d9a8d4d20af92147b31a16361fa6baa34b6dcba2f266c326c0e95"
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/03_START_THIN_PROMPT.md",
@@ -35,18 +35,18 @@
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/04_SOURCE_MANIFEST.json",
-      "bytes": 3130,
-      "sha256": "7c61c62afa21f61b2fb0a616c8a26057668cbb5e95e8adae4c2db92a8ba46fe6"
+      "bytes": 3230,
+      "sha256": "34bcbf60aced9787b5d808cb3585301aab8ac2a6490369e38ac10da83c70dc07"
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/RVI.json",
-      "bytes": 56648,
-      "sha256": "e3d0d3ebb4d32f72c37cc91629260ae8a5011eb7c576d33574afa353e7e9990b"
+      "bytes": 63890,
+      "sha256": "9fb3b345b4ae3e01d6ea5b4e31e2a0a34e5858fe3c278e745e001e40cfda9b4d"
     },
     {
       "path": "FIRST_BATCH_ADMISSION.json",
-      "bytes": 4865,
-      "sha256": "b1807d25ca835b57241c5123e738c9dd5a741b3ebfea10cc17b1319b9d0ea95c"
+      "bytes": 4834,
+      "sha256": "9391b992a368cb5b944b46d49c08d95d8f21d1ebabaa22399d5db57317cfb31e"
     },
     {
       "path": "PENDING_ADMISSION.json",
@@ -55,28 +55,28 @@
     },
     {
       "path": "RVI_RECONCILIATION.json",
-      "bytes": 2744,
-      "sha256": "ed7094a6be13d27cb48553b6e14ed998f81ffa9c8451ba7407540a3f08b9f6c5"
+      "bytes": 2608,
+      "sha256": "37bf39cec1490c2e7de573de230a87e41e1ad09babc9ceac173f816f5f44d98d"
     },
     {
       "path": "preflight/PREFLIGHT.json",
-      "bytes": 6740,
-      "sha256": "cbd96215a0393029f5168ee2413da5dafc192efce35cf58239fc047ccb61a905"
+      "bytes": 7200,
+      "sha256": "fe48f9bc5d5b72c323449dfdbe27caa395d21fd95f065fea78015c6d649f457b"
     },
     {
       "path": "probes/r3_02.json",
-      "bytes": 369,
-      "sha256": "1ddfd4915e2761b53f254b806b8b4a5b18634c066e528b5ad9dbf1dbfd43d0e3"
+      "bytes": 444,
+      "sha256": "0687d68f0cc97af56d303b1cd86d0dd4432b5b074d0daa08d65c6b7cb4f4a494"
     },
     {
       "path": "probes/r3_04.json",
-      "bytes": 672,
-      "sha256": "fb90b2fb45cb147768708d56b0812015d6f215786dfbf8c16e264608ce852c0b"
+      "bytes": 796,
+      "sha256": "fb791d8e2a90462730ac9ef1ba918159a33095fbdd32326d3a14848fc623ce64"
     }
   ],
   "member_count": 14,
-  "evidence_digest": "d5a340812d7d9d721d879814c78bbcafed2681634f4d8e7272ef3136de1f63be",
-  "aggregate_digest": "d5a340812d7d9d721d879814c78bbcafed2681634f4d8e7272ef3136de1f63be",
+  "evidence_digest": "69bae399d85f382b6ad9a3e508644c3c504e7536d5e8d011baf917a649bcd404",
+  "aggregate_digest": "69bae399d85f382b6ad9a3e508644c3c504e7536d5e8d011baf917a649bcd404",
   "independent": false,
   "note": "Functional/process-separated evidence; not an external independent principal."
 }

@@ -1,0 +1,56 @@
+{
+  "schema": "FHS5.PLP.B0.Reinstatement@2",
+  "receipt_id": "B0-REINSTATE-20261202-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "ph_d03_adoption_ref": "PH-D03-ADOPT-20261202-01",
+  "supersedes_status_of": "B0-REQUAL-20261202-01",
+  "candidate": {
+    "final": "r6-final-20261202T0355Z",
+    "commit": "e915c72f19763b5104193e96e4b7c576d0ab2265",
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "members": 68
+  },
+  "status": "ACCEPTED",
+  "qualification": "SCOPED_B0_QUALIFIED",
+  "scope": "W1-NF-01 non-protected B0 active set; protected effects remain HOLD",
+  "dimensions": {
+    "outcome": "PASS",
+    "requirements": "PASS",
+    "implementation": "PASS",
+    "governance": "PASS_OS_INTEGRITY_BOUNDED",
+    "evidence": "PASS"
+  },
+  "governance_basis": "Owner-adopted PH-D03 applicability A: non-protected B0 read/draft/isolated reversible test uses real Windows mandatory-integrity + Native sandbox + observer + no-forbidden + recovery; no ACL principal claim. Protected effects still require real distinct principal/ACL and exact grant.",
+  "api01_neg_suite": "API01_NEG_SUITE.json: 17 checks; PASS with one environment SKIP (reparse/junction), not counted as PASS",
+  "protected_effects": {
+    "distinct_principal_required": true,
+    "state": "HOLD_OUTSIDE_B0_ACTIVE_SET",
+    "ids": ["OPS-POST-03", "H CR_OPEN-007", "W2-05/W2-06", "S5", "W3/W4", "Release"]
+  },
+  "evidence": [
+    "PH_D03_APPLICABILITY_20261202.json",
+    "OS_INTEGRITY_PROBE.json",
+    "API01_NEG_SUITE.json",
+    "CHECKER_RECEIPT.json",
+    "CONSUMER_RECEIPT.json",
+    "CASE_OWNER_REVIEW.json",
+    "R3_01_W0_PRIMARY.json",
+    "HOST01_FIELDS.json"
+  ],
+  "history": [
+    "B0-ACCEPT-20261202-01 (historical ACCEPTED; superseded by requalification)",
+    "B0-REQUAL-20261202-01 (historical HOLD; superseded by this reinstatement)"
+  ],
+  "not_claimed": [
+    "W1 full wave",
+    "PH01 completion",
+    "other Host PASS",
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release",
+    "external independent acceptance",
+    "protected-effect distinct principal"
+  ],
+  "rollback": "Withdraw this reinstatement; B0 returns to PARTIAL_SCOPED_GOVERNANCE_HOLD."
+}

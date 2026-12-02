@@ -1,0 +1,80 @@
+{
+  "schema": "FHS5.PLP.B0.ClaimHandoff@4",
+  "claim_id": "B0-CH-20261202-FINAL-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "reinstatement_ref": "B0-REINSTATE-20261202-01",
+  "ph_d03_ref": "PH-D03-ADOPT-20261202-01",
+  "identity": {
+    "project_id": "FHS-5_PLP",
+    "subject_id": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "phase": "PH01",
+    "wave": "W1",
+    "batch": "B0"
+  },
+  "candidate": {
+    "final": "r6-final-20261202T0355Z",
+    "commit": "e915c72f19763b5104193e96e4b7c576d0ab2265",
+    "payload_manifest_sha256": "fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca",
+    "members": 68
+  },
+  "status": "ACCEPTED",
+  "qualification": "SCOPED_B0_QUALIFIED",
+  "dimensions": {
+    "outcome": "PASS",
+    "requirements": "PASS",
+    "implementation": "PASS",
+    "governance": "PASS_OS_INTEGRITY_BOUNDED",
+    "evidence": "PASS"
+  },
+  "governance": "Owner-adopted PH-D03 applicability A: non-protected B0 uses real Windows mandatory-integrity + Native sandbox + observer + no-forbidden + recovery. ACL principal isolation is not claimed; protected effects remain HOLD with real distinct principal/ACL.",
+  "evidence": [
+    "PH_D03_APPLICABILITY_20261202.json (ADOPTED)",
+    "OS_INTEGRITY_PROBE.json",
+    "API01_NEG_SUITE.json (17 checks; 1 environment SKIP)",
+    "CHECKER_RECEIPT.json (28/28)",
+    "CONSUMER_RECEIPT.json",
+    "CASE_OWNER_REVIEW.json",
+    "R3_01_W0_PRIMARY.json",
+    "HOST01_FIELDS.json",
+    "B1_READBACK.json"
+  ],
+  "b1": {
+    "contract": "B1MP-ADOPT-20261202-R1",
+    "b1_min": 83,
+    "v_b0": 14,
+    "v_existing": 3,
+    "i": 0,
+    "first_batch": 5,
+    "implemented_pending": 2,
+    "remaining": 81,
+    "candidate_complete": 138,
+    "ph02": 35,
+    "other_wave": 17,
+    "note": "RVI reconciliation 138/35/17 is applied; B1 admission remains scoped, not full-wave."
+  },
+  "history": [
+    "B0-ACCEPT-20261202-01",
+    "B0-REQUAL-20261202-01",
+    "B0-REINSTATE-20261202-01"
+  ],
+  "open_outside_b0": [
+    "protected-effect distinct principal/ACL and exact grant",
+    "B1 63 ECP execution",
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release",
+    "other Host full fit"
+  ],
+  "not_claimed": [
+    "W1 full wave",
+    "PH01 completion",
+    "other Host PASS",
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release",
+    "external independent acceptance"
+  ]
+}

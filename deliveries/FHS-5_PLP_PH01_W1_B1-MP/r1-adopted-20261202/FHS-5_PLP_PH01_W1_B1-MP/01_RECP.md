@@ -6,7 +6,7 @@
 
 - 只寫 `R\B1_WORK\<run_id>`；canonical／B0 payload／Oracle／fixture 唯讀。
 - 每 operation：同入口、同 candidate、同 Oracle、同 scope；NEG 單變量；PC10 同根因 ≤2。
-- 只做 r1 的 83 atoms；PH02 28、other-wave 17 不在本期。
+- 只做 r1 的 83 atoms；PH02 35、other-wave 17 不在本期。
 - W2 effect／S5／W3／W4／Release 未授，不得執行。
 
 ## 2｜逐組配方（修正 entry）
@@ -14,7 +14,7 @@
 | group | 本期 atoms | owner | 真 entry | 狀態 |
 |---|---:|---|---|---|
 | B1-W1-ECP | 63 | W1 Case Owner | **PENDING_PER_ATOM** | 舊 `run_cases_nf.py` 對 @2 回 `SCHEMA_UNSUPPORTED`，不得再引用 |
-| B1-W1-CASES | 2 | W1 Case Owner | `B0/impl/b0_case_runner.py` | R3-02／R3-04 目前 `NOT_RUN`（predicate not implemented） |
+| B1-W1-CASES | 2 | W1 Case Owner | `B1/check/b1_probes.py` | R3-02／R3-04 probe PASS；`IMPLEMENTED_NOT_ADMITTED` |
 | B1-W1-SOD | 1 | Human Owner | `b0_checker`＋`b0_consumer` | functional process separation |
 | B1-W2-READ | 1 | W2 Owner | `B0/impl/b0_case_consumer.py w2-read` | READ only |
 | B1-W1-ACC | 5 | W1 Case Owner | acceptance review | A03 已 PH02 |
@@ -36,8 +36,8 @@
 
 ## 4｜NEXT（不在首批）
 
-- `W1-R3-02`：skill bytes 不得升 Loaded；需先實作 predicate 或最小 adapter。
-- `W1-R3-04`：workspace drift bounded；需先實作 predicate。
+- `W1-R3-02`：skill bytes 不得升 Loaded；`b1_probes.py` 已 probe PASS，列 implemented-pending。
+- `W1-R3-04`：workspace drift bounded；`b1_probes.py` 已 probe PASS，列 implemented-pending。
 - 63 ECP：逐 atom 綁 entry／expected；不得批次假勾。
 - ACC／FUO／WP 16：由 B1 acceptance review 逐項核，不由 runtime 自動 PASS。
 

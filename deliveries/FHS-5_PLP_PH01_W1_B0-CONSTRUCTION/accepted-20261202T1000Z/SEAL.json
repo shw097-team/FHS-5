@@ -14,14 +14,24 @@
       "sha256": "8b47c37104f1adc24fa10c57488b69df9969afc2cef602c4a5fc2b1b0eeec0d3"
     },
     {
+      "path": "API01_NEG/API01_NEG_SUITE.json",
+      "bytes": 3676,
+      "sha256": "366d9e8081f2befacb70479d93a4217d35f1bd45c05ad54eedf06664932461d9"
+    },
+    {
       "path": "API01_NEG_SUITE.json",
-      "bytes": 2999,
-      "sha256": "f5c78cab701bbc5ee8fa356f5e54709d4226fabbee616a2fb7e49eb1a016d9fe"
+      "bytes": 3676,
+      "sha256": "366d9e8081f2befacb70479d93a4217d35f1bd45c05ad54eedf06664932461d9"
     },
     {
       "path": "B0_ACCEPTANCE_RECEIPT.json",
       "bytes": 3133,
       "sha256": "f60e4bb92cc29771d0a082f400bfb2d6c956330cdf84a3f9eb46ed91ec8391bd"
+    },
+    {
+      "path": "B0_REINSTATEMENT_20261202.json",
+      "bytes": 2208,
+      "sha256": "9c67ada84c8b00791a18e1fc827abbf86760028ac8cb4d406cec2b9e6a4436d6"
     },
     {
       "path": "B0_REQUALIFICATION_20261202.json",
@@ -79,6 +89,11 @@
       "sha256": "65b8bf8b73a9d98a7504485342aa743c0690748e42acd3bd902f5562f74a181b"
     },
     {
+      "path": "C_H_FINAL.json",
+      "bytes": 2355,
+      "sha256": "20238109e77ce6f4ae8151aac771b030fb28c85a1e774a8fe100c322591d9191"
+    },
+    {
       "path": "C_H_REQUALIFIED.json",
       "bytes": 2784,
       "sha256": "e2bda9d7951437b704c3bcb64442f8faaa52bb313c62ac7372ae5eb752fa1695"
@@ -125,8 +140,8 @@
     },
     {
       "path": "PH_D03_APPLICABILITY_20261202.json",
-      "bytes": 1995,
-      "sha256": "42eeef05da28cd057124536fc9c98265b89bebbed59bfd71037cefaeef99637b"
+      "bytes": 2314,
+      "sha256": "9228538b6b199c04e0f8275db0e1ddbe4b11648cb93e061c40d5844dd68b718e"
     },
     {
       "path": "PORTABLE_PINS.json",
@@ -141,7 +156,7 @@
     {
       "path": "R3_01_W0_PRIMARY.json",
       "bytes": 960,
-      "sha256": "e018007cd473839539bf655483a33f9e6b5f16928aa5a4e265232106b3255d4f"
+      "sha256": "232a3daf35deb3d1c5f9676edabf4bb4f058c16b50a9fbef78fd61cb922037cb"
     },
     {
       "path": "R3_ASSETS.json",
@@ -159,9 +174,9 @@
       "sha256": "826febf60853d1be6535d4b26d94b58638bd988da16cb41993f76d4b28e7f882"
     }
   ],
-  "member_count": 31,
-  "evidence_digest": "51de3de17bde297d1d8138e22353bd11ebcc06a8c49d1da3275baaf8bc576aa5",
-  "aggregate_digest": "51de3de17bde297d1d8138e22353bd11ebcc06a8c49d1da3275baaf8bc576aa5",
+  "member_count": 34,
+  "evidence_digest": "153e615a315cb6c0022776940d289491fd120d9f521bbddb52b62343e47fbcd7",
+  "aggregate_digest": "153e615a315cb6c0022776940d289491fd120d9f521bbddb52b62343e47fbcd7",
   "independent": false,
   "note": "Functional/process-separated evidence; not an external independent principal."
 }

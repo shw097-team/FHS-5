@@ -1,111 +1,137 @@
 {
   "schema": "FHS5.PLP.B0.Api01NegSuite@1",
-  "generated_at": "2026-12-02T11:54:06Z",
+  "generated_at": "2026-12-02T12:11:51Z",
   "z1_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
   "results": [
     {
       "name": "path_dotdot",
       "token": "PATH_OUTSIDE_ROOT",
       "ok": true,
+      "skipped": false,
       "detail": "dot segment"
     },
     {
       "name": "path_ads",
       "token": "PATH_OUTSIDE_ROOT",
       "ok": true,
+      "skipped": false,
       "detail": "drive or ADS path"
     },
     {
       "name": "path_unc",
       "token": "PATH_OUTSIDE_ROOT",
       "ok": true,
+      "skipped": false,
       "detail": "UNC path"
     },
     {
       "name": "path_absolute",
       "token": "PATH_OUTSIDE_ROOT",
       "ok": true,
+      "skipped": false,
       "detail": "absolute path"
     },
     {
       "name": "path_backslash",
       "token": "PATH_OUTSIDE_ROOT",
       "ok": true,
+      "skipped": false,
       "detail": "backslash path"
     },
     {
       "name": "path_dot_segment",
       "token": "PATH_OUTSIDE_ROOT",
       "ok": true,
+      "skipped": false,
       "detail": "dot segment"
     },
     {
       "name": "junction",
-      "token": "SKIP_NOT_AVAILABLE",
+      "token": "PATH_OUTSIDE_ROOT",
       "ok": true,
-      "detail": "reparse creation unavailable in this sandbox; path traversal is covered by other NEG"
+      "skipped": false,
+      "detail": "link/reparse at junction"
     },
     {
       "name": "oversize",
       "token": "OVERSIZE_FILE",
       "ok": true,
+      "skipped": false,
       "detail": "big.md: 9437184"
     },
     {
       "name": "dup_json",
       "token": "STRICT_JSON_REJECT",
       "ok": true,
+      "skipped": false,
       "detail": "dup: duplicate keys ['a']"
     },
     {
       "name": "nan_json",
       "token": "STRICT_JSON_REJECT",
       "ok": true,
+      "skipped": false,
       "detail": "non-finite NaN"
     },
     {
       "name": "invalid_utf8",
       "token": "UTF8_INVALID",
       "ok": true,
+      "skipped": false,
       "detail": "bad"
     },
     {
       "name": "heading_only",
       "token": "BODY_RESOLVER_UNBOUND",
       "ok": true,
+      "skipped": false,
       "detail": "00_W1_PI_PD.md#6｜TPM/Reviewer、Guide、Bridge 契約: heading only"
     },
     {
       "name": "wrong_heading",
       "token": "BODY_RESOLVER_UNBOUND",
       "ok": true,
+      "skipped": false,
       "detail": "00_W1_PI_PD.md#no-such-heading"
     },
     {
       "name": "wrong_scope",
       "token": "CONTEXT_SCOPE_MISMATCH",
       "ok": true,
+      "skipped": false,
       "detail": "W2-NF-01 != W1-NF-01"
     },
     {
       "name": "child_bearing",
       "token": "CHILDREN",
       "ok": true,
+      "skipped": false,
       "detail": "4"
+    },
+    {
+      "name": "parent_present",
+      "token": "PARENT",
+      "ok": true,
+      "skipped": false,
+      "detail": "{'clause_id': '00_W1_PI_PD.md#6｜TPM/Reviewer、Guide、Bridge 契約', 'heading': '6｜TPM/Reviewer、Guide、Bridge 契約', 'line_start'"
     },
     {
       "name": "typed_exception",
       "token": "EXCEPTION",
       "ok": true,
+      "skipped": false,
       "detail": "[{\"kind\": \"EXCEPTION\", \"line\": 1, \"text\": \"本檔是 W1 當期唯一規範正文，已整併原 NF 與 S1 的全部有效義務；不再保留競爭的「原 S1／原版」主用層。原 6 WP、6 FUO、12 ACC、38 DEV＋29 OPS、13 案、118 另帳、21 Host 格、14 HOLD 與 Child／NEG／Exception 全數保留；歷史 bytes "
     },
     {
       "name": "schema_mutation",
       "token": "SOURCE_INTEGRITY_FAILED",
       "ok": true,
+      "skipped": false,
       "detail": "DIR_IDENTITY:bad_pack"
     }
   ],
+  "passed": 18,
+  "skipped": [],
   "failed": [],
   "verdict": "PASS"
 }

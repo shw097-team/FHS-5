@@ -1,11 +1,11 @@
 {
   "schema": "FHS5.Session.Current@1",
-  "current": "20261202_requalified",
-  "live_head_source": "deliveries/_SESSION_INDEX/20261202_requalified/SESSION_INDEX.json",
+  "current": "20261202_final",
+  "live_head_source": "deliveries/_SESSION_INDEX/20261202_final/SESSION_INDEX.json",
   "read_first": [
-    "deliveries/_SESSION_INDEX/20261202_requalified/SESSION_HANDOFF.md",
-    "deliveries/_SESSION_INDEX/20261202_requalified/SESSION_INDEX.json",
-    "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/B0_REQUALIFICATION_20261202.json",
+    "deliveries/_SESSION_INDEX/20261202_final/SESSION_HANDOFF.md",
+    "deliveries/_SESSION_INDEX/20261202_final/SESSION_INDEX.json",
+    "deliveries/FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/B0_REINSTATEMENT_20261202.json",
     "deliveries/FHS-5_PLP_GOVERNANCE_ASBUILT_20261202/GOVERNANCE_ASBUILT.md"
   ]
 }

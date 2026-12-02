@@ -1,7 +1,7 @@
 {
   "schema": "FHS5.PLP.B1.RviReconciliation@1",
   "generated_at": "2026-12-02",
-  "status": "RECONCILED_NOT_YET_APPLIED",
+  "status": "APPLIED",
   "authority_ref": "OWNER-AUTH-20261202-01",
   "adopted_rvi": {
     "candidate_rows": 131,
@@ -62,6 +62,7 @@
       "effect": "Re-seal only; no R/V/I change."
     }
   ],
-  "not_applied_reason": "The adopted RVI is not overwritten until the Owner accepts the 131->138 / 28->35 correction. The correction keeps B1_min 83 and does not alter any B0 evidence.",
-  "resume": "Accept the corrected view, then update RVI/00/04/RECP/START and re-seal; or keep the 131/28 view with an explicit note that GPT_WORK 7 is outside the candidate."
+  "applied_to": ["RVI.json", "00_ORSP_INDEX.md", "01_RECP.md", "02_OVQP.md", "04_SOURCE_MANIFEST.json"],
+  "applied_result": "138 = 83 + 3 + 35 + 17; R 101 / applicable 100 / B1_min 83; outside_r_na 2.",
+  "resume": "None; re-seal and publish."
 }

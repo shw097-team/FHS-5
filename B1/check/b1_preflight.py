@@ -43,10 +43,16 @@ def main() -> int:
     def ck(cid: str, ok: bool, detail: str) -> None:
         checks.append({"id": cid, "ok": bool(ok), "detail": detail})
 
-    accepted = json.loads((acc / "B0_ACCEPTANCE_RECEIPT.json").read_text(encoding="utf-8"))
-    ck("B0-ACCEPTED", accepted.get("status") == "ACCEPTED"
-       and accepted.get("qualification") == "SCOPED_B0_QUALIFIED",
-       f"{accepted.get('status')}/{accepted.get('qualification')}")
+    reinst = json.loads((acc / "B0_REINSTATEMENT_20261202.json").read_text(encoding="utf-8"))
+    ck("B0-REINSTATED", reinst.get("status") == "ACCEPTED"
+       and reinst.get("qualification") == "SCOPED_B0_QUALIFIED",
+       f"{reinst.get('status')}/{reinst.get('qualification')}")
+    cur = json.loads((wt / "deliveries" / "_SESSION_INDEX" / "CURRENT.json").read_text(
+        encoding="utf-8"))
+    cur_idx = json.loads((wt / "deliveries" / "_SESSION_INDEX" / cur["current"]
+                          / "SESSION_INDEX.json").read_text(encoding="utf-8"))
+    ck("CURRENT-B0", cur_idx.get("b0", {}).get("qualification") == "SCOPED_B0_QUALIFIED",
+       json.dumps(cur_idx.get("b0", {}), ensure_ascii=False))
     adoption = json.loads((r1 / "ADOPTION_RECEIPT.json").read_text(encoding="utf-8"))
     ck("B1-ADOPTED", adoption.get("adoption_state") == "ADOPTED_FOR_B1_CONSTRUCTION",
        str(adoption.get("adoption_state")))
@@ -54,7 +60,9 @@ def main() -> int:
     d = rvi.get("dispositions", {})
     cons = (d.get("KEEP", 0) + d.get("KEEP_CREDITED", 0) + d.get("PH02_DEFER", 0)
             + d.get("OTHER_WAVE", 0))
-    ck("RVI-CONSERVATION-131", cons == 131, json.dumps(d, ensure_ascii=False))
+    ck("RVI-CONSERVATION-138", cons == 138
+       and rvi.get("candidate_complete_rows") == 138
+       and d.get("PH02_DEFER") == 35, json.dumps(d, ensure_ascii=False))
     ck("RVI-V_EXISTING", rvi.get("v_existing", {}).get("count") == 3,
        str(rvi.get("v_existing", {}).get("count")))
     ck("RVI-B1MIN", rvi.get("b1_min") == 83
@@ -105,6 +113,8 @@ def main() -> int:
     pending = json.loads((r1 / "PENDING_ADMISSION.json").read_text(encoding="utf-8"))
     ck("ADMISSION-5", len(first.get("admitted", [])) == 5,
        str(len(first.get("admitted", []))))
+    ck("ADMISSION-STATE", first.get("admission_state")
+       == "ADMITTED_UNDER_B0_FINAL_ACCEPTANCE", str(first.get("admission_state")))
     required = ("op", "entry", "expected", "authority", "preflight",
                 "write_set", "recovery", "evidence", "verdict")
     complete = all(all(k in row for k in required) for row in first.get("admitted", []))

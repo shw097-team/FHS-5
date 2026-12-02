@@ -1,6 +1,6 @@
 {
   "schema": "FHS5.PLP.B1.Preflight@1",
-  "generated_at": "2026-12-02T10:58:51Z",
+  "generated_at": "2026-12-02T12:13:07Z",
   "authority_ref": "OWNER-AUTH-20261202-01",
   "b1_adoption_ref": "B1MP-ADOPT-20261202-R1",
   "admitted_ops": [
@@ -115,9 +115,14 @@
   },
   "checks": [
     {
-      "id": "B0-ACCEPTED",
+      "id": "B0-REINSTATED",
       "ok": true,
       "detail": "ACCEPTED/SCOPED_B0_QUALIFIED"
+    },
+    {
+      "id": "CURRENT-B0",
+      "ok": true,
+      "detail": "{\"payload_manifest_sha256\": \"fcfbc9d5c263e5cbeb56a3a1c97dddc88c5ab5b9f5e5fe034d2a120413833bca\", \"status\": \"ACCEPTED\", \"qualification\": \"SCOPED_B0_QUALIFIED\", \"governance\": \"PASS_OS_INTEGRITY_BOUNDED\", \"ph_d03\": \"ADOPTED_APPLICABILITY_A\"}"
     },
     {
       "id": "B1-ADOPTED",
@@ -125,9 +130,9 @@
       "detail": "ADOPTED_FOR_B1_CONSTRUCTION"
     },
     {
-      "id": "RVI-CONSERVATION-131",
+      "id": "RVI-CONSERVATION-138",
       "ok": true,
-      "detail": "{\"KEEP\": 83, \"KEEP_CREDITED\": 3, \"PH02_DEFER\": 28, \"OTHER_WAVE\": 17}"
+      "detail": "{\"KEEP\": 83, \"KEEP_CREDITED\": 3, \"PH02_DEFER\": 35, \"OTHER_WAVE\": 17}"
     },
     {
       "id": "RVI-V_EXISTING",
@@ -188,6 +193,11 @@
       "id": "ADMISSION-5",
       "ok": true,
       "detail": "5"
+    },
+    {
+      "id": "ADMISSION-STATE",
+      "ok": true,
+      "detail": "ADMITTED_UNDER_B0_FINAL_ACCEPTANCE"
     },
     {
       "id": "ADMISSION-FIELDS",

@@ -17,6 +17,7 @@ def main() -> int:
     ap.add_argument("--payload", required=True)
     ap.add_argument("--z1", required=True)
     ap.add_argument("--worktree", required=True)
+    ap.add_argument("--expect-z1-sha", required=True)
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
     payload = Path(args.payload)
@@ -36,10 +37,14 @@ def main() -> int:
     import body_resolver as br  # noqa: E402
 
     z1_sha = c.sha256_file(z1 / "05_W1_SOURCE_MANIFEST.json")
+    if z1_sha != args.expect_z1_sha:
+        raise SystemExit(json.dumps({"verdict": "FAIL", "token": "PIN_MISMATCH",
+                                     "observed": z1_sha}, ensure_ascii=False))
     results = []
 
-    def add(name, token, ok, detail=""):
-        results.append({"name": name, "token": token, "ok": bool(ok), "detail": detail})
+    def add(name, token, ok, detail="", skipped=False):
+        results.append({"name": name, "token": token, "ok": bool(ok),
+                        "skipped": bool(skipped), "detail": detail})
 
     def expect(name, fn, token):
         try:
@@ -67,7 +72,8 @@ def main() -> int:
                "PATH_OUTSIDE_ROOT")
     else:
         add("junction", "SKIP_NOT_AVAILABLE", True,
-            "reparse creation unavailable in this sandbox; path traversal is covered by other NEG")
+            "reparse creation unavailable in this sandbox; path traversal is covered by other NEG",
+            skipped=True)
 
     # Oversize.
     big = scratch / "big.md"
@@ -109,6 +115,11 @@ def main() -> int:
     child = next((s for s in exp["sections"] if s.get("children")), None)
     add("child_bearing", "CHILDREN", child is not None,
         str(len(child["children"])) if child else "none")
+    target = next((s for s in exp["sections"]
+                   if s["path"] == "00_W1_PI_PD.md"
+                   and s["line_start"] == 321 and s["line_end"] == 335), None)
+    add("parent_present", "PARENT", bool(target and target.get("parent")),
+        str(target.get("parent"))[:120] if target else "none")
     exc = next((s for s in exp["sections"] if s.get("exceptions")), None)
     add("typed_exception", "EXCEPTION", exc is not None,
         json.dumps(exc["exceptions"], ensure_ascii=False)[:200] if exc else "none")
@@ -124,14 +135,17 @@ def main() -> int:
            "SOURCE_INTEGRITY_FAILED")
 
     shutil.rmtree(scratch, ignore_errors=True)
-    ok = all(r["ok"] for r in results)
+    skipped = [r for r in results if r.get("skipped")]
+    ok = all(r["ok"] for r in results if not r.get("skipped"))
     receipt = {
         "schema": "FHS5.PLP.B0.Api01NegSuite@1",
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "z1_manifest_sha256": z1_sha,
         "results": results,
+        "passed": sum(1 for r in results if r["ok"] and not r.get("skipped")),
+        "skipped": [r["name"] for r in skipped],
         "failed": [r["name"] for r in results if not r["ok"]],
-        "verdict": "PASS" if ok else "FAIL",
+        "verdict": ("PASS_WITH_SKIPS" if skipped else "PASS") if ok else "FAIL",
     }
     (out / "API01_NEG_SUITE.json").write_text(
         json.dumps(receipt, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

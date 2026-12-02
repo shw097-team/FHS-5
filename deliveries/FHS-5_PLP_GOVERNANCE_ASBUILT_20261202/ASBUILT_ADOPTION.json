@@ -8,8 +8,8 @@
   "scope": "Affected governance clauses only; original bytes of unaffected sections are preserved.",
   "security_hold": {
     "ph_d03": "PRESERVED_NOT_LOWERED",
-    "b0_status": "PARTIAL_SCOPED_GOVERNANCE_HOLD",
-    "reason": "No real distinct principal or ACL principal isolation; process separation and OS share-mode do not substitute."
+    "b0_status": "SCOPED_B0_QUALIFIED",
+    "reason": "PH-D03 applicability A adopted: non-protected B0 uses real Windows mandatory-integrity + Native sandbox + observer + no-forbidden + recovery. Protected effects still require real distinct principal/ACL and exact grant."
   },
   "as_built": [
     "single Human Owner",

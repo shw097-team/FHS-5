@@ -32,11 +32,16 @@
       "path": "FHS-5_PLP_PH01_W1_B0-MP/04_SOURCE_MANIFEST.json",
       "bytes": 4944,
       "sha256": "ba45b52a2d6c6697e7c9d0f4bc0f2c9d6886b3b5ca7757797315e88303617192"
+    },
+    {
+      "path": "PH_D03_ORSP_DELTA.md",
+      "bytes": 1124,
+      "sha256": "8d25372db144eb3393f04c6f11a18eeacd3b7adfdba86b8da215bb66a09d83c7"
     }
   ],
-  "member_count": 6,
-  "evidence_digest": "8032e09293c6d9c8bdfded53e7603e26d389adcffe613771f831619d740d468e",
-  "aggregate_digest": "8032e09293c6d9c8bdfded53e7603e26d389adcffe613771f831619d740d468e",
+  "member_count": 7,
+  "evidence_digest": "c0f565dcf17bc6cf64662efdf29161d8f0148173b2c023cc7aaa3f389362fa21",
+  "aggregate_digest": "c0f565dcf17bc6cf64662efdf29161d8f0148173b2c023cc7aaa3f389362fa21",
   "independent": false,
   "note": "Functional/process-separated evidence; not an external independent principal."
 }

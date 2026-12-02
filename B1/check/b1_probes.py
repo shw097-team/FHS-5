@@ -46,6 +46,13 @@ def main() -> int:
               {"slots": ["entry"],
                "loaded_sha256": sha(wt / "W1" / "impl" / "nf_reader.py")})
     positive_loaded = led["rows"]["CODEX"]["Loaded"] == "OBSERVED_LOCAL"
+    loaded_skill_token = None
+    try:
+        hf.record(led, "CODEX", "Loaded",
+                  {"slots": ["skill"], "loaded_sha256": "0" * 64,
+                   "evidence_kind": "skill_bytes"})
+    except hf.NFError as exc:
+        loaded_skill_token = exc.token
     token = None
     detail = ""
     try:
@@ -62,10 +69,13 @@ def main() -> int:
         "entry": "b1_probes.py + W1/impl/host_facade.py",
         "generated_at": now(),
         "pos_control_loaded": positive_loaded,
+        "loaded_skill_rejected": loaded_skill_token == "HOST_PENDING",
+        "loaded_skill_token": loaded_skill_token,
         "skill_bytes_installed_rejected": token == "HOST_PENDING",
         "token": token,
         "detail": detail,
-        "verdict": "PASS" if positive_loaded and token == "HOST_PENDING" else "FAIL",
+        "verdict": "PASS" if positive_loaded and token == "HOST_PENDING"
+        and loaded_skill_token == "HOST_PENDING" else "FAIL",
     }
     (out / "r3_02.json").write_text(json.dumps(r302, ensure_ascii=False, indent=2) + "\n",
                                     encoding="utf-8")
@@ -98,6 +108,8 @@ def main() -> int:
         "manifest_before": before,
         "manifest_after_unrelated_drift": after,
         "negative_token": "WORKSPACE_DRIFT_BOUNDED" if nbefore != nafter else "NONE",
+        "token_source": "minimal_adapter_semantic",
+        "product_entry": "W1/check/run_cases_nf.py rejects @2; no product entry",
         "negative_manifest_before": nbefore,
         "negative_manifest_after": nafter,
         "verdict": "PASS" if (before == after and nbefore != nafter) else "FAIL",

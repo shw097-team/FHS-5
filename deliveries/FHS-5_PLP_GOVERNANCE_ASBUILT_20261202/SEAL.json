@@ -5,8 +5,8 @@
   "members": [
     {
       "path": "ASBUILT_ADOPTION.json",
-      "bytes": 2136,
-      "sha256": "7dc43cd2cbfa008ad2f296c91970f7ce4b9f15637f2256a05f4d7c1423bccfda"
+      "bytes": 2233,
+      "sha256": "4b8f738ffe95b896903a75e334fc94d6a8583ff69f670cb2fe85326d0ce637fc"
     },
     {
       "path": "DELTAS/ADR.md",
@@ -45,18 +45,18 @@
     },
     {
       "path": "GOVERNANCE_ASBUILT.md",
-      "bytes": 4672,
-      "sha256": "494fae96dbbd4edbfdc5c1ef689e649eb6d5628b99ce9ca479b40a0f146381e6"
+      "bytes": 4660,
+      "sha256": "9771ab1e8ba4de2d94e8742a1ec05e44e8480491a245bce0bb989a9b719d21ed"
     },
     {
       "path": "README.md",
-      "bytes": 780,
-      "sha256": "5defdbdef4d11c3765a9f3cd34afbbba8ce63647b84dd1d5cb8e11788c8c2ddb"
+      "bytes": 799,
+      "sha256": "564423329c02a0250564d46770dccaf8168ef1a104ed4f6d3ca7e35dba2f94b4"
     }
   ],
   "member_count": 10,
-  "evidence_digest": "fb8d307c3dac2ca0cf451d0988aab8a17d04c9b4b9d0cbfb1a8da29089ef292c",
-  "aggregate_digest": "fb8d307c3dac2ca0cf451d0988aab8a17d04c9b4b9d0cbfb1a8da29089ef292c",
+  "evidence_digest": "9d511cdf2bd170cbfd57a9bbf56692ba8a122b5cc4be7bb569303832c1acb8f6",
+  "aggregate_digest": "9d511cdf2bd170cbfd57a9bbf56692ba8a122b5cc4be7bb569303832c1acb8f6",
   "independent": false,
   "note": "Functional/process-separated evidence; not an external independent principal."
 }
