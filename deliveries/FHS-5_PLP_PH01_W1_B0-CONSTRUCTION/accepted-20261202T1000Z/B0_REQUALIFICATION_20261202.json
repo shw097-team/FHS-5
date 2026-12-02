@@ -10,6 +10,13 @@
   "reason": "A substantive counterexample was found after acceptance: PH-D03 requires real OS enforcement / necessary distinct principal, and explicitly says process separation does not substitute principal. The accepted evidence has process separation and OS share-mode exclusion only; no distinct principal or ACL principal isolation. The prior SCOPED_B0_QUALIFIED cannot be maintained.",
   "findings": [
     {
+      "id": "PH-D03-OS-INTEGRITY",
+      "severity": "MEDIUM",
+      "state": "PARTIAL",
+      "detail": "A real Windows mandatory-integrity boundary was demonstrated: Medium producer can read/write/delete; Low consumer can read but is denied write/delete. This is OS enforcement, not ACL principal isolation. It is not yet sufficient for B0 acceptance because API-01 full NEG suite and protected-effect distinct principal remain open.",
+      "evidence": "OS_INTEGRITY_PROBE.json"
+    },
+    {
       "id": "REQ-PHD03-PRINCIPAL",
       "severity": "HARD",
       "state": "CR_OPEN",

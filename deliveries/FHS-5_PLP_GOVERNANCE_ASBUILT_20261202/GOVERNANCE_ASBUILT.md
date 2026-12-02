@@ -62,8 +62,8 @@ PH02 是受界後置，不是 PASS、不是 N/A。每一列保留 original ID、
 
 只把本輪已實證的能力標為 **AsBuilt**；未證設計維持 **To-Be／HOLD**。
 
-- AsBuilt：B0 accepted `SCOPED_B0_QUALIFIED`；B1 r1 合同與 5-op admission；functional Checker／Fresh Consumer；OS share-mode exclusion；R3-02／R3-04 implemented-pending。
-- To-Be／HOLD：63 ECP 逐義執行、W2 protected effect、S5、W3／W4、Release、其他 Host、external independent acceptance。
+- AsBuilt：B1 r1 合同、5-op admission（provisional）、functional Checker／Fresh Consumer、OS mandatory-integrity probe、R3-02／R3-04 probes、63 ECP per-ID binding。
+- HOLD：B0 `PARTIAL_SCOPED_GOVERNANCE_HOLD`；API-01 full NEG suite、protected-effect distinct principal、63 ECP execution、W2 effect、S5、W3／W4、Release、其他 Host、external independent acceptance。
 
 ## G-09 上游單一真源
 
@@ -71,7 +71,9 @@ GEN4／ADR／PH01／W0-MP／W1M／B0-MP／B1-MP 的受影條款以本檔與 `DEL
 
 ## G-10 Claim ceiling
 
-本輪可宣：B0 accepted、B1 有效合同、首批 5-op 准入、AsBuilt 受影回寫、合法 branch 交付。
+本輪可宣：B1 有效合同、5-op provisional admission、OS integrity probe、AsBuilt 受影回寫、合法 branch 交付。
+
+B0 不宣 accepted／qualified；維持 `PARTIAL_SCOPED_GOVERNANCE_HOLD`，直到 API-01 full NEG suite 與 protected-effect principal 等受影條件成立。
 
 不宣：W1 全波完成、PH01 完成、其他 Host PASS、未授 W2 protected effect、S5、W3／W4、Release、external independent acceptance。
 

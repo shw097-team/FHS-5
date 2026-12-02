@@ -13,10 +13,12 @@
 - HOST-01：served `5a0c…`／readback `a996…`／clause `a91a…` 分欄。
 - B1：`B1/check/b1_probes.py`（R3-02／R3-04 PASS）、`b1_ecp_review.py`（63 ECP 逐 ID）、`b1_preflight.py`（19/19）。
 - 5 admitted ops 保持 5；R3-02／R3-04 是 `IMPLEMENTED_NOT_ADMITTED`。
+- OS integrity probe：Medium producer read/write/delete；Low consumer read only；不是 ACL principal。
+- RVI reconciliation：7 GPT_WORK PH02、2 outside-R N/A；未覆寫 adopted RVI。
 
 ## Resume
 
-1. Owner 提供真 distinct principal／ACL 環境，或正式採納不降低 PH-D03 的政策變更。
+1. Owner 對 PH-D03 applicability proposal 作最終裁決；或提供 protected-effect 真 distinct principal／ACL 環境。
 2. 對 affected governance predicates 重跑；不要重跑 r6 全量。
 3. B1 逐 op 執行 63 ECP／2 cases；先綁 entry，再准入。
 4. 不改 r6 payload、Oracle、Z1／Z2、LastGood。

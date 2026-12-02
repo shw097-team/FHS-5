@@ -1,0 +1,30 @@
+{
+  "schema": "FHS5.PLP.B0.OsIntegrityProbe@1",
+  "generated_at": "2026-12-02",
+  "enforcement_kind": "WINDOWS_MANDATORY_INTEGRITY",
+  "acl_claim": "NOT_CLAIMED",
+  "test_root": "C:\\Windows\\Temp\\FHS5_INT_2952202025f34ec5a5a1ab73da4cd1b9",
+  "cleaned": true,
+  "producer_medium": {
+    "read": true,
+    "write": true,
+    "delete": true,
+    "process": "escalated Medium integrity shell"
+  },
+  "consumer_low": {
+    "read": true,
+    "write": false,
+    "write_error": "UnauthorizedAccessException",
+    "delete": false,
+    "delete_error": "UnauthorizedAccessException",
+    "process": "sandboxed Low integrity Codex process"
+  },
+  "positive_control": "Medium producer wrote and deleted the test file",
+  "negative_control": "Low consumer read but could not write or delete",
+  "conclusion": "A real OS mandatory-integrity boundary is enforced; this is not an ACL principal claim.",
+  "not_claimed": [
+    "ACL principal isolation",
+    "distinct human principal",
+    "protected effect authority"
+  ]
+}

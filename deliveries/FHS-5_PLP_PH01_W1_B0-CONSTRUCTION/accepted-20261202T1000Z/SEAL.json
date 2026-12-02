@@ -20,8 +20,8 @@
     },
     {
       "path": "B0_REQUALIFICATION_20261202.json",
-      "bytes": 3979,
-      "sha256": "35f9f5f4b42c984ca45537d60906b3482c4b36efcdaec795175f8758955e1354"
+      "bytes": 4474,
+      "sha256": "1057bbab2ed90e1bc4d45572393cdc9b5bc2ab3d64cded8a1b3028e88d6bdbc8"
     },
     {
       "path": "B1_READBACK.json",
@@ -109,9 +109,19 @@
       "sha256": "a99612b045991ec1c7218af7984910501f34a081c3739c0efd93809a941ab3f7"
     },
     {
+      "path": "OS_INTEGRITY_PROBE.json",
+      "bytes": 1010,
+      "sha256": "e3ed78fc7c3e7b25f08a465d5086626ff5c674c109a3782e536d070c8d511913"
+    },
+    {
       "path": "PH02_RESTORE.json",
       "bytes": 1155,
       "sha256": "29d9155f777ab1a535077c614f4a2895ebab39f8c7b9606863e06154a7501302"
+    },
+    {
+      "path": "PH_D03_APPLICABILITY_20261202.json",
+      "bytes": 1995,
+      "sha256": "42eeef05da28cd057124536fc9c98265b89bebbed59bfd71037cefaeef99637b"
     },
     {
       "path": "PORTABLE_PINS.json",
@@ -144,9 +154,9 @@
       "sha256": "826febf60853d1be6535d4b26d94b58638bd988da16cb41993f76d4b28e7f882"
     }
   ],
-  "member_count": 28,
-  "evidence_digest": "da0742f16fab1bcd8dd9cf3ab6df0e240cf22a680182c5228a28cb331e650ff8",
-  "aggregate_digest": "da0742f16fab1bcd8dd9cf3ab6df0e240cf22a680182c5228a28cb331e650ff8",
+  "member_count": 30,
+  "evidence_digest": "4d8812b6fd1dbef89c38a79b90a58de44cdc8bf9abd9ea955f5292f3e4a4f1d3",
+  "aggregate_digest": "4d8812b6fd1dbef89c38a79b90a58de44cdc8bf9abd9ea955f5292f3e4a4f1d3",
   "independent": false,
   "note": "Functional/process-separated evidence; not an external independent principal."
 }

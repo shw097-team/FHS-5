@@ -1,0 +1,67 @@
+{
+  "schema": "FHS5.PLP.B1.RviReconciliation@1",
+  "generated_at": "2026-12-02",
+  "status": "RECONCILED_NOT_YET_APPLIED",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "adopted_rvi": {
+    "candidate_rows": 131,
+    "ph02": 28,
+    "other_wave": 17,
+    "v_existing": 3,
+    "r_total": 101,
+    "applicable": 100,
+    "b1_min": 83
+  },
+  "corrected_view": {
+    "candidate_rows": 138,
+    "ph02": 35,
+    "other_wave": 17,
+    "v_existing": 3,
+    "r_total": 101,
+    "applicable": 100,
+    "b1_min": 83,
+    "equation": "138 = 83 + 3 + 35 + 17",
+    "r_equation": "101 = 86 + 15",
+    "applicable_equation": "100 = 86 + 14",
+    "b1_equation": "83 = 100 - 14 - 3"
+  },
+  "findings": [
+    {
+      "id": "HOST-GPTWORK-7",
+      "severity": "P1",
+      "detail": "r6 host ledger has CODEX 7 + ChatGPT 7 + GPT_WORK 7 + Hermes 7; the candidate Host 23 is 14 other-host + 9 child, omitting GPT_WORK 7. Original other-host 21 = 7+7+7.",
+      "missing_ids": [
+        "HOST:GPT_WORK:Selected", "HOST:GPT_WORK:Loaded", "HOST:GPT_WORK:Installed",
+        "HOST:GPT_WORK:Bound", "HOST:GPT_WORK:Invoked",
+        "HOST:GPT_WORK:ActualServed", "HOST:GPT_WORK:Consumed"
+      ],
+      "effect": "PH02 28 -> 35; candidate 131 -> 138; B1_min 83 unchanged."
+    },
+    {
+      "id": "OUTSIDE-R-NA",
+      "severity": "P1",
+      "detail": "OPS-POST-04 and OPS-RB-01 are absent from the live RVI. OPS-POST-04 is PH-D01 PH02 non-applicable; OPS-RB-01 is outside-R N/A (container probe, not Native CODEX entry).",
+      "effect": "Add outside_r_na; do not count as KEEP or PASS."
+    },
+    {
+      "id": "ECP-LABEL",
+      "severity": "P2",
+      "detail": "The two executable-bound ECP IDs have only an entry binding, not admission. Rename admitted_executable -> binding_executable and add admission_state=NOT_ADMITTED.",
+      "effect": "No B1_min change; prevents misreading 83 as 81."
+    },
+    {
+      "id": "CROSSWALK-A03",
+      "severity": "P2",
+      "detail": "B1_ACC_CROSSWALK ACC-09 b1_disposition is stale REMAINING; r1 RVI correctly has A03/P06 PH02.",
+      "effect": "Documentation only; no denominator change."
+    },
+    {
+      "id": "SEAL-STALE",
+      "severity": "P0",
+      "detail": "The r1 SEAL was stale after the probe rewrite. It has been regenerated after the current bytes; verify before publication.",
+      "effect": "Re-seal only; no R/V/I change."
+    }
+  ],
+  "not_applied_reason": "The adopted RVI is not overwritten until the Owner accepts the 131->138 / 28->35 correction. The correction keeps B1_min 83 and does not alter any B0 evidence.",
+  "resume": "Accept the corrected view, then update RVI/00/04/RECP/START and re-seal; or keep the 131/28 view with an explicit note that GPT_WORK 7 is outside the candidate."
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "FHS5.PLP.Phd03Applicability@1",
+  "decision_id": "PH-D03-APPL-20261202-01",
+  "state": "PROPOSED_NOT_SUFFICIENT_FOR_B0_ACCEPTANCE",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "owner_instruction": "解除無原義依據的全域 principal 硬門，保留真必要隔離；優先 Native 自治及原生機器安全承載；不以 process separation 冒充 distinct principal，不降低原必要安全。",
+  "decision": {
+    "B0_w1_non_protected": {
+      "scope": "W1-NF-01 read/draft/isolated reversible test in the B0 active set",
+      "necessary_security": [
+        "real OS mandatory-integrity boundary",
+        "observer positive control",
+        "no forbidden effect",
+        "path/secret/strict-JSON probes",
+        "recovery readback"
+      ],
+      "distinct_principal_required": false,
+      "reason": "The original B0 Q7 predicate requires real OS enforcement and no-forbidden effect; it does not require a distinct natural person for a non-protected read/draft test. A blanket principal gate would be without original basis."
+    },
+    "protected_effects": {
+      "ids": ["OPS-POST-03", "H CR_OPEN-007", "W2-05/W2-06", "S5", "W3/W4", "Release"],
+      "distinct_principal_required": true,
+      "grant_required": "original exact ISSUED grant",
+      "state": "HOLD_OUTSIDE_B0_ACTIVE_SET"
+    }
+  },
+  "evidence": "OS_INTEGRITY_PROBE.json",
+  "preserved": [
+    "PH-D03 original text",
+    "PC06/PC08",
+    "OPS-POST-03 and protected-effect authority",
+    "ACL principal isolation is not claimed",
+    "no process separation presented as distinct principal"
+  ],
+  "not_lowered": "The required security for protected effects remains hard; only the non-protected B0 applicability is determined.",
+  "remaining": [
+    "API-01 full NEG suite",
+    "protected-effect distinct principal evidence",
+    "B0 five-dimension re-acceptance after the above"
+  ],
+  "rollback": "Withdraw this applicability decision; B0 returns to PARTIAL_SCOPED_GOVERNANCE_HOLD."
+}

@@ -54,6 +54,11 @@
       "sha256": "97eaaa53bc2d466f8997faed08b3d346aef6e3fb39dfe3fb0a571f16b518861f"
     },
     {
+      "path": "RVI_RECONCILIATION.json",
+      "bytes": 2744,
+      "sha256": "ed7094a6be13d27cb48553b6e14ed998f81ffa9c8451ba7407540a3f08b9f6c5"
+    },
+    {
       "path": "preflight/PREFLIGHT.json",
       "bytes": 6740,
       "sha256": "cbd96215a0393029f5168ee2413da5dafc192efce35cf58239fc047ccb61a905"
@@ -69,9 +74,9 @@
       "sha256": "fb90b2fb45cb147768708d56b0812015d6f215786dfbf8c16e264608ce852c0b"
     }
   ],
-  "member_count": 13,
-  "evidence_digest": "0c0f703a78b51d572f0f3a8f56b644bf527528fcb0082d66b60937fc70c710cc",
-  "aggregate_digest": "0c0f703a78b51d572f0f3a8f56b644bf527528fcb0082d66b60937fc70c710cc",
+  "member_count": 14,
+  "evidence_digest": "d5a340812d7d9d721d879814c78bbcafed2681634f4d8e7272ef3136de1f63be",
+  "aggregate_digest": "d5a340812d7d9d721d879814c78bbcafed2681634f4d8e7272ef3136de1f63be",
   "independent": false,
   "note": "Functional/process-separated evidence; not an external independent principal."
 }
