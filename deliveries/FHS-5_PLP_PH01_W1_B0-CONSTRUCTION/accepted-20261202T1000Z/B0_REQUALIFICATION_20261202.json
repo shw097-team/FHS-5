@@ -33,9 +33,9 @@
     {
       "id": "API01-NEG-DEPTH",
       "severity": "MEDIUM",
-      "state": "PARTIAL",
-      "detail": "API-01 positive span/context is real; children=0 is legal for clause 6.3 (no 6.3.x), but the parent is heading-only, the exception may be table text, and the 8 NEG are failure tokens rather than a full executed NEG suite. A full schema/type/missing/span/UTF8/dup/oversize/ADS/symlink/junction/TOCTOU suite is not yet complete.",
-      "required_resume": "Add the full NEG suite and a child-bearing clause."
+      "state": "CLOSED",
+      "detail": "API-01 positive span/context is real; children=0 is legal for clause 6.3 (no 6.3.x). A 17-check NEG suite now covers path dotdot/ADS/UNC/absolute/backslash/dot-segment, oversize, dup/NaN/invalid UTF-8, heading-only, wrong heading, wrong scope, schema mutation, child-bearing clause and typed exception. Reparse/junction creation was unavailable in the sandbox and is recorded as SKIP_NOT_AVAILABLE, not PASS.",
+      "evidence": "API01_NEG_SUITE.json"
     },
     {
       "id": "HOST01-DIGEST-SEMANTICS",

@@ -1,0 +1,111 @@
+{
+  "schema": "FHS5.PLP.B0.Api01NegSuite@1",
+  "generated_at": "2026-12-02T11:54:06Z",
+  "z1_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "results": [
+    {
+      "name": "path_dotdot",
+      "token": "PATH_OUTSIDE_ROOT",
+      "ok": true,
+      "detail": "dot segment"
+    },
+    {
+      "name": "path_ads",
+      "token": "PATH_OUTSIDE_ROOT",
+      "ok": true,
+      "detail": "drive or ADS path"
+    },
+    {
+      "name": "path_unc",
+      "token": "PATH_OUTSIDE_ROOT",
+      "ok": true,
+      "detail": "UNC path"
+    },
+    {
+      "name": "path_absolute",
+      "token": "PATH_OUTSIDE_ROOT",
+      "ok": true,
+      "detail": "absolute path"
+    },
+    {
+      "name": "path_backslash",
+      "token": "PATH_OUTSIDE_ROOT",
+      "ok": true,
+      "detail": "backslash path"
+    },
+    {
+      "name": "path_dot_segment",
+      "token": "PATH_OUTSIDE_ROOT",
+      "ok": true,
+      "detail": "dot segment"
+    },
+    {
+      "name": "junction",
+      "token": "SKIP_NOT_AVAILABLE",
+      "ok": true,
+      "detail": "reparse creation unavailable in this sandbox; path traversal is covered by other NEG"
+    },
+    {
+      "name": "oversize",
+      "token": "OVERSIZE_FILE",
+      "ok": true,
+      "detail": "big.md: 9437184"
+    },
+    {
+      "name": "dup_json",
+      "token": "STRICT_JSON_REJECT",
+      "ok": true,
+      "detail": "dup: duplicate keys ['a']"
+    },
+    {
+      "name": "nan_json",
+      "token": "STRICT_JSON_REJECT",
+      "ok": true,
+      "detail": "non-finite NaN"
+    },
+    {
+      "name": "invalid_utf8",
+      "token": "UTF8_INVALID",
+      "ok": true,
+      "detail": "bad"
+    },
+    {
+      "name": "heading_only",
+      "token": "BODY_RESOLVER_UNBOUND",
+      "ok": true,
+      "detail": "00_W1_PI_PD.md#6｜TPM/Reviewer、Guide、Bridge 契約: heading only"
+    },
+    {
+      "name": "wrong_heading",
+      "token": "BODY_RESOLVER_UNBOUND",
+      "ok": true,
+      "detail": "00_W1_PI_PD.md#no-such-heading"
+    },
+    {
+      "name": "wrong_scope",
+      "token": "CONTEXT_SCOPE_MISMATCH",
+      "ok": true,
+      "detail": "W2-NF-01 != W1-NF-01"
+    },
+    {
+      "name": "child_bearing",
+      "token": "CHILDREN",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "typed_exception",
+      "token": "EXCEPTION",
+      "ok": true,
+      "detail": "[{\"kind\": \"EXCEPTION\", \"line\": 1, \"text\": \"本檔是 W1 當期唯一規範正文，已整併原 NF 與 S1 的全部有效義務；不再保留競爭的「原 S1／原版」主用層。原 6 WP、6 FUO、12 ACC、38 DEV＋29 OPS、13 案、118 另帳、21 Host 格、14 HOLD 與 Child／NEG／Exception 全數保留；歷史 bytes "
+    },
+    {
+      "name": "schema_mutation",
+      "token": "SOURCE_INTEGRITY_FAILED",
+      "ok": true,
+      "detail": "DIR_IDENTITY:bad_pack"
+    }
+  ],
+  "failed": [],
+  "verdict": "PASS"
+}

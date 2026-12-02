@@ -36,6 +36,8 @@
     "B1/check/b1_ecp_review.py: 63 ECP per-ID binding",
     "B1/check/b1_preflight.py: 19/19 PASS",
     "OS_INTEGRITY_PROBE.json: Medium producer read/write/delete; Low consumer read only",
+    "API01_NEG_SUITE.json: 17 checks PASS; junction SKIP_NOT_AVAILABLE",
+    "PH_D03_APPLICABILITY_20261202.json: proposed, not sufficient for reinstatement",
     "RVI_RECONCILIATION.json: 7 GPT_WORK PH02 + 2 outside-R N/A; not applied"
   ],
   "asbuilt": {

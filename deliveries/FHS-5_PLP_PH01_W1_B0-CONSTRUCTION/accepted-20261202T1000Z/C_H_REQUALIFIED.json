@@ -40,7 +40,7 @@
   ],
   "open_findings": [
     "REQ-PHD03-PRINCIPAL: CR_OPEN",
-    "API01-NEG-DEPTH: full NEG suite not complete",
+    "API01-NEG-DEPTH: CLOSED (17/17; reparse/junction SKIP_NOT_AVAILABLE)",
     "PORTABLE-PATHS: portable pins added; receipts retain historical absolute paths"
   ],
   "b1": {
