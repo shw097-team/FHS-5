@@ -1,6 +1,6 @@
 {
   "schema": "FHS5.PLP.B1.Preflight@1",
-  "generated_at": "2026-12-02T12:13:07Z",
+  "generated_at": "2026-12-02T12:33:25Z",
   "authority_ref": "OWNER-AUTH-20261202-01",
   "b1_adoption_ref": "B1MP-ADOPT-20261202-R1",
   "admitted_ops": [
@@ -198,6 +198,16 @@
       "id": "ADMISSION-STATE",
       "ok": true,
       "detail": "ADMITTED_UNDER_B0_FINAL_ACCEPTANCE"
+    },
+    {
+      "id": "ADMISSION-B0REF",
+      "ok": true,
+      "detail": "B0-REINSTATE-20261202-01 != B0-REINSTATE-20261202-01"
+    },
+    {
+      "id": "REMAIN-ADMISSION",
+      "ok": true,
+      "detail": "2"
     },
     {
       "id": "ADMISSION-FIELDS",

@@ -15,8 +15,8 @@
     },
     {
       "path": "API01_NEG_SUITE.json",
-      "bytes": 3676,
-      "sha256": "366d9e8081f2befacb70479d93a4217d35f1bd45c05ad54eedf06664932461d9"
+      "bytes": 3685,
+      "sha256": "8ecab978e92e057489b86e96556243b54eaf6584d45340e45053362557a752ed"
     },
     {
       "path": "B0_ACCEPTANCE_RECEIPT.json",
@@ -25,13 +25,13 @@
     },
     {
       "path": "B0_REINSTATEMENT_20261202.json",
-      "bytes": 2204,
-      "sha256": "c885befab677a6b6c14668fa681db203df2a9a76a289f8cfe994d6f2b9de8512"
+      "bytes": 2237,
+      "sha256": "c3f06520f50c0fff4a275452d3d097f0c14c2bc98364c93660a7cd33f6d9c3a5"
     },
     {
       "path": "B0_REQUALIFICATION_20261202.json",
-      "bytes": 4483,
-      "sha256": "6daa61379ea6767e66801185025d2a731db58560077133db57529f83ab9c3b3a"
+      "bytes": 4825,
+      "sha256": "9f4abaadd9ba4855103a086be67b92a58c9739835925681cec18280478f5b396"
     },
     {
       "path": "B1_READBACK.json",
@@ -70,8 +70,8 @@
     },
     {
       "path": "CLOSEOUT_REQUALIFIED.md",
-      "bytes": 1691,
-      "sha256": "98a2a031d2256cd904b6adf70b6b500b2c4e764a59200f138dbf7acaf02e5831"
+      "bytes": 1801,
+      "sha256": "7f04b37c54c355b86f5e46de1589193b6fc99e20cd64c2acb72cb10b170c2b20"
     },
     {
       "path": "CONSUMER_RECEIPT.json",
@@ -85,8 +85,8 @@
     },
     {
       "path": "C_H_FINAL.json",
-      "bytes": 2364,
-      "sha256": "cfed954a9aa130dc1bf6b0ad7be7d460ad1d28f46b89bcf49645285c3b5a561b"
+      "bytes": 2397,
+      "sha256": "ad1aca863278d74c0a2ba15311c0ad82c21fda44a46683612b270a443890a78f"
     },
     {
       "path": "C_H_REQUALIFIED.json",
@@ -151,7 +151,7 @@
     {
       "path": "R3_01_W0_PRIMARY.json",
       "bytes": 960,
-      "sha256": "232a3daf35deb3d1c5f9676edabf4bb4f058c16b50a9fbef78fd61cb922037cb"
+      "sha256": "b5c657dfef9b1e9278c43266b7c9a2cebcbafcb5194ddfde229b1a96fc6cdc47"
     },
     {
       "path": "R3_ASSETS.json",
@@ -164,14 +164,19 @@
       "sha256": "b6a440a04a5879f0cbef5c8436eee69aaad1bb46a8e662b2be20e8c5f9df5dd2"
     },
     {
+      "path": "TRUST_BOUNDARY_PROBE.json",
+      "bytes": 703,
+      "sha256": "4e5c2fbe609d9765e94f243083111e8db7cfe1d124fd665ae463912d70d808ea"
+    },
+    {
       "path": "W2_READ.json",
       "bytes": 1883,
       "sha256": "826febf60853d1be6535d4b26d94b58638bd988da16cb41993f76d4b28e7f882"
     }
   ],
-  "member_count": 33,
-  "evidence_digest": "851d81c61a32e5ec13eadbc915820ab86b423408b300a0853eb8da5ef3ebc55c",
-  "aggregate_digest": "851d81c61a32e5ec13eadbc915820ab86b423408b300a0853eb8da5ef3ebc55c",
+  "member_count": 34,
+  "evidence_digest": "413c77d1c0924c95f53147c015800d4dfdb3eee01a2ba7be03a0f2f8fe3b2e87",
+  "aggregate_digest": "413c77d1c0924c95f53147c015800d4dfdb3eee01a2ba7be03a0f2f8fe3b2e87",
   "independent": false,
   "note": "Functional/process-separated evidence; not an external independent principal."
 }

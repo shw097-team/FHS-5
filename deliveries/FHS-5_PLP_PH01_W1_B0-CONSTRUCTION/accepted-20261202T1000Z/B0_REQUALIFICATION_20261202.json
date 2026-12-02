@@ -10,6 +10,13 @@
   "reason": "A substantive counterexample was found after acceptance: PH-D03 requires real OS enforcement / necessary distinct principal, and explicitly says process separation does not substitute principal. The accepted evidence has process separation and OS share-mode exclusion only; no distinct principal or ACL principal isolation. The prior SCOPED_B0_QUALIFIED cannot be maintained.",
   "findings": [
     {
+      "id": "TRUST-BOUNDARY",
+      "severity": "MEDIUM",
+      "state": "CLOSED",
+      "detail": "Frozen Oracle, acceptance receipt and Checker receipt are pinned; a Maker mutation changes the digest and fails the SEAL. This is a detection boundary, not ACL/principal isolation.",
+      "evidence": "TRUST_BOUNDARY_PROBE.json"
+    },
+    {
       "id": "PH-D03-OS-INTEGRITY",
       "severity": "MEDIUM",
       "state": "PARTIAL",

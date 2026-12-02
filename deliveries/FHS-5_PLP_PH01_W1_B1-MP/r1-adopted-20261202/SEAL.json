@@ -6,7 +6,17 @@
     {
       "path": "ADOPTION_RECEIPT.json",
       "bytes": 2501,
-      "sha256": "461ea4f6e1c439826ebcce0ac7dcacdf087ba101c4599e1b07a89e9f0f744657"
+      "sha256": "b973b4e2c71a3ea2e517ba094f871059f8ffa8b7465ccf95097f4804a6b473a3"
+    },
+    {
+      "path": "B1_REMAINING_ADMISSION.json",
+      "bytes": 1882,
+      "sha256": "b9fdabac8d247c4d3aa5a23271dbd5dcb9f4ae39682bd9c25fc943fce9c1bbe9"
+    },
+    {
+      "path": "B1_RVI_DYNAMIC.json",
+      "bytes": 849,
+      "sha256": "021509dcaf613f7b05e55a3b9e12d136f9686187b3338e0229c2ba77a6cc939c"
     },
     {
       "path": "ECP_BINDING.json",
@@ -36,17 +46,17 @@
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/04_SOURCE_MANIFEST.json",
       "bytes": 3230,
-      "sha256": "34bcbf60aced9787b5d808cb3585301aab8ac2a6490369e38ac10da83c70dc07"
+      "sha256": "168d77e601c4eec1b6a5ec2cfaf6909049c8a4a7a6d048f3a02374c6868e9615"
     },
     {
       "path": "FHS-5_PLP_PH01_W1_B1-MP/RVI.json",
-      "bytes": 63890,
-      "sha256": "9fb3b345b4ae3e01d6ea5b4e31e2a0a34e5858fe3c278e745e001e40cfda9b4d"
+      "bytes": 61937,
+      "sha256": "da5056c1f13f26b71342951113cb087b3c8aa7cee6079e99f30d0ab9b8e8e61b"
     },
     {
       "path": "FIRST_BATCH_ADMISSION.json",
-      "bytes": 4834,
-      "sha256": "9391b992a368cb5b944b46d49c08d95d8f21d1ebabaa22399d5db57317cfb31e"
+      "bytes": 4837,
+      "sha256": "71465464ee624aa58cfeb5aa074c82d5ac87586562d56036d715239ad8cb92b9"
     },
     {
       "path": "PENDING_ADMISSION.json",
@@ -60,8 +70,8 @@
     },
     {
       "path": "preflight/PREFLIGHT.json",
-      "bytes": 7200,
-      "sha256": "fe48f9bc5d5b72c323449dfdbe27caa395d21fd95f065fea78015c6d649f457b"
+      "bytes": 7426,
+      "sha256": "065c04fb0d3ad9b5b1c7bab57fa3f7c684f7c2ab3c84ca6fdbd0ca4b21144c1a"
     },
     {
       "path": "probes/r3_02.json",
@@ -74,9 +84,9 @@
       "sha256": "fb791d8e2a90462730ac9ef1ba918159a33095fbdd32326d3a14848fc623ce64"
     }
   ],
-  "member_count": 14,
-  "evidence_digest": "69bae399d85f382b6ad9a3e508644c3c504e7536d5e8d011baf917a649bcd404",
-  "aggregate_digest": "69bae399d85f382b6ad9a3e508644c3c504e7536d5e8d011baf917a649bcd404",
+  "member_count": 16,
+  "evidence_digest": "23389a0efd761fd031e025e61a1b1c360d47612cda910a7fcc8034fb9819648b",
+  "aggregate_digest": "23389a0efd761fd031e025e61a1b1c360d47612cda910a7fcc8034fb9819648b",
   "independent": false,
   "note": "Functional/process-separated evidence; not an external independent principal."
 }

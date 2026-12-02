@@ -17,6 +17,7 @@
 | B1 entries | `B1/check/b1_probes.py`、`b1_ecp_review.py`、`b1_preflight.py`；@2 `run_cases_nf` 已標無效 |
 | B1 preflight | 19/19 PASS；5 admitted、2 implemented-pending |
 | ECP | 63 逐 ID binding：2 executable-bound、34 review-bound、25 hold、2 named hold |
+| Trust boundary | Frozen Oracle／acceptance／Checker 的 Maker mutation 皆被 pin/SEAL 偵測；非 ACL |
 
 ## 仍未成立
 

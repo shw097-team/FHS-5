@@ -30,6 +30,7 @@
   "evidence": [
     "PH_D03_APPLICABILITY_20261202.json",
     "OS_INTEGRITY_PROBE.json",
+    "TRUST_BOUNDARY_PROBE.json",
     "API01_NEG_SUITE.json",
     "CHECKER_RECEIPT.json",
     "CONSUMER_RECEIPT.json",

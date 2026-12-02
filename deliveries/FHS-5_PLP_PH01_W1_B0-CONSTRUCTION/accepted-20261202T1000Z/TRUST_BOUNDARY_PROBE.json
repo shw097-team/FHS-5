@@ -1,0 +1,15 @@
+{
+  "schema": "FHS5.PLP.B0.TrustBoundary@1",
+  "generated_at": "2026-12-02T12:30:15Z",
+  "z1_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "oracle_pin_ok": true,
+  "oracle_expected": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+  "oracle_mutation_detected": true,
+  "acceptance_pin_ok": true,
+  "acceptance_mutation_detected": true,
+  "checker_pin_ok": true,
+  "checker_mutation_detected": true,
+  "maker_self_sign": false,
+  "note": "Detection boundary: frozen Oracle/acceptance/checker bytes are pinned; a Maker mutation changes the digest and fails the seal. This is not ACL/principal isolation.",
+  "verdict": "PASS"
+}

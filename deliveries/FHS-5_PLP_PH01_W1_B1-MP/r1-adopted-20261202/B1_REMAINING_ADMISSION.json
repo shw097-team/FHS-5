@@ -1,0 +1,43 @@
+{
+  "schema": "FHS5.PLP.B1.RemainingAdmission@1",
+  "admission_id": "B1-REMAIN-20261202-01",
+  "authority_ref": "OWNER-AUTH-20261202-01",
+  "b0_acceptance_ref": "B0-REINSTATE-20261202-01",
+  "b1_adoption_ref": "B1MP-ADOPT-20261202-R1",
+  "scope": "At least one genuinely remaining, authorized operation with callable entry and real run evidence.",
+  "admitted_remaining": [
+    {
+      "op": "functional-SoD",
+      "entry": "B0/check/b0_checker.py + B0/check/b0_consumer.py",
+      "expected": "process-separated Checker != Maker; fresh Consumer; no self-sign",
+      "authority": "Owner functional-role delegation; non-protected B0/B1",
+      "preflight": "PREFLIGHT.json PASS",
+      "write_set": "[]",
+      "recovery": "rerun checker",
+      "evidence": "../../FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/CHECKER_RECEIPT.json",
+      "verdict": "ADMITTED_AND_EVIDENCED"
+    },
+    {
+      "op": "W2-DELTA-01-READ",
+      "entry": "B0/impl/b0_case_consumer.py w2-read",
+      "expected": "effect READ; selected WO; typed missing; effect_applied=false; scope W2-NF-01",
+      "authority": "W2 READ/DRAFT only",
+      "preflight": "Z2 pin 7bdc…; scope W2-NF-01",
+      "write_set": "R\\B1_WORK\\<run>",
+      "recovery": "no protected effect retry",
+      "evidence": "../../FHS-5_PLP_PH01_W1_B0-CONSTRUCTION/accepted-20261202T1000Z/W2_READ.json",
+      "verdict": "ADMITTED_AND_EVIDENCED"
+    }
+  ],
+  "not_admitted": [
+    {"op": "W1-R3-02", "state": "IMPLEMENTED_NOT_ADMITTED", "reason": "probe PASS; admission pending"},
+    {"op": "W1-R3-04", "state": "IMPLEMENTED_NOT_ADMITTED", "reason": "probe PASS; admission pending"},
+    {"op": "63 ECP", "state": "BINDING_ONLY", "reason": "2 executable-bound, 34 review, 25 hold, 2 named hold"}
+  ],
+  "counts": {
+    "remaining_min": 83,
+    "admitted_remaining": 2,
+    "implemented_pending": 2,
+    "ecp": 63
+  }
+}

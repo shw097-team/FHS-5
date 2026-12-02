@@ -5,7 +5,7 @@
   "b1_adoption_ref": "B1MP-ADOPT-20261202-R1",
   "admission_state": "ADMITTED_UNDER_B0_FINAL_ACCEPTANCE",
   "admission_note": "The 5 ops are preflighted and admitted under B0-REINSTATE-20261202-01. R3-02/R3-04 remain implemented-pending, not admitted.",
-  "b0_acceptance_ref": "B0-ACCEPT-20261202-01",
+  "b0_acceptance_ref": "B0-REINSTATE-20261202-01",
   "subject_id": "FHS-5_PLP/W1",
   "scope": "W1-NF-01",
   "candidate": {

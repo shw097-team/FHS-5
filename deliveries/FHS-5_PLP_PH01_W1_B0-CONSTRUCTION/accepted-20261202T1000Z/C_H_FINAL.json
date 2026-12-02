@@ -31,6 +31,7 @@
   "evidence": [
     "PH_D03_APPLICABILITY_20261202.json (ADOPTED)",
     "OS_INTEGRITY_PROBE.json",
+    "TRUST_BOUNDARY_PROBE.json",
     "API01_NEG_SUITE.json (18 checks; all PASS; junction rejected)",
     "CHECKER_RECEIPT.json (28/28)",
     "CONSUMER_RECEIPT.json",

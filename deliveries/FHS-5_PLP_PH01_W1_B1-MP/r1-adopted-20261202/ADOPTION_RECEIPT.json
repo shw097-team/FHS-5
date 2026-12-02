@@ -35,8 +35,8 @@
       {"path": "01_RECP.md", "bytes": 3289, "sha256": "1366dac14f57654afc2f24db5390e2b0238302ac0e0675b527082a6df8e7b61c"},
       {"path": "02_OVQP.md", "bytes": 2464, "sha256": "d95721623a7d9a8d4d20af92147b31a16361fa6baa34b6dcba2f266c326c0e95"},
       {"path": "03_START_THIN_PROMPT.md", "bytes": 2005, "sha256": "e714365410edc6e86f5088a7c9ac355134b38ef31ff12ba3543d66b2b6bd2ad2"},
-      {"path": "RVI.json", "bytes": 63890, "sha256": "9fb3b345b4ae3e01d6ea5b4e31e2a0a34e5858fe3c278e745e001e40cfda9b4d"},
-      {"path": "04_SOURCE_MANIFEST.json", "bytes": 3230, "sha256": "34bcbf60aced9787b5d808cb3585301aab8ac2a6490369e38ac10da83c70dc07"}
+      {"path": "RVI.json", "bytes": 61937, "sha256": "da5056c1f13f26b71342951113cb087b3c8aa7cee6079e99f30d0ab9b8e8e61b"},
+      {"path": "04_SOURCE_MANIFEST.json", "bytes": 3230, "sha256": "168d77e601c4eec1b6a5ec2cfaf6909049c8a4a7a6d048f3a02374c6868e9615"}
     ]
   },
   "verification": {

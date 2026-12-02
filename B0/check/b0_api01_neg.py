@@ -125,7 +125,7 @@ def main() -> int:
         json.dumps(exc["exceptions"], ensure_ascii=False)[:200] if exc else "none")
 
     # Schema mutation on a scratch pack.
-    pack = scratch / "bad_pack"
+    pack = scratch / "FHS-5_PLP_W1_NATIVE_FIRST"
     shutil.copytree(z1, pack)
     m = json.loads((pack / "05_W1_SOURCE_MANIFEST.json").read_text(encoding="utf-8"))
     m["schema"] = "BAD.SCHEMA"
@@ -133,6 +133,10 @@ def main() -> int:
         json.dumps(m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     expect("schema_mutation", lambda: bridge.inspect_package(str(pack), None),
            "SOURCE_INTEGRITY_FAILED")
+    for r in results:
+        if r["name"] == "schema_mutation" and "DIR_IDENTITY" in r.get("detail", ""):
+            r["ok"] = False
+            r["detail"] = "schema predicate masked by DIR_IDENTITY"
 
     shutil.rmtree(scratch, ignore_errors=True)
     skipped = [r for r in results if r.get("skipped")]

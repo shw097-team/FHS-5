@@ -111,10 +111,16 @@ def main() -> int:
 
     first = json.loads((r1 / "FIRST_BATCH_ADMISSION.json").read_text(encoding="utf-8"))
     pending = json.loads((r1 / "PENDING_ADMISSION.json").read_text(encoding="utf-8"))
+    remain = json.loads((r1 / "B1_REMAINING_ADMISSION.json").read_text(encoding="utf-8"))
     ck("ADMISSION-5", len(first.get("admitted", [])) == 5,
        str(len(first.get("admitted", []))))
     ck("ADMISSION-STATE", first.get("admission_state")
        == "ADMITTED_UNDER_B0_FINAL_ACCEPTANCE", str(first.get("admission_state")))
+    ck("ADMISSION-B0REF", first.get("b0_acceptance_ref")
+       == reinst.get("receipt_id"),
+       f"{first.get('b0_acceptance_ref')} != {reinst.get('receipt_id')}")
+    ck("REMAIN-ADMISSION", len(remain.get("admitted_remaining", [])) >= 1,
+       str(len(remain.get("admitted_remaining", []))))
     required = ("op", "entry", "expected", "authority", "preflight",
                 "write_set", "recovery", "evidence", "verdict")
     complete = all(all(k in row for k in required) for row in first.get("admitted", []))
@@ -130,6 +136,9 @@ def main() -> int:
         wt / "B0" / "impl" / "b0_g3_consumer.py",
         wt / "B0" / "check" / "b0_served_consumer.py",
         wt / "B0" / "impl" / "b0_case_consumer.py",
+        wt / "B0" / "check" / "b0_checker.py",
+        wt / "B0" / "check" / "b0_consumer.py",
+        wt / "B0" / "check" / "b0_security.py",
         wt / "B1" / "check" / "b1_probes.py",
         wt / "B1" / "check" / "b1_ecp_review.py",
     ]

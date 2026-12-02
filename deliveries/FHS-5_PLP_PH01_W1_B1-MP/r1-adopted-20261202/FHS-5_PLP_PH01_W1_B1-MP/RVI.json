@@ -1472,7 +1472,8 @@
       "disposition": "KEEP",
       "v_existing": false,
       "v_b0": false,
-      "reason": "remaining B1 active atom"
+      "reason": "remaining B1 active atom",
+      "sod_scope": "non-protected functional Checker/Consumer; protected distinct principal HOLD"
     },
     {
       "id": "W1-PROJ:S5-switch",
