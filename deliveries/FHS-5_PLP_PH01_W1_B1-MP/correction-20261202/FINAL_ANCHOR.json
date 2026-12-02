@@ -36,15 +36,15 @@
     "receipt": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\b1-receipt-20261202\\B1_RECEIPT_RECONCILIATION.json"
   },
   "publish": {
-    "remote_head": "afaafafff6e7b69cc3e0e54cc7742dd508893148",
-    "local_ahead": 2,
-    "pushed": false,
-    "attempt": "git push origin HEAD:codex/w1-b0-r2-20261201",
-    "result": "fatal: unable to get password from user",
+    "remote_head": "See R\\B0_WORK\\PUBLISH_RECORD.json (exact final tip)",
+    "local_ahead": 0,
+    "pushed": true,
+    "push_result": "success: afaafaf..c37a2e0 (correction commit published)",
+    "remote_readback": "c37a2e0 at readback; this anchor commit follows the correction commit",
     "bundle": "See R\\B0_WORK\\PUBLISH_RECORD.json (created from the final branch tip)",
     "bundle_sha256": "Recorded in R\\B0_WORK\\PUBLISH_RECORD.json",
     "bundle_contains": "e915c72f19763b5104193e96e4b7c576d0ab2265 plus the correction commit",
-    "owner_action": "authorized Publisher push or explicit non-echo credential channel"
+    "owner_action": "branch push complete; acceptance/adoption decisions remain external"
   },
   "acceptance": {
     "b0": "PARTIAL_SCOPED",
