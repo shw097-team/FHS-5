@@ -6,7 +6,7 @@
     {
       "path": "acceptance.json",
       "bytes": 1900,
-      "sha256": "f99722033040788db4217b4065a4115c6b05a9ea8c0f7af5faee2f1a34d4372e"
+      "sha256": "ff602be0fd820c0ec182870f66401f806bbf8829928823dd029fa61dfe44c2c0"
     },
     {
       "path": "ACCEPTANCE.md",
@@ -16,27 +16,27 @@
     {
       "path": "candidate.json",
       "bytes": 28231,
-      "sha256": "02f426403984a3e9537df183b4ca28181847b51ea17bf9a8444510be97eed935"
+      "sha256": "e39e4e5f4c3b45ea742632b97bfe5082ecbc8969a4f1a3de2b0c2b006b6a60e0"
     },
     {
       "path": "CH.json",
       "bytes": 2138,
-      "sha256": "a96db6660ddb5b160c36c403ed35de996556c772b777bc818d1b5dc10a6270fd"
+      "sha256": "376bf3eb1ed6e78bb9b00b3013dc90171011621f6dff777ebcc28daed9ae6e6e"
     },
     {
       "path": "CH.md",
       "bytes": 203,
-      "sha256": "fc052c17f3be3122562052aea51c603bdffac7b49d9aa746ebf27c04c563f5a2"
+      "sha256": "c708d717f23689c5e3859a61807aa2847946c3c3bea7b408031789e34af6c077"
     },
     {
       "path": "checker.json",
       "bytes": 4722,
-      "sha256": "6df49a2bcab8bacb57685fda12b7bdf802001033354d2557ec876f85d70cc0a9"
+      "sha256": "9bbd45900f73176100c988d5e4549f2cb75c9a0817259b7a27c13c4219d9571c"
     },
     {
       "path": "fresh_consumer.json",
       "bytes": 1320,
-      "sha256": "9c72f6c26d9ac77e8ad346136d276fabb5063fdb537f1ed65ad3f32ea62eefeb"
+      "sha256": "e3dfc9d4f6141ae4efa5d142b4011edd4229b9bd9300af7af22560c586b02980"
     },
     {
       "path": "frozen_expected.json",
@@ -56,7 +56,7 @@
     {
       "path": "q3/q3.json",
       "bytes": 4023,
-      "sha256": "4aec2b0c1235e98ed22c254453732a7660cbc98a0304f34923d8807a8e96a3c1"
+      "sha256": "b502028039b63e3fa62fffe4eb9f7556349899bd9fc5c9ef1b7cedec20bd061f"
     },
     {
       "path": "q4/q4.json",
@@ -71,7 +71,7 @@
     {
       "path": "q6/q6.json",
       "bytes": 4719,
-      "sha256": "4047a144f1920a104e818cb06078f0e1d53d99117160153ce213e7a5980fb7bf"
+      "sha256": "c434b97151dbb473d8e6d673a7551d083cdb9bf0410e4934b7d647901883c091"
     },
     {
       "path": "q7/q7.json",
@@ -80,15 +80,15 @@
     },
     {
       "path": "q8/q8.json",
-      "bytes": 2047,
-      "sha256": "e251e70696745a5a71f49d476f231b4305346dc370b2998e02fc109f5cd5f243"
+      "bytes": 2048,
+      "sha256": "4b026ce1ad6523fac25eb311b18f762eeff31504eac6b278945da87e5fdf0ff5"
     },
     {
       "path": "SEAL.json",
       "bytes": 28860,
-      "sha256": "968eb5c858f534501fb5205628cbb4ccca855b5d267ba1c009b335e816caba07"
+      "sha256": "6a8c0dc7b4062b6dc04fcf66c88512761398edeb9b51efd96d029ce91aca32c2"
     }
   ],
-  "digest": "613efdb8b6664385c5a1bf985d75328029292f2aaf92b6acb925ffc1243fd472",
-  "created_at": "2026-12-03T15:09:48+0800"
+  "digest": "78896b259dab8b026d36294587a4ea01822165fc6816eebea6eba11d2b21d092",
+  "created_at": "2026-12-03T15:16:42+0800"
 }

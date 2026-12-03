@@ -31,7 +31,7 @@
   ],
   "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\impl",
   "host": "DESKTOP-57EO414",
-  "timestamp": "2026-12-03T15:09:48+0800",
+  "timestamp": "2026-12-03T15:16:42+0800",
   "preflight": {
     "z1_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
     "fixture": "assets/fixtures/W1-HOST-01.json",
@@ -52,13 +52,13 @@
   "observed": {
     "consumer_id": "b1-host01-fresh",
     "consumed_sha256": "4cb8da7b9b4dd423f52af670d4fe400f0f163e9d5d099b04c798522930bc7572",
-    "readback_at": "2026-12-03T15:09:48+0800",
+    "readback_at": "2026-12-03T15:16:42+0800",
     "scope_echo": "W1-NF-01",
     "consumed": true,
     "readback": true
   },
   "raw": "consumer.json",
-  "raw_sha256": "96863e386f20c61af779aa30891d1bb9150ee33f8a22c678696af66d21461683",
+  "raw_sha256": "52897bed086c5b118815c0643dde054ebc093913e914b9512d70c620f9e674d8",
   "effect_applied": false,
   "write_set": [
     "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\b1\\host01"

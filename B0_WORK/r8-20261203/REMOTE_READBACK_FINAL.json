@@ -1,0 +1,37 @@
+{
+  "schema": "FHS5.PLP.B0.RemoteReadbackFinal@1",
+  "remote": "https://github.com/shw097-team/FHS-5.git",
+  "branch": "codex/w1-b0-mp-r8-20261203",
+  "head": "98a65c362da97f96435f91799eb83410e36718a5",
+  "tree": "2ce19fcd2f4c98f4e67635cd050cd8a74bb4be22",
+  "verified_at": "2026-12-03T15:15:27.9487199+08:00",
+  "files": [
+    {
+      "path": "B0_WORK/r8-20261203/CLOSEOUT.md",
+      "blob": "5959352519f4f011863a8494d3e4502d423f9551"
+    },
+    {
+      "path": "B0_WORK/r8-20261203/HANDOFF.md",
+      "blob": "87443311e48c9c10e3aa306a360a9c95b9d4ee2b"
+    },
+    {
+      "path": "B0_WORK/r8-20261203/out/acceptance.json",
+      "blob": "2d9d6993bb1efc8e6a5a5ca84e2085f040220fc4"
+    },
+    {
+      "path": "B0_WORK/r8-20261203/out/checker.json",
+      "blob": "9e5ded0fd47375c2c433d6c5c37ba1befa080260"
+    },
+    {
+      "path": "B0_WORK/r8-20261203/out/SEAL.json",
+      "blob": "24d2131297ce7e6db8e7117a636ca2bfdb219173"
+    },
+    {
+      "path": "B0_WORK/r8-20261203/out/b1/host01/admission.json",
+      "blob": "e500c9c1b3cd71ed31f8f3e75f57d71970d04b9b"
+    }
+  ],
+  "match": true,
+  "secret_files": false,
+  "token_exposed": false
+}

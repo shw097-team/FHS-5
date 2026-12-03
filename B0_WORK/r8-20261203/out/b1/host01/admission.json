@@ -42,18 +42,18 @@
   "observed": {
     "consumer_id": "b1-host01-fresh",
     "consumed_sha256": "4cb8da7b9b4dd423f52af670d4fe400f0f163e9d5d099b04c798522930bc7572",
-    "readback_at": "2026-12-03T15:09:48+0800",
+    "readback_at": "2026-12-03T15:16:42+0800",
     "scope_echo": "W1-NF-01",
     "consumed": true,
     "readback": true
   },
   "raw": "receipt.json",
-  "raw_sha256": "af768529b1d58fda448682ac63c279c318bf5a197dbc1534b9201a9ecabea659",
+  "raw_sha256": "07335811072049dbdf0d14e3ac4c27f915a28c092b2433d46dc1829c96fdb82a",
   "effect_applied": false,
   "write_set": [
     "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\b1\\host01"
   ],
   "scope_echo": "W1-NF-01",
   "claim": "real CODEX-local fresh consume; not external independent",
-  "digest": "61f05f82ad6c988ea1008af52d7c455c2b8fb8762439e0d7dcb7024151562a0c"
+  "digest": "ac71dd33200df3e88719e90a2efa2407edff4818b90512c6b22435ed9625e9e0"
 }

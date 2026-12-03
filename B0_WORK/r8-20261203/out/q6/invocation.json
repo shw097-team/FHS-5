@@ -14,10 +14,10 @@
   ],
   "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\impl",
   "exit": 0,
-  "stdout": "{\"ok\": true, \"cmd\": \"inspect\", \"pid\": 20692, \"host\": \"DESKTOP-57EO414\", \"at\": \"2026-12-03T15:09:46+0800\", \"out\": \"C:\\\\Projects\\\\Agent_Workspace\\\\FHS-5_Workspace\\\\B0_WORK\\\\r8-20261203\\\\out\\\\q6\\\\inspect.json\"}\r\n",
+  "stdout": "{\"ok\": true, \"cmd\": \"inspect\", \"pid\": 8384, \"host\": \"DESKTOP-57EO414\", \"at\": \"2026-12-03T15:16:40+0800\", \"out\": \"C:\\\\Projects\\\\Agent_Workspace\\\\FHS-5_Workspace\\\\B0_WORK\\\\r8-20261203\\\\out\\\\q6\\\\inspect.json\"}\r\n",
   "stderr": "",
-  "stdout_sha256": "77c45d69bdb263be299fa67001b30d11cb83816544f33b2d43094a173d1574c2",
+  "stdout_sha256": "07a5b9aaa1fecf69b9aaf1800f6e66e148a221ba53a0432099fcf11415715b92",
   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "elapsed_ms": 179,
+  "elapsed_ms": 202,
   "timeout_ms": 240000
 }

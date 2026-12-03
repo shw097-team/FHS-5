@@ -562,9 +562,10 @@ def step_q4(out: Path) -> dict:
     a = strict_json_file(q / "A-api01" / "receipt.json")
     b = strict_json_file(q / "B-api01" / "receipt.json")
     c = strict_json_file(q / "C-r301" / "receipt.json")
-    facts_a = dict(a["keys"])
-    facts_b = dict(b["keys"])
-    facts_c = dict(c["keys"])
+    from .period import keys_for
+    facts_a = keys_for("W1-API-01", repo_head=head)
+    facts_b = keys_for("W1-API-01", repo_head=head)
+    facts_c = keys_for("W1-R3-01", repo_head=head)
     v_new = verify_periods(a, c, facts_a, facts_c)
     v_park = verify_periods(a, b, facts_a, facts_b)
     diffs = [k for k in facts_a if a["keys"][k] != c["keys"][k]]

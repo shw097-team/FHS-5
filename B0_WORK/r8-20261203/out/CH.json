@@ -9,7 +9,7 @@
     "profile": "GENERIC_CODEX_NATIVE_FIRST",
     "revision": "r8-adopted-20261203",
     "candidate": "B0-R8-20261203-01",
-    "candidate_sha256": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
+    "candidate_sha256": "0df369869e553c4871bc9c8fbe0b946f9a8abeea28b70a7496c7b2cfd27ad689",
     "pack_manifest_sha256": "298ac492a9023d10ec64778ffe18a9ab0038b8ab4938cb3da3ece887f4939689",
     "z1_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
     "z2_manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0"
@@ -28,7 +28,7 @@
     },
     "checker": "CHECK_PASS",
     "checker_checks": 48,
-    "fresh_consumer": "b0-fresh-DESKTOP-57EO414-10872",
+    "fresh_consumer": "b0-fresh-DESKTOP-57EO414-23488",
     "fresh_consumer_used_fields": [
       "inspect_package",
       "explain_slice",
@@ -64,5 +64,5 @@
     "seal": "SEAL.json",
     "readback": "RESTORE_READBACK.json"
   },
-  "created_at": "2026-12-03T15:09:48+0800"
+  "created_at": "2026-12-03T15:16:42+0800"
 }

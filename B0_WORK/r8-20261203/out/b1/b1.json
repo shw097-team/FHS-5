@@ -73,14 +73,14 @@
     "W1-R3-02",
     "W1-R3-04"
   ],
-  "pack_04_sha256": "10c7f370cb7d41c2514b51bd8c1d013cd5dd19a33335ab3ff044d66f233250cf",
+  "pack_04_sha256": "8e9d66735a19e75b01f14fad027b24d94dac3b7878e3bc5b80390f86be57ce90",
   "fresh_consumer": {
     "ok": true,
     "schema": "FHS5.PLP.B1.FreshConsumer@1",
-    "consumer_id": "b1-fresh-DESKTOP-57EO414-22332",
-    "pid": 22332,
+    "consumer_id": "b1-fresh-DESKTOP-57EO414-21004",
+    "pid": 21004,
     "host": "DESKTOP-57EO414",
-    "timestamp": "2026-12-03T15:09:48+0800",
+    "timestamp": "2026-12-03T15:16:42+0800",
     "action": "verify_b1_pack",
     "used_fields": [
       "R_required",
@@ -108,7 +108,7 @@
       "B1_min": 63
     },
     "b1_min_count": 63,
-    "rvi_digest": "12762040cde3fd117e0bacf62c1667de46e7ea5469d032062080402742030b2b",
+    "rvi_digest": "323543975116ddac0c4c71bafe5fa6e7fb4a50c669a6e777fbc9fc5f594e1061",
     "scope_echo": "W1-NF-01",
     "effect_applied": false,
     "readback": true,
@@ -158,28 +158,28 @@
     "observed": {
       "consumer_id": "b1-host01-fresh",
       "consumed_sha256": "4cb8da7b9b4dd423f52af670d4fe400f0f163e9d5d099b04c798522930bc7572",
-      "readback_at": "2026-12-03T15:09:48+0800",
+      "readback_at": "2026-12-03T15:16:42+0800",
       "scope_echo": "W1-NF-01",
       "consumed": true,
       "readback": true
     },
     "raw": "receipt.json",
-    "raw_sha256": "af768529b1d58fda448682ac63c279c318bf5a197dbc1534b9201a9ecabea659",
+    "raw_sha256": "07335811072049dbdf0d14e3ac4c27f915a28c092b2433d46dc1829c96fdb82a",
     "effect_applied": false,
     "write_set": [
       "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\b1\\host01"
     ],
     "scope_echo": "W1-NF-01",
     "claim": "real CODEX-local fresh consume; not external independent",
-    "digest": "61f05f82ad6c988ea1008af52d7c455c2b8fb8762439e0d7dcb7024151562a0c"
+    "digest": "ac71dd33200df3e88719e90a2efa2407edff4818b90512c6b22435ed9625e9e0"
   },
   "admission_consumer": {
     "ok": true,
     "schema": "FHS5.PLP.B1.FreshConsumer@1",
-    "consumer_id": "b1-fresh-DESKTOP-57EO414-9468",
-    "pid": 9468,
+    "consumer_id": "b1-fresh-DESKTOP-57EO414-24020",
+    "pid": 24020,
     "host": "DESKTOP-57EO414",
-    "timestamp": "2026-12-03T15:09:48+0800",
+    "timestamp": "2026-12-03T15:16:42+0800",
     "action": "verify_b1_pack",
     "used_fields": [
       "R_required",
@@ -217,7 +217,7 @@
       "B1_min": 63
     },
     "b1_min_count": 63,
-    "rvi_digest": "12762040cde3fd117e0bacf62c1667de46e7ea5469d032062080402742030b2b",
+    "rvi_digest": "323543975116ddac0c4c71bafe5fa6e7fb4a50c669a6e777fbc9fc5f594e1061",
     "scope_echo": "W1-NF-01",
     "effect_applied": false,
     "readback": true,

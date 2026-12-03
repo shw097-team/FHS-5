@@ -1,10 +1,10 @@
 {
   "ok": true,
   "schema": "FHS5.PLP.B1.FreshConsumer@1",
-  "consumer_id": "b1-fresh-DESKTOP-57EO414-9468",
-  "pid": 9468,
+  "consumer_id": "b1-fresh-DESKTOP-57EO414-24020",
+  "pid": 24020,
   "host": "DESKTOP-57EO414",
-  "timestamp": "2026-12-03T15:09:48+0800",
+  "timestamp": "2026-12-03T15:16:42+0800",
   "action": "verify_b1_pack",
   "used_fields": [
     "R_required",
@@ -42,7 +42,7 @@
     "B1_min": 63
   },
   "b1_min_count": 63,
-  "rvi_digest": "12762040cde3fd117e0bacf62c1667de46e7ea5469d032062080402742030b2b",
+  "rvi_digest": "323543975116ddac0c4c71bafe5fa6e7fb4a50c669a6e777fbc9fc5f594e1061",
   "scope_echo": "W1-NF-01",
   "effect_applied": false,
   "readback": true,

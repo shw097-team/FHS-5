@@ -49,7 +49,7 @@
         ],
         "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\impl",
         "exit": 0,
-        "stdout_sha256": "77c45d69bdb263be299fa67001b30d11cb83816544f33b2d43094a173d1574c2",
+        "stdout_sha256": "07a5b9aaa1fecf69b9aaf1800f6e66e148a221ba53a0432099fcf11415715b92",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "timeout_ms": 240000
       }
@@ -70,7 +70,7 @@
         "subject": "FHS-5_PLP/W1",
         "scope": "W1-NF-01",
         "action": "consume 6.3 Bridge 四 API 與 BodyResolver",
-        "readback_at": "2026-12-03T15:09:46+0800"
+        "readback_at": "2026-12-03T15:16:40+0800"
       }
     }
   },

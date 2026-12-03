@@ -1,16 +1,16 @@
 {
   "schema": "FHS5.PLP.B0.FinalReadback@1",
-  "candidate_sha256": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
+  "candidate_sha256": "0df369869e553c4871bc9c8fbe0b946f9a8abeea28b70a7496c7b2cfd27ad689",
   "acceptance_status": "SCOPED_B0_QUALIFIED",
-  "seal_digest": "9e126704029bc481e9cec81b362b7e5c98d86c0058b5de1c997d389798429c64",
-  "lastgood_digest": "613efdb8b6664385c5a1bf985d75328029292f2aaf92b6acb925ffc1243fd472",
+  "seal_digest": "fe2b575b0ec4faf8dffb45f7d0a0b8e5d6e93bd67c9789e9a78bcd93d13a7c66",
+  "lastgood_digest": "78896b259dab8b026d36294587a4ea01822165fc6816eebea6eba11d2b21d092",
   "restore_ok": true,
   "files": {
-    "candidate": "02f426403984a3e9537df183b4ca28181847b51ea17bf9a8444510be97eed935",
-    "acceptance": "f99722033040788db4217b4065a4115c6b05a9ea8c0f7af5faee2f1a34d4372e",
-    "CH": "a96db6660ddb5b160c36c403ed35de996556c772b777bc818d1b5dc10a6270fd",
-    "SEAL": "968eb5c858f534501fb5205628cbb4ccca855b5d267ba1c009b335e816caba07"
+    "candidate": "e39e4e5f4c3b45ea742632b97bfe5082ecbc8969a4f1a3de2b0c2b006b6a60e0",
+    "acceptance": "ff602be0fd820c0ec182870f66401f806bbf8829928823dd029fa61dfe44c2c0",
+    "CH": "376bf3eb1ed6e78bb9b00b3013dc90171011621f6dff777ebcc28daed9ae6e6e",
+    "SEAL": "6a8c0dc7b4062b6dc04fcf66c88512761398edeb9b51efd96d029ce91aca32c2"
   },
   "closed": true,
-  "readback_at": "2026-12-03T15:09:48+0800"
+  "readback_at": "2026-12-03T15:16:42+0800"
 }

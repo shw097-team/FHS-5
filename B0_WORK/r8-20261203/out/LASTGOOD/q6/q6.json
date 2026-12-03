@@ -16,7 +16,7 @@
     "ok": true,
     "schema": "FHS5.PLP.Consumer.Receipt@1",
     "consumer_id": "q6-fresh-consumer",
-    "pid": 19240,
+    "pid": 20544,
     "host": "DESKTOP-57EO414",
     "platform": "Windows-10-10.0.26200-SP0",
     "python": "3.11.9",
@@ -38,7 +38,7 @@
     "decision": "GO",
     "consumed": true,
     "readback": true,
-    "readback_at": "2026-12-03T15:09:46+0800"
+    "readback_at": "2026-12-03T15:16:40+0800"
   },
   "z2": {
     "invocation": {
@@ -64,18 +64,18 @@
       ],
       "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\impl",
       "exit": 0,
-      "stdout": "{\"ok\": true, \"schema\": \"FHS5.PLP.Consumer.Receipt@1\", \"consumer_id\": \"q6-z2-consumer\", \"pid\": 12804, \"host\": \"DESKTOP-57EO414\", \"platform\": \"Windows-10-10.0.26200-SP0\", \"python\": \"3.11.9\", \"context_path\": \"C:\\\\Projects\\\\Agent_Workspace\\\\FHS-5_Workspace\\\\B0_WORK\\\\r8-20261203\\\\out\\\\q6\\\\z2_context.md\", \"context_sha256\": \"4e075fd30e53cc84edd63710afac3db34faf5e7deedd4fed3e0fd1c89a9a4c40\", \"clause_id\": \"G3-0 12 原案\", \"clause_sha256\": \"e6315eee3846542203edc7d23c397b392a105c346da2c241e6dfe69ac1bc9507\", \"clause_bytes\": 1932, \"used_fields\": [\"context_sha256\", \"clause_id\", \"clause_text\"], \"required_tokens\": [\"W2-DELTA-01\"], \"missing_tokens\": [], \"decision\": \"GO\", \"consumed\": true, \"readback\": true, \"readback_at\": \"2026-12-03T15:09:46+0800\"}\r\n",
+      "stdout": "{\"ok\": true, \"schema\": \"FHS5.PLP.Consumer.Receipt@1\", \"consumer_id\": \"q6-z2-consumer\", \"pid\": 21432, \"host\": \"DESKTOP-57EO414\", \"platform\": \"Windows-10-10.0.26200-SP0\", \"python\": \"3.11.9\", \"context_path\": \"C:\\\\Projects\\\\Agent_Workspace\\\\FHS-5_Workspace\\\\B0_WORK\\\\r8-20261203\\\\out\\\\q6\\\\z2_context.md\", \"context_sha256\": \"4e075fd30e53cc84edd63710afac3db34faf5e7deedd4fed3e0fd1c89a9a4c40\", \"clause_id\": \"G3-0 12 原案\", \"clause_sha256\": \"e6315eee3846542203edc7d23c397b392a105c346da2c241e6dfe69ac1bc9507\", \"clause_bytes\": 1932, \"used_fields\": [\"context_sha256\", \"clause_id\", \"clause_text\"], \"required_tokens\": [\"W2-DELTA-01\"], \"missing_tokens\": [], \"decision\": \"GO\", \"consumed\": true, \"readback\": true, \"readback_at\": \"2026-12-03T15:16:40+0800\"}\r\n",
       "stderr": "",
-      "stdout_sha256": "f89db07fbbab6ece6c8b3b7fa009f4eeeb2be849d37f3b0c755557c3e42f0546",
+      "stdout_sha256": "c3a4935534d09512c4cc380966e7b53d1e591fe8cbfde6c0fbee06a55cf737ce",
       "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "elapsed_ms": 142,
+      "elapsed_ms": 157,
       "timeout_ms": 240000
     },
     "consumer": {
       "ok": true,
       "schema": "FHS5.PLP.Consumer.Receipt@1",
       "consumer_id": "q6-z2-consumer",
-      "pid": 12804,
+      "pid": 21432,
       "host": "DESKTOP-57EO414",
       "platform": "Windows-10-10.0.26200-SP0",
       "python": "3.11.9",
@@ -96,7 +96,7 @@
       "decision": "GO",
       "consumed": true,
       "readback": true,
-      "readback_at": "2026-12-03T15:09:46+0800"
+      "readback_at": "2026-12-03T15:16:40+0800"
     },
     "cross_host_token": "PACK_PIN_MISMATCH",
     "manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",

@@ -3,8 +3,8 @@
   "checker_role": "separate process; independent assertion code",
   "principal_independence": false,
   "candidate_id": "B0-R8-20261203-01",
-  "candidate_sha256": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
-  "candidate_recomputed": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
+  "candidate_sha256": "0df369869e553c4871bc9c8fbe0b946f9a8abeea28b70a7496c7b2cfd27ad689",
+  "candidate_recomputed": "0df369869e553c4871bc9c8fbe0b946f9a8abeea28b70a7496c7b2cfd27ad689",
   "expected_sha256": "3b90ba7c9589dd25547a71d56387020c3ec3159596ba765cd85fa41109fd2129",
   "checks": [
     {

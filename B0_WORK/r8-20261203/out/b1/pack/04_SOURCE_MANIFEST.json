@@ -12,7 +12,7 @@
     {
       "path": "00_ORSP_INDEX.md",
       "bytes": 520,
-      "sha256": "f69ea809b91c975c09db6b76f630091c16900240f3e4b8c02662865865b43268"
+      "sha256": "3719ed2b8cfa918b4b43100b6d4418cf7def53c563f1eb74de561125bc66c294"
     },
     {
       "path": "01_RECP.md",
@@ -31,13 +31,13 @@
     }
   ],
   "rvi": "RVI.json",
-  "rvi_sha256": "a88ee342c9e0e41337b1e3d53d4d4f336829231284842c9631833e2312556776",
+  "rvi_sha256": "c8d4b88948592f331a161960d5b1d78733ae0d103bc29f09d5a52a4031ab2131",
   "b0": {
     "candidate": "B0-R8-20261203-01",
-    "candidate_sha256": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
+    "candidate_sha256": "0df369869e553c4871bc9c8fbe0b946f9a8abeea28b70a7496c7b2cfd27ad689",
     "status": "SCOPED_B0_QUALIFIED",
-    "acceptance_sha256": "f99722033040788db4217b4065a4115c6b05a9ea8c0f7af5faee2f1a34d4372e",
-    "ch_sha256": "a96db6660ddb5b160c36c403ed35de996556c772b777bc818d1b5dc10a6270fd"
+    "acceptance_sha256": "ff602be0fd820c0ec182870f66401f806bbf8829928823dd029fa61dfe44c2c0",
+    "ch_sha256": "376bf3eb1ed6e78bb9b00b3013dc90171011621f6dff777ebcc28daed9ae6e6e"
   },
   "first_admission": {
     "operation_id": "W1-O1",

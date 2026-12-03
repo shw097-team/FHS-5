@@ -35,8 +35,8 @@
 - `q6/` seven stages, Z2 own consumer, cross-host rejection.
 - `q7/` cold OFF/ON, path/secret/policy controls.
 - `q8/` fresh consumer, W2 five seams, 11-case checklist.
-- `checker.json` `CHECK_PASS` (48 checks); `fresh_consumer.json` `b0-fresh-DESKTOP-57EO414-10872`.
-- `SEAL.json` digest `9e126704029bc481e9cec81b362b7e5c98d86c0058b5de1c997d389798429c64`.
+- `checker.json` `CHECK_PASS` (48 checks); `fresh_consumer.json` `b0-fresh-DESKTOP-57EO414-23488`.
+- `SEAL.json` digest `fe2b575b0ec4faf8dffb45f7d0a0b8e5d6e93bd67c9789e9a78bcd93d13a7c66`.
 - `LASTGOOD.json` / `RESTORE_READBACK.json` restore_ok=`True`.
 
 ## Caveats

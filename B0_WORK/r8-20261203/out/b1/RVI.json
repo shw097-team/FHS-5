@@ -1,6 +1,6 @@
 {
   "schema": "FHS5.PLP.B1.RVI@1",
-  "generated_at": "2026-12-03T15:09:48+0800",
+  "generated_at": "2026-12-03T15:16:42+0800",
   "formula": "B1_min=(R_required - V_existing - V_B0) union I",
   "R_required": [
     "W1-HOST-01",

@@ -2,7 +2,7 @@
   "ok": true,
   "schema": "FHS5.PLP.Consumer.Receipt@1",
   "consumer_id": "b1-host01-fresh",
-  "pid": 1572,
+  "pid": 22868,
   "host": "DESKTOP-57EO414",
   "platform": "Windows-10-10.0.26200-SP0",
   "python": "3.11.9",
@@ -21,5 +21,5 @@
   "decision": "GO",
   "consumed": true,
   "readback": true,
-  "readback_at": "2026-12-03T15:09:48+0800"
+  "readback_at": "2026-12-03T15:16:42+0800"
 }

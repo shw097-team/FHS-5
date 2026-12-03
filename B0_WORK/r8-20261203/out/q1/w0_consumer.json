@@ -1,12 +1,12 @@
 {
   "ok": true,
   "schema": "FHS5.PLP.B0.W0Consume@1",
-  "consumer_id": "w0-consumer-DESKTOP-57EO414-22304",
-  "pid": 22304,
+  "consumer_id": "w0-consumer-DESKTOP-57EO414-2232",
+  "pid": 2232,
   "host": "DESKTOP-57EO414",
   "platform": "Windows-10-10.0.26200-SP0",
   "python": "3.11.9",
-  "timestamp": "2026-12-03T15:09:42+0800",
+  "timestamp": "2026-12-03T15:16:37+0800",
   "scope_echo": "W0",
   "handoff": {
     "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\G3_20261127\\runs\\w0_close_20261127\\13\\09_DELIVERY\\W0_HANDOFF.md",

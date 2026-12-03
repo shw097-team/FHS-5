@@ -5,12 +5,12 @@
   "issuer": "Human Owner (single natural person) via the 2026-12-03 r8 thin PROMPT",
   "materialized_by": "CODEX Native; conditional delegation",
   "scope": "B1 formal 3+2 contract and one real first admission",
-  "pack_04_sha256": "10c7f370cb7d41c2514b51bd8c1d013cd5dd19a33335ab3ff044d66f233250cf",
+  "pack_04_sha256": "8e9d66735a19e75b01f14fad027b24d94dac3b7878e3bc5b80390f86be57ce90",
   "pack_files": [
     {
       "path": "00_ORSP_INDEX.md",
       "bytes": 520,
-      "sha256": "f69ea809b91c975c09db6b76f630091c16900240f3e4b8c02662865865b43268"
+      "sha256": "3719ed2b8cfa918b4b43100b6d4418cf7def53c563f1eb74de561125bc66c294"
     },
     {
       "path": "01_RECP.md",
@@ -38,5 +38,5 @@
     "W3/W4",
     "Release"
   ],
-  "effective": "2026-12-03T15:09:48+0800"
+  "effective": "2026-12-03T15:16:42+0800"
 }
