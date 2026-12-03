@@ -1037,8 +1037,8 @@
     },
     {
       "path": "PRODUCT/plp_generic/run_b0.py",
-      "bytes": 55044,
-      "sha256": "598d4397b558f91a373562a0e8373de58268f80798ab2d75909970a288e8e3f9"
+      "bytes": 55787,
+      "sha256": "baadeaf2eb099ea7afde55c0dd48b211090106aea6b0829b6e4b0e0759bb990a"
     },
     {
       "path": "PRODUCT/plp_generic/strict.py",
@@ -1086,6 +1086,6 @@
       "sha256": "129dab9207ab2be5fe6460ee9bc182efbb5ca14bbe1ea791963d65b23d558d07"
     }
   ],
-  "aggregate_sha256": "82edf5159ba531ebfab5ef4a309c9ed599418cca942e8d9ec5ebffcbef3ebfa4",
+  "aggregate_sha256": "c15133853e6f18b6e10cc347bfa75ddd43086df528a5f5520740a39d80b67463",
   "claim_ceiling": "SCOPED_B0_QUALIFIED + one B1 admission; no release/protected effect"
 }

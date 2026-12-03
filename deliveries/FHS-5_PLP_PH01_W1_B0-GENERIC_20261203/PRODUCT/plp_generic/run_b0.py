@@ -56,6 +56,11 @@ FINAL = REPO / r"FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\01_
 Z1 = FINAL / "FHS-5_PLP_W1_NATIVE_FIRST"
 Z2 = FINAL / "FHS-5_PLP_W2_NATIVE_FIRST"
 W0 = WT / r"PH02_HISTORICAL\FHS_B0_B1\G3_20261127\runs\w0_close_20261127"
+DMP = Path(
+    r"C:\Users\user\Downloads\FHS-5\FHS-5_PLP_PH01_W0-W4_MP"
+    r"\FHS-5_PLP_PH01_W1_B0-DMP-r02.md"
+)
+PROMPT = DMP.with_name("FHS-5_PLP_PH01_W1_B0-DMP-r02_啟動薄PROMPT.md")
 
 Z1_SHA = "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
 Z2_SHA = "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0"
@@ -67,7 +72,7 @@ W0_HANDOFF_SHA = "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69
 def wj(path: Path, obj) -> Path:
     path = path.resolve()
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
     return path
 
 
@@ -242,7 +247,7 @@ def step_q1(out: Path) -> dict:
         ),
     )
     bad_handoff = q / "neg_handoff.md"
-    bad_handoff.write_text("# partial\nscope: W0\n", encoding="utf-8")
+    bad_handoff.write_text("# partial\nscope: W0\n", encoding="utf-8", newline="\n")
     neg["incomplete_handoff"] = expect_fail(
         "HANDOFF_INCOMPLETE", lambda: verify_handoff_text(bad_handoff.read_text(encoding="utf-8"))
     )
@@ -259,11 +264,8 @@ def step_q1(out: Path) -> dict:
 def step_wp_a(out: Path) -> dict:
     q = out / "wp_a"
     q.mkdir(parents=True, exist_ok=True)
-    dmp = Path(
-        r"C:\Users\user\Downloads\FHS-5\FHS-5_PLP_PH01_W0-W4_MP"
-        r"\FHS-5_PLP_PH01_W1_B0-DMP-r02.md"
-    )
-    prompt = dmp.with_name("FHS-5_PLP_PH01_W1_B0-DMP-r02_啟動薄PROMPT.md")
+    dmp = DMP
+    prompt = PROMPT
     authority = {
         "schema": "FHS5.PLP.Authority@1",
         "authority_id": "OWNER-W1B0-B1-20261203-01",
@@ -534,7 +536,7 @@ def step_q3(out: Path) -> dict:
     neg["unc"] = expect_fail("PATH_OUTSIDE_ROOT", lambda: safe_join(pack.root, r"\\server\share\x"))
     neg["ads"] = expect_fail("PATH_OUTSIDE_ROOT", lambda: safe_join(pack.root, "00_W1_PI_PD.md:evil"))
     dup = q / "dup.json"
-    dup.write_text('{"a":1,"a":2}', encoding="utf-8")
+    dup.write_text('{"a":1,"a":2}', encoding="utf-8", newline="\n")
     neg["duplicate_json"] = expect_fail(
         "STRICT_JSON_REJECT", lambda: strict_json_file(dup)
     )
@@ -1132,7 +1134,7 @@ def step_b0_close(out: Path, summary: dict) -> dict:
     ]
     for step, res in summary["steps"].items():
         ch.append(f"- {step}: ok={res.get('ok')}")
-    (q / "CH.md").write_text("\n".join(ch) + "\n", encoding="utf-8")
+    (q / "CH.md").write_text("\n".join(ch) + "\n", encoding="utf-8", newline="\n")
     lastgood = {
         "schema": "FHS5.PLP.LastGood@1",
         "candidate": "B0-GENERIC-20261203-01",
@@ -1252,7 +1254,7 @@ def step_b1(out: Path, b0: dict) -> dict:
         "## 04 Next",
         "- remaining B1 predicates stay NOT_ADMITTED; W2/W3/W4 protected effect untouched",
     ]
-    (q / "CONTRACT.md").write_text("\n".join(contract) + "\n", encoding="utf-8")
+    (q / "CONTRACT.md").write_text("\n".join(contract) + "\n", encoding="utf-8", newline="\n")
     acceptance = {
         "schema": "FHS5.PLP.B1.Acceptance@1",
         "accepted": True,
@@ -1310,7 +1312,7 @@ def write_closeout(out: Path, summary: dict) -> None:
         "- B1 remaining predicates are listed in `b1/RVI.json`; not all are admitted.",
         "- External independent acceptance is not claimed.",
     ]
-    (out / "CLOSEOUT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (out / "CLOSEOUT.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     handoff = [
         "# W1_B0 → B1 Handoff",
         "",
@@ -1320,10 +1322,11 @@ def write_closeout(out: Path, summary: dict) -> None:
         "",
         "Claim ceiling: SCOPED_B0_QUALIFIED + one B1 admission; no release/protected effect.",
     ]
-    (out / "HANDOFF.md").write_text("\n".join(handoff) + "\n", encoding="utf-8")
+    (out / "HANDOFF.md").write_text("\n".join(handoff) + "\n", encoding="utf-8", newline="\n")
 
 
 def main(argv: list[str] | None = None) -> int:
+    global REPO, WT, Z1, Z2, W0, DMP, PROMPT
     ap = argparse.ArgumentParser()
     ap.add_argument(
         "--through",
@@ -1331,7 +1334,21 @@ def main(argv: list[str] | None = None) -> int:
         choices=("q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8", "b1"),
     )
     ap.add_argument("--out", default=str(OUT))
+    ap.add_argument("--repo", default=str(REPO))
+    ap.add_argument("--worktree", default=str(WT))
+    ap.add_argument("--z1", default=str(Z1))
+    ap.add_argument("--z2", default=str(Z2))
+    ap.add_argument("--w0", default=str(W0))
+    ap.add_argument("--dmp", default=str(DMP))
+    ap.add_argument("--prompt", default=str(PROMPT))
     args = ap.parse_args(argv)
+    REPO = Path(args.repo).resolve()
+    WT = Path(args.worktree).resolve()
+    Z1 = Path(args.z1).resolve()
+    Z2 = Path(args.z2).resolve()
+    W0 = Path(args.w0).resolve()
+    DMP = Path(args.dmp).resolve()
+    PROMPT = Path(args.prompt).resolve()
     out = Path(args.out).resolve()
     out.mkdir(parents=True, exist_ok=True)
     summary = {"ok": True, "schema": "FHS5.PLP.B0.RunSummary@1", "steps": {}}
