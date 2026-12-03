@@ -84,8 +84,14 @@
     "product_execution": "NOT_RUN",
     "independent_acceptance": "NOT_CLAIMED",
     "release": "NOT_CLAIMED",
-    "remote": "PENDING_REMOTE_READBACK"
+    "remote": "REMOTE_READBACK_VERIFIED"
   },
   "local_root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r8-adopted-20261203",
-  "verified_at": "2026-12-03 Asia/Taipei"
+  "verified_at": "2026-12-03 Asia/Taipei",
+  "remote": {
+    "branch": "codex/w1-b0-mp-r8-20261203",
+    "doc_commit": "0c22c917d4384cc64bb66d1c36fba3da57d952a1",
+    "doc_tree": "8d564b6d9c1dfc78323d0fefdae003f2133eb7a6",
+    "receipt": "REMOTE_READBACK.json"
+  }
 }
