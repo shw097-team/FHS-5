@@ -1,0 +1,39 @@
+{
+  "schema": "FHS5.PLP.B0.RemoteReadback@1",
+  "remote": "https://github.com/shw097-team/FHS-5.git",
+  "branch": "codex/w1-b0-mp-r8-20261203",
+  "verified_commit": "9184dbec83a7a980ad1b9229f5c192e54c297c63",
+  "verified_tree": "0150590e1aa75b1c58e407c92dd51b7f43124317",
+  "local_head": "9184dbec83a7a980ad1b9229f5c192e54c297c63",
+  "fetched_at": "2026-12-03T15:13:11.1191533+08:00",
+  "files": [
+    {
+      "path": "B0_WORK/r8-20261203/out/acceptance.json",
+      "blob": "2d9d6993bb1efc8e6a5a5ca84e2085f040220fc4",
+      "exists": true
+    },
+    {
+      "path": "B0_WORK/r8-20261203/out/checker.json",
+      "blob": "9e5ded0fd47375c2c433d6c5c37ba1befa080260",
+      "exists": true
+    },
+    {
+      "path": "B0_WORK/r8-20261203/out/SEAL.json",
+      "blob": "24d2131297ce7e6db8e7117a636ca2bfdb219173",
+      "exists": true
+    },
+    {
+      "path": "B0_WORK/r8-20261203/out/b1/host01/admission.json",
+      "blob": "e500c9c1b3cd71ed31f8f3e75f57d71970d04b9b",
+      "exists": true
+    },
+    {
+      "path": "B0_WORK/r8-20261203/out/CLOSEOUT.md",
+      "blob": "c4fafee28d221ca26d57038aa924246196752ec6",
+      "exists": true
+    }
+  ],
+  "match": true,
+  "token_exposed": false,
+  "note": "remote tree verified by fetch and per-path blob identity; receipt pushed as a follow-up metadata commit"
+}
