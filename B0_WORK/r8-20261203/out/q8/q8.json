@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B0.Q8@1",
+  "fresh_consumer": {
+    "ok": true,
+    "schema": "FHS5.PLP.Consumer.Receipt@1",
+    "consumer_id": "q8-fresh-consumer",
+    "pid": 7280,
+    "host": "DESKTOP-57EO414",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.9",
+    "context_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q8\\frozen_context.md",
+    "context_sha256": "1ec45c52cc01b50447183e44c22e251d0bfa82a9391524253c1c3a890baa5205",
+    "clause_id": "6.3 Bridge 四 API 與 BodyResolver",
+    "clause_sha256": "dabb496437f49f8300cc626c584d2c5741fbb6e97f1644ff331698cad9d3beb0",
+    "clause_bytes": 1991,
+    "used_fields": [
+      "context_sha256",
+      "clause_id",
+      "clause_text"
+    ],
+    "required_tokens": [
+      "inspect_package",
+      "explain_slice",
+      "render_agent_context"
+    ],
+    "missing_tokens": [],
+    "decision": "GO",
+    "consumed": true,
+    "readback": true,
+    "readback_at": "2026-12-03T15:09:47+0800"
+  },
+  "w2": {
+    "selected_wo": {
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-DELTA-01",
+      "case_id": "W2-DELTA-01"
+    },
+    "seams": {
+      "SourceRefs": true,
+      "EffectConstraints": true,
+      "ContextBundle": true,
+      "HostCapabilityLedger": true,
+      "ChangeCone": true
+    },
+    "missing": [],
+    "next": "B1_REMAINING_READ",
+    "effect_applied": false,
+    "scope_echo": "W2-NF-01"
+  },
+  "w2_wrong_scope": {
+    "ok": true,
+    "rejected": true,
+    "token": "IDENTITY_MISMATCH",
+    "detail": "scope:W1-NF-01"
+  },
+  "case_checklist": {
+    "count": 11,
+    "ids": [
+      "W1-API-01",
+      "W1-ABI-01",
+      "W1-ABI-02",
+      "W1-R3-01",
+      "W1-R3-03",
+      "W1-R3-05",
+      "W1-HOST-02",
+      "W1-HOST-03",
+      "W1-SEC-01",
+      "W2-AUTH-01",
+      "W2-DELTA-01"
+    ]
+  }
+}

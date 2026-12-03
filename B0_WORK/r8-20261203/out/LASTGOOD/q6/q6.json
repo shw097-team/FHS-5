@@ -1,0 +1,113 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B0.Q6@1",
+  "host": {
+    "Selected": "OBSERVED_LOCAL",
+    "Loaded": "OBSERVED_LOCAL",
+    "Installed": "REASONED_NA_NATIVE_ENTRY",
+    "Bound": "OBSERVED_LOCAL",
+    "Invoked": "OBSERVED_LOCAL",
+    "ActualServed": "OBSERVED_LOCAL",
+    "Consumed": "OBSERVED_LOCAL"
+  },
+  "served_bytes": 8428,
+  "served_sha256": "fb8328a846a76bbf21a190a19a20b0179d3a0db958539b4f7b480bc53c6903c8",
+  "consumer": {
+    "ok": true,
+    "schema": "FHS5.PLP.Consumer.Receipt@1",
+    "consumer_id": "q6-fresh-consumer",
+    "pid": 19240,
+    "host": "DESKTOP-57EO414",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.9",
+    "context_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q6\\context.md",
+    "context_sha256": "1ec45c52cc01b50447183e44c22e251d0bfa82a9391524253c1c3a890baa5205",
+    "clause_id": "6.3 Bridge 四 API 與 BodyResolver",
+    "clause_sha256": "dabb496437f49f8300cc626c584d2c5741fbb6e97f1644ff331698cad9d3beb0",
+    "clause_bytes": 1991,
+    "used_fields": [
+      "context_sha256",
+      "clause_id",
+      "clause_text"
+    ],
+    "required_tokens": [
+      "inspect_package",
+      "render_agent_context"
+    ],
+    "missing_tokens": [],
+    "decision": "GO",
+    "consumed": true,
+    "readback": true,
+    "readback_at": "2026-12-03T15:09:46+0800"
+  },
+  "z2": {
+    "invocation": {
+      "argv": [
+        "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-m",
+        "r8b0.consumer",
+        "--context",
+        "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q6\\z2_context.md",
+        "--expect-sha",
+        "4e075fd30e53cc84edd63710afac3db34faf5e7deedd4fed3e0fd1c89a9a4c40",
+        "--clause",
+        "G3-0 12 原案",
+        "--require",
+        "W2-DELTA-01",
+        "--out",
+        "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q6\\z2_consumer.json",
+        "--consumer-id",
+        "q6-z2-consumer",
+        "--expect-source-set",
+        "baba9dd3b36fa6be47545220e71d7f1cbd9ff4abd5b85191d79c714f3c1c021f"
+      ],
+      "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\impl",
+      "exit": 0,
+      "stdout": "{\"ok\": true, \"schema\": \"FHS5.PLP.Consumer.Receipt@1\", \"consumer_id\": \"q6-z2-consumer\", \"pid\": 12804, \"host\": \"DESKTOP-57EO414\", \"platform\": \"Windows-10-10.0.26200-SP0\", \"python\": \"3.11.9\", \"context_path\": \"C:\\\\Projects\\\\Agent_Workspace\\\\FHS-5_Workspace\\\\B0_WORK\\\\r8-20261203\\\\out\\\\q6\\\\z2_context.md\", \"context_sha256\": \"4e075fd30e53cc84edd63710afac3db34faf5e7deedd4fed3e0fd1c89a9a4c40\", \"clause_id\": \"G3-0 12 原案\", \"clause_sha256\": \"e6315eee3846542203edc7d23c397b392a105c346da2c241e6dfe69ac1bc9507\", \"clause_bytes\": 1932, \"used_fields\": [\"context_sha256\", \"clause_id\", \"clause_text\"], \"required_tokens\": [\"W2-DELTA-01\"], \"missing_tokens\": [], \"decision\": \"GO\", \"consumed\": true, \"readback\": true, \"readback_at\": \"2026-12-03T15:09:46+0800\"}\r\n",
+      "stderr": "",
+      "stdout_sha256": "f89db07fbbab6ece6c8b3b7fa009f4eeeb2be849d37f3b0c755557c3e42f0546",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 142,
+      "timeout_ms": 240000
+    },
+    "consumer": {
+      "ok": true,
+      "schema": "FHS5.PLP.Consumer.Receipt@1",
+      "consumer_id": "q6-z2-consumer",
+      "pid": 12804,
+      "host": "DESKTOP-57EO414",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "python": "3.11.9",
+      "context_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q6\\z2_context.md",
+      "context_sha256": "4e075fd30e53cc84edd63710afac3db34faf5e7deedd4fed3e0fd1c89a9a4c40",
+      "clause_id": "G3-0 12 原案",
+      "clause_sha256": "e6315eee3846542203edc7d23c397b392a105c346da2c241e6dfe69ac1bc9507",
+      "clause_bytes": 1932,
+      "used_fields": [
+        "context_sha256",
+        "clause_id",
+        "clause_text"
+      ],
+      "required_tokens": [
+        "W2-DELTA-01"
+      ],
+      "missing_tokens": [],
+      "decision": "GO",
+      "consumed": true,
+      "readback": true,
+      "readback_at": "2026-12-03T15:09:46+0800"
+    },
+    "cross_host_token": "PACK_PIN_MISMATCH",
+    "manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+    "scope": "W2-NF-01"
+  },
+  "other_hosts": {
+    "GPT_CHAT": "NOT_OBSERVED",
+    "GPT_WORK": "NOT_OBSERVED",
+    "HERMES": "DEFERRED"
+  },
+  "no_write": {
+    "unchanged": true
+  }
+}

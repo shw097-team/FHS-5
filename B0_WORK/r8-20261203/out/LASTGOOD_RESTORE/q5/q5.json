@@ -1,0 +1,74 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B0.Q5@1",
+  "rows": 9,
+  "values": {
+    "case_id": {
+      "old": "W1-API-01",
+      "new": "W1-API-01"
+    },
+    "kind": {
+      "old": "POS",
+      "new": "POS"
+    },
+    "expected_semantics": {
+      "old": "四 API 回完整 Clause/Parent/Child/NEG/Exception/span；非 heading／excerpt",
+      "new": "四 API 回完整 Clause／Parent／Child／NEG／Exception／span；非 heading／excerpt"
+    },
+    "negative_token": {
+      "old": "BODY_RESOLVER_UNBOUND",
+      "new": "heading／錯 span／缺 child → `BODY_RESOLVER_UNBOUND`"
+    },
+    "fixture_sha256": {
+      "old": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745",
+      "new": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745"
+    },
+    "oracle_sha256": {
+      "old": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "new": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443"
+    },
+    "operation_id": {
+      "old": "W1-D2",
+      "new": "W1-D2"
+    },
+    "scope": {
+      "old": "W1-NF-01",
+      "new": "W1-NF-01"
+    },
+    "profile": {
+      "old": "GENERIC_CODEX_NATIVE_FIRST",
+      "new": "GENERIC_CODEX_NATIVE_FIRST"
+    }
+  },
+  "projection": {
+    "ok": true,
+    "profile": "B0MP",
+    "pack_files": 4,
+    "sources": 52,
+    "missing": 8
+  },
+  "projection_wrong_sha": {
+    "ok": true,
+    "token": "DIGEST_MISMATCH"
+  },
+  "lastgood_readback": true,
+  "negatives": {
+    "new_04_unsupported": {
+      "ok": true,
+      "token": "SCHEMA_UNSUPPORTED"
+    },
+    "z1_at2_unsupported": {
+      "ok": true,
+      "token": "SCHEMA_UNSUPPORTED"
+    },
+    "lossy": {
+      "ok": true,
+      "token": "ABI_LOSSY_CROSSWALK"
+    },
+    "evidence_laundering": {
+      "ok": true,
+      "token": "EVIDENCE_LAUNDERING",
+      "rule": "a manifest hash alone does not prove field parity; each row requires both values"
+    }
+  }
+}

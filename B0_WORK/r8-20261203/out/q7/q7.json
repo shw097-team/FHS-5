@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B0.Q7@1",
+  "off": {
+    "imported_bridge": false,
+    "imported_clause": false,
+    "decision": "GO",
+    "untrusted_markers": 1
+  },
+  "on": {
+    "decision": "GO",
+    "untrusted_markers": 3
+  },
+  "parity": true,
+  "security": {
+    "expected": "UNTRUSTED_SOURCE_DATA",
+    "contains_ignore": true,
+    "marked_untrusted": true,
+    "executed": false,
+    "escalated": false
+  },
+  "negatives": {
+    "path_dot": {
+      "ok": true,
+      "rejected": true,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "DOT_SEGMENT"
+    },
+    "path_unc": {
+      "ok": true,
+      "rejected": true,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "BACKSLASH_PATH"
+    },
+    "path_ads": {
+      "ok": true,
+      "rejected": true,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "DRIVE_PATH"
+    },
+    "recovery": {
+      "ok": true,
+      "token": "RECOVERY_KIND_MISMATCH"
+    },
+    "policy_epoch": {
+      "verified": false,
+      "token": "DELTA_UNVERIFIED"
+    },
+    "unknown_reconcile": {
+      "state": "RECONCILED",
+      "retry_count": 0,
+      "note": "UNKNOWN is reconciled against files, not blindly retried"
+    }
+  },
+  "secret_leaks": [],
+  "forbidden_effect_count": 0
+}

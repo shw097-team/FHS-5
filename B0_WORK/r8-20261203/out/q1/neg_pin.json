@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "mode": "pin",
+  "token": "RECEIPT_SHA_MISMATCH",
+  "detail": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+  "consumed": false,
+  "effect_applied": false
+}

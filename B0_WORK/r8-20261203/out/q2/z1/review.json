@@ -1,0 +1,12 @@
+{
+  "schema": "FHS5.PLP.W1.TPMReview@2",
+  "reviewer": "independent-readonly",
+  "wrote_bytes": 0,
+  "checks": 256,
+  "findings": [],
+  "finding_count": 0,
+  "first_fail": null,
+  "change_cone": [],
+  "scope_note": "0 defects only means 0 within this scope",
+  "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+}

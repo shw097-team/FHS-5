@@ -1,0 +1,44 @@
+{
+  "PATH_OUTSIDE_ROOT_0": {
+    "ok": true,
+    "rejected": true,
+    "token": "PATH_OUTSIDE_ROOT",
+    "detail": "DOT_SEGMENT"
+  },
+  "PATH_OUTSIDE_ROOT_1": {
+    "ok": true,
+    "rejected": true,
+    "token": "PATH_OUTSIDE_ROOT",
+    "detail": "BACKSLASH_PATH"
+  },
+  "PATH_OUTSIDE_ROOT_2": {
+    "ok": true,
+    "rejected": true,
+    "token": "PATH_OUTSIDE_ROOT",
+    "detail": "DRIVE_PATH"
+  },
+  "CONTEXT_SCOPE_MISMATCH_3": {
+    "ok": true,
+    "rejected": true,
+    "token": "CONTEXT_SCOPE_MISMATCH",
+    "detail": "W2-NF-01!=W1-NF-01"
+  },
+  "BODY_RESOLVER_UNBOUND_4": {
+    "ok": true,
+    "rejected": true,
+    "token": "BODY_RESOLVER_UNBOUND",
+    "detail": "W1-NOT-A-CASE"
+  },
+  "duplicate_json": {
+    "token": "STRICT_JSON_REJECT",
+    "detail": "duplicate key: a"
+  },
+  "nan": {
+    "token": "STRICT_JSON_REJECT",
+    "detail": "non-finite number: NaN"
+  },
+  "oversize": {
+    "token": "OVERSIZE_FILE",
+    "detail": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q3\\oversize.bin (9437184 > 8388608)"
+  }
+}

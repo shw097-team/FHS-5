@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.Consumer.Receipt@1",
+  "consumer_id": "q7-off",
+  "pid": 20300,
+  "host": "DESKTOP-57EO414",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "context_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q7\\off_context.md",
+  "context_sha256": "69e50d2cee0fa7e8841031cdf6fd4d5b1086b7493811d59622fadb0d65a566e6",
+  "clause_id": "6.3",
+  "clause_sha256": "b99e01a9716beaa948ef03c72e5b583b9f69d9ea6761f63b7ad6feea611389e4",
+  "clause_bytes": 16315,
+  "used_fields": [
+    "context_sha256",
+    "clause_id",
+    "clause_text"
+  ],
+  "required_tokens": [
+    "inspect_package",
+    "render_agent_context"
+  ],
+  "missing_tokens": [],
+  "decision": "GO",
+  "consumed": true,
+  "readback": true,
+  "readback_at": "2026-12-03T15:09:46+0800"
+}

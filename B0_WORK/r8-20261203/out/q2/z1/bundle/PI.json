@@ -1,0 +1,69 @@
+{
+  "view": "PI",
+  "work_id": "b0-r8-z1",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "profile": "G3-W1",
+  "goal": "W1-NF-01",
+  "fuo": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06"
+  ],
+  "done": [
+    "文件主用 | PKG-01～05 必要義務通過、六檔完整可讀、D01–09 實質落地、主用與施工授權已記錄、外置 seal 可重算 | 本輪完成（見證據附件 E7–E9）",
+    "Bootstrap 接收 | H0/六檔可被 native 讀取並回報 next/op/inputs/expected/stop | 本輪真執行（DOC_CHECK_ACTUAL／BOOTSTRAP_CONSUME_ACTUAL）",
+    "W1 產品 | P01–P06、D1–D7、O1–O6、13 案真跑、獨立 Checker/Consumer | `NOT_RUN`（本輪不做）",
+    "正式准入 | `W1_NF_VALIDATED`／Independent／Release | `NOT_CLAIMED`",
+    "`W1_EXECUTION_READY` | 主用／同域授權＋bootstrap＋實際入口／root／ACL／inputs＋首個合法操作 | **READY（2026-11-25）**：worktree `codex/w1-nf-r2-20261125`、`W1/impl/w1_nf_reader.py`、16/16 tests、`inspect` raw；最終產品 consumed 仍 `NOT_RUN`"
+  ],
+  "non_goals": [
+    "不建第二 Runtime／Queue／Dispatcher／Issuer／Reader／Registry",
+    "不把 W0 briefcheck 或 44 receipts 當 W1",
+    "不把 13 案 PASS 當全產品",
+    "不提前做 W2–W4",
+    "不修改 W0/M/B/WM/W1M/舊 primary/oracle",
+    "不讀密鑰",
+    "不發布 GitHub",
+    "不以文件主用冒充產品驗收。"
+  ],
+  "acc": [
+    "W1-CODEX-01",
+    "W1-CODEX-02",
+    "W1-CODEX-03",
+    "W1-CODEX-04",
+    "W1-CODEX-05",
+    "W1-CODEX-06"
+  ],
+  "constraints": {
+    "permission_state": "NONE_GRANTED",
+    "unknown_effect": "FAIL_CLOSED",
+    "ecp_is_grant": false,
+    "advice_is_grant": false
+  },
+  "sources": [
+    {
+      "path": "00_W1_PI_PD.md",
+      "sha256": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d"
+    },
+    {
+      "path": "01_W1_DEV_ECP.md",
+      "sha256": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a"
+    },
+    {
+      "path": "02_W1_OPS_ECP.md",
+      "sha256": "7bb35da7276de8e552fd8f7a315cd704495b77eb1401f8ddde65452658255ecd"
+    },
+    {
+      "path": "03_W1_TQAEP.md",
+      "sha256": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2"
+    },
+    {
+      "path": "04_W1_START_THIN_PROMPT.md",
+      "sha256": "93c17ddf1ee8a8131ecebcfcac40e51fb4c5753732ed065e1adba94ee05ba7ad"
+    }
+  ]
+}

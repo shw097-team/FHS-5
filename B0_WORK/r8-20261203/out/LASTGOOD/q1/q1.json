@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B0.Q1@1",
+  "w0_items": 44,
+  "w0_checks": 863,
+  "w0_readback_sha256": "f34deb9388b3fec6d13c0860c19c87f86dfb5987824f2d74abcbfd43362d6994",
+  "c1": {
+    "ok": true,
+    "schema": "FHS5.PLP.B0.C1Receipt@1",
+    "identity": {
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "wave_id": "W1",
+      "batch_id": "FHS-5/W1",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST"
+    },
+    "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "work_order": {
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-O3",
+      "case_id": "W1-R3-01"
+    },
+    "inspect": {
+      "source_refs": 5,
+      "assets": 26,
+      "requirements": 13,
+      "unresolved": 14
+    },
+    "case": "W1-R3-01",
+    "clause": {
+      "heading": "G3-0 13 原案（原 kind）",
+      "line_start": 9,
+      "line_end": 28,
+      "bytes": 1500
+    },
+    "context_sha256": "994820b880280b6727f76cf5c33c4ff061d4d1949ab352dfbb9bfcfdffcd7a41",
+    "context_bytes": 5652,
+    "w0": {
+      "checklist_items": 44,
+      "receipt_checks": 863,
+      "handoff_sha256": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+      "readback_sha256": "f34deb9388b3fec6d13c0860c19c87f86dfb5987824f2d74abcbfd43362d6994"
+    },
+    "consumed": true,
+    "readback": true,
+    "effect_applied": false
+  },
+  "negative_tokens": {
+    "pin": "RECEIPT_SHA_MISMATCH",
+    "tamper": "RECEIPT_SHA_MISMATCH",
+    "outside": "RECEIPT_LOCATOR_OUTSIDE",
+    "scope": "SCOPE_MISMATCH",
+    "partial": "HANDOFF_INCOMPLETE"
+  }
+}

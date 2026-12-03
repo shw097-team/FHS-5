@@ -1,0 +1,40 @@
+{
+  "view": "PI",
+  "work_id": "b0-r8-z2",
+  "subject_id": "FHS-5_PLP/W2",
+  "scope": "W2-NF-01",
+  "profile": "G3-W2",
+  "goal": "W2-NF-01",
+  "fuo": [],
+  "done": [],
+  "non_goals": [],
+  "acc": [],
+  "constraints": {
+    "permission_state": "NONE_GRANTED",
+    "unknown_effect": "FAIL_CLOSED",
+    "ecp_is_grant": false,
+    "advice_is_grant": false
+  },
+  "sources": [
+    {
+      "path": "00_W2_PI_PD.md",
+      "sha256": "a8e0eaea311a2b6d9723b6ee68e6533d11f59b274563c2313cf04a3f01a75902"
+    },
+    {
+      "path": "01_W2_DEV_ECP.md",
+      "sha256": "90f6cfc2b20046d1a793112b2f0f8c8d2e5e6eb5f6f013434b5b4e0d6e2641a7"
+    },
+    {
+      "path": "02_W2_OPS_ECP.md",
+      "sha256": "f4e5424c6d40e8af832df44d9e5190fefe5ec2a7fc73ba904c59b026f8e2c745"
+    },
+    {
+      "path": "03_W2_TQAEP.md",
+      "sha256": "f45475d0069d076142310a637c5cba792e489e26300f924c0e63c3cd319e4a18"
+    },
+    {
+      "path": "04_W2_START_THIN_PROMPT.md",
+      "sha256": "9f473398f8e1695ee76d9270c14613ffd49e253de74f590268966ebc9a313e8e"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "wp_a": {
+    "z1_cases": 13,
+    "z1_dev": 38,
+    "z1_ops": 29,
+    "z2_cases": 12,
+    "z2_dev": 7,
+    "z2_ops": 6,
+    "w_codes": 9
+  },
+  "q1": {
+    "w0_items": 44,
+    "w0_checks": 863,
+    "tokens": [
+      "RECEIPT_SHA_MISMATCH",
+      "RECEIPT_LOCATOR_OUTSIDE",
+      "SCOPE_MISMATCH",
+      "HANDOFF_INCOMPLETE"
+    ]
+  },
+  "q2": {
+    "z1": [
+      13,
+      38,
+      29
+    ],
+    "z2": [
+      12,
+      7,
+      6
+    ],
+    "review_checks_z1": 256,
+    "views": 5,
+    "dangling": 0
+  },
+  "q3": {
+    "min_clause_bytes": 1000,
+    "identities": 3,
+    "consumer": "GO"
+  },
+  "q4": {
+    "nine_keys": 9,
+    "decision": "NEW_MATERIAL_EVIDENCE",
+    "park": true
+  },
+  "q5": {
+    "rows": 9,
+    "projection_profile": "B0MP",
+    "projection_wrong": "DIGEST_MISMATCH",
+    "lastgood": true
+  },
+  "q6": {
+    "stages": 7,
+    "z1_consumer": "GO",
+    "z2_consumer": "GO",
+    "cross_host": "PACK_PIN_MISMATCH"
+  },
+  "q7": {
+    "off_bridge": false,
+    "parity": true,
+    "forbidden": 0,
+    "policy_epoch": false
+  },
+  "q8": {
+    "fresh": "GO",
+    "w2_seams": 5,
+    "w2_effect": false,
+    "cases": 11
+  }
+}

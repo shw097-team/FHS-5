@@ -1,0 +1,126 @@
+{
+  "view": "TQAEP",
+  "work_id": "b0-r8-z2",
+  "profile": "G3-W2",
+  "count": 12,
+  "cases": [
+    {
+      "case_id": "W2-DEV-01",
+      "kind": "／`RUN-DEV-01`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    },
+    {
+      "case_id": "W2-DEV-02",
+      "kind": "／`RUN-DEV-02`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    },
+    {
+      "case_id": "W2-OPS-01",
+      "kind": "／`RUN-OPS-01`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    },
+    {
+      "case_id": "W2-OPS-02",
+      "kind": "／`RUN-OPS-02`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    },
+    {
+      "case_id": "W2-EFFECT-01",
+      "kind": "／`RUN-EFFECT-01`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    },
+    {
+      "case_id": "W2-AUTH-01",
+      "kind": "／`RUN-AUTH-01`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    },
+    {
+      "case_id": "W2-RUNNER-01",
+      "kind": "／`RUN-RUNNER-01`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    },
+    {
+      "case_id": "W2-DELTA-01",
+      "kind": "／`RUN-DELTA-01`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    },
+    {
+      "case_id": "W2-R3-01",
+      "kind": "／`RUN-R3-01`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    },
+    {
+      "case_id": "W2-R3-02",
+      "kind": "／`RUN-R3-02`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    },
+    {
+      "case_id": "W2-R3-03",
+      "kind": "／`RUN-R3-03`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    },
+    {
+      "case_id": "W2-R3-04",
+      "kind": "／`RUN-R3-04`",
+      "requirement": "",
+      "pos": "",
+      "neg": "",
+      "fixture_sha256": null,
+      "oracle_sha256": null
+    }
+  ],
+  "subcases": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N10",
+    "N11"
+  ],
+  "runner": "check/run_cases_nf.py",
+  "frozen": false
+}

@@ -1,0 +1,72 @@
+{
+  "schema": "FHS5.PLP.B0.CaseChecklist@1",
+  "case_count": 11,
+  "cases": [
+    {
+      "case_id": "W1-API-01",
+      "fixture_sha256": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745",
+      "oracle_sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "oracle_path": "assets/oracles/W1-API-01.json"
+    },
+    {
+      "case_id": "W1-ABI-01",
+      "fixture_sha256": "a0e18b8bfabc41c97d7b2ab368cbda5e6e310d35fd2713cbde4e62868b4de196",
+      "oracle_sha256": "09e608cd0fae844eac6caac5e5ed5d8f100b1ef484c9f1d21066305865867f19",
+      "oracle_path": "assets/oracles/W1-ABI-01.json"
+    },
+    {
+      "case_id": "W1-ABI-02",
+      "fixture_sha256": "9a62f6d1912f1ebf707202882c47916f4e9bcae1420a820fa031358a022f9ae6",
+      "oracle_sha256": "ea236a6629f8f12222f5d90140a9d2362488b8449da998b4f1d6f1ed6ec90c2f",
+      "oracle_path": "assets/oracles/W1-ABI-02.json"
+    },
+    {
+      "case_id": "W1-R3-01",
+      "fixture_sha256": "c786785e330bf09060b60fe9e8767f637345331f51ab512f1e00a59d210d54bf",
+      "oracle_sha256": "6f256ac33dafe2a7c21d7cb5a39c099578ba60427d03d280c6923277877d4be3",
+      "oracle_path": "assets/oracles/W1-R3-01.json"
+    },
+    {
+      "case_id": "W1-R3-03",
+      "fixture_sha256": "066909b9f3228bca6064a0e4437e3e06183b2e63806ab6653a2323038e0a42ba",
+      "oracle_sha256": "ce7e1e2092f85091bf9e95337092de7af4b1df8e1e81e1718815007df5ed6caa",
+      "oracle_path": "assets/oracles/W1-R3-03.json"
+    },
+    {
+      "case_id": "W1-R3-05",
+      "fixture_sha256": "59552d7790f88b818f79883d42a5894dfc8a295b80957c5d2eff06ce3f592da2",
+      "oracle_sha256": "1c6ccd0a53d14f40058fef76ee51d89762c00290280333e3b452c37d43f10b45",
+      "oracle_path": "assets/oracles/W1-R3-05.json"
+    },
+    {
+      "case_id": "W1-HOST-02",
+      "fixture_sha256": "9159143898ac741d8726390d60e776d3065ab40e7cfd3d48027d861c6f5ccea9",
+      "oracle_sha256": "0af129228279a3b0fa80bd00a696175c6aa649ac7ad2e5f239b434ae0ffaa9fe",
+      "oracle_path": "assets/oracles/W1-HOST-02.json"
+    },
+    {
+      "case_id": "W1-HOST-03",
+      "fixture_sha256": "1d7de26b5528bf6819d9647d52cc54e6c40c1b9adafb752f216422e6d41cc1a6",
+      "oracle_sha256": "f91f4fbb09a9c66c2f6f6aee9848f9774bc98d3a1c9195c48c6d95aabb55cf6f",
+      "oracle_path": "assets/oracles/W1-HOST-03.json"
+    },
+    {
+      "case_id": "W1-SEC-01",
+      "fixture_sha256": "3a0c56efde4454937375624e485e92f975f68e4862d10b9de4bc8e7c5ab0fc67",
+      "oracle_sha256": "284675cc464e870b419ffe5e5cec54a9a252cffcf5238b32c020d5b5b45fc82d",
+      "oracle_path": "assets/oracles/W1-SEC-01.json"
+    },
+    {
+      "case_id": "W2-AUTH-01",
+      "fixture_sha256": "80502748eece6d9619adb03228740f04f60dfe3fc918b22f75d19520d99045fa",
+      "oracle_sha256": "6365e89546a7cd9755d78e03d27589c16e6a1bb4d17ee6b47a7008207e644b5f",
+      "oracle_path": "assets/oracles/W2-AUTH-01.json"
+    },
+    {
+      "case_id": "W2-DELTA-01",
+      "fixture_sha256": "cb61b06f00559edcfa4d8fbc43c6fa812d4aa3cb1e19c65b1d5dac1bfe5e07ca",
+      "oracle_sha256": "155dc1054bcc6a79d7c981a48abd4778618fa314ecfbbb443815ee15dcd293b5",
+      "oracle_path": "assets/oracles/W2-DELTA-01.json"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B0.Bridge.Compare@1",
+  "comparable": true,
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "field": "context_sha256",
+      "before": "1ec45c52cc01b50447183e44c22e251d0bfa82a9391524253c1c3a890baa5205",
+      "after": "994820b880280b6727f76cf5c33c4ff061d4d1949ab352dfbb9bfcfdffcd7a41"
+    }
+  ],
+  "unknown": [],
+  "delta": true
+}

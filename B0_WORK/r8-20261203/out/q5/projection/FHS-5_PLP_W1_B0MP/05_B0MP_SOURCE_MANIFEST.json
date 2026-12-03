@@ -1,0 +1,404 @@
+{
+  "schema": "FHS5.PLP.B0MP.SourceManifest.NF@1",
+  "project_id": "FHS-5_PLP",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "wave_id": "W1",
+  "batch_id": "FHS-5/W1",
+  "profile": "GENERIC_CODEX_NATIVE_FIRST",
+  "pack_version": "r8-projection@1",
+  "claim_ceiling": "projection only; no ABI switch",
+  "pack_files": [
+    {
+      "path": "00_ORSP_INDEX.md",
+      "bytes": 53929,
+      "sha256": "2e2c94cde01c004243bc626034c187a443f78179a33a2228628a0cd7f40dd703",
+      "lines": 570
+    },
+    {
+      "path": "01_RECP.md",
+      "bytes": 35838,
+      "sha256": "6a0206bbd13cc9091895d8efc439838bc4617b0b7f203ba41f8fbf88147baadf",
+      "lines": 428
+    },
+    {
+      "path": "02_OVQP.md",
+      "bytes": 27556,
+      "sha256": "38a90c7b42de85e2fbd8c1a2a4bec62e2a1b9ae201732a266abf6c3e7f703129",
+      "lines": 349
+    },
+    {
+      "path": "03_START_THIN_PROMPT.md",
+      "bytes": 6172,
+      "sha256": "27dbf66fab4f0e11e71ce6caef740b8212e1130451f7c8e1be391845e36211e2",
+      "lines": 84
+    }
+  ],
+  "sources": [
+    {
+      "id": "G",
+      "role": "上位 GEN4 重構方案",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS-5_GEN4\\FHS-5_GEN4_重構方案_r2.md",
+      "bytes": 164593,
+      "sha256": "6e58407b8e53042c1c5ee2308f92d98c2eb0b27f76992b0c557fb6f3e34c0edd"
+    },
+    {
+      "id": "A4",
+      "role": "ADR §9.4 B0 編製合同",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS-5_GEN4\\FHS-5_PLP_PROG_全PROJ_GEN4重構_ADR.md",
+      "bytes": 361756,
+      "sha256": "235e6ac23221909dec510d46f805308856912a53c4a515fee8383710cb95b3ee"
+    },
+    {
+      "id": "PH",
+      "role": "PH01 §05.8/§08/§11.5.3",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01-02\\FHS-5_PLP_PH01\\FHS-5_PLP_PH01.md",
+      "bytes": 96825,
+      "sha256": "0e075721d85b53f167cc43b58666a28684b3ec81d9e1d8855142539d4b3c9735"
+    },
+    {
+      "id": "W0F",
+      "role": "W0-MP 04 A–F / 02 / 03 / 10",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\FHS-5_PLP_PH01_W0-MP\\FHS-5_PLP_PH01_W0-MP_完整實質正文.md",
+      "bytes": 81477,
+      "sha256": "086b170b0ed2f38c45884cb9fc157b8646fead97e63393a53424b01264547d9c"
+    },
+    {
+      "id": "W1F",
+      "role": "W1M GEN4-r2 §03–§12",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_WM\\FHS-5_PLP_PH01_W1M_GEN4-r2.md",
+      "bytes": 115149,
+      "sha256": "c1f46c8aaa0faf9d621931b7856c300864ff1c4e7cfe6ed4fc0cd768c14d1a51"
+    },
+    {
+      "id": "W1BP",
+      "role": "W1M 原義歷史 mapping",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_WM\\OLD\\FHS-5_PLP_PH01_W1M_藍圖.md",
+      "bytes": 189537,
+      "sha256": "d06375adfe951ce2f0c02a4bb7e2ec71c84da1d7b96ce640b40116b9d222538e"
+    },
+    {
+      "id": "B0BP",
+      "role": "B0 編製合同",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\OLD\\FHS-5_PLP_PH01_W1_B0-MP_藍圖.md",
+      "bytes": 179922,
+      "sha256": "7a35d572f3ba31f960dc507dd5ccf96dec7d2caa6f349eb7b976c23afffd5703"
+    },
+    {
+      "id": "D",
+      "role": "使用者原意／承載分工",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS-5_GEN4\\OLD\\FHS-5_GEN4_討論r2.md",
+      "bytes": 416256,
+      "sha256": "10ac6931f2ee3e9e0b0145fabf06d80b194f1664f432702c9457aa70eec48d78"
+    },
+    {
+      "id": "O",
+      "role": "§3.6–3.8 最小控制",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS-5_GEN4\\OAEA_藍圖_v3.0_r2.md",
+      "bytes": 865447,
+      "sha256": "0dfc1db96755273424667a2462c0424dbe5b1391e89cb005cb3d0cdfcac83ef1"
+    },
+    {
+      "id": "P",
+      "role": "§09–12 復用／待升級",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS-5_GEN4\\FHS-5_W0_當期未閉合項目定向解阻_成熟技術復用_待升級取捨暨結案工程_方案.md",
+      "bytes": 47479,
+      "sha256": "326f74b5b8aa38e722433b88da2f8aaef9da8310e80d93ca57725fd5c047bd8c"
+    },
+    {
+      "id": "K",
+      "role": "§3/7–10 最小施工",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\OLD\\FHS-5_W0_本地CODEX_最小執行控制包.md",
+      "bytes": 20031,
+      "sha256": "e4d800dcfb6a77a1cc0c9ec9c3c69c9ce91b84c0b0eca79fb0ba9880e4e3c507"
+    },
+    {
+      "id": "H",
+      "role": "§5/7/8/10 CR／G17",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\ALL WAVE_CLOSEOUT & HANDOFF\\FHS-5_W0_結案_任務交接報告.md",
+      "bytes": 94641,
+      "sha256": "67d2b44d4d32247c1ac980d65a6425e81165792ee88e8c51f105e2366ebc3571"
+    },
+    {
+      "id": "E",
+      "role": "歷史執行紀錄（未逐 raw 讀）",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\ALL WAVE_CLOSEOUT & HANDOFF\\FHS-5_W0_結案_執行紀錄.md",
+      "bytes": 569611,
+      "sha256": "ac2e2278a23cb98177dd1f97465170116f175e64698fc6792afe70c4eb001ae9"
+    },
+    {
+      "id": "M0",
+      "role": "W0 基線",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS5_第三代重構\\FHS-5_PLP_W0M_第三代Native-first_完整實質正文.md",
+      "bytes": 48986,
+      "sha256": "3040d6a2b0b7f563c65434e5cddba33ab3118d93cbfdcdb25e741b3896b6e8db"
+    },
+    {
+      "id": "M1",
+      "role": "W1 原 13 章",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS5_第三代重構\\FHS-5_PLP_W1M_第三代Native-first_完整實質正文.md",
+      "bytes": 48012,
+      "sha256": "a0d008054de83c865103c8f62e41a6cbc5fe6a8f871c8dfae74b37b13c633c00"
+    },
+    {
+      "id": "M2",
+      "role": "W2 minimal predecessor",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_Native-first_重構\\FHS5_第三代重構\\FHS-5_PLP_W2M_第三代Native-first_完整實質正文.md",
+      "bytes": 42426,
+      "sha256": "faf471a50c941bd10848f80b10397add61b6ebe982ce5185c307471b666ed0ea"
+    },
+    {
+      "id": "N00",
+      "role": "原 PI",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROG-00_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 126626,
+      "sha256": "cdd1d76ec20fad19bff96153b11a65a1d0ba98074e4d68d2abfaae5a72c89797"
+    },
+    {
+      "id": "N01",
+      "role": "原 PI",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-01_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 68023,
+      "sha256": "aa823374dabce5218611a248fda3c8f68a7f0b0d6b51ffa2e4915f7aec4d0392"
+    },
+    {
+      "id": "N02",
+      "role": "原 PI",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-02_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 65006,
+      "sha256": "37022f33e5a67ad3165b0a47d36b359255f13719047fa71508e2b80624fc3884"
+    },
+    {
+      "id": "N03",
+      "role": "原 PI",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-03_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 56268,
+      "sha256": "a13a9df4252a557a3e246035f136295fe1cad5990e828f9ec3d5df083307db98"
+    },
+    {
+      "id": "N04",
+      "role": "原 PI",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-04_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 57182,
+      "sha256": "fb529a784b7d929f15a23ed63ea82b7d5f5117e927311b1f164eb005da469323"
+    },
+    {
+      "id": "N05",
+      "role": "原 PI",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-05_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 67845,
+      "sha256": "794d91cc8080715886d5dc30b92e74b1f123fbe0aee47256bf1e84d749648dfe"
+    },
+    {
+      "id": "Z1/00_W1_PI_PD.md",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\00_W1_PI_PD.md",
+      "bytes": 43853,
+      "sha256": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d"
+    },
+    {
+      "id": "Z1/01_W1_DEV_ECP.md",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\01_W1_DEV_ECP.md",
+      "bytes": 25875,
+      "sha256": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a"
+    },
+    {
+      "id": "Z1/02_W1_OPS_ECP.md",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\02_W1_OPS_ECP.md",
+      "bytes": 16267,
+      "sha256": "7bb35da7276de8e552fd8f7a315cd704495b77eb1401f8ddde65452658255ecd"
+    },
+    {
+      "id": "Z1/03_W1_TQAEP.md",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\03_W1_TQAEP.md",
+      "bytes": 25102,
+      "sha256": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2"
+    },
+    {
+      "id": "Z1/04_W1_START_THIN_PROMPT.md",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\04_W1_START_THIN_PROMPT.md",
+      "bytes": 2030,
+      "sha256": "93c17ddf1ee8a8131ecebcfcac40e51fb4c5753732ed065e1adba94ee05ba7ad"
+    },
+    {
+      "id": "Z1/05_W1_SOURCE_MANIFEST.json",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST\\05_W1_SOURCE_MANIFEST.json",
+      "bytes": 19648,
+      "sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+    },
+    {
+      "id": "Z2/00_W2_PI_PD.md",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST\\00_W2_PI_PD.md",
+      "bytes": 70727,
+      "sha256": "a8e0eaea311a2b6d9723b6ee68e6533d11f59b274563c2313cf04a3f01a75902"
+    },
+    {
+      "id": "Z2/01_W2_DEV_ECP.md",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST\\01_W2_DEV_ECP.md",
+      "bytes": 27600,
+      "sha256": "90f6cfc2b20046d1a793112b2f0f8c8d2e5e6eb5f6f013434b5b4e0d6e2641a7"
+    },
+    {
+      "id": "Z2/02_W2_OPS_ECP.md",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST\\02_W2_OPS_ECP.md",
+      "bytes": 24678,
+      "sha256": "f4e5424c6d40e8af832df44d9e5190fefe5ec2a7fc73ba904c59b026f8e2c745"
+    },
+    {
+      "id": "Z2/03_W2_TQAEP.md",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST\\03_W2_TQAEP.md",
+      "bytes": 28297,
+      "sha256": "f45475d0069d076142310a637c5cba792e489e26300f924c0e63c3cd319e4a18"
+    },
+    {
+      "id": "Z2/04_W2_START_THIN_PROMPT.md",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST\\04_W2_START_THIN_PROMPT.md",
+      "bytes": 2255,
+      "sha256": "9f473398f8e1695ee76d9270c14613ffd49e253de74f590268966ebc9a313e8e"
+    },
+    {
+      "id": "Z2/05_W2_SOURCE_MANIFEST.json",
+      "role": "原採納六檔",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST\\05_W2_SOURCE_MANIFEST.json",
+      "bytes": 19147,
+      "sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0"
+    },
+    {
+      "id": "W/W1/impl/w1_consumer.py",
+      "role": "C1/C8 consumer",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\w1_consumer.py",
+      "bytes": 6602,
+      "sha256": "b380fbbb1d780892e8ecdeb855c607b5bc8392705b0f0c7ceffe9f10e57cb7d5"
+    },
+    {
+      "id": "W/W1/impl/tpm_contracts_nf.py",
+      "role": "C2 TPM/Reviewer",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\tpm_contracts_nf.py",
+      "bytes": 24532,
+      "sha256": "4c08de5e5a90e3208ac61cc2493e5db2e0f3999daa8e7d31b016f853a2e0e209"
+    },
+    {
+      "id": "W/W1/impl/bridge_nf.py",
+      "role": "C3 Bridge 四 API",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\bridge_nf.py",
+      "bytes": 17946,
+      "sha256": "b671eacf08ad7ab423874e7c799ea84188b26e53968c59e4b86f2bc38d8f78db"
+    },
+    {
+      "id": "W/W1/impl/guide_nf.py",
+      "role": "C4 Guide",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\guide_nf.py",
+      "bytes": 13516,
+      "sha256": "90e9b6b5fbd596ca85150ddb2bb721f4cdc1c1cc49ce0f34d5617040096c928e"
+    },
+    {
+      "id": "W/W1/impl/body_resolver.py",
+      "role": "C3/C7 BodyResolver",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\body_resolver.py",
+      "bytes": 11776,
+      "sha256": "d1ee5c7e1b299a0bdc7fa22842872ab5682d6ec786c1ccd1ec06d62293bba857"
+    },
+    {
+      "id": "W/W1/impl/nf_reader.py",
+      "role": "C5 legacy reader",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\nf_reader.py",
+      "bytes": 24751,
+      "sha256": "1f7649438b5ea776c5058bb69fb6c66816763fbd693706b3dc6a4556ee092020"
+    },
+    {
+      "id": "W/W1/check/w2_receiver.py",
+      "role": "C8 W2 receiver",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\check\\w2_receiver.py",
+      "bytes": 43052,
+      "sha256": "28bc674b564102b44bfa196ed0d2ce8d78f88018e8670b1d7c02bf0640244595"
+    },
+    {
+      "id": "W/W1/impl/w2_inbound.py",
+      "role": "C8 W2 inbound",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\w2_inbound.py",
+      "bytes": 11374,
+      "sha256": "391dd7072ca84ab3ef40a859867efc2cdcfd3be186ab9e6892e44d145aab0555"
+    },
+    {
+      "id": "W/G3_20261127/lib/g3pack.py",
+      "role": "C1/C5 selector",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\G3_20261127\\lib\\g3pack.py",
+      "bytes": 10437,
+      "sha256": "f3bd4621a2fd21cba18b69c964984f4e0f9c84ee4262d13146e6faa516ae17b4"
+    },
+    {
+      "id": "R4",
+      "role": "DIRECTED_UNBLOCK_AND_CONVERGENCE",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\FHS-5_W1_B0-MP_完整收斂結案與B1准入_工程方案_r4.md",
+      "bytes": 178791,
+      "sha256": "66e89b8a3b7670af00feb87b8bb8138471b8d441a2b16821f641baa50c7763c4"
+    },
+    {
+      "id": "SD",
+      "role": "SPEC_DELTA_CANDIDATE",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\FHS-5_PLP_PH01_W1_B0-MP_必要規格差額核證及具權採納.md",
+      "bytes": 144682,
+      "sha256": "31ee1b0aaaf4a7d2b2d152959652dd1ffdbd00bc72019a1e60b8f08043716f03"
+    },
+    {
+      "id": "BP",
+      "role": "AUTHORING_BLUEPRINT",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\FHS-5_PLP_PH01_W1_B0-MP_升級藍圖.md",
+      "bytes": 164265,
+      "sha256": "3f1a850d535ecde92510dec258262297cee6b27cb74001a2c0041f12f30539fd"
+    },
+    {
+      "id": "EXEC-1",
+      "role": "FIRST_INDEPENDENT_EXECUTION_RECORD",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\ALL WAVE_CLOSEOUT & HANDOFF\\FHS-5_PLP_PH01_W1_B0-MP_執行紀錄-1.md",
+      "bytes": 1364578,
+      "sha256": "f628e1ac4f3d9fc42f6629c480626f2be513327a21eef18d906289a59535dee2"
+    },
+    {
+      "id": "EXEC-2",
+      "role": "EXECUTION_RECORD",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\ALL WAVE_CLOSEOUT & HANDOFF\\FHS-5_PLP_PH01_W1_B0-MP_執行紀錄-2.md",
+      "bytes": 384318,
+      "sha256": "2e5d8b74110b2310f97fe7658c5b4033be93e466df53a5b653849b71b8c4170e"
+    },
+    {
+      "id": "HANDOFF-1",
+      "role": "HANDOFF_REPORT",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\ALL WAVE_CLOSEOUT & HANDOFF\\FHS-5_PLP_PH01_W1_B0-MP_任務交接報告.md",
+      "bytes": 131216,
+      "sha256": "dbcf7fc8fadedccb0905bba99efb4d557339057cf0e065f63217878074376f65"
+    },
+    {
+      "id": "HANDOFF-2",
+      "role": "HANDOFF_REPORT",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\ALL WAVE_CLOSEOUT & HANDOFF\\FHS-5_PLP_PH01_W1_B0-MP_任務交接報告-2.md",
+      "bytes": 108565,
+      "sha256": "6fd8a43197a7729a71ac727a055372620eaad0662697e52af8475b85e5a06844"
+    },
+    {
+      "id": "DMP-R02",
+      "role": "ADOPTED_BOUNDED_DELTA",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\OLD\\FHS-5_PLP_PH01_W1_B0-DMP-r02.md",
+      "bytes": 32155,
+      "sha256": "15817c89151c83ea9519f6f53d729f2d78dcc4edaf228698472c3f32c771701d"
+    },
+    {
+      "id": "R4-DISCUSS",
+      "role": "DESIGN_DISCUSSION",
+      "path": "C:\\Users\\user\\Downloads\\FHS-5\\FHS-5_PLP_PH01_W0-W4_MP\\OLD\\FHS-5_W1_B0-MP_工程方案_r4_升級討論.md",
+      "bytes": 93839,
+      "sha256": "7d08a97a6f46543f023f9f6b0c8535acacb95271583c11a8ebfa6b34a4538436"
+    }
+  ],
+  "manifest_self_hash": "EXTERNAL_RECORD_ONLY"
+}

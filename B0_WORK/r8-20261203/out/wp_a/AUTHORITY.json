@@ -1,0 +1,37 @@
+{
+  "schema": "FHS5.PLP.B0.Authority@1",
+  "authority_id": "OWNER-W1B0-R8-20261203-01",
+  "issuer": "Human Owner (single natural person) via the 2026-12-03 r8 thin PROMPT",
+  "delegation": "conditional delegation: READ/DRAFT/BUILD/BIND/TEST, integration, named-repo delivery; per-op product grant still required",
+  "adoption": {
+    "decision_id": "B0MP-ADOPT-20261203-R8-01",
+    "revision": "r8-adopted-20261203",
+    "manifest_sha256": "298ac492a9023d10ec64778ffe18a9ab0038b8ab4938cb3da3ece887f4939689"
+  },
+  "scope": [
+    "B0 construction",
+    "Q1-Q8 evidence",
+    "B1 contract and first admission"
+  ],
+  "not_granted": [
+    "product effect",
+    "product acceptance",
+    "W1 full",
+    "W2 protected effect",
+    "S5/ABI switch",
+    "W3/W4",
+    "Release",
+    "B1 per-op grant",
+    "external independent acceptance"
+  ],
+  "roles": {
+    "Maker": "CODEX Native (this session)",
+    "Case Owner": "functional role under this delegation",
+    "Checker": "separate process, independent assertion code",
+    "Fresh Consumer": "separate process, external pins",
+    "Publisher": "authorized publisher for the named branch only"
+  },
+  "principal_independence": false,
+  "external_independent": "NOT_CLAIMED",
+  "validity": "this turn and named legal resume; ends on completion, withdrawal, or scope breach"
+}

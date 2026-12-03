@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "mode": "partial",
+  "token": "HANDOFF_INCOMPLETE",
+  "detail": "handoff_id,case_set,evidence_manifest_sha256,44",
+  "consumed": false,
+  "effect_applied": false
+}

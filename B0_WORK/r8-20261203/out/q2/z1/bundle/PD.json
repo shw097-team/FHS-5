@@ -1,0 +1,17 @@
+{
+  "view": "PD",
+  "work_id": "b0-r8-z1",
+  "profile": "G3-W1",
+  "repo_context": {
+    "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+    "head": null,
+    "branch": null
+  },
+  "effect_class": "DEV_AND_MINIMAL_OPS_LOCAL_REVERSIBLE",
+  "typed_dag": {
+    "nodes": [],
+    "edges": []
+  },
+  "capability": [],
+  "owner": null
+}

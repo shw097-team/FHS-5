@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.Consumer.Receipt@1",
+  "consumer_id": "b1-host01-fresh",
+  "pid": 1572,
+  "host": "DESKTOP-57EO414",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "context_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\b1\\host01\\context.md",
+  "context_sha256": "4cb8da7b9b4dd423f52af670d4fe400f0f163e9d5d099b04c798522930bc7572",
+  "clause_id": "G3-0 13 原案（原 kind）",
+  "clause_sha256": "ba384aff27e9d1bfd4ff96c08239e9ee74b29fa999eb008b667b35d50821ea12",
+  "clause_bytes": 1661,
+  "used_fields": [
+    "context_sha256",
+    "clause_id",
+    "clause_text"
+  ],
+  "required_tokens": [],
+  "missing_tokens": [],
+  "decision": "GO",
+  "consumed": true,
+  "readback": true,
+  "readback_at": "2026-12-03T15:09:48+0800"
+}

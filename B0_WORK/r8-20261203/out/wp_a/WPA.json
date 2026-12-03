@@ -1,0 +1,222 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B0.WPA@1",
+  "pack_identity": {
+    "revision": "r8-adopted-20261203",
+    "manifest_sha256": "298ac492a9023d10ec64778ffe18a9ab0038b8ab4938cb3da3ece887f4939689",
+    "source_set_sha256": "2580714eb72b6a64287ad414563c31e135b8cfa305d831406ad6fbe9e9ec0fe6",
+    "assets": 22
+  },
+  "adoption": {
+    "decision_id": "B0MP-ADOPT-20261203-R8-01",
+    "revision": "r8-adopted-20261203",
+    "manifest_sha256": "298ac492a9023d10ec64778ffe18a9ab0038b8ab4938cb3da3ece887f4939689"
+  },
+  "w0": {
+    "handoff": {
+      "label": "handoff",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\G3_20261127\\runs\\w0_close_20261127\\13\\09_DELIVERY\\W0_HANDOFF.md",
+      "bytes": 3859,
+      "sha256": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+      "expected": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+      "ok": true
+    },
+    "p8": {
+      "label": "p8",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\G3_20261127\\runs\\w0_close_20261127\\13\\07_CONSUMER\\runs\\20261128T000245-5dc3792c\\receipt.json",
+      "bytes": 136017,
+      "sha256": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+      "expected": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+      "ok": true
+    },
+    "checklist": {
+      "label": "checklist",
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\G3_20261127\\runs\\w0_close_20261127\\w1_out_pos\\w1_checklist.json",
+      "bytes": 39439,
+      "sha256": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+      "expected": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+      "ok": true
+    }
+  },
+  "z1": {
+    "sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "counts": {
+      "files": 5,
+      "assets": 26,
+      "cases": 13,
+      "work_orders": 13
+    },
+    "files": 5
+  },
+  "z2": {
+    "sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+    "counts": {
+      "files": 5,
+      "assets": 25,
+      "cases": 12,
+      "work_orders": 12
+    }
+  },
+  "w_codes": {
+    "W/W1/impl/w1_consumer.py": {
+      "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/w1_consumer.py",
+      "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\w1_consumer.py",
+      "bytes_declared": 6602,
+      "sha256_declared": "b380fbbb1d780892e8ecdeb855c607b5bc8392705b0f0c7ceffe9f10e57cb7d5",
+      "exists": true,
+      "bytes_actual": 6602,
+      "sha256_actual": "b380fbbb1d780892e8ecdeb855c607b5bc8392705b0f0c7ceffe9f10e57cb7d5",
+      "match": true
+    },
+    "W/W1/impl/tpm_contracts_nf.py": {
+      "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/tpm_contracts_nf.py",
+      "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\tpm_contracts_nf.py",
+      "bytes_declared": 24532,
+      "sha256_declared": "4c08de5e5a90e3208ac61cc2493e5db2e0f3999daa8e7d31b016f853a2e0e209",
+      "exists": true,
+      "bytes_actual": 24532,
+      "sha256_actual": "4c08de5e5a90e3208ac61cc2493e5db2e0f3999daa8e7d31b016f853a2e0e209",
+      "match": true
+    },
+    "W/W1/impl/bridge_nf.py": {
+      "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/bridge_nf.py",
+      "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\bridge_nf.py",
+      "bytes_declared": 17946,
+      "sha256_declared": "b671eacf08ad7ab423874e7c799ea84188b26e53968c59e4b86f2bc38d8f78db",
+      "exists": true,
+      "bytes_actual": 17946,
+      "sha256_actual": "b671eacf08ad7ab423874e7c799ea84188b26e53968c59e4b86f2bc38d8f78db",
+      "match": true
+    },
+    "W/W1/impl/guide_nf.py": {
+      "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/guide_nf.py",
+      "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\guide_nf.py",
+      "bytes_declared": 13516,
+      "sha256_declared": "90e9b6b5fbd596ca85150ddb2bb721f4cdc1c1cc49ce0f34d5617040096c928e",
+      "exists": true,
+      "bytes_actual": 13516,
+      "sha256_actual": "90e9b6b5fbd596ca85150ddb2bb721f4cdc1c1cc49ce0f34d5617040096c928e",
+      "match": true
+    },
+    "W/W1/impl/body_resolver.py": {
+      "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/body_resolver.py",
+      "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\body_resolver.py",
+      "bytes_declared": 11776,
+      "sha256_declared": "d1ee5c7e1b299a0bdc7fa22842872ab5682d6ec786c1ccd1ec06d62293bba857",
+      "exists": true,
+      "bytes_actual": 11776,
+      "sha256_actual": "d1ee5c7e1b299a0bdc7fa22842872ab5682d6ec786c1ccd1ec06d62293bba857",
+      "match": true
+    },
+    "W/W1/impl/nf_reader.py": {
+      "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/nf_reader.py",
+      "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\nf_reader.py",
+      "bytes_declared": 24751,
+      "sha256_declared": "1f7649438b5ea776c5058bb69fb6c66816763fbd693706b3dc6a4556ee092020",
+      "exists": true,
+      "bytes_actual": 24751,
+      "sha256_actual": "1f7649438b5ea776c5058bb69fb6c66816763fbd693706b3dc6a4556ee092020",
+      "match": true
+    },
+    "W/W1/check/w2_receiver.py": {
+      "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/check/w2_receiver.py",
+      "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\check\\w2_receiver.py",
+      "bytes_declared": 43052,
+      "sha256_declared": "28bc674b564102b44bfa196ed0d2ce8d78f88018e8670b1d7c02bf0640244595",
+      "exists": true,
+      "bytes_actual": 43052,
+      "sha256_actual": "28bc674b564102b44bfa196ed0d2ce8d78f88018e8670b1d7c02bf0640244595",
+      "match": true
+    },
+    "W/W1/impl/w2_inbound.py": {
+      "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/w2_inbound.py",
+      "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\w2_inbound.py",
+      "bytes_declared": 11374,
+      "sha256_declared": "391dd7072ca84ab3ef40a859867efc2cdcfd3be186ab9e6892e44d145aab0555",
+      "exists": true,
+      "bytes_actual": 11374,
+      "sha256_actual": "391dd7072ca84ab3ef40a859867efc2cdcfd3be186ab9e6892e44d145aab0555",
+      "match": true
+    },
+    "W/G3_20261127/lib/g3pack.py": {
+      "declared_path": "PH02_HISTORICAL/FHS_B0_B1/G3_20261127/lib/g3pack.py",
+      "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\G3_20261127\\lib\\g3pack.py",
+      "bytes_declared": 10437,
+      "sha256_declared": "f3bd4621a2fd21cba18b69c964984f4e0f9c84ee4262d13146e6faa516ae17b4",
+      "exists": true,
+      "bytes_actual": 10437,
+      "sha256_actual": "f3bd4621a2fd21cba18b69c964984f4e0f9c84ee4262d13146e6faa516ae17b4",
+      "match": true
+    }
+  },
+  "repo": {
+    "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201",
+    "head": "e059a04ec8612da7820e300fbadd8fa6fb3ec302",
+    "head_ok": true,
+    "branch": "codex/w1-b0-r2-20261201",
+    "dirty": "UNBOUND",
+    "dirty_note": "git status on this legacy linked worktree exits 'must be run in a work tree'; no dirty claim is made"
+  },
+  "authority": {
+    "schema": "FHS5.PLP.B0.Authority@1",
+    "authority_id": "OWNER-W1B0-R8-20261203-01",
+    "issuer": "Human Owner (single natural person) via the 2026-12-03 r8 thin PROMPT",
+    "delegation": "conditional delegation: READ/DRAFT/BUILD/BIND/TEST, integration, named-repo delivery; per-op product grant still required",
+    "adoption": {
+      "decision_id": "B0MP-ADOPT-20261203-R8-01",
+      "revision": "r8-adopted-20261203",
+      "manifest_sha256": "298ac492a9023d10ec64778ffe18a9ab0038b8ab4938cb3da3ece887f4939689"
+    },
+    "scope": [
+      "B0 construction",
+      "Q1-Q8 evidence",
+      "B1 contract and first admission"
+    ],
+    "not_granted": [
+      "product effect",
+      "product acceptance",
+      "W1 full",
+      "W2 protected effect",
+      "S5/ABI switch",
+      "W3/W4",
+      "Release",
+      "B1 per-op grant",
+      "external independent acceptance"
+    ],
+    "roles": {
+      "Maker": "CODEX Native (this session)",
+      "Case Owner": "functional role under this delegation",
+      "Checker": "separate process, independent assertion code",
+      "Fresh Consumer": "separate process, external pins",
+      "Publisher": "authorized publisher for the named branch only"
+    },
+    "principal_independence": false,
+    "external_independent": "NOT_CLAIMED",
+    "validity": "this turn and named legal resume; ends on completion, withdrawal, or scope breach"
+  },
+  "preimage": {
+    "schema": "FHS5.PLP.B0.Preimage@1",
+    "sources": {
+      "r8_04": "298ac492a9023d10ec64778ffe18a9ab0038b8ab4938cb3da3ece887f4939689",
+      "z1_05": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "z2_05": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+      "w0": {
+        "handoff": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+        "p8": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+        "checklist": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318"
+      },
+      "adoption": "9c47b40af16b1d4802aeb9c561957693562d9a6f2893f42621d11b193848e005"
+    },
+    "write_set": [
+      "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out"
+    ],
+    "canonical_targets": [],
+    "note": "no write to S, Z1, Z2, W0, z1/z2 canonical bytes"
+  },
+  "rollback": {
+    "schema": "FHS5.PLP.B0.Rollback@1",
+    "method": "delete only the new B0 work root; sources are read-only",
+    "source_mutation": false,
+    "lastgood": "historical W0/W1/G3 LastGood untouched"
+  }
+}

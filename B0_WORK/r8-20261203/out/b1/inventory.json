@@ -1,0 +1,649 @@
+{
+  "items": [
+    {
+      "id": "W1-HOST-01",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-HOST-02",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-HOST-03",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-HERMES-01",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-ABI-01",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-ABI-02",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-SEC-01",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-API-01",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-R3-01",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-R3-02",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-R3-03",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-R3-04",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "W1-R3-05",
+      "kind": "case",
+      "namespace": "Z1",
+      "source": "03_W1_TQAEP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-APP-01",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-EFF-01",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-PRE-01",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-PRE-02",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-PRE-03",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-PRE-04",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-PRE-05",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-WS-01",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-WS-02",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-WS-03",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-WS-04",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-PROH-01",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-PROH-02",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-PROH-03",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-PROH-04",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-OP-01",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-OP-02",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-OP-03",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-OP-04",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-OP-05",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-OP-06",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-ADP-01",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-ADP-02",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-ADP-03",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-ADP-04",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-POST-01",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-POST-02",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-POST-03",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-POST-04",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-POST-05",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-RB-01",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-RB-02",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-RB-03",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-RB-04",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-IDEM-01",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-IDEM-02",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-IDEM-03",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "DEV-PERM-01",
+      "kind": "dev_ecp",
+      "namespace": "Z1",
+      "source": "01_W1_DEV_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-APP-01",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-EFF-01",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-PRE-01",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-PRE-02",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-PRE-03",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-PRE-04",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-PRE-05",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-CON-01",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-CON-02",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-CON-03",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-OP-01",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-OP-02",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-OP-03",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-OP-04",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-OP-05",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-OP-06",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-POST-01",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-POST-02",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-POST-03",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-POST-04",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-POST-05",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-RB-01",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-RB-02",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-REC-01",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-REC-02",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-REC-03",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-REC-04",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-STOP-01",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    },
+    {
+      "id": "OPS-RESUME-01",
+      "kind": "ops_ecp",
+      "namespace": "Z1",
+      "source": "02_W1_OPS_ECP.md",
+      "scope": "W1-NF-01",
+      "applicability": "REQUIRED"
+    }
+  ],
+  "counts": {
+    "case": 13,
+    "dev": 38,
+    "ops": 29
+  }
+}

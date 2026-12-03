@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B1.FreshConsumer@1",
+  "consumer_id": "b1-fresh-DESKTOP-57EO414-9468",
+  "pid": 9468,
+  "host": "DESKTOP-57EO414",
+  "timestamp": "2026-12-03T15:09:48+0800",
+  "action": "verify_b1_pack",
+  "used_fields": [
+    "R_required",
+    "V_existing",
+    "V_B0",
+    "I",
+    "B1_min",
+    "B0 candidacy",
+    "first admission"
+  ],
+  "checks": {
+    "adoption_pin": true,
+    "pack_files": true,
+    "subset": true,
+    "unique_keys": true,
+    "formula": true,
+    "no_dup_credit": true,
+    "admission": true
+  },
+  "admission_checks": {
+    "admitted": true,
+    "operation_id": true,
+    "case_id": true,
+    "in_b1_min": true,
+    "effect_false": true,
+    "seven_keys": true,
+    "expected_observed": true,
+    "raw_present": true
+  },
+  "counts": {
+    "R": 80,
+    "V_existing": 0,
+    "V_B0": 17,
+    "I": 0,
+    "B1_min": 63
+  },
+  "b1_min_count": 63,
+  "rvi_digest": "12762040cde3fd117e0bacf62c1667de46e7ea5469d032062080402742030b2b",
+  "scope_echo": "W1-NF-01",
+  "effect_applied": false,
+  "readback": true,
+  "consumed": true
+}

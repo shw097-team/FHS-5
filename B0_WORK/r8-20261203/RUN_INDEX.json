@@ -1,0 +1,35 @@
+{
+  "schema": "FHS5.PLP.B0.RunIndex@1",
+  "run_id": "r8-20261203",
+  "status": "SCOPED_B0_QUALIFIED",
+  "accepted": true,
+  "acceptance_kind": "delegated_conditional",
+  "candidate": "B0-R8-20261203-01",
+  "candidate_sha256": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
+  "checker": "CHECK_PASS",
+  "checker_checks": 48,
+  "checker_failed": [],
+  "closed": true,
+  "seal_digest": "9e126704029bc481e9cec81b362b7e5c98d86c0058b5de1c997d389798429c64",
+  "restore_ok": true,
+  "b1_counts": {
+    "R": 80,
+    "V_existing": 0,
+    "V_B0": 17,
+    "I": 0,
+    "B1_min": 63
+  },
+  "b1_admitted": true,
+  "b1_first_case": "W1-HOST-01",
+  "q4_decision": "NEW_MATERIAL_EVIDENCE",
+  "q4_park": true,
+  "caveats": [
+    "single natural-person Owner; roles are functionally separated processes, not distinct OS principals",
+    "external independent acceptance is NOT_CLAIMED",
+    "CODEX Host is observed locally for the B0 thin product, not for the original W1 plugin",
+    "policy_epoch is UNBOUND; no epoch was fabricated"
+  ],
+  "entry": "python -B -m r8b0.run all --out <fresh> --fresh",
+  "closeout": "CLOSEOUT.md",
+  "handoff": "HANDOFF.md"
+}

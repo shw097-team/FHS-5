@@ -1,0 +1,16 @@
+{
+  "schema": "FHS5.PLP.B0.FinalReadback@1",
+  "candidate_sha256": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
+  "acceptance_status": "SCOPED_B0_QUALIFIED",
+  "seal_digest": "9e126704029bc481e9cec81b362b7e5c98d86c0058b5de1c997d389798429c64",
+  "lastgood_digest": "613efdb8b6664385c5a1bf985d75328029292f2aaf92b6acb925ffc1243fd472",
+  "restore_ok": true,
+  "files": {
+    "candidate": "02f426403984a3e9537df183b4ca28181847b51ea17bf9a8444510be97eed935",
+    "acceptance": "f99722033040788db4217b4065a4115c6b05a9ea8c0f7af5faee2f1a34d4372e",
+    "CH": "a96db6660ddb5b160c36c403ed35de996556c772b777bc818d1b5dc10a6270fd",
+    "SEAL": "968eb5c858f534501fb5205628cbb4ccca855b5d267ba1c009b335e816caba07"
+  },
+  "closed": true,
+  "readback_at": "2026-12-03T15:09:48+0800"
+}

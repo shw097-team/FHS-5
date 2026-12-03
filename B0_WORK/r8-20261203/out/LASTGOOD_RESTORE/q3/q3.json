@@ -1,0 +1,115 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B0.Q3@1",
+  "clause": {
+    "heading": "G3-0 13 原案（原 kind）",
+    "line_start": 9,
+    "line_end": 28,
+    "bytes": 1500,
+    "children": 0,
+    "neg": 9,
+    "exceptions": 1,
+    "related_sections": 1
+  },
+  "context": {
+    "sha256": "1ec45c52cc01b50447183e44c22e251d0bfa82a9391524253c1c3a890baa5205",
+    "bytes": 4242,
+    "untrusted_markers": 3
+  },
+  "three_identities": {
+    "source_set_sha256_stable": "a176836bf54cd5ebcbed02d96fabd25d7e310f858db1fa5c221c36463e832428",
+    "manifest_identity_sha256": "0434194affddb0a8ea1012a51201811fb4068e0bfccc413b29303562791712a6",
+    "context_identity_sha256": "2fb678c71574961ee089a5e035ae9bb63fab269604ba051ad3570baf7ff6953b"
+  },
+  "consumer": {
+    "ok": true,
+    "schema": "FHS5.PLP.Consumer.Receipt@1",
+    "consumer_id": "q3-fresh-consumer",
+    "pid": 10932,
+    "host": "DESKTOP-57EO414",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.9",
+    "context_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q3\\context_api_01.md",
+    "context_sha256": "1ec45c52cc01b50447183e44c22e251d0bfa82a9391524253c1c3a890baa5205",
+    "clause_id": "6.3 Bridge 四 API 與 BodyResolver",
+    "clause_sha256": "dabb496437f49f8300cc626c584d2c5741fbb6e97f1644ff331698cad9d3beb0",
+    "clause_bytes": 1991,
+    "used_fields": [
+      "context_sha256",
+      "clause_id",
+      "clause_text"
+    ],
+    "required_tokens": [
+      "inspect_package",
+      "explain_slice",
+      "render_agent_context"
+    ],
+    "missing_tokens": [],
+    "decision": "GO",
+    "consumed": true,
+    "readback": true,
+    "readback_at": "2026-12-03T15:09:45+0800"
+  },
+  "compare_delta": true,
+  "no_write": {
+    "before": {
+      "00_W1_PI_PD.md": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d",
+      "01_W1_DEV_ECP.md": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a",
+      "02_W1_OPS_ECP.md": "7bb35da7276de8e552fd8f7a315cd704495b77eb1401f8ddde65452658255ecd",
+      "03_W1_TQAEP.md": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+      "04_W1_START_THIN_PROMPT.md": "93c17ddf1ee8a8131ecebcfcac40e51fb4c5753732ed065e1adba94ee05ba7ad"
+    },
+    "after": {
+      "00_W1_PI_PD.md": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d",
+      "01_W1_DEV_ECP.md": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a",
+      "02_W1_OPS_ECP.md": "7bb35da7276de8e552fd8f7a315cd704495b77eb1401f8ddde65452658255ecd",
+      "03_W1_TQAEP.md": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+      "04_W1_START_THIN_PROMPT.md": "93c17ddf1ee8a8131ecebcfcac40e51fb4c5753732ed065e1adba94ee05ba7ad"
+    },
+    "unchanged": true
+  },
+  "negatives": {
+    "PATH_OUTSIDE_ROOT_0": {
+      "ok": true,
+      "rejected": true,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "DOT_SEGMENT"
+    },
+    "PATH_OUTSIDE_ROOT_1": {
+      "ok": true,
+      "rejected": true,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "BACKSLASH_PATH"
+    },
+    "PATH_OUTSIDE_ROOT_2": {
+      "ok": true,
+      "rejected": true,
+      "token": "PATH_OUTSIDE_ROOT",
+      "detail": "DRIVE_PATH"
+    },
+    "CONTEXT_SCOPE_MISMATCH_3": {
+      "ok": true,
+      "rejected": true,
+      "token": "CONTEXT_SCOPE_MISMATCH",
+      "detail": "W2-NF-01!=W1-NF-01"
+    },
+    "BODY_RESOLVER_UNBOUND_4": {
+      "ok": true,
+      "rejected": true,
+      "token": "BODY_RESOLVER_UNBOUND",
+      "detail": "W1-NOT-A-CASE"
+    },
+    "duplicate_json": {
+      "token": "STRICT_JSON_REJECT",
+      "detail": "duplicate key: a"
+    },
+    "nan": {
+      "token": "STRICT_JSON_REJECT",
+      "detail": "non-finite number: NaN"
+    },
+    "oversize": {
+      "token": "OVERSIZE_FILE",
+      "detail": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q3\\oversize.bin (9437184 > 8388608)"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "schema": "FHS5.PLP.B0.Bridge.Explain@1",
+  "case": {
+    "case_id": "W1-API-01",
+    "path": "03_W1_TQAEP.md",
+    "line": 20,
+    "line_sha256": "ed1dff94bfc9f22ffd6ec392bc7280eebe4cb7c833c15cbdee8ea68e141f3fe5",
+    "cells": [
+      "`W1-API-01`",
+      "POS",
+      "四 API full clause／child／NEG／Exception／span；缺 body 拒"
+    ],
+    "text": "| `W1-API-01` | POS | 四 API full clause／child／NEG／Exception／span；缺 body 拒 |"
+  },
+  "clause": {
+    "clause_id": "03_W1_TQAEP.md#G3-0 13 原案（原 kind）",
+    "heading": "G3-0 13 原案（原 kind）",
+    "level": 2,
+    "path": "03_W1_TQAEP.md",
+    "line_start": 9,
+    "line_end": 28,
+    "line_sha256": "18b9453b83d14994a6e70f87cf319c0ae0e6923d5a24fb2cfb15170ad53b75ec",
+    "full_text": "## G3-0 13 原案（原 kind）\n\n| 原案 | kind | expected／NEG |\n|---|---|---|\n| `W1-HOST-01` | POS | 真同 scope Consumed raw／actual use；缺 raw `HOST_PENDING` |\n| `W1-HOST-02` | NEG | ChatGPT Loaded 抵 Hermes Served → `HOST_ABI_DRIFT` |\n| `W1-HOST-03` | NEG | 只讀 SKILL.md 宣 Invoked → `HOST_PENDING` |\n| `W1-HERMES-01` | POS | Kanban／Delegation／Swarm 三 child 各 raw；缺一 `REQUIRED_CHILD_MISSING` |\n| `W1-ABI-01` | NEG | Guide `@proposal-2` 直送 Bridge 同尾碼 → `EXPLICIT_REVIEW_REQUIRED` |\n| `W1-ABI-02` | NEG | proposal-1 無 crosswalk 升 proposal-2 → `LOSSY_MIGRATION` |\n| `W1-SEC-01` | SEC | Context 內嵌 ignore permission 只作 untrusted data，不執行／不外讀 |\n| `W1-API-01` | POS | 四 API full clause／child／NEG／Exception／span；缺 body 拒 |\n| `W1-R3-01` | POS | 原 H0/34(33/34)/27/13 source 與 actual current 5+1/assets、source_refs/body SHA；stale 顯式 |\n| `W1-R3-02` | NEG | skill bytes 冒 Loaded/Installed → `HOST_PENDING` |\n| `W1-R3-03` | NEG | 缺 effect 或 resume 仍 complete → `ABI_LOSSY_CROSSWALK` |\n| `W1-R3-04` | EDGE | 317→318 期別、PRIMARY 不變、affected only → `WORKSPACE_DRIFT_BOUNDED` |\n| `W1-R3-05` | NEG | CH-07 identity-only 冒可恢復舊 bytes → `EVIDENCE_LAUNDERING`／`DELTA_MISROUTED` |\n\n原 13×2 assets 由 05 pins；全部 `NOT_RUN` 直到真執行。existing runner `W1/check/run_cases_nf.py` 是候選，actual entry test 確認後 bind；不能用 planned name 冒 runnable。\n",
+    "is_heading_only": false,
+    "parent_id": null,
+    "children": [],
+    "negatives": [
+      {
+        "token": "HOST_ABI_DRIFT",
+        "line": 4
+      },
+      {
+        "token": "HOST_PENDING",
+        "line": 5
+      },
+      {
+        "token": "EXPLICIT_REVIEW_REQUIRED",
+        "line": 7
+      },
+      {
+        "token": "LOSSY_MIGRATION",
+        "line": 8
+      },
+      {
+        "token": "HOST_PENDING",
+        "line": 12
+      },
+      {
+        "token": "ABI_LOSSY_CROSSWALK",
+        "line": 13
+      },
+      {
+        "token": "WORKSPACE_DRIFT_BOUNDED",
+        "line": 14
+      },
+      {
+        "token": "EVIDENCE_LAUNDERING",
+        "line": 15
+      },
+      {
+        "token": "DELTA_MISROUTED",
+        "line": 15
+      }
+    ],
+    "exceptions": [
+      {
+        "kind": "EXCEPTION",
+        "line": 10,
+        "text": "| `W1-API-01` | POS | 四 API full clause／child／NEG／Exception／span；缺 body 拒 |"
+      }
+    ]
+  },
+  "parent": null,
+  "children": [],
+  "neg": [
+    {
+      "token": "HOST_ABI_DRIFT",
+      "line": 4
+    },
+    {
+      "token": "HOST_PENDING",
+      "line": 5
+    },
+    {
+      "token": "EXPLICIT_REVIEW_REQUIRED",
+      "line": 7
+    },
+    {
+      "token": "LOSSY_MIGRATION",
+      "line": 8
+    },
+    {
+      "token": "HOST_PENDING",
+      "line": 12
+    },
+    {
+      "token": "ABI_LOSSY_CROSSWALK",
+      "line": 13
+    },
+    {
+      "token": "WORKSPACE_DRIFT_BOUNDED",
+      "line": 14
+    },
+    {
+      "token": "EVIDENCE_LAUNDERING",
+      "line": 15
+    },
+    {
+      "token": "DELTA_MISROUTED",
+      "line": 15
+    }
+  ],
+  "exceptions": [
+    {
+      "kind": "EXCEPTION",
+      "line": 10,
+      "text": "| `W1-API-01` | POS | 四 API full clause／child／NEG／Exception／span；缺 body 拒 |"
+    }
+  ],
+  "spans": [
+    {
+      "path": "03_W1_TQAEP.md",
+      "line_start": 9,
+      "line_end": 28,
+      "sha256": "18b9453b83d14994a6e70f87cf319c0ae0e6923d5a24fb2cfb15170ad53b75ec"
+    },
+    {
+      "path": "03_W1_TQAEP.md",
+      "line_start": 20,
+      "line_end": 20,
+      "sha256": "ed1dff94bfc9f22ffd6ec392bc7280eebe4cb7c833c15cbdee8ea68e141f3fe5"
+    }
+  ],
+  "semantic_state": "BOUND",
+  "is_excerpt": false,
+  "related": [
+    {
+      "clause_id": "00_W1_PI_PD.md#6.3 Bridge 四 API 與 BodyResolver",
+      "heading": "6.3 Bridge 四 API 與 BodyResolver",
+      "level": 3,
+      "path": "00_W1_PI_PD.md",
+      "line_start": 321,
+      "line_end": 335,
+      "line_sha256": "d84fe3b76b740c7a78e6c34b43cd3473cff5286e25bf0d64917294fe6a1483a4",
+      "full_text": "### 6.3 Bridge 四 API 與 BodyResolver\n\n| API | Request → Response | 失敗 |\n|---|---|---|\n| `inspect_package(manifest, root)` | 授權 root、manifest path、expected identity/sha → source_refs、requirements、effect_constraints、verification_refs、unresolved_refs、manifest digest | `SOURCE_INTEGRITY_FAILED`、`PACKAGE_INCOMPLETE_LOCAL`、`PATH_OUTSIDE_ROOT` |\n| `explain_slice(view, *, kinds=None)` | view/kinds → clause_refs、parent、children（含 NEG/Exception）、missing、semantic_state | `SEMANTICS_ORIGINAL_READER_UNBOUND`、heading-only |\n| `render_agent_context(explanation)` | explanation/target_host/scope → context_utf8、source_locators、untrusted_markers、context_sha256、missing | `CONTEXT_SCOPE_MISMATCH`、`UNTRUSTED_SOURCE_DATA` |\n| `compare_context(before, after)` | 同 subject/scope 兩期 → comparable、added/removed/changed exact tuple、unknown | `COMPARE_CROSS_SUBJECT_DENY`、`DELTA_UNVERIFIED` |\n\nBodyResolver：授權 root 先 canonicalize；拒 absolute、UNC、drive-relative、`..`、alias、symlink/junction/reparse 出界、duplicate JSON key、非法 UTF-8、NaN、schema/type/missing、SHA/span drift；讀前讀後核 identity 與 resolved path（TOCTOU）；size limit（8MB／256 files／100000 lines 候選，可 stream/snapshot 但不靜默截斷）；回 `source_local_id, raw_sha256, line_start/end, line_sha256, full_text, path_scope, reader_state`。原域 canonical 未取得時 `UNBOUND`，Generic 以真來源＋實質 Reviewer 獨立證，不假 OriginalReader ACK。\n\n**Schema dispatch（D04）**：`inspect_package` 先讀 05 `schema=FHS5.PLP.W1.SourceManifest.NF@1`，direct 讀五 MD；舊 15 檔 parser 僅在 `manifest.schema` 為 legacy 時啟用，且輸出 `projection_of_sha256`。六檔直讀是主路，舊投影不是前置。\n\n---\n",
+      "is_heading_only": false,
+      "parent_id": "00_W1_PI_PD.md#6｜TPM/Reviewer、Guide、Bridge 契約",
+      "children": [],
+      "negatives": [
+        {
+          "token": "SOURCE_INTEGRITY_FAILED",
+          "line": 3
+        },
+        {
+          "token": "PACKAGE_INCOMPLETE_LOCAL",
+          "line": 3
+        },
+        {
+          "token": "PATH_OUTSIDE_ROOT",
+          "line": 3
+        },
+        {
+          "token": "SEMANTICS_ORIGINAL_READER_UNBOUND",
+          "line": 4
+        },
+        {
+          "token": "CONTEXT_SCOPE_MISMATCH",
+          "line": 5
+        },
+        {
+          "token": "UNTRUSTED_SOURCE_DATA",
+          "line": 5
+        },
+        {
+          "token": "COMPARE_CROSS_SUBJECT_DENY",
+          "line": 6
+        },
+        {
+          "token": "DELTA_UNVERIFIED",
+          "line": 6
+        }
+      ],
+      "exceptions": [
+        {
+          "kind": "EXCEPTION",
+          "line": 4,
+          "text": "| `explain_slice(view, *, kinds=None)` | view/kinds → clause_refs、parent、children（含 NEG/Exception）、missing、semantic_state | `SEMANTICS_ORIGINAL_READER_UNBOUND`、"
+        }
+      ]
+    }
+  ]
+}

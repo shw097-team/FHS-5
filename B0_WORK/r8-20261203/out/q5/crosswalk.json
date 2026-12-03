@@ -1,0 +1,70 @@
+{
+  "schema": "FHS5.PLP.B0.Crosswalk@1",
+  "rows": [
+    {
+      "field": "case_id",
+      "old": "W1-API-01",
+      "new": "W1-API-01",
+      "required": true,
+      "equivalent": true
+    },
+    {
+      "field": "kind",
+      "old": "POS",
+      "new": "POS",
+      "required": true,
+      "equivalent": true
+    },
+    {
+      "field": "expected_semantics",
+      "old": "四 API 回完整 Clause/Parent/Child/NEG/Exception/span；非 heading／excerpt",
+      "new": "四 API 回完整 Clause／Parent／Child／NEG／Exception／span；非 heading／excerpt",
+      "required": true,
+      "equivalent": true
+    },
+    {
+      "field": "negative_token",
+      "old": "BODY_RESOLVER_UNBOUND",
+      "new": "heading／錯 span／缺 child → `BODY_RESOLVER_UNBOUND`",
+      "required": true,
+      "equivalent": true
+    },
+    {
+      "field": "fixture_sha256",
+      "old": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745",
+      "new": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745",
+      "required": true,
+      "equivalent": true
+    },
+    {
+      "field": "oracle_sha256",
+      "old": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "new": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "required": true,
+      "equivalent": true
+    },
+    {
+      "field": "operation_id",
+      "old": "W1-D2",
+      "new": "W1-D2",
+      "required": true,
+      "equivalent": true
+    },
+    {
+      "field": "scope",
+      "old": "W1-NF-01",
+      "new": "W1-NF-01",
+      "required": true,
+      "equivalent": true
+    },
+    {
+      "field": "profile",
+      "old": "GENERIC_CODEX_NATIVE_FIRST",
+      "new": "GENERIC_CODEX_NATIVE_FIRST",
+      "required": true,
+      "equivalent": true
+    }
+  ],
+  "missing": [],
+  "loss": []
+}

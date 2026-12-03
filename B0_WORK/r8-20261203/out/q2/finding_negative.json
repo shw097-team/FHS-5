@@ -1,0 +1,52 @@
+{
+  "schema": "FHS5.PLP.W1.TPMReview@2",
+  "reviewer": "independent-readonly",
+  "wrote_bytes": 0,
+  "checks": 256,
+  "findings": [
+    {
+      "id": "R-002",
+      "severity": "high",
+      "class": "missing_child_b",
+      "subject_sha": "6565fef27e043b90f9b1305cd9413cca7c44c9198c5a036d66c2191b755fd921",
+      "command": "review:rows",
+      "exit": 1,
+      "raw_sha256": "7d31cd1ba1ebed33f5cfc2aa6bff3ab0786b826fca4e7517f1f1c61f7f628493",
+      "reproduction": "review:rows",
+      "subject_path": "DEV-APP-01",
+      "expected": {
+        "all_five_columns": true
+      },
+      "observed": {
+        "id": "DEV-APP-01",
+        "empty": [
+          "operation"
+        ],
+        "cells": 5
+      },
+      "change_cone": [
+        "W1/impl/tpm_contracts_nf.py"
+      ],
+      "raw": {
+        "observed": {
+          "id": "DEV-APP-01",
+          "empty": [
+            "operation"
+          ],
+          "cells": 5
+        },
+        "expected": {
+          "all_five_columns": true
+        },
+        "subject_path": "DEV-APP-01"
+      }
+    }
+  ],
+  "finding_count": 1,
+  "first_fail": "R-002",
+  "change_cone": [
+    "W1/impl/tpm_contracts_nf.py"
+  ],
+  "scope_note": "0 defects only means 0 within this scope",
+  "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+}

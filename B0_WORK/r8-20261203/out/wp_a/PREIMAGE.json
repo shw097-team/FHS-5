@@ -1,0 +1,19 @@
+{
+  "schema": "FHS5.PLP.B0.Preimage@1",
+  "sources": {
+    "r8_04": "298ac492a9023d10ec64778ffe18a9ab0038b8ab4938cb3da3ece887f4939689",
+    "z1_05": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "z2_05": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+    "w0": {
+      "handoff": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+      "p8": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+      "checklist": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318"
+    },
+    "adoption": "9c47b40af16b1d4802aeb9c561957693562d9a6f2893f42621d11b193848e005"
+  },
+  "write_set": [
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out"
+  ],
+  "canonical_targets": [],
+  "note": "no write to S, Z1, Z2, W0, z1/z2 canonical bytes"
+}

@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B0.Q4@1",
+  "nine_keys": 9,
+  "period_a": "A-api01",
+  "period_b": "B-api01",
+  "diffs": [
+    "oracle_sha",
+    "world_raw_sha"
+  ],
+  "decision": "NEW_MATERIAL_EVIDENCE",
+  "park_candidate": true,
+  "permission_state": "NONE_GRANTED",
+  "work_order_issued": false,
+  "original_reader": {
+    "state": "REJECT",
+    "token": "SCHEMA_UNSUPPORTED"
+  },
+  "negatives": {
+    "missing_key": {
+      "verified": false,
+      "token": "DELTA_UNVERIFIED",
+      "detail": "after:missing:first_fail"
+    },
+    "foreign_subject": {
+      "verified": false,
+      "token": "NEW_SUBJECT_REVIEW_REQUIRED",
+      "detail": "after:subject:FHS-5_PLP/W2!=FHS-5_PLP/W1"
+    },
+    "caller_bool": {
+      "verified": false,
+      "token": "DELTA_UNVERIFIED",
+      "detail": "before:source_sha:f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc!=0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "none_verifier": {
+      "token": "DELTA_UNVERIFIED",
+      "detail": "original_verifier is not callable"
+    },
+    "advice_grant": {
+      "token": "GUIDE_NON_GRANT_VIOLATION",
+      "detail": "context is not NONE_GRANTED"
+    },
+    "advice_grant_render": {
+      "token": "GUIDE_NON_GRANT_VIOLATION",
+      "detail": "advice grant"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "-m",
+    "r8b0.cli",
+    "inspect",
+    "--pack",
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+    "--expect-manifest",
+    "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "--out",
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q6\\inspect.json"
+  ],
+  "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\impl",
+  "exit": 0,
+  "stdout": "{\"ok\": true, \"cmd\": \"inspect\", \"pid\": 20692, \"host\": \"DESKTOP-57EO414\", \"at\": \"2026-12-03T15:09:46+0800\", \"out\": \"C:\\\\Projects\\\\Agent_Workspace\\\\FHS-5_Workspace\\\\B0_WORK\\\\r8-20261203\\\\out\\\\q6\\\\inspect.json\"}\r\n",
+  "stderr": "",
+  "stdout_sha256": "77c45d69bdb263be299fa67001b30d11cb83816544f33b2d43094a173d1574c2",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "elapsed_ms": 179,
+  "timeout_ms": 240000
+}

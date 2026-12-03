@@ -1,0 +1,94 @@
+{
+  "schema": "FHS5.PLP.B0.LastGood@1",
+  "verified": true,
+  "root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\LASTGOOD",
+  "members": [
+    {
+      "path": "acceptance.json",
+      "bytes": 1900,
+      "sha256": "f99722033040788db4217b4065a4115c6b05a9ea8c0f7af5faee2f1a34d4372e"
+    },
+    {
+      "path": "ACCEPTANCE.md",
+      "bytes": 246,
+      "sha256": "4bdd88e0dee303885bd143ee74b1a6e1b8a3b267c5840fbd9eec9f33bf4f9c77"
+    },
+    {
+      "path": "candidate.json",
+      "bytes": 28231,
+      "sha256": "02f426403984a3e9537df183b4ca28181847b51ea17bf9a8444510be97eed935"
+    },
+    {
+      "path": "CH.json",
+      "bytes": 2138,
+      "sha256": "a96db6660ddb5b160c36c403ed35de996556c772b777bc818d1b5dc10a6270fd"
+    },
+    {
+      "path": "CH.md",
+      "bytes": 203,
+      "sha256": "fc052c17f3be3122562052aea51c603bdffac7b49d9aa746ebf27c04c563f5a2"
+    },
+    {
+      "path": "checker.json",
+      "bytes": 4722,
+      "sha256": "6df49a2bcab8bacb57685fda12b7bdf802001033354d2557ec876f85d70cc0a9"
+    },
+    {
+      "path": "fresh_consumer.json",
+      "bytes": 1320,
+      "sha256": "9c72f6c26d9ac77e8ad346136d276fabb5063fdb537f1ed65ad3f32ea62eefeb"
+    },
+    {
+      "path": "frozen_expected.json",
+      "bytes": 1207,
+      "sha256": "aaebd006a4bda483290904c89f59a138d2d64eff3e54e6e2babd2f6156dda820"
+    },
+    {
+      "path": "q1/q1.json",
+      "bytes": 1807,
+      "sha256": "634a9e1b50c6ae07c25307538f1772ba8c7ad5030d1d2d29bf53ba07091aad0a"
+    },
+    {
+      "path": "q2/q2.json",
+      "bytes": 8544,
+      "sha256": "e72f66fb1656fb0d7c14e4f23b57801f0552e947cd5673524dfd668cee8cbae3"
+    },
+    {
+      "path": "q3/q3.json",
+      "bytes": 4023,
+      "sha256": "4aec2b0c1235e98ed22c254453732a7660cbc98a0304f34923d8807a8e96a3c1"
+    },
+    {
+      "path": "q4/q4.json",
+      "bytes": 1353,
+      "sha256": "9addd98ff663916182d42001b4b10bcda1a44ef9d98ae5665b99e3822d8733c1"
+    },
+    {
+      "path": "q5/q5.json",
+      "bytes": 1996,
+      "sha256": "0e438663aaf5cd022de5c5e60d8d1710cad83001213dbd9b3035a060ecb85f84"
+    },
+    {
+      "path": "q6/q6.json",
+      "bytes": 4719,
+      "sha256": "4047a144f1920a104e818cb06078f0e1d53d99117160153ce213e7a5980fb7bf"
+    },
+    {
+      "path": "q7/q7.json",
+      "bytes": 1284,
+      "sha256": "e9cc87e2c7ad2fcd5810c8f7767f8b986cf64ee2ab4b89261f40562aff2aaa8e"
+    },
+    {
+      "path": "q8/q8.json",
+      "bytes": 2047,
+      "sha256": "e251e70696745a5a71f49d476f231b4305346dc370b2998e02fc109f5cd5f243"
+    },
+    {
+      "path": "SEAL.json",
+      "bytes": 28860,
+      "sha256": "968eb5c858f534501fb5205628cbb4ccca855b5d267ba1c009b335e816caba07"
+    }
+  ],
+  "digest": "613efdb8b6664385c5a1bf985d75328029292f2aaf92b6acb925ffc1243fd472",
+  "created_at": "2026-12-03T15:09:48+0800"
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "FHS5.PLP.W1.TPMReview@2",
+  "reviewer": "independent-readonly",
+  "wrote_bytes": 0,
+  "checks": 256,
+  "findings": [
+    {
+      "id": "R-005",
+      "severity": "critical",
+      "class": "bytes_wrong",
+      "subject_sha": "542e93c2e48a03056e88723700826bb45b13cc44a28476c6e266ef7a7654934d",
+      "command": "review:bytes",
+      "exit": 1,
+      "raw_sha256": "90b47585cb2275c2ee60d65f7f7793a39d346eee805b42ad93461f1018df7e57",
+      "reproduction": "review:bytes",
+      "subject_path": "00_W1_PI_PD.md",
+      "expected": {
+        "sha256": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d"
+      },
+      "observed": {
+        "sha256": "9c98257cd5149c15022be36aa3799f852a74e9abcdd9d6fe7d5f56bcdc09b9c9"
+      },
+      "change_cone": [
+        "control_pack/00_W1_PI_PD.md"
+      ],
+      "raw": {
+        "observed": {
+          "sha256": "9c98257cd5149c15022be36aa3799f852a74e9abcdd9d6fe7d5f56bcdc09b9c9"
+        },
+        "expected": {
+          "sha256": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d"
+        },
+        "subject_path": "00_W1_PI_PD.md"
+      }
+    }
+  ],
+  "finding_count": 1,
+  "first_fail": "R-005",
+  "change_cone": [
+    "control_pack/00_W1_PI_PD.md"
+  ],
+  "scope_note": "0 defects only means 0 within this scope",
+  "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+}

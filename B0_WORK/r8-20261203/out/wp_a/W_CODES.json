@@ -1,0 +1,92 @@
+{
+  "W/W1/impl/w1_consumer.py": {
+    "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/w1_consumer.py",
+    "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\w1_consumer.py",
+    "bytes_declared": 6602,
+    "sha256_declared": "b380fbbb1d780892e8ecdeb855c607b5bc8392705b0f0c7ceffe9f10e57cb7d5",
+    "exists": true,
+    "bytes_actual": 6602,
+    "sha256_actual": "b380fbbb1d780892e8ecdeb855c607b5bc8392705b0f0c7ceffe9f10e57cb7d5",
+    "match": true
+  },
+  "W/W1/impl/tpm_contracts_nf.py": {
+    "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/tpm_contracts_nf.py",
+    "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\tpm_contracts_nf.py",
+    "bytes_declared": 24532,
+    "sha256_declared": "4c08de5e5a90e3208ac61cc2493e5db2e0f3999daa8e7d31b016f853a2e0e209",
+    "exists": true,
+    "bytes_actual": 24532,
+    "sha256_actual": "4c08de5e5a90e3208ac61cc2493e5db2e0f3999daa8e7d31b016f853a2e0e209",
+    "match": true
+  },
+  "W/W1/impl/bridge_nf.py": {
+    "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/bridge_nf.py",
+    "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\bridge_nf.py",
+    "bytes_declared": 17946,
+    "sha256_declared": "b671eacf08ad7ab423874e7c799ea84188b26e53968c59e4b86f2bc38d8f78db",
+    "exists": true,
+    "bytes_actual": 17946,
+    "sha256_actual": "b671eacf08ad7ab423874e7c799ea84188b26e53968c59e4b86f2bc38d8f78db",
+    "match": true
+  },
+  "W/W1/impl/guide_nf.py": {
+    "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/guide_nf.py",
+    "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\guide_nf.py",
+    "bytes_declared": 13516,
+    "sha256_declared": "90e9b6b5fbd596ca85150ddb2bb721f4cdc1c1cc49ce0f34d5617040096c928e",
+    "exists": true,
+    "bytes_actual": 13516,
+    "sha256_actual": "90e9b6b5fbd596ca85150ddb2bb721f4cdc1c1cc49ce0f34d5617040096c928e",
+    "match": true
+  },
+  "W/W1/impl/body_resolver.py": {
+    "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/body_resolver.py",
+    "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\body_resolver.py",
+    "bytes_declared": 11776,
+    "sha256_declared": "d1ee5c7e1b299a0bdc7fa22842872ab5682d6ec786c1ccd1ec06d62293bba857",
+    "exists": true,
+    "bytes_actual": 11776,
+    "sha256_actual": "d1ee5c7e1b299a0bdc7fa22842872ab5682d6ec786c1ccd1ec06d62293bba857",
+    "match": true
+  },
+  "W/W1/impl/nf_reader.py": {
+    "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/nf_reader.py",
+    "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\nf_reader.py",
+    "bytes_declared": 24751,
+    "sha256_declared": "1f7649438b5ea776c5058bb69fb6c66816763fbd693706b3dc6a4556ee092020",
+    "exists": true,
+    "bytes_actual": 24751,
+    "sha256_actual": "1f7649438b5ea776c5058bb69fb6c66816763fbd693706b3dc6a4556ee092020",
+    "match": true
+  },
+  "W/W1/check/w2_receiver.py": {
+    "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/check/w2_receiver.py",
+    "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\check\\w2_receiver.py",
+    "bytes_declared": 43052,
+    "sha256_declared": "28bc674b564102b44bfa196ed0d2ce8d78f88018e8670b1d7c02bf0640244595",
+    "exists": true,
+    "bytes_actual": 43052,
+    "sha256_actual": "28bc674b564102b44bfa196ed0d2ce8d78f88018e8670b1d7c02bf0640244595",
+    "match": true
+  },
+  "W/W1/impl/w2_inbound.py": {
+    "declared_path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/w2_inbound.py",
+    "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\w2_inbound.py",
+    "bytes_declared": 11374,
+    "sha256_declared": "391dd7072ca84ab3ef40a859867efc2cdcfd3be186ab9e6892e44d145aab0555",
+    "exists": true,
+    "bytes_actual": 11374,
+    "sha256_actual": "391dd7072ca84ab3ef40a859867efc2cdcfd3be186ab9e6892e44d145aab0555",
+    "match": true
+  },
+  "W/G3_20261127/lib/g3pack.py": {
+    "declared_path": "PH02_HISTORICAL/FHS_B0_B1/G3_20261127/lib/g3pack.py",
+    "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\G3_20261127\\lib\\g3pack.py",
+    "bytes_declared": 10437,
+    "sha256_declared": "f3bd4621a2fd21cba18b69c964984f4e0f9c84ee4262d13146e6faa516ae17b4",
+    "exists": true,
+    "bytes_actual": 10437,
+    "sha256_actual": "f3bd4621a2fd21cba18b69c964984f4e0f9c84ee4262d13146e6faa516ae17b4",
+    "match": true
+  }
+}

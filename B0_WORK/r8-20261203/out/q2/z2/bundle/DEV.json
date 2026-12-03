@@ -1,0 +1,81 @@
+{
+  "view": "DEV",
+  "work_id": "b0-r8-z2",
+  "profile": "G3-W2",
+  "count": 7,
+  "ids": [
+    "DEV-D01",
+    "DEV-D02",
+    "DEV-D03",
+    "DEV-D04",
+    "DEV-D05",
+    "DEV-D06",
+    "DEV-D07"
+  ],
+  "rows": [
+    {
+      "id": "DEV-D01",
+      "operation": "Probe/Freeze Binding",
+      "pre": "actual repo／HEAD／branch／dirty／untracked、allowed root／ACL／principal／epoch、tool／version／source／WO／effect→read-only RepoContext",
+      "post": "actual repo／HEAD／branch／dirty／untracked、allowed root／ACL／principal／epoch、tool／version／source／WO／effect→read-only RepoContext",
+      "recovery": "caller HEAD 不是真 HEAD；non-git snapshot；unbound 不寫",
+      "step": "",
+      "cells": 3
+    },
+    {
+      "id": "DEV-D02",
+      "operation": "Select/Reuse/ChangeCone",
+      "pre": "current receiver API／test／source、J1 expectation、baseline／rights→BIND/PORT/BUILD、affected targets",
+      "post": "current receiver API／test／source、J1 expectation、baseline／rights→BIND/PORT/BUILD、affected targets",
+      "recovery": "優先 existing valid；無許可 wrapper 需具權同 J1",
+      "step": "",
+      "cells": 3
+    },
+    {
+      "id": "DEV-D03",
+      "operation": "Freeze preimage/expected",
+      "pre": "actual bytes／SHA／absence／parent＋Case Owner fixture/Oracle；D03b 寫 fixture 另權",
+      "post": "actual bytes／SHA／absence／parent＋Case Owner fixture/Oracle；D03b 寫 fixture 另權",
+      "recovery": "preimage missing/stale 停 D04；recorded hash 不代 actual；Oracle 前 freeze",
+      "step": "",
+      "cells": 3
+    },
+    {
+      "id": "DEV-D04",
+      "operation": "Apply smallest patch",
+      "pre": "exact WO／target／write-set／live decision→`check`／`git apply --check` structural→guarded `apply_patch`",
+      "post": "exact WO／target／write-set／live decision→`check`／`git apply --check` structural→guarded `apply_patch`",
+      "recovery": "J1 verify before consume；reject short circuit；0 forbidden read/write/call；pre/post diff/raw",
+      "step": "",
+      "cells": 3
+    },
+    {
+      "id": "DEV-D05",
+      "operation": "Retest/post-readback",
+      "pre": "affected tests／exit／stdout／stderr／post SHA／diff／readback；POS/NEG same caller",
+      "post": "affected tests／exit／stdout／stderr／post SHA／diff／readback；POS/NEG same caller",
+      "recovery": "exit0 wrong semantic fail；outside unchanged；no source mutation",
+      "step": "",
+      "cells": 3
+    },
+    {
+      "id": "DEV-D06",
+      "operation": "Recovery/Reconcile",
+      "pre": "exact reverse／preimage／absence／parent＋authorized restore；timeout/unknown 先 readback",
+      "post": "exact reverse／preimage／absence／parent＋authorized restore；timeout/unknown 先 readback",
+      "recovery": "actual pre restore＋unlisted unchanged；concurrent change/unknown stop；no reset/clean",
+      "step": "",
+      "cells": 3
+    },
+    {
+      "id": "DEV-D07",
+      "operation": "Freeze/consumer/handoff",
+      "pre": "actual raw／expected per child＋candidate pins／Checker／Consumer；preserve historical",
+      "post": "actual raw／expected per child＋candidate pins／Checker／Consumer；preserve historical",
+      "recovery": "no producer self-sign；unique run/licator；D07 post 不是 D04 PRE",
+      "step": "",
+      "cells": 3
+    }
+  ],
+  "writeset_targets": []
+}

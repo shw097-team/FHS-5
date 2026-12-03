@@ -1,0 +1,29 @@
+{
+  "schema": "FHS5.PLP.B0.Guide.Period@1",
+  "period_id": "A-api01",
+  "case_id": "W1-API-01",
+  "keys": {
+    "subject": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "source_sha": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "repo_head": "e059a04ec8612da7820e300fbadd8fa6fb3ec302",
+    "host_id": "CODEX-local:DESKTOP-57EO414",
+    "policy_epoch": "UNBOUND",
+    "oracle_sha": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+    "world_raw_sha": "f248a0a9d05ec540a4778460827a9cde84d03ad0494740bc8d37fd2a6fae973d",
+    "first_fail": "NONE"
+  },
+  "context_sha256": "1ec45c52cc01b50447183e44c22e251d0bfa82a9391524253c1c3a890baa5205",
+  "context_bytes": 4242,
+  "pid": 7684,
+  "host": "DESKTOP-57EO414",
+  "timestamp": "2026-12-03T15:09:45+0800",
+  "permission_state": "NONE_GRANTED",
+  "work_order_issued": false,
+  "world": [
+    "00_W1_PI_PD.md|9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d",
+    "03_W1_TQAEP.md|9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+    "case|W1-API-01|ed1dff94bfc9f22ffd6ec392bc7280eebe4cb7c833c15cbdee8ea68e141f3fe5",
+    "oracle|0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443"
+  ]
+}

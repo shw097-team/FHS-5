@@ -1,0 +1,312 @@
+{
+  "view": "OPS",
+  "work_id": "b0-r8-z1",
+  "profile": "G3-W1",
+  "count": 29,
+  "ids": [
+    "OPS-APP-01",
+    "OPS-EFF-01",
+    "OPS-PRE-01",
+    "OPS-PRE-02",
+    "OPS-PRE-03",
+    "OPS-PRE-04",
+    "OPS-PRE-05",
+    "OPS-CON-01",
+    "OPS-CON-02",
+    "OPS-CON-03",
+    "OPS-OP-01",
+    "OPS-OP-02",
+    "OPS-OP-03",
+    "OPS-OP-04",
+    "OPS-OP-05",
+    "OPS-OP-06",
+    "OPS-POST-01",
+    "OPS-POST-02",
+    "OPS-POST-03",
+    "OPS-POST-04",
+    "OPS-POST-05",
+    "OPS-RB-01",
+    "OPS-RB-02",
+    "OPS-REC-01",
+    "OPS-REC-02",
+    "OPS-REC-03",
+    "OPS-REC-04",
+    "OPS-STOP-01",
+    "OPS-RESUME-01"
+  ],
+  "rows": [
+    {
+      "id": "OPS-APP-01",
+      "operation": "Applicability：判本 Host／階段是否真適用；非一律 N/A。ledger 記 host/stage/scope。",
+      "pre": "Host probe",
+      "post": "`applicability.json`",
+      "recovery": "全 N/A 掩真 effect → `HOST_PENDING`",
+      "step": "O1",
+      "cells": 5
+    },
+    {
+      "id": "OPS-EFF-01",
+      "operation": "Host effect tokens：明示 install/register/bind/invoke/serve/consume/restore；未知拒。",
+      "pre": "manifest／Host policy",
+      "post": "effect token＋來源",
+      "recovery": "未知當 READ → `EFFECT_UNBOUND`",
+      "step": "O1",
+      "cells": 5
+    },
+    {
+      "id": "OPS-PRE-01",
+      "operation": "Precondition 1：真 HostID、version、entry、loader manifest、installed applicability。",
+      "pre": "`codex --version`、entry probe",
+      "post": "`host_probe.json`",
+      "recovery": "假 installed → `HOST_PENDING`",
+      "step": "O1",
+      "cells": 5
+    },
+    {
+      "id": "OPS-PRE-02",
+      "operation": "Precondition 2：真 principal／ACL／output root；不以 sandbox 身份冒原域。",
+      "pre": "ACL probe",
+      "post": "principal／acl／root 記錄",
+      "recovery": "無權仍 invoke → `FALSE_AUTHORITY`",
+      "step": "O1",
+      "cells": 5
+    },
+    {
+      "id": "OPS-PRE-03",
+      "operation": "Precondition 3：當期 Owner grant；原域 typed receipt 另帳。",
+      "pre": "grant ref",
+      "post": "`authority.json`",
+      "recovery": "以 ECP 當 grant → `ECP_NOT_GRANT`",
+      "step": "O1",
+      "cells": 5
+    },
+    {
+      "id": "OPS-PRE-04",
+      "operation": "Precondition 4：真 policy／epoch 或可回取 policy identity；UNKNOWN 先 reconcile。",
+      "pre": "policy 檔／設定",
+      "post": "`policy_ref` 或 `UNVERIFIED`",
+      "recovery": "造 epoch → `POLICY_EPOCH_FABRICATED`",
+      "step": "O1",
+      "cells": 5
+    },
+    {
+      "id": "OPS-PRE-05",
+      "operation": "Receiver ABI：描述 consumer 的 input／output／readback／scope echo；pre/post world raw 讀法。",
+      "pre": "ABI 文件",
+      "post": "`receiver_abi.json`",
+      "recovery": "只 hash 無內容 → `CONSUMER_UNVERIFIED`",
+      "step": "O1/O5",
+      "cells": 5
+    },
+    {
+      "id": "OPS-CON-01",
+      "operation": "ChatGPT：各自真格位／manifest／installer／consumer，不與 CODEX 互抵；保留原 ChatGPT 血緣。",
+      "pre": "真 host 掛載",
+      "post": "`NOT_OBSERVED`／各自 raw",
+      "recovery": "以 CODEX 抵 ChatGPT → `HOST_ABI_DRIFT`",
+      "step": "O1",
+      "cells": 5
+    },
+    {
+      "id": "OPS-CON-02",
+      "operation": "Codex：真 native/plug-in entry、principal、receipt；W1 entry 未建則 `BUILD_MINIMAL`。",
+      "pre": "CLI／entry help",
+      "post": "Selected/Invoked raw（建後）",
+      "recovery": "skill bytes 冒 Loaded → `HOST_PENDING`",
+      "step": "O1–O5",
+      "cells": 5
+    },
+    {
+      "id": "OPS-CON-03",
+      "operation": "Hermes：三 child Kanban／Delegation／Swarm 後置；不抵 CODEX。",
+      "pre": "Hermes 掛載",
+      "post": "`DEFERRED`＋三 child",
+      "recovery": "一格拉三格 → `REQUIRED_CHILD_MISSING`",
+      "step": "O1",
+      "cells": 5
+    },
+    {
+      "id": "OPS-OP-01",
+      "operation": "Host operation 1：僅真需要且受權才 install/activate；已可用不強裝；記 installer/activation raw。",
+      "pre": "Host policy／preimage",
+      "post": "installer ref／pre/post",
+      "recovery": "靜默安裝 → `UNAUTHORIZED_INSTALL`",
+      "step": "O2",
+      "cells": 5
+    },
+    {
+      "id": "OPS-OP-02",
+      "operation": "Host operation 2：register/load，記 manifest／version／LoadedSHA；不假 plugin loaded。",
+      "pre": "loader API",
+      "post": "registration＋loaded_sha256",
+      "recovery": "名稱相似認同 → `W1_PLUGIN_ALIAS`",
+      "step": "O2",
+      "cells": 5
+    },
+    {
+      "id": "OPS-OP-03",
+      "operation": "Host operation 3：bind subject/scope/identity/policy；binding 不創 Grant。",
+      "pre": "scope／policy",
+      "post": "binding record＋scope echo",
+      "recovery": "擴 scope → `SCOPE_DRIFT`",
+      "step": "O2",
+      "cells": 5
+    },
+    {
+      "id": "OPS-OP-04",
+      "operation": "Host operation 4：真 invocation argv／cwd／env／timeout／exit／stdout／stderr。",
+      "pre": "entry／inputs",
+      "post": "`invoke_raw.json`＋SHA",
+      "recovery": "錯 scope／timeout 盲重試 → `INVOCATION_UNVERIFIED`",
+      "step": "O3",
+      "cells": 5
+    },
+    {
+      "id": "OPS-OP-05",
+      "operation": "Host operation 5：actual served bytes、scope echo、served_at；語義錯不宣 served。",
+      "pre": "invoke 完成",
+      "post": "`served_raw`＋served_sha256",
+      "recovery": "以 exit 0 冒 served → `SERVED_UNVERIFIED`",
+      "step": "O4",
+      "cells": 5
+    },
+    {
+      "id": "OPS-OP-06",
+      "operation": "Host operation 6：獨立 consumer parse/use/readback；不同 consumer 與 maker 分立。",
+      "pre": "served raw",
+      "post": "`consumed.json`＋readback",
+      "recovery": "只 hash 不比內容 → `CONSUMER_UNVERIFIED`",
+      "step": "O5",
+      "cells": 5
+    },
+    {
+      "id": "OPS-POST-01",
+      "operation": "7-stage row per host：每 Host 七階段各自證據或 `REASONED_NA_NATIVE_ENTRY`；不跳階。",
+      "pre": "每階段 raw",
+      "post": "21 格 ledger",
+      "recovery": "一階抵另一階 → `HOST_ABI_DRIFT`",
+      "step": "O5",
+      "cells": 5
+    },
+    {
+      "id": "OPS-POST-02",
+      "operation": "Evidence class only：`OBSERVED_LOCAL`／`HOST_RAW`／`CONSUMER_ACTUAL` 等不互推。",
+      "pre": "證據分類",
+      "post": "class＋locator",
+      "recovery": "policy unit 冒 E2E → `EVIDENCE_LAUNDERING`",
+      "step": "O5",
+      "cells": 5
+    },
+    {
+      "id": "OPS-POST-03",
+      "operation": "Independent consumed：consumer 與 checker 不同責任；不以同一 raw 生成器自簽。",
+      "pre": "分立主體",
+      "post": "independent receipt",
+      "recovery": "作者自簽 → `FALSE_INDEPENDENT`",
+      "step": "O5",
+      "cells": 5
+    },
+    {
+      "id": "OPS-POST-04",
+      "operation": "Hermes 3 child rows：Kanban／Delegation／Swarm 各 observation／consumer／ExpectedRaw／NEG／owner。",
+      "pre": "Hermes 環境",
+      "post": "三列",
+      "recovery": "合併 → `REQUIRED_CHILD_MISSING`",
+      "step": "O5",
+      "cells": 5
+    },
+    {
+      "id": "OPS-POST-05",
+      "operation": "No install/service raw：未安裝／未服務就明示，不以本地 probe 代。",
+      "pre": "probe 結果",
+      "post": "`NOT_INSTALLED`／`NOT_OBSERVED`",
+      "recovery": "以容器 probe 冒 Host → `HOST_PENDING`",
+      "step": "O5",
+      "cells": 5
+    },
+    {
+      "id": "OPS-RB-01",
+      "operation": "Container probe：只證本機能力（Python／Git／CLI），不證服務。",
+      "pre": "版本命令",
+      "post": "`container_probe.txt`",
+      "recovery": "升格 Host → `HOST_PENDING`",
+      "step": "O1",
+      "cells": 5
+    },
+    {
+      "id": "OPS-RB-02",
+      "operation": "Host readback：真 host entry／served／consumer readback，不用作者 summary。",
+      "pre": "host raw",
+      "post": "readback json",
+      "recovery": "摘要冒 raw → `EVIDENCE_LAUNDERING`",
+      "step": "O4–O5",
+      "cells": 5
+    },
+    {
+      "id": "OPS-REC-01",
+      "operation": "Host recovery 1：install／activation 依原 Host uninstall／rollback；保 preimage。",
+      "pre": "installer ref／preimage",
+      "post": "post-restore readback",
+      "recovery": "`git revert` 代 → `RECOVERY_KIND_MISMATCH`",
+      "step": "O2/O6",
+      "cells": 5
+    },
+    {
+      "id": "OPS-REC-02",
+      "operation": "Host recovery 2：registration／binding 回復；無效果則記 `REASONED_NA`。",
+      "pre": "registration record",
+      "post": "unregister／unbind raw",
+      "recovery": "留孤兒 binding → `RECOVERY_INCOMPLETE`",
+      "step": "O6",
+      "cells": 5
+    },
+    {
+      "id": "OPS-REC-03",
+      "operation": "Host recovery 3：service／process／config／output 復原與讀回。",
+      "pre": "pre world",
+      "post": "pre/post world SHA",
+      "recovery": "刪 log 代 → `EVIDENCE_LOSS`",
+      "step": "O6",
+      "cells": 5
+    },
+    {
+      "id": "OPS-REC-04",
+      "operation": "Host recovery 4：UNKNOWN／partial 先 reconcile，再同 grant compensation；不盲重試。",
+      "pre": "狀態讀回",
+      "post": "reconcile 記錄",
+      "recovery": "盲重試 → `UNKNOWN_BLIND_RETRY`",
+      "step": "O6",
+      "cells": 5
+    },
+    {
+      "id": "OPS-STOP-01",
+      "operation": "Stop scope：只停受影 effect／Host／stage；其他合法工作繼續。",
+      "pre": "缺口定位",
+      "post": "stop ledger",
+      "recovery": "全域 HOLD → `OVERBLOCK`",
+      "step": "O6",
+      "cells": 5
+    },
+    {
+      "id": "OPS-RESUME-01",
+      "operation": "Typed resume predicate：同 subject/scope/host/policy 的真 receipt 或新 grant；不靠假 ACK。",
+      "pre": "resume 證據",
+      "post": "resume record",
+      "recovery": "`permit=true` 補位 → `FALSE_AUTHORITY`",
+      "step": "O6",
+      "cells": 5
+    }
+  ],
+  "writeset_targets": [
+    "O1",
+    "O1/O5",
+    "O1–O5",
+    "O2",
+    "O2/O6",
+    "O3",
+    "O4",
+    "O4–O5",
+    "O5",
+    "O6"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "FHS5.PLP.B0.CH@1",
+  "identity": {
+    "phase": "PH01",
+    "wave": "W1",
+    "batch": "B0",
+    "subject_id": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "profile": "GENERIC_CODEX_NATIVE_FIRST",
+    "revision": "r8-adopted-20261203",
+    "candidate": "B0-R8-20261203-01",
+    "candidate_sha256": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
+    "pack_manifest_sha256": "298ac492a9023d10ec64778ffe18a9ab0038b8ab4938cb3da3ece887f4939689",
+    "z1_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "z2_manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0"
+  },
+  "actual": {
+    "steps": {
+      "wp_a": true,
+      "q1": true,
+      "q2": true,
+      "q3": true,
+      "q4": true,
+      "q5": true,
+      "q6": true,
+      "q7": true,
+      "q8": true
+    },
+    "checker": "CHECK_PASS",
+    "checker_checks": 48,
+    "fresh_consumer": "b0-fresh-DESKTOP-57EO414-10872",
+    "fresh_consumer_used_fields": [
+      "inspect_package",
+      "explain_slice",
+      "render_agent_context",
+      "compare_context"
+    ],
+    "scope_echo": "W1-NF-01"
+  },
+  "qualification": {
+    "status": "SCOPED_B0_QUALIFIED",
+    "accepted": true,
+    "acceptance_kind": "delegated_conditional",
+    "not_claimed": [
+      "W1 full wave",
+      "PH01 completion",
+      "W2 protected effect",
+      "S5/ABI switch",
+      "W3/W4",
+      "Release",
+      "external independent acceptance",
+      "distinct OS principal"
+    ],
+    "caveats": [
+      "single natural-person Owner; roles are functionally separated processes, not distinct OS principals",
+      "external independent acceptance is NOT_CLAIMED",
+      "CODEX Host is observed locally for the B0 thin product, not for the original W1 plugin",
+      "policy_epoch is UNBOUND; no epoch was fabricated"
+    ]
+  },
+  "handoff": {
+    "next": "B1 contract and first admission",
+    "lastgood": "LASTGOOD.json",
+    "seal": "SEAL.json",
+    "readback": "RESTORE_READBACK.json"
+  },
+  "created_at": "2026-12-03T15:09:48+0800"
+}

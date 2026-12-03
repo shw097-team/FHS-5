@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.Host.Ledger@1",
+  "host_id": "CODEX-local",
+  "stages": {
+    "Selected": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "entry": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\impl\\r8b0\\cli.py",
+        "exists": true
+      }
+    },
+    "Loaded": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+      }
+    },
+    "Installed": {
+      "state": "REASONED_NA_NATIVE_ENTRY",
+      "evidence": {
+        "reason": "the product is invoked as a native Python module; no installer is required",
+        "not_a_pass": true
+      }
+    },
+    "Bound": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+        "policy_epoch": "UNBOUND",
+        "scope": "W1-NF-01"
+      }
+    },
+    "Invoked": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "argv": [
+          "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "-B",
+          "-m",
+          "r8b0.cli",
+          "inspect",
+          "--pack",
+          "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+          "--expect-manifest",
+          "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+          "--out",
+          "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q6\\inspect.json"
+        ],
+        "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\impl",
+        "exit": 0,
+        "stdout_sha256": "77c45d69bdb263be299fa67001b30d11cb83816544f33b2d43094a173d1574c2",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timeout_ms": 240000
+      }
+    },
+    "ActualServed": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "served_bytes_sha256": "fb8328a846a76bbf21a190a19a20b0179d3a0db958539b4f7b480bc53c6903c8",
+        "served_bytes": 8428,
+        "scope_echo": "W1-NF-01"
+      }
+    },
+    "Consumed": {
+      "state": "OBSERVED_LOCAL",
+      "evidence": {
+        "consumer_id": "q6-fresh-consumer",
+        "consumed_sha256": "1ec45c52cc01b50447183e44c22e251d0bfa82a9391524253c1c3a890baa5205",
+        "subject": "FHS-5_PLP/W1",
+        "scope": "W1-NF-01",
+        "action": "consume 6.3 Bridge 四 API 與 BodyResolver",
+        "readback_at": "2026-12-03T15:09:46+0800"
+      }
+    }
+  },
+  "stage_order": [
+    "Selected",
+    "Loaded",
+    "Installed",
+    "Bound",
+    "Invoked",
+    "ActualServed",
+    "Consumed"
+  ],
+  "rules": {
+    "skill_bytes_are_not_loaded": true,
+    "exit_zero_is_not_served": true,
+    "cross_host_substitution": "HOST_ABI_DRIFT"
+  },
+  "other_hosts": {
+    "GPT_CHAT": "NOT_OBSERVED",
+    "GPT_WORK": "NOT_OBSERVED",
+    "HERMES": "DEFERRED"
+  },
+  "claim_scope": "B0 thin product on CODEX-local only; original W1 plugin load not claimed"
+}

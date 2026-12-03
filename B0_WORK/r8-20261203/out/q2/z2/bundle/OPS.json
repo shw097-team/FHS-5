@@ -1,0 +1,71 @@
+{
+  "view": "OPS",
+  "work_id": "b0-r8-z2",
+  "profile": "G3-W2",
+  "count": 6,
+  "ids": [
+    "OPS-O01",
+    "OPS-O02",
+    "OPS-O03",
+    "OPS-O04",
+    "OPS-O05",
+    "OPS-O06"
+  ],
+  "rows": [
+    {
+      "id": "OPS-O01",
+      "operation": "Host/Receiver probe",
+      "pre": "current HostID／principal／epoch／policy／ACL／output root、receiver actual signature／scope、tool version、prior prestate",
+      "post": "current HostID／principal／epoch／policy／ACL／output root、receiver actual signature／scope、tool version、prior prestate",
+      "recovery": "真 host／entry／IO ABI；skill／help 不等 serviced；unknown stop affected",
+      "step": "",
+      "cells": 3
+    },
+    {
+      "id": "OPS-O02",
+      "operation": "Target/Preimage/Authority",
+      "pre": "exact WO／target-set／expected post＋live pre WorldRaw／existence／hash／ownership／allowed root＋exact grant／recovery",
+      "post": "exact WO／target-set／expected post＋live pre WorldRaw／existence／hash／ownership／allowed root＋exact grant／recovery",
+      "recovery": "wrong principal／epoch／scope／expired／revoked／no prestate 早拒；request≠grant",
+      "step": "",
+      "cells": 3
+    },
+    {
+      "id": "OPS-O03",
+      "operation": "Actual Receipt-Producing Work",
+      "pre": "actual fixed receiver（D04 repaired or verified existing）→normal authorized `receive`→real material／receipt；unique run output root",
+      "post": "actual fixed receiver（D04 repaired or verified existing）→normal authorized `receive`→real material／receipt；unique run output root",
+      "recovery": "`w2_binding_receipt.json`＋`w2_effect_material/`＋world pre/post 真 bytes；atomic temp→replace（scope 允許）；actual argv／cwd／exit／raw；O03 不先 compensate",
+      "step": "",
+      "cells": 3
+    },
+    {
+      "id": "OPS-O04",
+      "operation": "Compare WorldRaw/Semantic/Consumed",
+      "pre": "分立 reader 重算 post、真 receiver／consumer parsed／use／readback／field equivalence；same Host/Epoch",
+      "post": "分立 reader 重算 post、真 receiver／consumer parsed／use／readback／field equivalence；same Host/Epoch",
+      "recovery": "exit0/post 錯 FAIL；exit anomaly with correct state separately；UNKNOWN 不盲 retry；先觀測 post 再還原",
+      "step": "",
+      "cells": 3
+    },
+    {
+      "id": "OPS-O05",
+      "operation": "Restore/Compensate",
+      "pre": "authorized host-specific restore／delete-created-only；核 preimage／post ownership／hash；actual argv／exit／raw→pre readback",
+      "post": "authorized host-specific restore／delete-created-only；核 preimage／post ownership／hash；actual argv／exit／raw→pre readback",
+      "recovery": "restore original bytes／absence／ownership；outside unchanged；GIT_REVERT／RESET reject；未知 target 不刪",
+      "step": "",
+      "cells": 3
+    },
+    {
+      "id": "OPS-O06",
+      "operation": "UNKNOWN/Reconcile/OFF/Clean receive",
+      "pre": "真 worker containment／termination、4 observed scenarios、world classification；OFF true positive controls／fresh relocated receive",
+      "post": "真 worker containment／termination、4 observed scenarios、world classification；OFF true positive controls／fresh relocated receive",
+      "recovery": "TO_BEFORE only safe new attempt；TO_AFTER reconcile／compensate；MIXED/UNKNOWN stop；單 PID kill／log 刪／mock 不冒真",
+      "step": "",
+      "cells": 3
+    }
+  ],
+  "writeset_targets": []
+}

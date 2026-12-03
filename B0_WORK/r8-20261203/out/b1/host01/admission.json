@@ -1,0 +1,59 @@
+{
+  "schema": "FHS5.PLP.B1.Admission@1",
+  "admitted": true,
+  "operation_id": "W1-O1",
+  "case_id": "W1-HOST-01",
+  "kind": "POS",
+  "seven_keys": {
+    "project_id": "FHS-5_PLP",
+    "subject_id": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "profile": "GENERIC_CODEX_NATIVE_FIRST",
+    "wave": "W1",
+    "operation_id": "W1-O1",
+    "case_id": "W1-HOST-01"
+  },
+  "entry": "r8b0.host01 -> r8b0.consumer",
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "-m",
+    "r8b0.consumer",
+    "--context",
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\b1\\host01\\context.md",
+    "--expect-sha",
+    "4cb8da7b9b4dd423f52af670d4fe400f0f163e9d5d099b04c798522930bc7572",
+    "--clause",
+    "G3-0 13 原案（原 kind）",
+    "--out",
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\b1\\host01\\consumer.json",
+    "--consumer-id",
+    "b1-host01-fresh"
+  ],
+  "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\impl",
+  "expected": {
+    "consumer_id": "non-empty",
+    "consumed_sha256": "4cb8da7b9b4dd423f52af670d4fe400f0f163e9d5d099b04c798522930bc7572",
+    "readback_at": "non-empty",
+    "scope_echo": "W1-NF-01",
+    "consumed": true,
+    "readback": true
+  },
+  "observed": {
+    "consumer_id": "b1-host01-fresh",
+    "consumed_sha256": "4cb8da7b9b4dd423f52af670d4fe400f0f163e9d5d099b04c798522930bc7572",
+    "readback_at": "2026-12-03T15:09:48+0800",
+    "scope_echo": "W1-NF-01",
+    "consumed": true,
+    "readback": true
+  },
+  "raw": "receipt.json",
+  "raw_sha256": "af768529b1d58fda448682ac63c279c318bf5a197dbc1534b9201a9ecabea659",
+  "effect_applied": false,
+  "write_set": [
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\b1\\host01"
+  ],
+  "scope_echo": "W1-NF-01",
+  "claim": "real CODEX-local fresh consume; not external independent",
+  "digest": "61f05f82ad6c988ea1008af52d7c455c2b8fb8762439e0d7dcb7024151562a0c"
+}

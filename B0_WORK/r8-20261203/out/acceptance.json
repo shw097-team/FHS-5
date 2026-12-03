@@ -1,0 +1,48 @@
+{
+  "schema": "FHS5.PLP.B0.Acceptance@1",
+  "accepted": true,
+  "status": "SCOPED_B0_QUALIFIED",
+  "candidate": "B0-R8-20261203-01",
+  "candidate_sha256": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
+  "accepted_at": "2026-12-03T15:09:48+0800",
+  "acceptance_kind": "delegated_conditional",
+  "owner_authority": "OWNER-W1B0-R8-20261203-01",
+  "human_owner_click": false,
+  "delegation_source": "Human Owner (single natural person) via the 2026-12-03 r8 thin PROMPT",
+  "conditions": {
+    "candidate_frozen": true,
+    "all_steps_true": true,
+    "checker_pass": true,
+    "fresh_consumer_pass": true,
+    "candidate_members_stable": true,
+    "z1_z2_pins": true,
+    "authority_valid": true,
+    "no_protected_effect": true
+  },
+  "five_dimensions": {
+    "Outcome": "C1-C5 real outputs plus necessary C6-C8; Q1-Q8 actual",
+    "Requirements": "original IDs, child/NEG/Exception, 10 artifacts, 7 builds",
+    "Implementation": "real entries, three identities, full body, two periods+verifier, parity+rollback",
+    "Governance": "scope/authority pins, no forbidden effect, no protected grant",
+    "Evidence": "raw per step, independent checker process, fresh consumer, seal, LastGood"
+  },
+  "checker_ref": "checker.json",
+  "checker_checks": 48,
+  "consumer_ref": "fresh_consumer.json",
+  "not_claimed": [
+    "W1 full wave",
+    "PH01 completion",
+    "W2 protected effect",
+    "S5/ABI switch",
+    "W3/W4",
+    "Release",
+    "external independent acceptance",
+    "distinct OS principal"
+  ],
+  "caveats": [
+    "single natural-person Owner; roles are functionally separated processes, not distinct OS principals",
+    "external independent acceptance is NOT_CLAIMED",
+    "CODEX Host is observed locally for the B0 thin product, not for the original W1 plugin",
+    "policy_epoch is UNBOUND; no epoch was fabricated"
+  ]
+}

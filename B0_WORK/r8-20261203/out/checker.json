@@ -1,0 +1,255 @@
+{
+  "schema": "FHS5.PLP.B0.Checker@1",
+  "checker_role": "separate process; independent assertion code",
+  "principal_independence": false,
+  "candidate_id": "B0-R8-20261203-01",
+  "candidate_sha256": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
+  "candidate_recomputed": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
+  "expected_sha256": "3b90ba7c9589dd25547a71d56387020c3ec3159596ba765cd85fa41109fd2129",
+  "checks": [
+    {
+      "name": "candidate_status",
+      "ok": true,
+      "detail": "CANDIDATE_FROZEN"
+    },
+    {
+      "name": "candidate_not_accepted",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "z1_pin",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "z2_pin",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "z1_actual",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "z2_actual",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "member_hashes",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "wp_a_ok",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "wp_a_z1_counts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "wp_a_z2_counts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "wp_a_w_codes",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q1_items",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q1_checks",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q1_readback",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q1_negatives",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q2_z1_counts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q2_z2_counts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q2_review_checks",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q2_views",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q2_trace",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q2_no_write",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q2_negative_finding",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q3_clause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q3_identities",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q3_consumer",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q3_no_write",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q4_nine",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q4_decision",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q4_park",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q4_non_grant",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q5_rows",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q5_projection",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q5_projection_wrong",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q5_lastgood",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q6_stages",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q6_z1_consumer",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q6_z2_consumer",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q6_cross_host",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q6_no_write",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q7_off",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q7_parity",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q7_forbidden",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q7_policy_epoch",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q7_positive_control",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q8_fresh",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q8_w2_seams",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q8_w2_effect",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "q8_cases",
+      "ok": true,
+      "detail": null
+    }
+  ],
+  "check_count": 48,
+  "failed": [],
+  "ok": true,
+  "verdict": "CHECK_PASS"
+}

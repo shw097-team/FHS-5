@@ -1,0 +1,67 @@
+{
+  "schema": "FHS5.PLP.B1.Host01Receipt@1",
+  "operation_id": "W1-O1",
+  "case_id": "W1-HOST-01",
+  "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "seven_keys": {
+    "project_id": "FHS-5_PLP",
+    "subject_id": "FHS-5_PLP/W1",
+    "scope": "W1-NF-01",
+    "profile": "GENERIC_CODEX_NATIVE_FIRST",
+    "wave": "W1",
+    "operation_id": "W1-O1",
+    "case_id": "W1-HOST-01"
+  },
+  "entry": "r8b0.host01 -> r8b0.consumer",
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "-m",
+    "r8b0.consumer",
+    "--context",
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\b1\\host01\\context.md",
+    "--expect-sha",
+    "4cb8da7b9b4dd423f52af670d4fe400f0f163e9d5d099b04c798522930bc7572",
+    "--clause",
+    "G3-0 13 原案（原 kind）",
+    "--out",
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\b1\\host01\\consumer.json",
+    "--consumer-id",
+    "b1-host01-fresh"
+  ],
+  "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\impl",
+  "host": "DESKTOP-57EO414",
+  "timestamp": "2026-12-03T15:09:48+0800",
+  "preflight": {
+    "z1_manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+    "fixture": "assets/fixtures/W1-HOST-01.json",
+    "fixture_sha256": "168aa72567745ebce907c951076323fd2db527e35502ec1ed912f309632a3fda",
+    "oracle": "assets/oracles/W1-HOST-01.json",
+    "oracle_sha256": "c92846be150cfcfbd9400e5bf23d50ad73b1ca897d10e921ad3120e387573e68",
+    "scope": "W1-NF-01",
+    "profile": "GENERIC_CODEX_NATIVE_FIRST"
+  },
+  "expected": {
+    "consumer_id": "non-empty",
+    "consumed_sha256": "4cb8da7b9b4dd423f52af670d4fe400f0f163e9d5d099b04c798522930bc7572",
+    "readback_at": "non-empty",
+    "scope_echo": "W1-NF-01",
+    "consumed": true,
+    "readback": true
+  },
+  "observed": {
+    "consumer_id": "b1-host01-fresh",
+    "consumed_sha256": "4cb8da7b9b4dd423f52af670d4fe400f0f163e9d5d099b04c798522930bc7572",
+    "readback_at": "2026-12-03T15:09:48+0800",
+    "scope_echo": "W1-NF-01",
+    "consumed": true,
+    "readback": true
+  },
+  "raw": "consumer.json",
+  "raw_sha256": "96863e386f20c61af779aa30891d1bb9150ee33f8a22c678696af66d21461683",
+  "effect_applied": false,
+  "write_set": [
+    "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\b1\\host01"
+  ],
+  "ok": true
+}

@@ -1,0 +1,6 @@
+{
+  "schema": "FHS5.PLP.B0.Rollback@1",
+  "method": "delete only the new B0 work root; sources are read-only",
+  "source_mutation": false,
+  "lastgood": "historical W0/W1/G3 LastGood untouched"
+}

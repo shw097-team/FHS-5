@@ -1,0 +1,26 @@
+{
+  "missing_child": {
+    "exit": 2,
+    "stdout": "{\r\n  \"result\": \"REJECT\",\r\n  \"token\": \"PACK_INCOMPLETE_LOCAL\",\r\n  \"detail\": \"03_W1_TQAEP.md\"\r\n}\r\n",
+    "stderr": ""
+  },
+  "wrong_digest": {
+    "token": "SOURCE_DIGEST_MISMATCH",
+    "review_exit": 0,
+    "findings": 1,
+    "finding_classes": [
+      "bytes_wrong"
+    ],
+    "g3_ok": false,
+    "g3_errors": [
+      "BYTES:00_W1_PI_PD.md",
+      "SHA256:00_W1_PI_PD.md",
+      "LINES:00_W1_PI_PD.md",
+      "SEAL_MISSING"
+    ]
+  },
+  "false_authority": {
+    "token": "IDENTITY_MISMATCH",
+    "detail": "IDENTITY_MISMATCH: scope"
+  }
+}

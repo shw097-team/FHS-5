@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.Consumer.Receipt@1",
+  "consumer_id": "q3-fresh-consumer",
+  "pid": 10932,
+  "host": "DESKTOP-57EO414",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "context_path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q3\\context_api_01.md",
+  "context_sha256": "1ec45c52cc01b50447183e44c22e251d0bfa82a9391524253c1c3a890baa5205",
+  "clause_id": "6.3 Bridge 四 API 與 BodyResolver",
+  "clause_sha256": "dabb496437f49f8300cc626c584d2c5741fbb6e97f1644ff331698cad9d3beb0",
+  "clause_bytes": 1991,
+  "used_fields": [
+    "context_sha256",
+    "clause_id",
+    "clause_text"
+  ],
+  "required_tokens": [
+    "inspect_package",
+    "explain_slice",
+    "render_agent_context"
+  ],
+  "missing_tokens": [],
+  "decision": "GO",
+  "consumed": true,
+  "readback": true,
+  "readback_at": "2026-12-03T15:09:45+0800"
+}

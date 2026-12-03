@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "mode": "scope",
+  "token": "SCOPE_MISMATCH",
+  "detail": "W1 not in from_stage 'W0 / B0-NF'",
+  "consumed": false,
+  "effect_applied": false
+}

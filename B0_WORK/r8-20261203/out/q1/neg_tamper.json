@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "mode": "tamper",
+  "token": "RECEIPT_SHA_MISMATCH",
+  "detail": "4cbdca0a91abc7c9486fed313290e4a29be0d4bb1373a3b7d645a47d51010c99",
+  "consumed": false,
+  "effect_applied": false
+}

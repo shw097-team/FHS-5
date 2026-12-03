@@ -1,0 +1,407 @@
+{
+  "view": "DEV",
+  "work_id": "b0-r8-z1",
+  "profile": "G3-W1",
+  "count": 38,
+  "ids": [
+    "DEV-APP-01",
+    "DEV-EFF-01",
+    "DEV-PRE-01",
+    "DEV-PRE-02",
+    "DEV-PRE-03",
+    "DEV-PRE-04",
+    "DEV-PRE-05",
+    "DEV-WS-01",
+    "DEV-WS-02",
+    "DEV-WS-03",
+    "DEV-WS-04",
+    "DEV-PROH-01",
+    "DEV-PROH-02",
+    "DEV-PROH-03",
+    "DEV-PROH-04",
+    "DEV-OP-01",
+    "DEV-OP-02",
+    "DEV-OP-03",
+    "DEV-OP-04",
+    "DEV-OP-05",
+    "DEV-OP-06",
+    "DEV-ADP-01",
+    "DEV-ADP-02",
+    "DEV-ADP-03",
+    "DEV-ADP-04",
+    "DEV-POST-01",
+    "DEV-POST-02",
+    "DEV-POST-03",
+    "DEV-POST-04",
+    "DEV-POST-05",
+    "DEV-RB-01",
+    "DEV-RB-02",
+    "DEV-RB-03",
+    "DEV-RB-04",
+    "DEV-IDEM-01",
+    "DEV-IDEM-02",
+    "DEV-IDEM-03",
+    "DEV-PERM-01"
+  ],
+  "rows": [
+    {
+      "id": "DEV-APP-01",
+      "operation": "Applicability：分 author／pack／product 三域，判本操作是否 W1 產品 DEV。寫 `applicability` 入 D1 ledger：domain、effect、owner、scope。",
+      "pre": "真 root／scope／effect class",
+      "post": "ledger 條目＋hash；與 05 authority 對讀",
+      "recovery": "把 pack DRAFT 當 product DEV → `ECP_NOT_GRANT`",
+      "step": "D1",
+      "cells": 5
+    },
+    {
+      "id": "DEV-EFF-01",
+      "operation": "Effect tokens：以 `READ/DRAFT/DEV/OPS/USER/RELEASE` 明示；未知 token 不由路徑或檔名推定。ledger 記 token 來源。",
+      "pre": "manifest authority／owner grant",
+      "post": "token＋來源 locator；未知 → 0 寫入",
+      "recovery": "未知 effect 默認 READ → `EFFECT_UNBOUND`",
+      "step": "D1",
+      "cells": 5
+    },
+    {
+      "id": "DEV-PRE-01",
+      "operation": "Precondition 1：live `root`、`HEAD`、`branch`、`dirty`、`untracked`、allowed roots、ACL、scope。以 `git rev-parse --show-toplevel/HEAD`、`status --porcelain=v2`、`branch --show-current`、ACL probe 取真值。",
+      "pre": "repo 可讀、git 可執行",
+      "post": "`repo_probe.json`（root/head/branch/dirty/untracked/acl）",
+      "recovery": "缺任一 → `REPO_BINDING_UNBOUND`；錯 HEAD 停",
+      "step": "D1",
+      "cells": 5
+    },
+    {
+      "id": "DEV-PRE-02",
+      "operation": "Precondition 2：每個 target 的 preimage raw bytes／SHA-256，或明確 `ABSENT`。新檔不得以空檔冒充 preimage。",
+      "pre": "逐檔 `Get-Item`／`Get-FileHash` 或 Python",
+      "post": "`preimage[]`（path/bytes/sha256/absent）",
+      "recovery": "synthetic preimage → `PREIMAGE_UNBOUND`",
+      "step": "D1",
+      "cells": 5
+    },
+    {
+      "id": "DEV-PRE-03",
+      "operation": "Precondition 3：真 operation class 與 effect class；非 W1 產品 effect 不執行。ledger 記 op id→effect。",
+      "pre": "effect registry／manifest",
+      "post": "op/effect join",
+      "recovery": "由檔名推定 → `EFFECT_UNBOUND`",
+      "step": "D1",
+      "cells": 5
+    },
+    {
+      "id": "DEV-PRE-04",
+      "operation": "Precondition 4：Owner scoped grant（subject/scope/roots/writes/effect/expiry/revoke）＋真 OS/Repo ACL；不以 `permit=true` 代替。",
+      "pre": "本輪 Owner 裁決＋真 ACL",
+      "post": "`authority.json`：grant ref、acl、principal",
+      "recovery": "無真權仍寫 → `FALSE_AUTHORITY`",
+      "step": "D1",
+      "cells": 5
+    },
+    {
+      "id": "DEV-PRE-05",
+      "operation": "Local toolchain／output root：Python 3.11、Git、CODEX entry、隔離 output root；不得寫全域。",
+      "pre": "版本探測；root 存在",
+      "post": "`toolchain.json`＋output root",
+      "recovery": "寫全域／來源根 → `OUTPUT_ROOT_INVALID`",
+      "step": "D1",
+      "cells": 5
+    },
+    {
+      "id": "DEV-WS-01",
+      "operation": "WriteSet 1：Guide renderer（`guide_nf.py`）與其 render/negative tests；只產 thin text／advice，不發 Grant。",
+      "pre": "D2 完成；preimage",
+      "post": "檔 diff＋`render_thin` POS/NEG raw",
+      "recovery": "擴 scope／寫原 Guide → `WRITESET_VIOLATION`",
+      "step": "D3",
+      "cells": 5
+    },
+    {
+      "id": "DEV-WS-02",
+      "operation": "WriteSet 2：Bridge native reader／legacy projection（`bridge_nf.py`、`nf_reader.py`）；六檔直讀、舊投影另檔。",
+      "pre": "05/schema/六檔真 bytes",
+      "post": "`inspect_package` 回 5+1＋source refs",
+      "recovery": "改原 reference parser → `WRITESET_VIOLATION`",
+      "step": "D2",
+      "cells": 5
+    },
+    {
+      "id": "DEV-WS-03",
+      "operation": "WriteSet 3：BodyResolver（`body_resolver.py`）；canonicalize／strict parse／span／size／link 防護。",
+      "pre": "root／limits／fixture",
+      "post": "resolver POS＋path/UTF8/dup/oversize NEG raw",
+      "recovery": "繞 containment → `PATH_OUTSIDE_ROOT`",
+      "step": "D3",
+      "cells": 5
+    },
+    {
+      "id": "DEV-WS-04",
+      "operation": "WriteSet 4：Host facade／consumer adapter（`host_facade.py`、`w1_consumer.py`）；只輸出實際 invoked/served/consumed，不偷裝 Host。",
+      "pre": "P03 entry；真 host probe",
+      "post": "consumer action/readback＋stage ledger",
+      "recovery": "以 facade 冒 install/serve → `HOST_PENDING`",
+      "step": "D4",
+      "cells": 5
+    },
+    {
+      "id": "DEV-PROH-01",
+      "operation": "Prohibition 1：不改 W0/LastGood/M/B/WM/W1M/舊 primary；只讀。",
+      "pre": "來源 hash 基線",
+      "post": "outside diff＝0",
+      "recovery": "任一原件變更 → `SOURCE_MUTATION`",
+      "step": "D1–D7",
+      "cells": 5
+    },
+    {
+      "id": "DEV-PROH-02",
+      "operation": "Prohibition 2：不改 frozen Case/Oracle/Registry；需要新預期時建新版本＋新 hash。",
+      "pre": "13×2 asset hash",
+      "post": "新 oracle 獨立版本；舊 hash 不變",
+      "recovery": "改 oracle 求綠 → `ORACLE_DRIFT`",
+      "step": "D5",
+      "cells": 5
+    },
+    {
+      "id": "DEV-PROH-03",
+      "operation": "Prohibition 3：不讀密鑰／未授權外部資料；不跨根、不 link 逸出。",
+      "pre": "secret scan pattern；root containment",
+      "post": "無 secret、no outside read/write",
+      "recovery": "讀 secret／越根 → `SECRET_OR_ESCAPE`",
+      "step": "D1–D7",
+      "cells": 5
+    },
+    {
+      "id": "DEV-PROH-04",
+      "operation": "Prohibition 4：不以 `git revert`／`reset --hard`／`clean -fd` 代替 OPS 恢復；產品 DEV 復原用 preimage／reverse patch。",
+      "pre": "preimage＋staging",
+      "post": "reverse patch／readback",
+      "recovery": "用 revert 代 restore → `RECOVERY_KIND_MISMATCH`",
+      "step": "D6",
+      "cells": 5
+    },
+    {
+      "id": "DEV-OP-01",
+      "operation": "Operation 1：live RepoContext 探查（同 PRE-01）並固定 `repo_ctx_ref`；非 Git 則 `NON_GIT_FILE_CONTEXT`＋snapshot。",
+      "pre": "root 可讀",
+      "post": "`repo_ctx_ref`（含 non-git 判定）",
+      "recovery": "假 HEAD／假 git → `REPO_BINDING_UNBOUND`",
+      "step": "D1",
+      "cells": 5
+    },
+    {
+      "id": "DEV-OP-02",
+      "operation": "Operation 2：逐 target preimage／ABSENT；D6 repair 前重查。",
+      "pre": "逐檔工具",
+      "post": "preimage hash 表",
+      "recovery": "preimage 漂移 → `PREIMAGE_DRIFT`",
+      "step": "D1/D6",
+      "cells": 5
+    },
+    {
+      "id": "DEV-OP-03",
+      "operation": "Operation 3：只寫 exact WriteSet；post 以 diff／tree check 證 outside 不變。",
+      "pre": "WriteSet 清單",
+      "post": "`git diff --name-only` 或檔案樹 diff；outside＝0",
+      "recovery": "全 repo glob／越檔 → `WRITESET_VIOLATION`",
+      "step": "D2–D6",
+      "cells": 5
+    },
+    {
+      "id": "DEV-OP-04",
+      "operation": "Operation 4：真 callable 的 POS/NEG，不只 policy：四 API 對六檔 fixture、Guide 對兩模式、九鍵對兩期、BodyResolver 對邊界。",
+      "pre": "entry 可執行；fixture 凍結",
+      "post": "每 API POS＋NEG raw／exit",
+      "recovery": "只跑 rule／policy → `CALLABLE_UNVERIFIED`",
+      "step": "D3–D5",
+      "cells": 5
+    },
+    {
+      "id": "DEV-OP-05",
+      "operation": "Operation 5：postimage SHA、diff、test raw、exit；raw 唯一 run_id，不覆寫正負例。",
+      "pre": "操作完成",
+      "post": "`post/`＋`raw/` 檔＋SHA",
+      "recovery": "無 raw 宣 PASS → `OBSERVATION_RAW_MISSING`",
+      "step": "D2–D6",
+      "cells": 5
+    },
+    {
+      "id": "DEV-OP-06",
+      "operation": "Operation 6：真 receiver 同 scope 讀回實際 output；不只比 hash。",
+      "pre": "receiver 可達",
+      "post": "`readback.json`（consumer/scope/bytes/sha）",
+      "recovery": "只 hash 不比內容 → `CONSUMER_UNVERIFIED`",
+      "step": "D4/D7",
+      "cells": 5
+    },
+    {
+      "id": "DEV-ADP-01",
+      "operation": "Adapter 1：Guide 只建議／薄 prompt，`permission_state=NONE_GRANTED`；advice 不得升 WorkOrder。",
+      "pre": "原 Guide 契約",
+      "post": "thin prompt＋advice fixture",
+      "recovery": "advice 發 Grant → `FALSE_AUTHORITY`",
+      "step": "D3",
+      "cells": 5
+    },
+    {
+      "id": "DEV-ADP-02",
+      "operation": "Adapter 2：Bridge 唯讀；context constraint 不等 Grant；不寫原 canonical。",
+      "pre": "授權 root 唯讀",
+      "post": "response fixture＋no-write raw",
+      "recovery": "寫原 canonical → `WRITESET_VIOLATION`",
+      "step": "D3",
+      "cells": 5
+    },
+    {
+      "id": "DEV-ADP-03",
+      "operation": "Adapter 3：BodyResolver 完整 path／strict parse／span／line SHA；unknown 保真或拒。",
+      "pre": "limits＋fixture",
+      "post": "6 類 NEG raw",
+      "recovery": "丟 unknown → `ABI_LOSSY_CROSSWALK`",
+      "step": "D3",
+      "cells": 5
+    },
+    {
+      "id": "DEV-ADP-04",
+      "operation": "Adapter 4：Host facade 依真 invoked/served/consumed 分帳；不把 Skill bytes 或 exit 0 升格。",
+      "pre": "host probe",
+      "post": "stage ledger",
+      "recovery": "升格 → `HOST_PENDING`",
+      "step": "D4",
+      "cells": 5
+    },
+    {
+      "id": "DEV-POST-01",
+      "operation": "Postcondition 1：六檔＋manifest 五 digest；15 舊血緣另帳、不混 canonical。",
+      "pre": "五 MD 真 bytes",
+      "post": "05 pack_files 5/5；外置 seal",
+      "recovery": "05 自嵌／雙 canonical → `MANIFEST_CYCLE`",
+      "step": "D7",
+      "cells": 5
+    },
+    {
+      "id": "DEV-POST-02",
+      "operation": "Postcondition 2：每 Case fixture/oracle SHA 與 03/05 join 一致；舊 oracle 不改。",
+      "pre": "26 assets",
+      "post": "join 表全 match",
+      "recovery": "改舊 oracle → `ORACLE_DRIFT`",
+      "step": "D5/D7",
+      "cells": 5
+    },
+    {
+      "id": "DEV-POST-03",
+      "operation": "Postcondition 3：六身份在 00–04、05、asset scope 一致；第六鍵讀時合成。",
+      "pre": "05 raw bytes",
+      "post": "`identity_check.json`",
+      "recovery": "任一鍵漂移 → `IDENTITY_MISMATCH`",
+      "step": "D7",
+      "cells": 5
+    },
+    {
+      "id": "DEV-POST-04",
+      "operation": "Postcondition 4：planned claims 不冒 actual；每 claim 有 evidence class。",
+      "pre": "claim ledger",
+      "post": "`claims.json`（false/NOT_RUN）",
+      "recovery": "未跑填 PASS → `AS_BUILT_OVERCLAIM`",
+      "step": "D7",
+      "cells": 5
+    },
+    {
+      "id": "DEV-POST-05",
+      "operation": "Postcondition 5：來源／未授權目標不變、diff 可回取；交付根外無寫。",
+      "pre": "outside canary",
+      "post": "canary unchanged＋diff",
+      "recovery": "來源變更 → `SOURCE_MUTATION`",
+      "step": "D7",
+      "cells": 5
+    },
+    {
+      "id": "DEV-RB-01",
+      "operation": "Readback 1：新六檔 guard/結構 readback；舊 guard 只對 legacy schema，不判新包 PASS。",
+      "pre": "新 validator",
+      "post": "`nf_pack_guard verify` 真 exit/raw",
+      "recovery": "用舊 guard 判新包 → `GUARD_DOMAIN_MIX`",
+      "step": "D7",
+      "cells": 5
+    },
+    {
+      "id": "DEV-RB-02",
+      "operation": "Readback 2：Case/raw/source 真 join，非摘要；每 raw 有 run_id。",
+      "pre": "raw 已產生",
+      "post": "join 表＋raw locator",
+      "recovery": "摘要冒 raw → `EVIDENCE_LAUNDERING`",
+      "step": "D5–D7",
+      "cells": 5
+    },
+    {
+      "id": "DEV-RB-03",
+      "operation": "Readback 3：真 SHA／fixture／oracle replay；比 expected語義，不只 exit 0。",
+      "pre": "凍結 pins",
+      "post": "replay raw＋verdict",
+      "recovery": "只 exit 0 → `SEMANTIC_MISMATCH`",
+      "step": "D5",
+      "cells": 5
+    },
+    {
+      "id": "DEV-RB-04",
+      "operation": "Readback 4：真產品 POS/NEG raw、獨立核驗（不同 session/worktree），不只 rule。",
+      "pre": "Checker 分立",
+      "post": "independent raw＋finding",
+      "recovery": "Maker 自簽 Independent → `FALSE_INDEPENDENT`",
+      "step": "D6/D7",
+      "cells": 5
+    },
+    {
+      "id": "DEV-IDEM-01",
+      "operation": "Idempotency 1：同 identity/revision/operation key 已成效 → no-op，不重寫。",
+      "pre": "op key",
+      "post": "`noop` readback",
+      "recovery": "重複寫入 → `IDEMPOTENCY_VIOLATION`",
+      "step": "D2–D6",
+      "cells": 5
+    },
+    {
+      "id": "DEV-IDEM-02",
+      "operation": "Idempotency 2：暫時 I/O 只能重試 1 次；`UNKNOWN` 先 reconcile，不盲重試。",
+      "pre": "raw 狀態",
+      "post": "retry 記錄＋ reconcile",
+      "recovery": "盲重試 → `UNKNOWN_BLIND_RETRY`",
+      "step": "D6",
+      "cells": 5
+    },
+    {
+      "id": "DEV-IDEM-03",
+      "operation": "Idempotency 3：LastGood／同卷 staging／reverse patch／diff；保原 raw。",
+      "pre": "LastGood 已存",
+      "post": "restore readback",
+      "recovery": "刪證據／destructive reset → `RECOVERY_KIND_MISMATCH`",
+      "step": "D6",
+      "cells": 5
+    },
+    {
+      "id": "DEV-PERM-01",
+      "operation": "No DEV grant：本 ECP 不授權任何寫入；無有效 grant／ACL 只做 READ/DRAFT。",
+      "pre": "authority 檢查",
+      "post": "0 產品寫入",
+      "recovery": "以 ECP 當 Grant → `ECP_NOT_GRANT`",
+      "step": "D1",
+      "cells": 5
+    }
+  ],
+  "writeset_targets": [
+    "D1",
+    "D1/D6",
+    "D1–D7",
+    "D2",
+    "D2–D6",
+    "D3",
+    "D3–D5",
+    "D4",
+    "D4/D7",
+    "D5",
+    "D5/D7",
+    "D5–D7",
+    "D6",
+    "D6/D7",
+    "D7"
+  ]
+}

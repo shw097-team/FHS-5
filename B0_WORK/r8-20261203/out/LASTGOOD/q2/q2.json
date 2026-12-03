@@ -1,0 +1,221 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.B0.Q2@1",
+  "packs": {
+    "z1": {
+      "ok": true,
+      "manifest_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "counts": {
+        "cases": 13,
+        "dev": 38,
+        "ops": 29
+      },
+      "view_names": [
+        "DEV",
+        "OPS",
+        "PD",
+        "PI",
+        "TQAEP"
+      ],
+      "contract_keys": [
+        "DEV",
+        "OPS",
+        "PD",
+        "PI",
+        "TQAEP"
+      ],
+      "review": {
+        "checks": 256,
+        "finding_count": 0,
+        "first_fail": null,
+        "wrote_bytes": 0
+      },
+      "trace": {
+        "node_count": 96,
+        "edge_count": 206,
+        "dangling": [],
+        "bidirectional": true
+      },
+      "no_write": {
+        "before": {
+          "00_W1_PI_PD.md": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d",
+          "01_W1_DEV_ECP.md": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a",
+          "02_W1_OPS_ECP.md": "7bb35da7276de8e552fd8f7a315cd704495b77eb1401f8ddde65452658255ecd",
+          "03_W1_TQAEP.md": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+          "04_W1_START_THIN_PROMPT.md": "93c17ddf1ee8a8131ecebcfcac40e51fb4c5753732ed065e1adba94ee05ba7ad"
+        },
+        "after": {
+          "00_W1_PI_PD.md": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d",
+          "01_W1_DEV_ECP.md": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a",
+          "02_W1_OPS_ECP.md": "7bb35da7276de8e552fd8f7a315cd704495b77eb1401f8ddde65452658255ecd",
+          "03_W1_TQAEP.md": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+          "04_W1_START_THIN_PROMPT.md": "93c17ddf1ee8a8131ecebcfcac40e51fb4c5753732ed065e1adba94ee05ba7ad"
+        },
+        "unchanged": true
+      },
+      "invocations": {
+        "contracts": {
+          "argv": [
+            "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "-B",
+            "tpm_contracts_nf.py",
+            "contracts",
+            "--pack",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+            "--work-id",
+            "b0-r8-z1",
+            "--out",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q2\\z1\\contracts.json"
+          ],
+          "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl",
+          "exit": 0,
+          "stdout": "",
+          "stderr": "",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "review": {
+          "argv": [
+            "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "-B",
+            "tpm_contracts_nf.py",
+            "review",
+            "--pack",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W1_NATIVE_FIRST",
+            "--out",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q2\\z1\\review.json"
+          ],
+          "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl",
+          "exit": 0,
+          "stdout": "",
+          "stderr": "",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "z2": {
+      "ok": true,
+      "manifest_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+      "counts": {
+        "cases": 12,
+        "dev": 7,
+        "ops": 6
+      },
+      "view_names": [
+        "DEV",
+        "OPS",
+        "PD",
+        "PI",
+        "TQAEP"
+      ],
+      "contract_keys": [
+        "DEV",
+        "OPS",
+        "PD",
+        "PI",
+        "TQAEP"
+      ],
+      "review": {
+        "checks": 384,
+        "finding_count": 0,
+        "first_fail": null,
+        "wrote_bytes": 0
+      },
+      "trace": {
+        "node_count": 48,
+        "edge_count": 94,
+        "dangling": [],
+        "bidirectional": true
+      },
+      "no_write": {
+        "before": {
+          "00_W2_PI_PD.md": "a8e0eaea311a2b6d9723b6ee68e6533d11f59b274563c2313cf04a3f01a75902",
+          "01_W2_DEV_ECP.md": "90f6cfc2b20046d1a793112b2f0f8c8d2e5e6eb5f6f013434b5b4e0d6e2641a7",
+          "02_W2_OPS_ECP.md": "f4e5424c6d40e8af832df44d9e5190fefe5ec2a7fc73ba904c59b026f8e2c745",
+          "03_W2_TQAEP.md": "f45475d0069d076142310a637c5cba792e489e26300f924c0e63c3cd319e4a18",
+          "04_W2_START_THIN_PROMPT.md": "9f473398f8e1695ee76d9270c14613ffd49e253de74f590268966ebc9a313e8e"
+        },
+        "after": {
+          "00_W2_PI_PD.md": "a8e0eaea311a2b6d9723b6ee68e6533d11f59b274563c2313cf04a3f01a75902",
+          "01_W2_DEV_ECP.md": "90f6cfc2b20046d1a793112b2f0f8c8d2e5e6eb5f6f013434b5b4e0d6e2641a7",
+          "02_W2_OPS_ECP.md": "f4e5424c6d40e8af832df44d9e5190fefe5ec2a7fc73ba904c59b026f8e2c745",
+          "03_W2_TQAEP.md": "f45475d0069d076142310a637c5cba792e489e26300f924c0e63c3cd319e4a18",
+          "04_W2_START_THIN_PROMPT.md": "9f473398f8e1695ee76d9270c14613ffd49e253de74f590268966ebc9a313e8e"
+        },
+        "unchanged": true
+      },
+      "invocations": {
+        "contracts": {
+          "argv": [
+            "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "-B",
+            "tpm_contracts_nf.py",
+            "contracts",
+            "--pack",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST",
+            "--work-id",
+            "b0-r8-z2",
+            "--out",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q2\\z2\\contracts.json"
+          ],
+          "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl",
+          "exit": 0,
+          "stdout": "",
+          "stderr": "",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "review": {
+          "argv": [
+            "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "-B",
+            "tpm_contracts_nf.py",
+            "review",
+            "--pack",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL\\01_BODY\\FHS-5_PLP_W2_NATIVE_FIRST",
+            "--out",
+            "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\B0_WORK\\r8-20261203\\out\\q2\\z2\\review.json"
+          ],
+          "cwd": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl",
+          "exit": 0,
+          "stdout": "",
+          "stderr": "",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  },
+  "negative_finding": {
+    "checks": 256,
+    "finding_count": 1,
+    "first_fail": "R-002"
+  },
+  "negatives": {
+    "missing_child": {
+      "exit": 2,
+      "stdout": "{\r\n  \"result\": \"REJECT\",\r\n  \"token\": \"PACK_INCOMPLETE_LOCAL\",\r\n  \"detail\": \"03_W1_TQAEP.md\"\r\n}\r\n",
+      "stderr": ""
+    },
+    "wrong_digest": {
+      "token": "SOURCE_DIGEST_MISMATCH",
+      "review_exit": 0,
+      "findings": 1,
+      "finding_classes": [
+        "bytes_wrong"
+      ],
+      "g3_ok": false,
+      "g3_errors": [
+        "BYTES:00_W1_PI_PD.md",
+        "SHA256:00_W1_PI_PD.md",
+        "LINES:00_W1_PI_PD.md",
+        "SEAL_MISSING"
+      ]
+    },
+    "false_authority": {
+      "token": "IDENTITY_MISMATCH",
+      "detail": "IDENTITY_MISMATCH: scope"
+    }
+  }
+}

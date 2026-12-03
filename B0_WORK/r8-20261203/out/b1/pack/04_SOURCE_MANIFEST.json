@@ -1,0 +1,55 @@
+{
+  "schema": "FHS5.PLP.B1.SourceManifest@1",
+  "decision_id": "B1MP-ADOPT-20261203-01",
+  "revision": "b1-r1-20261203",
+  "project_id": "FHS-5_PLP",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "profile": "GENERIC_CODEX_NATIVE_FIRST",
+  "wave": "W1",
+  "batch": "B1",
+  "pack_files": [
+    {
+      "path": "00_ORSP_INDEX.md",
+      "bytes": 520,
+      "sha256": "f69ea809b91c975c09db6b76f630091c16900240f3e4b8c02662865865b43268"
+    },
+    {
+      "path": "01_RECP.md",
+      "bytes": 663,
+      "sha256": "6d42856cfe21e99e219ab5d0456ac8b7125f3d5a59a836a89a1cc4bfdd8d6ea1"
+    },
+    {
+      "path": "02_OVQP.md",
+      "bytes": 559,
+      "sha256": "7fe9f1f53218f45cf988b6273c55f612219307ee123b67f96e85d3f791ccaefb"
+    },
+    {
+      "path": "03_START_THIN_PROMPT.md",
+      "bytes": 317,
+      "sha256": "1564c73507daa3bec1551e61e5e74a2f3de1566a1ee03a78771f4b8ee97e096a"
+    }
+  ],
+  "rvi": "RVI.json",
+  "rvi_sha256": "a88ee342c9e0e41337b1e3d53d4d4f336829231284842c9631833e2312556776",
+  "b0": {
+    "candidate": "B0-R8-20261203-01",
+    "candidate_sha256": "c2b4d905af8529c26727372af8bcb85272d7970fd9d5e9eadb66548bcca44991",
+    "status": "SCOPED_B0_QUALIFIED",
+    "acceptance_sha256": "f99722033040788db4217b4065a4115c6b05a9ea8c0f7af5faee2f1a34d4372e",
+    "ch_sha256": "a96db6660ddb5b160c36c403ed35de996556c772b777bc818d1b5dc10a6270fd"
+  },
+  "first_admission": {
+    "operation_id": "W1-O1",
+    "case_id": "W1-HOST-01",
+    "kind": "POS"
+  },
+  "not_granted": [
+    "B1 full construction",
+    "W2 protected effect",
+    "S5",
+    "W3/W4",
+    "Release"
+  ],
+  "manifest_self_hash": "EXTERNAL_RECORD_ONLY"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "FHS5.PLP.B0.Guide.MaterialDelta@1",
+  "decision": "PARK_NO_DELTA_CANDIDATE_ONLY",
+  "diffs": [],
+  "before_period": "A-api01",
+  "after_period": "B-api01",
+  "verifier": {
+    "verified": true,
+    "token": "OK",
+    "detail": "nine producers recomputed"
+  },
+  "period_independence": "two separate processes over the same frozen world; candidate only",
+  "permission_state": "NONE_GRANTED",
+  "work_order_issued": false
+}

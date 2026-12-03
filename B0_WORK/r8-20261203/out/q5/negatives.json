@@ -1,0 +1,19 @@
+{
+  "new_04_unsupported": {
+    "ok": true,
+    "token": "SCHEMA_UNSUPPORTED"
+  },
+  "z1_at2_unsupported": {
+    "ok": true,
+    "token": "SCHEMA_UNSUPPORTED"
+  },
+  "lossy": {
+    "ok": true,
+    "token": "ABI_LOSSY_CROSSWALK"
+  },
+  "evidence_laundering": {
+    "ok": true,
+    "token": "EVIDENCE_LAUNDERING",
+    "rule": "a manifest hash alone does not prove field parity; each row requires both values"
+  }
+}
