@@ -10,8 +10,8 @@
     },
     {
       "path": "b0/acceptance.json",
-      "bytes": 1246,
-      "sha256": "cc04baa162988117e29483f5d9a9cccff6a74136433597d533246a5d40ca510b"
+      "bytes": 1308,
+      "sha256": "84dd35e004fc10d79f8911487f8d8fdd3b36116bae9bc925c3a2901e07893b9b"
     },
     {
       "path": "b0/CH.md",
@@ -25,7 +25,7 @@
     }
   ],
   "member_count": 4,
-  "aggregate_digest": "267a626b9fad489b9df871c8a682d26c43d16bdc8544eca99177cf921825c917",
+  "aggregate_digest": "2c7414c894a9745873d8f8d191f6d0911982e6cb1fdbffc8cb315d696acab8ac",
   "independent": false,
   "note": "functional/process-separated evidence; not an external independent principal"
 }

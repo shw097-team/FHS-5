@@ -1,7 +1,7 @@
 {
   "schema": "FHS5.PLP.B0.Acceptance@1",
-  "accepted": true,
-  "status": "SCOPED_B0_QUALIFIED",
+  "accepted": false,
+  "status": "SCOPED_B0_QUALIFIED_NOT_ACCEPTED_FINAL",
   "candidate": "B0-GENERIC-20261203-01",
   "owner_authority": "OWNER-W1B0-B1-20261203-01",
   "five_dimensions": {
@@ -36,11 +36,13 @@
     "Release",
     "external independent"
   ],
-  "acceptance_type": "CONDITIONAL_OWNER_DELEGATION",
+  "acceptance_type": "NOT_FINAL_PENDING_W1_FULL",
   "checker_ref": "B0/checker.json",
   "checker_ok": true,
   "checker_checks": 180,
   "consumer_ref": "B1/consumer.json",
   "consumer_ok": true,
-  "accepted_at": "2026-12-03T09:34:55+0800"
+  "accepted_at": "2026-12-03T10:29:10+0800",
+  "w1_full": false,
+  "w1_b1_min_count": 78
 }

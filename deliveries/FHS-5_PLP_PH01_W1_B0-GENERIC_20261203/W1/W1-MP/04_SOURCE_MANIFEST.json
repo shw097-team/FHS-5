@@ -1,0 +1,30 @@
+{
+  "schema": "FHS5.PLP.W1.MPSourceManifest@1",
+  "Z1": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+  "Z2": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+  "full_rvi": "W1/RVI_FULL.json",
+  "matrix": "W1/CONSTRUCTION_MATRIX.json",
+  "files": [
+    {
+      "path": "W1/W1-MP/00_ORSP.md",
+      "bytes": 808,
+      "sha256": "81726709f1d553c9c248eae5bec1324a724b00230dafef8a773256e148458117"
+    },
+    {
+      "path": "W1/W1-MP/01_RECP.md",
+      "bytes": 503,
+      "sha256": "d3b93d94002d912657292bb1b6161472f8e730592b8a089936da51c95fc30fcb"
+    },
+    {
+      "path": "W1/W1-MP/02_OVQP.md",
+      "bytes": 680,
+      "sha256": "94cc3c31c1e97e83acb4eaacf9d046a96efd2baa204ba1514b57e9bee52707d6"
+    },
+    {
+      "path": "W1/W1-MP/03_START.md",
+      "bytes": 349,
+      "sha256": "a7119f1ca98f87df9cfb5f2abe40fba4c8b8fd5b448cee32a5e83af5de55e6c2"
+    }
+  ],
+  "claim_ceiling": "W1_SCOPED_STOP"
+}

@@ -12,5 +12,11 @@
   "b1_rvi": "B1/RVI.json",
   "b1_admission": "B1/admission.json",
   "remote_readback": "PUBLICATION_READBACK.json",
-  "claim_ceiling": "SCOPED_B0_QUALIFIED + one B1 admission; no release/protected effect"
+  "claim_ceiling": "SCOPED_B0_QUALIFIED + one B1 admission; no release/protected effect",
+  "w1_status": "W1_SCOPED_STOP",
+  "w1_mp": "W1/W1-MP/00_ORSP.md",
+  "w1_rvi_full": "W1/RVI_FULL.json",
+  "w1_matrix": "W1/CONSTRUCTION_MATRIX.json",
+  "w2_minimal": "W2/W2_MINIMAL_CONSUMER.json",
+  "b0_status": "SCOPED_B0_QUALIFIED_NOT_ACCEPTED_FINAL"
 }

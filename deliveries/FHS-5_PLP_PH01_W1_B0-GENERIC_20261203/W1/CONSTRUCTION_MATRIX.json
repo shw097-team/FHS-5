@@ -1,0 +1,617 @@
+{
+  "schema": "FHS5.PLP.W1.ConstructionMatrix@1",
+  "source": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201\\PH02_HISTORICAL\\FHS_B0_B1\\W1\\evidence\\10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+  "rows": [
+    {
+      "id": "DEV-APP-01",
+      "requirement": "Applicability",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-EFF-01",
+      "requirement": "Effect tokens",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-PRE-01",
+      "requirement": "Precondition 1",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-PRE-02",
+      "requirement": "Precondition 2",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-PRE-03",
+      "requirement": "Precondition 3",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "BUILD_FIRST",
+      "owner": "W1 B1",
+      "evidence": "real recipe required; no fabricated Oracle",
+      "resume": "implement per original ECP with a real entry and expected"
+    },
+    {
+      "id": "DEV-PRE-04",
+      "requirement": "Precondition 4",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "BUILD_FIRST",
+      "owner": "W1 B1",
+      "evidence": "real recipe required; no fabricated Oracle",
+      "resume": "implement per original ECP with a real entry and expected"
+    },
+    {
+      "id": "DEV-PRE-05",
+      "requirement": "Local toolchain/output root",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-WS-01",
+      "requirement": "WriteSet item 1",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-WS-02",
+      "requirement": "WriteSet item 2",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-WS-03",
+      "requirement": "WriteSet item 3",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-WS-04",
+      "requirement": "WriteSet item 4",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-PROH-01",
+      "requirement": "Prohibition 1",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-PROH-02",
+      "requirement": "Prohibition 2",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-PROH-03",
+      "requirement": "Prohibition 3",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-PROH-04",
+      "requirement": "Prohibition 4",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-OP-01",
+      "requirement": "Live RepoContext",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-OP-02",
+      "requirement": "Preimage SHA",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-OP-03",
+      "requirement": "Write only WriteSet",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "BUILD_FIRST",
+      "owner": "W1 B1",
+      "evidence": "real recipe required; no fabricated Oracle",
+      "resume": "implement per original ECP with a real entry and expected"
+    },
+    {
+      "id": "DEV-OP-04",
+      "requirement": "Original callable POS/NEG",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-OP-05",
+      "requirement": "Postimage/diff/test raw",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "BUILD_FIRST",
+      "owner": "W1 B1",
+      "evidence": "real recipe required; no fabricated Oracle",
+      "resume": "implement per original ECP with a real entry and expected"
+    },
+    {
+      "id": "DEV-OP-06",
+      "requirement": "Receiver readback",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-ADP-01",
+      "requirement": "Adapter boundary 1",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-ADP-02",
+      "requirement": "Adapter boundary 2",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-ADP-03",
+      "requirement": "Adapter boundary 3",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "BUILD_FIRST",
+      "owner": "W1 B1",
+      "evidence": "real recipe required; no fabricated Oracle",
+      "resume": "implement per original ECP with a real entry and expected"
+    },
+    {
+      "id": "DEV-ADP-04",
+      "requirement": "Adapter boundary 4",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-POST-01",
+      "requirement": "Postcondition 1",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-POST-02",
+      "requirement": "Postcondition 2",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-POST-03",
+      "requirement": "Postcondition 3",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-POST-04",
+      "requirement": "Postcondition 4",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "BUILD_FIRST",
+      "owner": "W1 B1",
+      "evidence": "real recipe required; no fabricated Oracle",
+      "resume": "implement per original ECP with a real entry and expected"
+    },
+    {
+      "id": "DEV-POST-05",
+      "requirement": "Postcondition 5",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-RB-01",
+      "requirement": "Readback 1",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-RB-02",
+      "requirement": "Readback 2",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-RB-03",
+      "requirement": "Readback 3",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-RB-04",
+      "requirement": "Readback 4",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "BUILD_FIRST",
+      "owner": "W1 B1",
+      "evidence": "real recipe required; no fabricated Oracle",
+      "resume": "implement per original ECP with a real entry and expected"
+    },
+    {
+      "id": "DEV-IDEM-01",
+      "requirement": "Idempotency/retry/recovery 1",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-IDEM-02",
+      "requirement": "Idempotency/retry/recovery 2",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "BUILD_FIRST",
+      "owner": "W1 B1",
+      "evidence": "real recipe required; no fabricated Oracle",
+      "resume": "implement per original ECP with a real entry and expected"
+    },
+    {
+      "id": "DEV-IDEM-03",
+      "requirement": "Idempotency/retry/recovery 3",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "DEV-PERM-01",
+      "requirement": "No DEV grant",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-APP-01",
+      "requirement": "Applicability",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-EFF-01",
+      "requirement": "Host effect tokens",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "NOT_ADMITTED_PROTECTED_EFFECT",
+      "owner": "W2/Issuer",
+      "evidence": "no ISSUED protected-effect grant",
+      "resume": "W2 exact ISSUED grant; not in W1"
+    },
+    {
+      "id": "OPS-PRE-01",
+      "requirement": "Precondition 1",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-PRE-02",
+      "requirement": "Precondition 2",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-PRE-03",
+      "requirement": "Precondition 3",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "BUILD_FIRST",
+      "owner": "W1 B1",
+      "evidence": "real recipe required; no fabricated Oracle",
+      "resume": "implement per original ECP with a real entry and expected"
+    },
+    {
+      "id": "OPS-PRE-04",
+      "requirement": "Precondition 4",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-PRE-05",
+      "requirement": "Receiver ABI described",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "BUILD_FIRST",
+      "owner": "W1 B1",
+      "evidence": "real recipe required; no fabricated Oracle",
+      "resume": "implement per original ECP with a real entry and expected"
+    },
+    {
+      "id": "OPS-CON-01",
+      "requirement": "ChatGPT",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "NOT_ADMITTED_EXTERNAL_HOST",
+      "owner": "Host/SoD owner",
+      "evidence": "no real ChatGPT/Hermes served receipt",
+      "resume": "real external Host + distinct principal"
+    },
+    {
+      "id": "OPS-CON-02",
+      "requirement": "Codex",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-CON-03",
+      "requirement": "Hermes",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "NOT_ADMITTED_EXTERNAL_HOST",
+      "owner": "Host/SoD owner",
+      "evidence": "no real ChatGPT/Hermes served receipt",
+      "resume": "real external Host + distinct principal"
+    },
+    {
+      "id": "OPS-OP-01",
+      "requirement": "Host operation 1",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "NOT_ADMITTED_PROTECTED_EFFECT",
+      "owner": "W2/Issuer",
+      "evidence": "no ISSUED protected-effect grant",
+      "resume": "W2 exact ISSUED grant; not in W1"
+    },
+    {
+      "id": "OPS-OP-02",
+      "requirement": "Host operation 2",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "NOT_ADMITTED_PROTECTED_EFFECT",
+      "owner": "W2/Issuer",
+      "evidence": "no ISSUED protected-effect grant",
+      "resume": "W2 exact ISSUED grant; not in W1"
+    },
+    {
+      "id": "OPS-OP-03",
+      "requirement": "Host operation 3",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "NOT_ADMITTED_PROTECTED_EFFECT",
+      "owner": "W2/Issuer",
+      "evidence": "no ISSUED protected-effect grant",
+      "resume": "W2 exact ISSUED grant; not in W1"
+    },
+    {
+      "id": "OPS-OP-04",
+      "requirement": "Host operation 4",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-OP-05",
+      "requirement": "Host operation 5",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-OP-06",
+      "requirement": "Host operation 6",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-POST-01",
+      "requirement": "7-stage row per host",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "NOT_ADMITTED_EXTERNAL_HOST",
+      "owner": "Host/SoD owner",
+      "evidence": "no real ChatGPT/Hermes served receipt",
+      "resume": "real external Host + distinct principal"
+    },
+    {
+      "id": "OPS-POST-02",
+      "requirement": "Evidence class only",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-POST-03",
+      "requirement": "Independent consumed",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "BUILD_FIRST",
+      "owner": "W1 B1",
+      "evidence": "real recipe required; no fabricated Oracle",
+      "resume": "implement per original ECP with a real entry and expected"
+    },
+    {
+      "id": "OPS-POST-04",
+      "requirement": "Hermes 3 child rows",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "NOT_ADMITTED_EXTERNAL_HOST",
+      "owner": "Host/SoD owner",
+      "evidence": "no real ChatGPT/Hermes served receipt",
+      "resume": "real external Host + distinct principal"
+    },
+    {
+      "id": "OPS-POST-05",
+      "requirement": "No install/service raw",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-RB-01",
+      "requirement": "Container probe",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-RB-02",
+      "requirement": "Host readback",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-REC-01",
+      "requirement": "Host recovery 1",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-REC-02",
+      "requirement": "Host recovery 2",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-REC-03",
+      "requirement": "Host recovery 3",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-REC-04",
+      "requirement": "Host recovery 4",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "NOT_ADMITTED_PROTECTED_EFFECT",
+      "owner": "W2/Issuer",
+      "evidence": "no ISSUED protected-effect grant",
+      "resume": "W2 exact ISSUED grant; not in W1"
+    },
+    {
+      "id": "OPS-STOP-01",
+      "requirement": "Stop scope",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    },
+    {
+      "id": "OPS-RESUME-01",
+      "requirement": "Typed resume predicate",
+      "source": "PH02_HISTORICAL/.../10_W1_ECP_TQAEP_CLOSURE_MATRIX.json",
+      "status": "B0_LOCAL_MAP",
+      "owner": "W1 B1",
+      "evidence": "B0 EVIDENCE/run-final + W1 matrix",
+      "resume": "mapped to a B0 receipt, but not subtracted from B1_min"
+    }
+  ],
+  "count": 67,
+  "status_counts": {
+    "B0_LOCAL_MAP": 47,
+    "BUILD_FIRST": 11,
+    "NOT_ADMITTED_PROTECTED_EFFECT": 5,
+    "NOT_ADMITTED_EXTERNAL_HOST": 4
+  },
+  "note": "PASS_LOCAL means the local predicate has a real B0 receipt; BUILD_FIRST/NOT_ADMITTED are not PASS."
+}

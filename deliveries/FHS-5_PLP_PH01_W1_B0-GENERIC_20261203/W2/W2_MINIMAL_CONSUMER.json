@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.W2.MinimalConsumer@1",
+  "consumer_id": "w2-minimal-fresh-consumer",
+  "pid": 1840,
+  "host": "DESKTOP-57EO414",
+  "readback_at": "2026-12-03T10:31:01+0800",
+  "selected_contract": "W1/W1-MP/00_ORSP.md",
+  "used_fields": [
+    "b0_candidate",
+    "b0_status",
+    "b1_full_min",
+    "w1_contract"
+  ],
+  "b0_candidate": "B0-GENERIC-20261203-01",
+  "b0_status": "SCOPED_B0_QUALIFIED_NOT_ACCEPTED_FINAL",
+  "b1_full_min": 78,
+  "b1_first_admission": "W1-R3-02",
+  "w2_admission": "NOT_ADMITTED_W1_NOT_FULL",
+  "typed_next": "close W1 BUILD_FIRST/external/protected rows before W2 admission",
+  "effect_applied": false,
+  "protected_effect": false,
+  "readback": true
+}
