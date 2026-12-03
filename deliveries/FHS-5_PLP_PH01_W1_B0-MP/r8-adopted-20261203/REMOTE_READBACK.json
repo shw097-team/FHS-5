@@ -1,0 +1,89 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B0MP.RemoteReadback@1",
+  "revision": "r8-adopted-20261203",
+  "decision_id": "B0MP-ADOPT-20261203-R8-01",
+  "repo": "shw097-team/FHS-5",
+  "branch": "codex/w1-b0-mp-r8-20261203",
+  "doc_commit": "12b4b7314dfb8a248d3599a87166fcf77a05aa99",
+  "doc_tree": "9438b940d125145bdcb945cfa4389c08cc1f9b65",
+  "base": "origin/main 307f88367d4e93ccea66db0f253fff2b995437c4",
+  "method": "git ls-remote + fetch + git cat-file -p <commit>:<path>; SHA-256 over remote blob bytes",
+  "files": [
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/00_ORSP_INDEX.md",
+      "scope": "canonical",
+      "bytes": 53929,
+      "sha256": "2e2c94cde01c004243bc626034c187a443f78179a33a2228628a0cd7f40dd703",
+      "readback": "PASS"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/01_RECP.md",
+      "scope": "canonical",
+      "bytes": 35838,
+      "sha256": "6a0206bbd13cc9091895d8efc439838bc4617b0b7f203ba41f8fbf88147baadf",
+      "readback": "PASS"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/02_OVQP.md",
+      "scope": "canonical",
+      "bytes": 27556,
+      "sha256": "38a90c7b42de85e2fbd8c1a2a4bec62e2a1b9ae201732a266abf6c3e7f703129",
+      "readback": "PASS"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/03_START_THIN_PROMPT.md",
+      "scope": "active-start",
+      "bytes": 6172,
+      "sha256": "27dbf66fab4f0e11e71ce6caef740b8212e1130451f7c8e1be391845e36211e2",
+      "readback": "PASS"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/04_SOURCE_MANIFEST.json",
+      "scope": "manifest",
+      "bytes": 66738,
+      "sha256": "298ac492a9023d10ec64778ffe18a9ab0038b8ab4938cb3da3ece887f4939689",
+      "readback": "PASS"
+    },
+    {
+      "path": "ADOPTION_RECEIPT_B.json",
+      "scope": "adoption-receipt",
+      "bytes": 3455,
+      "sha256": "9c47b40af16b1d4802aeb9c561957693562d9a6f2893f42621d11b193848e005",
+      "readback": "PASS"
+    },
+    {
+      "path": "正文/FHS-5_PLP_PH01_W1_B0-MP_完整實質正文_r8-adopted-20261203.md",
+      "scope": "body",
+      "bytes": 195018,
+      "sha256": "bdda47d69c87e7633f7c6bf1fb131ab38dc18066b51d4ad9e114451821ab68cd",
+      "readback": "PASS"
+    },
+    {
+      "path": "證據附件/E01_原義衝突暨修補追溯.md",
+      "scope": "evidence-e01",
+      "bytes": 31517,
+      "sha256": "05bb54809720f59adde3e5b2ac17a249c45e1a0fd25a0a031132a1d1d2b7cb14",
+      "readback": "PASS"
+    },
+    {
+      "path": "證據附件/E02_檢測驗收暨主用宣達.md",
+      "scope": "evidence-e02",
+      "bytes": 15162,
+      "sha256": "29a9c605d3f3f01aa223052d5e54959a28af4a5dc369cc8337cd52eb5480b7a3",
+      "readback": "PASS"
+    }
+  ],
+  "assets": {
+    "count": 22,
+    "mismatches": 0,
+    "readback": "PASS"
+  },
+  "excluded": [
+    "main (not modified)",
+    "force/bypass (not used)",
+    "secrets/tokens (not read into repo or logs)"
+  ],
+  "product_effect": "NONE",
+  "note": "Docs are frozen at doc_commit. This receipt is published in a later increment and does not self-hash its own commit; verify the current branch head with git ls-remote.",
+  "verified_at": "2026-12-03 Asia/Taipei"
+}
