@@ -1,0 +1,65 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B0MP.PublishRecord@1",
+  "status": "PUBLISHED",
+  "repo": "https://github.com/shw097-team/FHS-5",
+  "branch": "codex/w1-b0-mp-r8-20261203",
+  "base": "307f88367d4e93ccea66db0f253fff2b995437c4",
+  "doc_commit": "0c22c917d4384cc64bb66d1c36fba3da57d952a1",
+  "doc_tree": "8d564b6d9c1dfc78323d0fefdae003f2133eb7a6",
+  "receipt_commit": "b9fb3a19fb8c188abdef8edd87b4336d05f1ce70",
+  "revision": "r8-adopted-20261203",
+  "decision_id": "B0MP-ADOPT-20261203-R8-01",
+  "target_dir": "deliveries/FHS-5_PLP_PH01_W1_B0-MP/r8-adopted-20261203",
+  "files": [
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/00_ORSP_INDEX.md",
+      "scope": "canonical",
+      "bytes": 53846,
+      "sha256": "ec6bc020a2244ecc29885eb14ceae097211a8a37d54c5f47bb8279a7361affea",
+      "readback": "PASS"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/01_RECP.md",
+      "scope": "canonical",
+      "bytes": 35816,
+      "sha256": "402fde906dbf26b619536f3f61faaeaf936d9d53f2b1f003f96cfafeb9292270",
+      "readback": "PASS"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/02_OVQP.md",
+      "scope": "canonical",
+      "bytes": 27556,
+      "sha256": "38a90c7b42de85e2fbd8c1a2a4bec62e2a1b9ae201732a266abf6c3e7f703129",
+      "readback": "PASS"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/03_START_THIN_PROMPT.md",
+      "scope": "active-start",
+      "bytes": 6172,
+      "sha256": "27dbf66fab4f0e11e71ce6caef740b8212e1130451f7c8e1be391845e36211e2",
+      "readback": "PASS"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/04_SOURCE_MANIFEST.json",
+      "scope": "manifest",
+      "bytes": 66738,
+      "sha256": "ac31c6811f59cc7b81798c83aee73a5daa10fd37d40c551e1f85f73e5dc98c6c",
+      "readback": "PASS"
+    }
+  ],
+  "assets": {
+    "count": 22,
+    "mismatches": 0
+  },
+  "readback": "PASS",
+  "excluded": [
+    "main",
+    "force/bypass",
+    "secrets",
+    "product Current/ABI",
+    "product acceptance"
+  ],
+  "product_effect": "NONE",
+  "note": "Receipt commit follows doc_commit; it does not self-hash its own commit. Verify the current branch head with git ls-remote.",
+  "published_at": "2026-12-03 Asia/Taipei"
+}
