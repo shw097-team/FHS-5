@@ -1,0 +1,134 @@
+{
+  "run_id": "b0mp-r8-20261203",
+  "base": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\codex-prompt-w1-b0-mp-repo\\work\\build\\r8",
+  "checks": [
+    {
+      "name": "strict_json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pack:00_ORSP_INDEX.md",
+      "ok": true,
+      "detail": "53846/ec6bc020a2244ecc29885eb14ceae097211a8a37d54c5f47bb8279a7361affea"
+    },
+    {
+      "name": "pack:01_RECP.md",
+      "ok": true,
+      "detail": "35816/402fde906dbf26b619536f3f61faaeaf936d9d53f2b1f003f96cfafeb9292270"
+    },
+    {
+      "name": "pack:02_OVQP.md",
+      "ok": true,
+      "detail": "27556/38a90c7b42de85e2fbd8c1a2a4bec62e2a1b9ae201732a266abf6c3e7f703129"
+    },
+    {
+      "name": "pack:03_START_THIN_PROMPT.md",
+      "ok": true,
+      "detail": "6172/27dbf66fab4f0e11e71ce6caef740b8212e1130451f7c8e1be391845e36211e2"
+    },
+    {
+      "name": "assets",
+      "ok": true,
+      "detail": "22 assets, bad=0"
+    },
+    {
+      "name": "source_refs",
+      "ok": true,
+      "detail": "52 refs, bad=[]"
+    },
+    {
+      "name": "source_set",
+      "ok": true,
+      "detail": "2580714eb72b6a64287ad414563c31e135b8cfa305d831406ad6fbe9e9ec0fe6"
+    },
+    {
+      "name": "work_order_unique",
+      "ok": true,
+      "detail": "25 rows"
+    },
+    {
+      "name": "path_confined",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no_self_hash",
+      "ok": true,
+      "detail": "ac31c6811f59cc7b81798c83aee73a5daa10fd37d40c551e1f85f73e5dc98c6c"
+    },
+    {
+      "name": "body_embeds_04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "body_part:00_ORSP_INDEX.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "body_part:01_RECP.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "body_part:02_OVQP.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "body_part:03_START_THIN_PROMPT.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "start_has_adoption_receipt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "start_has_first_op",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "start_rev",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "negatives": [
+    {
+      "name": "selector_zero",
+      "rejected": true,
+      "detail": ""
+    },
+    {
+      "name": "selector_multi",
+      "rejected": true,
+      "detail": ""
+    },
+    {
+      "name": "pack_tamper_detected",
+      "rejected": true,
+      "detail": ""
+    },
+    {
+      "name": "asset_tamper_detected",
+      "rejected": true,
+      "detail": ""
+    },
+    {
+      "name": "asset_swap_detected",
+      "rejected": true,
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "checks": 19,
+    "failed": [],
+    "negatives": 5,
+    "negatives_not_rejected": []
+  }
+}

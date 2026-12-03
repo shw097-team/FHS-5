@@ -1,0 +1,101 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B0MP.AdoptionReceipt@1",
+  "receipt_id": "B0MP-ADOPT-20261203-R8-01",
+  "decision_id": "B0MP-ADOPT-20261203-R8-01",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "phase": "PH01",
+  "wave": "W1",
+  "batch": "B0",
+  "revision": "r8-adopted-20261203",
+  "decision_source": "Human Owner task instruction in this turn (2026-12-03), control pack 03 START_THIN_PROMPT OWNER/AUTHORITY",
+  "decision_time": "2026-12-03 Asia/Taipei",
+  "issuer": "Human Owner (single natural person; this task's explicit conditional delegation)",
+  "materialized_by": "CODEX Native (this task); not a self-signature and not a new issuer",
+  "adoption_state": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION",
+  "scope_grant": [
+    "B0 document contract primary use",
+    "B0 construction start",
+    "B1 contract and first-admission authoring"
+  ],
+  "not_granted": [
+    "product effect",
+    "product acceptance",
+    "W1 full",
+    "W2 protected effect",
+    "S5/ABI switch",
+    "W3/W4",
+    "Release",
+    "B1 per-op grant",
+    "external independent acceptance"
+  ],
+  "spec_delta_A": {
+    "status": "EFFECTIVE_CITED_PER_SD",
+    "note": "see 00 §5.10 and 04 adoption.spec_delta_A.per_sd; no new major delta adopted here"
+  },
+  "supersedes": {
+    "revision": "r7-candidate-20261203",
+    "manifest_sha256": "eba46f097b2f1912fa55f799f4f30ad6c8ce38e07e1c48d9cb2af907b45f8bfa",
+    "bytes": 64555,
+    "historical": "r2-adopted-20261130 (04 d4b62b16…, 42,875 B) retained"
+  },
+  "pack": {
+    "path": "FHS-5_PLP_PH01_W1_B0-MP",
+    "files": [
+      {
+        "path": "00_ORSP_INDEX.md",
+        "bytes": 53846,
+        "sha256": "ec6bc020a2244ecc29885eb14ceae097211a8a37d54c5f47bb8279a7361affea"
+      },
+      {
+        "path": "01_RECP.md",
+        "bytes": 35816,
+        "sha256": "402fde906dbf26b619536f3f61faaeaf936d9d53f2b1f003f96cfafeb9292270"
+      },
+      {
+        "path": "02_OVQP.md",
+        "bytes": 27556,
+        "sha256": "38a90c7b42de85e2fbd8c1a2a4bec62e2a1b9ae201732a266abf6c3e7f703129"
+      },
+      {
+        "path": "03_START_THIN_PROMPT.md",
+        "bytes": 6172,
+        "sha256": "27dbf66fab4f0e11e71ce6caef740b8212e1130451f7c8e1be391845e36211e2"
+      },
+      {
+        "path": "04_SOURCE_MANIFEST.json",
+        "bytes": 66738,
+        "sha256": "ac31c6811f59cc7b81798c83aee73a5daa10fd37d40c551e1f85f73e5dc98c6c"
+      }
+    ],
+    "assets": 22
+  },
+  "verification": {
+    "doc_check": "PASS",
+    "raw": "E02_RAW_doc_check.json",
+    "checks": 19,
+    "negative_controls": "5/5 rejected",
+    "source_refs": "52/52",
+    "assets": "22/22",
+    "body_derived": true,
+    "product_execution": "NOT_RUN"
+  },
+  "limits": [
+    "contract primary only",
+    "product canonical/ABI remains the original six files",
+    "per-op product grant still required",
+    "no fake independent",
+    "adoption B is not product acceptance"
+  ],
+  "effective": "on materialisation of this receipt (2026-12-03 Asia/Taipei)",
+  "validity": "until completion of this B0 contract task, revocation, scope breach, or failure of a necessary precondition",
+  "rollback": "withdraw this decision id; primary reverts to r2-adopted-20261130; keep all history/LastGood; no revival of withdrawn acceptances",
+  "primary": {
+    "active_start": "03_START_THIN_PROMPT.md",
+    "primary_state": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION"
+  },
+  "publication": {
+    "status": "PENDING_REMOTE_READBACK",
+    "receipt": "REMOTE_READBACK.json"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B0MP.FinalReadback@1",
+  "revision": "r8-adopted-20261203",
+  "decision_id": "B0MP-ADOPT-20261203-R8-01",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "files": [
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/00_ORSP_INDEX.md",
+      "bytes": 53846,
+      "sha256": "ec6bc020a2244ecc29885eb14ceae097211a8a37d54c5f47bb8279a7361affea"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/01_RECP.md",
+      "bytes": 35816,
+      "sha256": "402fde906dbf26b619536f3f61faaeaf936d9d53f2b1f003f96cfafeb9292270"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/02_OVQP.md",
+      "bytes": 27556,
+      "sha256": "38a90c7b42de85e2fbd8c1a2a4bec62e2a1b9ae201732a266abf6c3e7f703129"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/03_START_THIN_PROMPT.md",
+      "bytes": 6172,
+      "sha256": "27dbf66fab4f0e11e71ce6caef740b8212e1130451f7c8e1be391845e36211e2"
+    },
+    {
+      "path": "FHS-5_PLP_PH01_W1_B0-MP/04_SOURCE_MANIFEST.json",
+      "bytes": 66738,
+      "sha256": "ac31c6811f59cc7b81798c83aee73a5daa10fd37d40c551e1f85f73e5dc98c6c"
+    }
+  ],
+  "body": {
+    "path": "正文/FHS-5_PLP_PH01_W1_B0-MP_完整實質正文_r8-adopted-20261203.md",
+    "bytes": 194913,
+    "sha256": "3b45c2560b93c7d9926ffe98e1214a5ad95018e7f592269fd4bed573a9218dfc"
+  },
+  "evidence": [
+    {
+      "path": "證據附件/E01_原義衝突暨修補追溯.md",
+      "bytes": 31517,
+      "sha256": "05bb54809720f59adde3e5b2ac17a249c45e1a0fd25a0a031132a1d1d2b7cb14"
+    },
+    {
+      "path": "證據附件/E02_檢測驗收暨主用宣達.md",
+      "bytes": 15162,
+      "sha256": "3f4dfa8f83bc1d330bd9ddc92cb3bb79dd8bfeeabede3f21e82bfa07a040efa4"
+    },
+    {
+      "path": "證據附件/E02_RAW_doc_check.json",
+      "bytes": 2807,
+      "sha256": "260713c285ecd6c99120352a12ae55f43e5349ab9f3b4aa962183c1114fdebc4"
+    }
+  ],
+  "assets": {
+    "count": 22,
+    "all_match": true
+  },
+  "checker": {
+    "raw": "證據附件/E02_RAW_doc_check.json",
+    "checks": 19,
+    "negative_controls": "5/5 rejected"
+  },
+  "zip_pack": {
+    "path": "FHS-5_PLP_PH01_W1_B0-MP_FINAL_r8-adopted-20261203.zip",
+    "bytes": 85914,
+    "sha256": "3bf2c3f41c1fde7a969cab481f0e4f37f36b6722435a187fe9e3c68ddb2b1418"
+  },
+  "zip_body": {
+    "path": "FHS-5_PLP_PH01_W1_B0-MP_正文_r8-adopted-20261203.zip",
+    "bytes": 66320,
+    "sha256": "4463be80df23c02d98429c31f6ac163b900854fb766ec7d63d2bccef373c7ce4"
+  },
+  "zip_evidence": {
+    "path": "FHS-5_PLP_PH01_W1_B0-MP_證據_r8-adopted-20261203.zip",
+    "bytes": 23756,
+    "sha256": "6f6d0415811c8fd1651f68f20e31c3d12ccade4d73b7483f924d8b9a24819950"
+  },
+  "status": {
+    "doc_check": "PASS",
+    "construction_readiness": "PRIMARY_EXECUTABLE",
+    "adoption": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION",
+    "product_execution": "NOT_RUN",
+    "independent_acceptance": "NOT_CLAIMED",
+    "release": "NOT_CLAIMED",
+    "remote": "PENDING_REMOTE_READBACK"
+  },
+  "local_root": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\deliveries\\FHS-5_PLP_PH01_W1_B0-MP\\r8-adopted-20261203",
+  "verified_at": "2026-12-03 Asia/Taipei"
+}

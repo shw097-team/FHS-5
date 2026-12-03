@@ -1,0 +1,24 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B0MP.PrimarySelection@1",
+  "selection_id": "B0MP-PRIMARY-20261203-R8",
+  "status": "PRIMARY_EXECUTABLE_SELECTION",
+  "selected_by": "HUMAN_OWNER (conditional delegation in this task)",
+  "decision_id": "B0MP-ADOPT-20261203-R8-01",
+  "revision": "r8-adopted-20261203",
+  "primary_root": "deliveries/FHS-5_PLP_PH01_W1_B0-MP/r8-adopted-20261203",
+  "manifest_sha256": "ac31c6811f59cc7b81798c83aee73a5daa10fd37d40c551e1f85f73e5dc98c6c",
+  "active_start": "FHS-5_PLP_PH01_W1_B0-MP/03_START_THIN_PROMPT.md",
+  "supersedes": "r2-adopted-20261130 (primary), r7-candidate-20261203 (candidate)",
+  "claim_ceiling": "B0 document contract primary use + B0 construction start + B1 contract/first-admission authoring",
+  "not_granted": [
+    "product effect",
+    "product acceptance",
+    "W1 full",
+    "W2 protected",
+    "S5",
+    "W3/W4",
+    "Release",
+    "B1 per-op grant"
+  ],
+  "rollback": "withdraw decision; primary reverts to r2-adopted-20261130; keep history/LastGood"
+}

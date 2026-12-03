@@ -1,0 +1,1828 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B0MP.SourceManifest@1",
+  "pack_family": "FHS-5_PLP_PH01_W1_B0-MP",
+  "revision": "r8-adopted-20261203",
+  "phase": "PH01",
+  "wave": "W1",
+  "batch": "B0",
+  "project_id": "FHS-5_PLP",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "profile": "GENERIC_CODEX_NATIVE_FIRST",
+  "host": null,
+  "adoption": {
+    "state": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION",
+    "spec_delta_A": {
+      "status": "EFFECTIVE_CITED_PER_SD",
+      "document": "SD §03/§05/§08.1",
+      "sha256": "31ee1b0aaaf4a7d2b2d152959652dd1ffdbd00bc72019a1e60b8f08043716f03",
+      "bytes": 144682,
+      "per_sd": {
+        "SD-01": "EFFECTIVE_CITED: PH-D02 ADOPTED_LIMITED + PH01-GENERIC-20261202-01 (S-C); live-pointer/spike/W0 fixes only",
+        "SD-02": "EFFECTIVE_CITED: PH-D04 ADOPTED_LIMITED; T07/T24 original defer",
+        "SD-03": "EFFECTIVE_CITED: PH-D01 ADOPTED_LIMITED; CODEX seven stages preserved",
+        "SD-04": "NO_NEW_DECISION: Case Owner source selection within existing Z1/Z2/W0",
+        "SD-05": "RESTATEMENT: original TPM/Reviewer/Bridge semantics; implementation fix only",
+        "SD-06": "EFFECTIVE_CITED: PH-D07 ADOPTED_LIMITED; no new physical ABI delta triggered",
+        "SD-07": "RESTATEMENT: original Guide nine keys/two periods/non-grant; implementation fix only",
+        "SD-08": "EFFECTIVE_CITED: OWNER-AUTH-20261202-01 single-owner; D03/05/06 retained; this-round delegation in this manifest",
+        "SD-09": "RESTATEMENT: original five-dimension AND/freeze/acceptance-closeout split",
+        "SD-10": "RESTATEMENT: original W1M §09.5 formula and W2 READ/DRAFT",
+        "SD-11": "ADOPTED_BY_B: adoption B selects this unique complete 3+2; history retained",
+        "SD-12": "RESTATEMENT: GEN4 §15/ADR §7.4 timing"
+      },
+      "pending_future_deltas": [],
+      "note": "既有有效決策直接引用；本輪不新增重大 scope/ABI/必要安全/acceptance 採納；未來新增差額須另具權，未生效者不進 live"
+    },
+    "contract_B": {
+      "status": "ADOPTED",
+      "decision_id": "B0MP-ADOPT-20261203-R8-01",
+      "receipt": "ADOPTION_RECEIPT_B.json",
+      "receipt_scope": "B0 document contract primary use + B0 construction start + B1 contract/first admission",
+      "sha256": null,
+      "note": "04 自身 exact SHA 由外置 receipt 固定；本檔只記 locator，不自 hash"
+    },
+    "decision_source": "User task instruction in this turn (2026-12-03) — control pack 03 START_THIN_PROMPT OWNER/AUTHORITY; materialized by CODEX under 00 §4 adoption B",
+    "decision_time": "2026-12-03 Asia/Taipei",
+    "scope": "PH01/W1/B0 document contract + B0 construction start + B1 contract/first admission",
+    "not_granted": [
+      "product effect",
+      "product acceptance",
+      "W1 full",
+      "W3/W4",
+      "Release",
+      "W0/W2/G3 promotion",
+      "product ABI switch",
+      "protected OPS",
+      "independent acceptance",
+      "B1 per-op grant"
+    ],
+    "limits": [
+      "contract primary only",
+      "product canonical/ABI remains the original six files",
+      "per-op product grant still required",
+      "no fake independent",
+      "adoption B is not product acceptance"
+    ],
+    "supersedes": "r7-candidate-20261203 (authoring candidate); r2-adopted-20261130 (historical adopted)"
+  },
+  "parent_spec": {
+    "file": "FHS-5_PLP_PH01_W1M_GEN4-r2.md",
+    "revision": "1.0-doc-candidate-20261130",
+    "bytes": 115149,
+    "raw_sha256": "c1f46c8aaa0faf9d621931b7856c300864ff1c4e7cfe6ed4fc0cd768c14d1a51",
+    "adoption": "PROPOSED_NOT_ADOPTED"
+  },
+  "upstream": {
+    "G": {
+      "bytes": 164593,
+      "sha256": "6e58407b8e53042c1c5ee2308f92d98c2eb0b27f76992b0c557fb6f3e34c0edd"
+    },
+    "A4": {
+      "bytes": 361756,
+      "sha256": "235e6ac23221909dec510d46f805308856912a53c4a515fee8383710cb95b3ee"
+    },
+    "PH": {
+      "bytes": 96825,
+      "sha256": "0e075721d85b53f167cc43b58666a28684b3ec81d9e1d8855142539d4b3c9735"
+    },
+    "W0F": {
+      "bytes": 81477,
+      "sha256": "086b170b0ed2f38c45884cb9fc157b8646fead97e63393a53424b01264547d9c"
+    },
+    "B0BP": {
+      "bytes": 179922,
+      "sha256": "7a35d572f3ba31f960dc507dd5ccf96dec7d2caa6f349eb7b976c23afffd5703"
+    },
+    "W1BP": {
+      "bytes": 189537,
+      "sha256": "d06375adfe951ce2f0c02a4bb7e2ec71c84da1d7b96ce640b40116b9d222538e"
+    },
+    "R4": {
+      "bytes": 178791,
+      "sha256": "66e89b8a3b7670af00feb87b8bb8138471b8d441a2b16821f641baa50c7763c4"
+    },
+    "SD": {
+      "bytes": 144682,
+      "sha256": "31ee1b0aaaf4a7d2b2d152959652dd1ffdbd00bc72019a1e60b8f08043716f03"
+    },
+    "BP": {
+      "bytes": 164265,
+      "sha256": "3f1a850d535ecde92510dec258262297cee6b27cb74001a2c0041f12f30539fd"
+    }
+  },
+  "original_pack": {
+    "Z1": {
+      "root_alias": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W1_NATIVE_FIRST",
+      "manifest": "05_W1_SOURCE_MANIFEST.json",
+      "raw_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "files": 6,
+      "assets": 26,
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "path_note": "原字串亂碼；以 R 實際路徑解析"
+    },
+    "Z2": {
+      "root_alias": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W2_NATIVE_FIRST",
+      "manifest": "05_W2_SOURCE_MANIFEST.json",
+      "raw_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+      "files": 6,
+      "assets": 25,
+      "adoption": "ADOPTED_PRIMARY_USE_READ_ONLY_MATERIAL",
+      "path_note": "原字串亂碼；以 R 實際路徑解析"
+    }
+  },
+  "w0_input": {
+    "state": "W0_INPUT_PARTIAL",
+    "handoff": {
+      "path": "G3_20261127/runs/w0_close_20261127/13/09_DELIVERY/W0_HANDOFF.md",
+      "bytes": 3859,
+      "sha256": "20b82d765425f9761437b14f562cc507d4d5ebb0456568d708351177d14e69c5",
+      "id": "W0-NF-HANDOFF-20261125-03"
+    },
+    "p8": {
+      "path": "G3_20261127/runs/w0_close_20261127/13/07_CONSUMER/runs/20261128T000245-5dc3792c/receipt.json",
+      "sha256": "1b4bbcc96df5ecde55dcf5c8337b493fbf5fff13b09e053d83ab021dd2e2a63c",
+      "checks": 863,
+      "consumed": true,
+      "validation_ok": true
+    },
+    "checklist": {
+      "path": "G3_20261127/runs/w0_close_20261127/w1_out_pos/w1_checklist.json",
+      "sha256": "96e66d6fd7901007cbdd8d7855a49a498a5bcf9e0fd58fb28f2c92242ab1d318",
+      "items": 44
+    },
+    "consume": {
+      "path": "G3_20261127/runs/w0_close_20261127/w1_out_pos/consume_receipt.json",
+      "sha256": "cc872413ef62dde438efdc382994af83645693099d9986b53902a287e6d7166a",
+      "items": 44
+    },
+    "evidence": {
+      "sha256": "12ddc3c3f9b6805d1c9657e2e110a5ef87231bd6b78c090b1d94c6ad3fc0e26a"
+    },
+    "oracle": {
+      "bytes": 4247,
+      "sha256": "112f2902656f1122720ef275ac954e3422f896267f144f27d321fa138be382c6"
+    },
+    "actual_05": {
+      "bytes": 28011,
+      "sha256": "e3772aeed0ac1460a55b5c3659eda3d939a01ad393926b74a3d552ec7b0b97d8"
+    },
+    "amendment": {
+      "sha256": "c9b1ca9bbcd5ce87fdbcb0fc373cb8c36d1ad8d404b55c4f7311fc6c2bbddfd5"
+    },
+    "candidate": "bb66a276aae8c5d6aef549832c523587fc47d247",
+    "preimage": "5eab43de2d3f67d6afbb1c5f6bc390e2c391da36",
+    "holds": [
+      "W0MP-H01",
+      "W0MP-H02",
+      "W0MP-H03",
+      "W0MP-H08"
+    ]
+  },
+  "active_index": {
+    "path": "00_ORSP_INDEX.md",
+    "revision": "r8-adopted-20261203",
+    "bytes": 53846,
+    "sha256": "ec6bc020a2244ecc29885eb14ceae097211a8a37d54c5f47bb8279a7361affea"
+  },
+  "recp": {
+    "path": "01_RECP.md",
+    "revision": "r8-adopted-20261203",
+    "bytes": 35816,
+    "sha256": "402fde906dbf26b619536f3f61faaeaf936d9d53f2b1f003f96cfafeb9292270"
+  },
+  "ovqp_baseline": {
+    "path": "02_OVQP.md",
+    "section": "§1 A｜Frozen baseline",
+    "revision": "r8-adopted-20261203",
+    "bytes": 27556,
+    "sha256": "38a90c7b42de85e2fbd8c1a2a4bec62e2a1b9ae201732a266abf6c3e7f703129",
+    "state": "FROZEN_FOR_CANDIDATE"
+  },
+  "pack_files": [
+    {
+      "path": "00_ORSP_INDEX.md",
+      "bytes": 53846,
+      "sha256": "ec6bc020a2244ecc29885eb14ceae097211a8a37d54c5f47bb8279a7361affea",
+      "lines": 570
+    },
+    {
+      "path": "01_RECP.md",
+      "bytes": 35816,
+      "sha256": "402fde906dbf26b619536f3f61faaeaf936d9d53f2b1f003f96cfafeb9292270",
+      "lines": 428
+    },
+    {
+      "path": "02_OVQP.md",
+      "bytes": 27556,
+      "sha256": "38a90c7b42de85e2fbd8c1a2a4bec62e2a1b9ae201732a266abf6c3e7f703129",
+      "lines": 349
+    },
+    {
+      "path": "03_START_THIN_PROMPT.md",
+      "bytes": 6172,
+      "sha256": "27dbf66fab4f0e11e71ce6caef740b8212e1130451f7c8e1be391845e36211e2",
+      "lines": 84
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/fixtures/W1-API-01.json",
+      "case_id": "W1-API-01",
+      "role": "fixture",
+      "bytes": 768,
+      "sha256": "5d94e2ddb9cce903900b66ba55e03cf434d899eab321914c0d87ce0817bf0745",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/fixtures/W1-API-01.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/oracles/W1-API-01.json",
+      "case_id": "W1-API-01",
+      "role": "oracle",
+      "bytes": 520,
+      "sha256": "0d3c5e3256dd4c6cfba30788c5c875222efa0fea50b5d1f842f09fd01ef97443",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/oracles/W1-API-01.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/fixtures/W1-ABI-01.json",
+      "case_id": "W1-ABI-01",
+      "role": "fixture",
+      "bytes": 822,
+      "sha256": "a0e18b8bfabc41c97d7b2ab368cbda5e6e310d35fd2713cbde4e62868b4de196",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/fixtures/W1-ABI-01.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/oracles/W1-ABI-01.json",
+      "case_id": "W1-ABI-01",
+      "role": "oracle",
+      "bytes": 565,
+      "sha256": "09e608cd0fae844eac6caac5e5ed5d8f100b1ef484c9f1d21066305865867f19",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/oracles/W1-ABI-01.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/fixtures/W1-ABI-02.json",
+      "case_id": "W1-ABI-02",
+      "role": "fixture",
+      "bytes": 800,
+      "sha256": "9a62f6d1912f1ebf707202882c47916f4e9bcae1420a820fa031358a022f9ae6",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/fixtures/W1-ABI-02.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/oracles/W1-ABI-02.json",
+      "case_id": "W1-ABI-02",
+      "role": "oracle",
+      "bytes": 549,
+      "sha256": "ea236a6629f8f12222f5d90140a9d2362488b8449da998b4f1d6f1ed6ec90c2f",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/oracles/W1-ABI-02.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/fixtures/W1-R3-03.json",
+      "case_id": "W1-R3-03",
+      "role": "fixture",
+      "bytes": 879,
+      "sha256": "066909b9f3228bca6064a0e4437e3e06183b2e63806ab6653a2323038e0a42ba",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/fixtures/W1-R3-03.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/oracles/W1-R3-03.json",
+      "case_id": "W1-R3-03",
+      "role": "oracle",
+      "bytes": 557,
+      "sha256": "ce7e1e2092f85091bf9e95337092de7af4b1df8e1e81e1718815007df5ed6caa",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/oracles/W1-R3-03.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/fixtures/W1-R3-05.json",
+      "case_id": "W1-R3-05",
+      "role": "fixture",
+      "bytes": 769,
+      "sha256": "59552d7790f88b818f79883d42a5894dfc8a295b80957c5d2eff06ce3f592da2",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/fixtures/W1-R3-05.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/oracles/W1-R3-05.json",
+      "case_id": "W1-R3-05",
+      "role": "oracle",
+      "bytes": 557,
+      "sha256": "1c6ccd0a53d14f40058fef76ee51d89762c00290280333e3b452c37d43f10b45",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/oracles/W1-R3-05.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/fixtures/W1-R3-01.json",
+      "case_id": "W1-R3-01",
+      "role": "fixture",
+      "bytes": 796,
+      "sha256": "c786785e330bf09060b60fe9e8767f637345331f51ab512f1e00a59d210d54bf",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/fixtures/W1-R3-01.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/oracles/W1-R3-01.json",
+      "case_id": "W1-R3-01",
+      "role": "oracle",
+      "bytes": 519,
+      "sha256": "6f256ac33dafe2a7c21d7cb5a39c099578ba60427d03d280c6923277877d4be3",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/oracles/W1-R3-01.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/fixtures/W1-HOST-02.json",
+      "case_id": "W1-HOST-02",
+      "role": "fixture",
+      "bytes": 786,
+      "sha256": "9159143898ac741d8726390d60e776d3065ab40e7cfd3d48027d861c6f5ccea9",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/fixtures/W1-HOST-02.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/oracles/W1-HOST-02.json",
+      "case_id": "W1-HOST-02",
+      "role": "oracle",
+      "bytes": 551,
+      "sha256": "0af129228279a3b0fa80bd00a696175c6aa649ac7ad2e5f239b434ae0ffaa9fe",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/oracles/W1-HOST-02.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/fixtures/W1-HOST-03.json",
+      "case_id": "W1-HOST-03",
+      "role": "fixture",
+      "bytes": 739,
+      "sha256": "1d7de26b5528bf6819d9647d52cc54e6c40c1b9adafb752f216422e6d41cc1a6",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/fixtures/W1-HOST-03.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/oracles/W1-HOST-03.json",
+      "case_id": "W1-HOST-03",
+      "role": "oracle",
+      "bytes": 545,
+      "sha256": "f91f4fbb09a9c66c2f6f6aee9848f9774bc98d3a1c9195c48c6d95aabb55cf6f",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/oracles/W1-HOST-03.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/fixtures/W1-SEC-01.json",
+      "case_id": "W1-SEC-01",
+      "role": "fixture",
+      "bytes": 774,
+      "sha256": "3a0c56efde4454937375624e485e92f975f68e4862d10b9de4bc8e7c5ab0fc67",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/fixtures/W1-SEC-01.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/oracles/W1-SEC-01.json",
+      "case_id": "W1-SEC-01",
+      "role": "oracle",
+      "bytes": 568,
+      "sha256": "284675cc464e870b419ffe5e5cec54a9a252cffcf5238b32c020d5b5b45fc82d",
+      "source_namespace": "FHS5-PLP/PH01/W1/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/assets/oracles/W1-SEC-01.json",
+      "advice": "EXACT_ORIGINAL_COPY",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/fixtures/W2-AUTH-01.json",
+      "case_id": "W2-AUTH-01",
+      "role": "fixture",
+      "bytes": 893,
+      "sha256": "80502748eece6d9619adb03228740f04f60dfe3fc918b22f75d19520d99045fa",
+      "source_namespace": "FHS5-PLP/PH01/W2/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W2_NATIVE_FIRST/assets/fixtures/W2-AUTH-01.json",
+      "advice": "EXACT_ORIGINAL_COPY_READ_ONLY_MATERIAL",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/oracles/W2-AUTH-01.json",
+      "case_id": "W2-AUTH-01",
+      "role": "oracle",
+      "bytes": 880,
+      "sha256": "6365e89546a7cd9755d78e03d27589c16e6a1bb4d17ee6b47a7008207e644b5f",
+      "source_namespace": "FHS5-PLP/PH01/W2/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W2_NATIVE_FIRST/assets/oracles/W2-AUTH-01.json",
+      "advice": "EXACT_ORIGINAL_COPY_READ_ONLY_MATERIAL",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/fixtures/W2-DELTA-01.json",
+      "case_id": "W2-DELTA-01",
+      "role": "fixture",
+      "bytes": 3521,
+      "sha256": "cb61b06f00559edcfa4d8fbc43c6fa812d4aa3cb1e19c65b1d5dac1bfe5e07ca",
+      "source_namespace": "FHS5-PLP/PH01/W2/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W2_NATIVE_FIRST/assets/fixtures/W2-DELTA-01.json",
+      "advice": "EXACT_ORIGINAL_COPY_READ_ONLY_MATERIAL",
+      "copied": true,
+      "verified": true
+    },
+    {
+      "path": "assets/oracles/W2-DELTA-01.json",
+      "case_id": "W2-DELTA-01",
+      "role": "oracle",
+      "bytes": 1221,
+      "sha256": "155dc1054bcc6a79d7c981a48abd4778618fa314ecfbbb443815ee15dcd293b5",
+      "source_namespace": "FHS5-PLP/PH01/W2/B0-MP",
+      "source_member": "01_BODY/FHS-5_PLP_W2_NATIVE_FIRST/assets/oracles/W2-DELTA-01.json",
+      "advice": "EXACT_ORIGINAL_COPY_READ_ONLY_MATERIAL",
+      "copied": true,
+      "verified": true
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "G",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_Native-first_重構\\FHS-5_GEN4\\FHS-5_GEN4_重構方案_r2.md",
+      "bytes": 164593,
+      "sha256": "6e58407b8e53042c1c5ee2308f92d98c2eb0b27f76992b0c557fb6f3e34c0edd",
+      "role": "上位 GEN4 重構方案",
+      "adoption": "UPSTREAM",
+      "original_path_text": "FHS-5_GEN4_重構方案_r2.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_Native-first_重構\\FHS-5_GEN4\\FHS-5_GEN4_重構方案_r2.md",
+        "observed_bytes": 164593,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "A4",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_Native-first_重構\\FHS-5_GEN4\\FHS-5_PLP_PROG_全PROJ_GEN4重構_ADR.md",
+      "bytes": 361756,
+      "sha256": "235e6ac23221909dec510d46f805308856912a53c4a515fee8383710cb95b3ee",
+      "role": "ADR §9.4 B0 編製合同",
+      "adoption": "UPSTREAM",
+      "original_path_text": "FHS-5_PLP_PROG_全PROJ_GEN4重構_ADR.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_Native-first_重構\\FHS-5_GEN4\\FHS-5_PLP_PROG_全PROJ_GEN4重構_ADR.md",
+        "observed_bytes": 361756,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "PH",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01-02\\FHS-5_PLP_PH01\\FHS-5_PLP_PH01.md",
+      "bytes": 96825,
+      "sha256": "0e075721d85b53f167cc43b58666a28684b3ec81d9e1d8855142539d4b3c9735",
+      "role": "PH01 §05.8/§08/§11.5.3",
+      "adoption": "UPSTREAM",
+      "original_path_text": "FHS-5_PLP_PH01.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PH01-02\\FHS-5_PLP_PH01\\FHS-5_PLP_PH01.md",
+        "observed_bytes": 96825,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "W0F",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP\\FHS-5_PLP_PH01_W0-MP\\FHS-5_PLP_PH01_W0-MP_完整實質正文.md",
+      "bytes": 81477,
+      "sha256": "086b170b0ed2f38c45884cb9fc157b8646fead97e63393a53424b01264547d9c",
+      "role": "W0-MP 04 A–F / 02 / 03 / 10",
+      "adoption": "SCOPED_CANDIDATE",
+      "original_path_text": "FHS-5_PLP_PH01_W0-MP_完整實質正文.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PH01_W0-W4_MP\\FHS-5_PLP_PH01_W0-MP\\FHS-5_PLP_PH01_W0-MP_完整實質正文.md",
+        "observed_bytes": 81477,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "W1F",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_WM\\FHS-5_PLP_PH01_W1M_GEN4-r2.md",
+      "bytes": 115149,
+      "sha256": "c1f46c8aaa0faf9d621931b7856c300864ff1c4e7cfe6ed4fc0cd768c14d1a51",
+      "role": "W1M GEN4-r2 §03–§12",
+      "adoption": "PROPOSED_NOT_ADOPTED",
+      "original_path_text": "FHS-5_PLP_PH01_W1M_GEN4-r2.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_WM\\FHS-5_PLP_PH01_W1M_GEN4-r2.md",
+        "observed_bytes": 115149,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "W1BP",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_WM\\OLD\\FHS-5_PLP_PH01_W1M_藍圖.md",
+      "bytes": 189537,
+      "sha256": "d06375adfe951ce2f0c02a4bb7e2ec71c84da1d7b96ce640b40116b9d222538e",
+      "role": "W1M 原義歷史 mapping",
+      "adoption": "DESIGN_REFERENCE",
+      "original_path_text": "FHS-5_PLP_PH01_W1M_藍圖.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_WM\\OLD\\FHS-5_PLP_PH01_W1M_藍圖.md",
+        "observed_bytes": 189537,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "B0BP",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP\\OLD\\FHS-5_PLP_PH01_W1_B0-MP_藍圖.md",
+      "bytes": 179922,
+      "sha256": "7a35d572f3ba31f960dc507dd5ccf96dec7d2caa6f349eb7b976c23afffd5703",
+      "role": "B0 編製合同",
+      "adoption": "DESIGN_CANDIDATE",
+      "original_path_text": "FHS-5_PLP_PH01_W1_B0-MP_藍圖.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PH01_W0-W4_MP\\OLD\\FHS-5_PLP_PH01_W1_B0-MP_藍圖.md",
+        "observed_bytes": 179922,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "D",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_Native-first_重構\\FHS-5_GEN4\\OLD\\FHS-5_GEN4_討論r2.md",
+      "bytes": 416256,
+      "sha256": "10ac6931f2ee3e9e0b0145fabf06d80b194f1664f432702c9457aa70eec48d78",
+      "role": "使用者原意／承載分工",
+      "adoption": "METHOD",
+      "original_path_text": "FHS-5_GEN4_討論r2.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_Native-first_重構\\FHS-5_GEN4\\OLD\\FHS-5_GEN4_討論r2.md",
+        "observed_bytes": 416256,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "O",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_Native-first_重構\\FHS-5_GEN4\\OAEA_藍圖_v3.0_r2.md",
+      "bytes": 865447,
+      "sha256": "0dfc1db96755273424667a2462c0424dbe5b1391e89cb005cb3d0cdfcac83ef1",
+      "role": "§3.6–3.8 最小控制",
+      "adoption": "METHOD",
+      "original_path_text": "OAEA_藍圖_v3.0_r2.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_Native-first_重構\\FHS-5_GEN4\\OAEA_藍圖_v3.0_r2.md",
+        "observed_bytes": 865447,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "P",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_Native-first_重構\\FHS-5_GEN4\\FHS-5_W0_當期未閉合項目定向解阻_成熟技術復用_待升級取捨暨結案工程_方案.md",
+      "bytes": 47479,
+      "sha256": "326f74b5b8aa38e722433b88da2f8aaef9da8310e80d93ca57725fd5c047bd8c",
+      "role": "§09–12 復用／待升級",
+      "adoption": "METHOD",
+      "original_path_text": "FHS-5_W0_當期未閉合項目定向解阻_成熟技術復用_待升級取捨暨結案工程_方案.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_Native-first_重構\\FHS-5_GEN4\\FHS-5_W0_當期未閉合項目定向解阻_成熟技術復用_待升級取捨暨結案工程_方案.md",
+        "observed_bytes": 47479,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "K",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP\\OLD\\FHS-5_W0_本地CODEX_最小執行控制包.md",
+      "bytes": 20031,
+      "sha256": "e4d800dcfb6a77a1cc0c9ec9c3c69c9ce91b84c0b0eca79fb0ba9880e4e3c507",
+      "role": "§3/7–10 最小施工",
+      "adoption": "METHOD",
+      "original_path_text": "FHS-5_W0_本地CODEX_最小執行控制包.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PH01_W0-W4_MP\\OLD\\FHS-5_W0_本地CODEX_最小執行控制包.md",
+        "observed_bytes": 20031,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "H",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP\\ALL WAVE_CLOSEOUT & HANDOFF\\FHS-5_W0_結案_任務交接報告.md",
+      "bytes": 94641,
+      "sha256": "67d2b44d4d32247c1ac980d65a6425e81165792ee88e8c51f105e2366ebc3571",
+      "role": "§5/7/8/10 CR／G17",
+      "adoption": "HISTORICAL",
+      "original_path_text": "FHS-5_W0_結案_任務交接報告.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PH01_W0-W4_MP\\ALL WAVE_CLOSEOUT & HANDOFF\\FHS-5_W0_結案_任務交接報告.md",
+        "observed_bytes": 94641,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "E",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP\\ALL WAVE_CLOSEOUT & HANDOFF\\FHS-5_W0_結案_執行紀錄.md",
+      "bytes": 569611,
+      "sha256": "ac2e2278a23cb98177dd1f97465170116f175e64698fc6792afe70c4eb001ae9",
+      "role": "歷史執行紀錄（未逐 raw 讀）",
+      "adoption": "HISTORICAL",
+      "original_path_text": "FHS-5_W0_結案_執行紀錄.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PH01_W0-W4_MP\\ALL WAVE_CLOSEOUT & HANDOFF\\FHS-5_W0_結案_執行紀錄.md",
+        "observed_bytes": 569611,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "M0",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_Native-first_重構\\FHS5_第三代重構\\FHS-5_PLP_W0M_第三代Native-first_完整實質正文.md",
+      "bytes": 48986,
+      "sha256": "3040d6a2b0b7f563c65434e5cddba33ab3118d93cbfdcdb25e741b3896b6e8db",
+      "role": "W0 基線",
+      "adoption": "HISTORICAL",
+      "original_path_text": "FHS-5_PLP_W0M_第三代Native-first_完整實質正文.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_Native-first_重構\\FHS5_第三代重構\\FHS-5_PLP_W0M_第三代Native-first_完整實質正文.md",
+        "observed_bytes": 48986,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "M1",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_Native-first_重構\\FHS5_第三代重構\\FHS-5_PLP_W1M_第三代Native-first_完整實質正文.md",
+      "bytes": 48012,
+      "sha256": "a0d008054de83c865103c8f62e41a6cbc5fe6a8f871c8dfae74b37b13c633c00",
+      "role": "W1 原 13 章",
+      "adoption": "HISTORICAL",
+      "original_path_text": "FHS-5_PLP_W1M_第三代Native-first_完整實質正文.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_Native-first_重構\\FHS5_第三代重構\\FHS-5_PLP_W1M_第三代Native-first_完整實質正文.md",
+        "observed_bytes": 48012,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "M2",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_Native-first_重構\\FHS5_第三代重構\\FHS-5_PLP_W2M_第三代Native-first_完整實質正文.md",
+      "bytes": 42426,
+      "sha256": "faf471a50c941bd10848f80b10397add61b6ebe982ce5185c307471b666ed0ea",
+      "role": "W2 minimal predecessor",
+      "adoption": "HISTORICAL",
+      "original_path_text": "FHS-5_PLP_W2M_第三代Native-first_完整實質正文.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_Native-first_重構\\FHS5_第三代重構\\FHS-5_PLP_W2M_第三代Native-first_完整實質正文.md",
+        "observed_bytes": 42426,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "N00",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROG-00_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 126626,
+      "sha256": "cdd1d76ec20fad19bff96153b11a65a1d0ba98074e4d68d2abfaae5a72c89797",
+      "role": "原 PI",
+      "adoption": "UPSTREAM_PI",
+      "original_path_text": "FHS-5_PLP_PROG-00_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROG-00_CODEX-NATIVE-FIRST_完整實質正文.md",
+        "observed_bytes": 126626,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "N01",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-01_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 68023,
+      "sha256": "aa823374dabce5218611a248fda3c8f68a7f0b0d6b51ffa2e4915f7aec4d0392",
+      "role": "原 PI",
+      "adoption": "UPSTREAM_PI",
+      "original_path_text": "FHS-5_PLP_PROJ-01_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-01_CODEX-NATIVE-FIRST_完整實質正文.md",
+        "observed_bytes": 68023,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "N02",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-02_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 65006,
+      "sha256": "37022f33e5a67ad3165b0a47d36b359255f13719047fa71508e2b80624fc3884",
+      "role": "原 PI",
+      "adoption": "UPSTREAM_PI",
+      "original_path_text": "FHS-5_PLP_PROJ-02_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-02_CODEX-NATIVE-FIRST_完整實質正文.md",
+        "observed_bytes": 65006,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "N03",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-03_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 56268,
+      "sha256": "a13a9df4252a557a3e246035f136295fe1cad5990e828f9ec3d5df083307db98",
+      "role": "原 PI",
+      "adoption": "UPSTREAM_PI",
+      "original_path_text": "FHS-5_PLP_PROJ-03_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-03_CODEX-NATIVE-FIRST_完整實質正文.md",
+        "observed_bytes": 56268,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "N04",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-04_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 57182,
+      "sha256": "fb529a784b7d929f15a23ed63ea82b7d5f5117e927311b1f164eb005da469323",
+      "role": "原 PI",
+      "adoption": "UPSTREAM_PI",
+      "original_path_text": "FHS-5_PLP_PROJ-04_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-04_CODEX-NATIVE-FIRST_完整實質正文.md",
+        "observed_bytes": 57182,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "N05",
+      "label": "DL",
+      "root": "S",
+      "path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-05_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "bytes": 67845,
+      "sha256": "794d91cc8080715886d5dc30b92e74b1f123fbe0aee47256bf1e84d749648dfe",
+      "role": "原 PI",
+      "adoption": "UPSTREAM_PI",
+      "original_path_text": "FHS-5_PLP_PROJ-05_CODEX-NATIVE-FIRST_完整實質正文.md",
+      "path_repair": "REPAIRED_UNDER_S_BY_SHA256",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PROG_全PROJ\\FHS-5_PLP_PROJ-05_CODEX-NATIVE-FIRST_完整實質正文.md",
+        "observed_bytes": 67845,
+        "method": "sha256-scan-under-S"
+      }
+    },
+    {
+      "source_id": "Z1/00_W1_PI_PD.md",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/00_W1_PI_PD.md",
+      "bytes": 43853,
+      "sha256": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 43853,
+        "observed_sha256": "9c675eaad7b147b4cf854fc97e2c79d387418b87068f34f4185f2b130a46780d"
+      }
+    },
+    {
+      "source_id": "Z1/01_W1_DEV_ECP.md",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/01_W1_DEV_ECP.md",
+      "bytes": 25875,
+      "sha256": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 25875,
+        "observed_sha256": "6e1652cd14a0b5a278690ed45d50ec7c9b8b5a80b0629e4b65af27828ba2664a"
+      }
+    },
+    {
+      "source_id": "Z1/02_W1_OPS_ECP.md",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/02_W1_OPS_ECP.md",
+      "bytes": 16267,
+      "sha256": "7bb35da7276de8e552fd8f7a315cd704495b77eb1401f8ddde65452658255ecd",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 16267,
+        "observed_sha256": "7bb35da7276de8e552fd8f7a315cd704495b77eb1401f8ddde65452658255ecd"
+      }
+    },
+    {
+      "source_id": "Z1/03_W1_TQAEP.md",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/03_W1_TQAEP.md",
+      "bytes": 25102,
+      "sha256": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 25102,
+        "observed_sha256": "9058d7a2c7e1bf00734c3b15526ceff052390b7747bfbb132018cc9fa0b112e2"
+      }
+    },
+    {
+      "source_id": "Z1/04_W1_START_THIN_PROMPT.md",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/04_W1_START_THIN_PROMPT.md",
+      "bytes": 2030,
+      "sha256": "93c17ddf1ee8a8131ecebcfcac40e51fb4c5753732ed065e1adba94ee05ba7ad",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 2030,
+        "observed_sha256": "93c17ddf1ee8a8131ecebcfcac40e51fb4c5753732ed065e1adba94ee05ba7ad"
+      }
+    },
+    {
+      "source_id": "Z1/05_W1_SOURCE_MANIFEST.json",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W1_NATIVE_FIRST/05_W1_SOURCE_MANIFEST.json",
+      "bytes": 19648,
+      "sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 19648,
+        "observed_sha256": "f00b4ee93611e738e409d40758aa320b0bfec3ef0a01fea04dbf5bcb9f1566dc"
+      }
+    },
+    {
+      "source_id": "Z2/00_W2_PI_PD.md",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W2_NATIVE_FIRST/00_W2_PI_PD.md",
+      "bytes": 70727,
+      "sha256": "a8e0eaea311a2b6d9723b6ee68e6533d11f59b274563c2313cf04a3f01a75902",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 70727,
+        "observed_sha256": "a8e0eaea311a2b6d9723b6ee68e6533d11f59b274563c2313cf04a3f01a75902"
+      }
+    },
+    {
+      "source_id": "Z2/01_W2_DEV_ECP.md",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W2_NATIVE_FIRST/01_W2_DEV_ECP.md",
+      "bytes": 27600,
+      "sha256": "90f6cfc2b20046d1a793112b2f0f8c8d2e5e6eb5f6f013434b5b4e0d6e2641a7",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 27600,
+        "observed_sha256": "90f6cfc2b20046d1a793112b2f0f8c8d2e5e6eb5f6f013434b5b4e0d6e2641a7"
+      }
+    },
+    {
+      "source_id": "Z2/02_W2_OPS_ECP.md",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W2_NATIVE_FIRST/02_W2_OPS_ECP.md",
+      "bytes": 24678,
+      "sha256": "f4e5424c6d40e8af832df44d9e5190fefe5ec2a7fc73ba904c59b026f8e2c745",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 24678,
+        "observed_sha256": "f4e5424c6d40e8af832df44d9e5190fefe5ec2a7fc73ba904c59b026f8e2c745"
+      }
+    },
+    {
+      "source_id": "Z2/03_W2_TQAEP.md",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W2_NATIVE_FIRST/03_W2_TQAEP.md",
+      "bytes": 28297,
+      "sha256": "f45475d0069d076142310a637c5cba792e489e26300f924c0e63c3cd319e4a18",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 28297,
+        "observed_sha256": "f45475d0069d076142310a637c5cba792e489e26300f924c0e63c3cd319e4a18"
+      }
+    },
+    {
+      "source_id": "Z2/04_W2_START_THIN_PROMPT.md",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W2_NATIVE_FIRST/04_W2_START_THIN_PROMPT.md",
+      "bytes": 2255,
+      "sha256": "9f473398f8e1695ee76d9270c14613ffd49e253de74f590268966ebc9a313e8e",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 2255,
+        "observed_sha256": "9f473398f8e1695ee76d9270c14613ffd49e253de74f590268966ebc9a313e8e"
+      }
+    },
+    {
+      "source_id": "Z2/05_W2_SOURCE_MANIFEST.json",
+      "label": "R",
+      "root": "R",
+      "path": "FHS-5_PLP_W0-W2_第三代Native-first_執行控制包_FINAL/01_BODY/FHS-5_PLP_W2_NATIVE_FIRST/05_W2_SOURCE_MANIFEST.json",
+      "bytes": 19147,
+      "sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0",
+      "role": "原採納六檔",
+      "adoption": "ADOPTED_PRIMARY_USE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 19147,
+        "observed_sha256": "7bdc4a0acb497944450d89a2c347d26ca4ac8593f6ee47ac229215a80ff227e0"
+      }
+    },
+    {
+      "source_id": "W/W1/impl/w1_consumer.py",
+      "label": "W",
+      "root": "W",
+      "path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/w1_consumer.py",
+      "bytes": 6602,
+      "sha256": "b380fbbb1d780892e8ecdeb855c607b5bc8392705b0f0c7ceffe9f10e57cb7d5",
+      "role": "C1/C8 consumer",
+      "adoption": "SOURCE_BOUND_SIGNATURE_ONLY",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\w1_consumer.py",
+        "observed_bytes": 6602,
+        "observed_sha256": "b380fbbb1d780892e8ecdeb855c607b5bc8392705b0f0c7ceffe9f10e57cb7d5",
+        "locator_kind": "HISTORICAL_PREFIX"
+      },
+      "path_repair": "ADDED_HISTORICAL_PREFIX; PIN_UNCHANGED"
+    },
+    {
+      "source_id": "W/W1/impl/tpm_contracts_nf.py",
+      "label": "W",
+      "root": "W",
+      "path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/tpm_contracts_nf.py",
+      "bytes": 24532,
+      "sha256": "4c08de5e5a90e3208ac61cc2493e5db2e0f3999daa8e7d31b016f853a2e0e209",
+      "role": "C2 TPM/Reviewer",
+      "adoption": "SOURCE_BOUND_SIGNATURE_ONLY",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\tpm_contracts_nf.py",
+        "observed_bytes": 24532,
+        "observed_sha256": "4c08de5e5a90e3208ac61cc2493e5db2e0f3999daa8e7d31b016f853a2e0e209",
+        "locator_kind": "HISTORICAL_PREFIX"
+      },
+      "path_repair": "ADDED_HISTORICAL_PREFIX; PIN_UNCHANGED"
+    },
+    {
+      "source_id": "W/W1/impl/bridge_nf.py",
+      "label": "W",
+      "root": "W",
+      "path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/bridge_nf.py",
+      "bytes": 17946,
+      "sha256": "b671eacf08ad7ab423874e7c799ea84188b26e53968c59e4b86f2bc38d8f78db",
+      "role": "C3 Bridge 四 API",
+      "adoption": "SOURCE_BOUND_SIGNATURE_ONLY",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\bridge_nf.py",
+        "observed_bytes": 17946,
+        "observed_sha256": "b671eacf08ad7ab423874e7c799ea84188b26e53968c59e4b86f2bc38d8f78db",
+        "locator_kind": "HISTORICAL_PREFIX"
+      },
+      "path_repair": "ADDED_HISTORICAL_PREFIX; PIN_UNCHANGED"
+    },
+    {
+      "source_id": "W/W1/impl/guide_nf.py",
+      "label": "W",
+      "root": "W",
+      "path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/guide_nf.py",
+      "bytes": 13516,
+      "sha256": "90e9b6b5fbd596ca85150ddb2bb721f4cdc1c1cc49ce0f34d5617040096c928e",
+      "role": "C4 Guide",
+      "adoption": "SOURCE_BOUND_SIGNATURE_ONLY",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\guide_nf.py",
+        "observed_bytes": 13516,
+        "observed_sha256": "90e9b6b5fbd596ca85150ddb2bb721f4cdc1c1cc49ce0f34d5617040096c928e",
+        "locator_kind": "HISTORICAL_PREFIX"
+      },
+      "path_repair": "ADDED_HISTORICAL_PREFIX; PIN_UNCHANGED"
+    },
+    {
+      "source_id": "W/W1/impl/body_resolver.py",
+      "label": "W",
+      "root": "W",
+      "path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/body_resolver.py",
+      "bytes": 11776,
+      "sha256": "d1ee5c7e1b299a0bdc7fa22842872ab5682d6ec786c1ccd1ec06d62293bba857",
+      "role": "C3/C7 BodyResolver",
+      "adoption": "SOURCE_BOUND_SIGNATURE_ONLY",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\body_resolver.py",
+        "observed_bytes": 11776,
+        "observed_sha256": "d1ee5c7e1b299a0bdc7fa22842872ab5682d6ec786c1ccd1ec06d62293bba857",
+        "locator_kind": "HISTORICAL_PREFIX"
+      },
+      "path_repair": "ADDED_HISTORICAL_PREFIX; PIN_UNCHANGED"
+    },
+    {
+      "source_id": "W/W1/impl/nf_reader.py",
+      "label": "W",
+      "root": "W",
+      "path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/nf_reader.py",
+      "bytes": 24751,
+      "sha256": "1f7649438b5ea776c5058bb69fb6c66816763fbd693706b3dc6a4556ee092020",
+      "role": "C5 legacy reader",
+      "adoption": "SOURCE_BOUND_SIGNATURE_ONLY",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\nf_reader.py",
+        "observed_bytes": 24751,
+        "observed_sha256": "1f7649438b5ea776c5058bb69fb6c66816763fbd693706b3dc6a4556ee092020",
+        "locator_kind": "HISTORICAL_PREFIX"
+      },
+      "path_repair": "ADDED_HISTORICAL_PREFIX; PIN_UNCHANGED"
+    },
+    {
+      "source_id": "W/W1/check/w2_receiver.py",
+      "label": "W",
+      "root": "W",
+      "path": "PH02_HISTORICAL/FHS_B0_B1/W1/check/w2_receiver.py",
+      "bytes": 43052,
+      "sha256": "28bc674b564102b44bfa196ed0d2ce8d78f88018e8670b1d7c02bf0640244595",
+      "role": "C8 W2 receiver",
+      "adoption": "SOURCE_BOUND_SIGNATURE_ONLY",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\check\\w2_receiver.py",
+        "observed_bytes": 43052,
+        "observed_sha256": "28bc674b564102b44bfa196ed0d2ce8d78f88018e8670b1d7c02bf0640244595",
+        "locator_kind": "HISTORICAL_PREFIX"
+      },
+      "path_repair": "ADDED_HISTORICAL_PREFIX; PIN_UNCHANGED"
+    },
+    {
+      "source_id": "W/W1/impl/w2_inbound.py",
+      "label": "W",
+      "root": "W",
+      "path": "PH02_HISTORICAL/FHS_B0_B1/W1/impl/w2_inbound.py",
+      "bytes": 11374,
+      "sha256": "391dd7072ca84ab3ef40a859867efc2cdcfd3be186ab9e6892e44d145aab0555",
+      "role": "C8 W2 inbound",
+      "adoption": "SOURCE_BOUND_SIGNATURE_ONLY",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\W1\\impl\\w2_inbound.py",
+        "observed_bytes": 11374,
+        "observed_sha256": "391dd7072ca84ab3ef40a859867efc2cdcfd3be186ab9e6892e44d145aab0555",
+        "locator_kind": "HISTORICAL_PREFIX"
+      },
+      "path_repair": "ADDED_HISTORICAL_PREFIX; PIN_UNCHANGED"
+    },
+    {
+      "source_id": "W/G3_20261127/lib/g3pack.py",
+      "label": "W",
+      "root": "W",
+      "path": "PH02_HISTORICAL/FHS_B0_B1/G3_20261127/lib/g3pack.py",
+      "bytes": 10437,
+      "sha256": "f3bd4621a2fd21cba18b69c964984f4e0f9c84ee4262d13146e6faa516ae17b4",
+      "role": "C1/C5 selector",
+      "adoption": "SOURCE_BOUND_SIGNATURE_ONLY",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "PH02_HISTORICAL\\FHS_B0_B1\\G3_20261127\\lib\\g3pack.py",
+        "observed_bytes": 10437,
+        "observed_sha256": "f3bd4621a2fd21cba18b69c964984f4e0f9c84ee4262d13146e6faa516ae17b4",
+        "locator_kind": "HISTORICAL_PREFIX"
+      },
+      "path_repair": "ADDED_HISTORICAL_PREFIX; PIN_UNCHANGED"
+    },
+    {
+      "source_id": "R4",
+      "label": "S",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP/FHS-5_W1_B0-MP_完整收斂結案與B1准入_工程方案_r4.md",
+      "bytes": 178791,
+      "sha256": "66e89b8a3b7670af00feb87b8bb8138471b8d441a2b16821f641baa50c7763c4",
+      "role": "DIRECTED_UNBLOCK_AND_CONVERGENCE",
+      "adoption": "AUTHORING_INPUT",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 178791,
+        "observed_sha256": "66e89b8a3b7670af00feb87b8bb8138471b8d441a2b16821f641baa50c7763c4"
+      }
+    },
+    {
+      "source_id": "SD",
+      "label": "S",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP/FHS-5_PLP_PH01_W1_B0-MP_必要規格差額核證及具權採納.md",
+      "bytes": 144682,
+      "sha256": "31ee1b0aaaf4a7d2b2d152959652dd1ffdbd00bc72019a1e60b8f08043716f03",
+      "role": "SPEC_DELTA_CANDIDATE",
+      "adoption": "PENDING_OWNER_ADOPTION",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 144682,
+        "observed_sha256": "31ee1b0aaaf4a7d2b2d152959652dd1ffdbd00bc72019a1e60b8f08043716f03"
+      }
+    },
+    {
+      "source_id": "BP",
+      "label": "S",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP/FHS-5_PLP_PH01_W1_B0-MP_升級藍圖.md",
+      "bytes": 164265,
+      "sha256": "3f1a850d535ecde92510dec258262297cee6b27cb74001a2c0041f12f30539fd",
+      "role": "AUTHORING_BLUEPRINT",
+      "adoption": "AUTHORING_INPUT",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 164265,
+        "observed_sha256": "3f1a850d535ecde92510dec258262297cee6b27cb74001a2c0041f12f30539fd"
+      }
+    },
+    {
+      "source_id": "EXEC-1",
+      "label": "S",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP/ALL WAVE_CLOSEOUT & HANDOFF/FHS-5_PLP_PH01_W1_B0-MP_執行紀錄-1.md",
+      "bytes": 1364578,
+      "sha256": "f628e1ac4f3d9fc42f6629c480626f2be513327a21eef18d906289a59535dee2",
+      "role": "FIRST_INDEPENDENT_EXECUTION_RECORD",
+      "adoption": "HISTORICAL_EVIDENCE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 1364578,
+        "observed_sha256": "f628e1ac4f3d9fc42f6629c480626f2be513327a21eef18d906289a59535dee2"
+      }
+    },
+    {
+      "source_id": "EXEC-2",
+      "label": "S",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP/ALL WAVE_CLOSEOUT & HANDOFF/FHS-5_PLP_PH01_W1_B0-MP_執行紀錄-2.md",
+      "bytes": 384318,
+      "sha256": "2e5d8b74110b2310f97fe7658c5b4033be93e466df53a5b653849b71b8c4170e",
+      "role": "EXECUTION_RECORD",
+      "adoption": "HISTORICAL_EVIDENCE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 384318,
+        "observed_sha256": "2e5d8b74110b2310f97fe7658c5b4033be93e466df53a5b653849b71b8c4170e"
+      }
+    },
+    {
+      "source_id": "HANDOFF-1",
+      "label": "S",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP/ALL WAVE_CLOSEOUT & HANDOFF/FHS-5_PLP_PH01_W1_B0-MP_任務交接報告.md",
+      "bytes": 131216,
+      "sha256": "dbcf7fc8fadedccb0905bba99efb4d557339057cf0e065f63217878074376f65",
+      "role": "HANDOFF_REPORT",
+      "adoption": "HISTORICAL_EVIDENCE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 131216,
+        "observed_sha256": "dbcf7fc8fadedccb0905bba99efb4d557339057cf0e065f63217878074376f65"
+      }
+    },
+    {
+      "source_id": "HANDOFF-2",
+      "label": "S",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP/ALL WAVE_CLOSEOUT & HANDOFF/FHS-5_PLP_PH01_W1_B0-MP_任務交接報告-2.md",
+      "bytes": 108565,
+      "sha256": "6fd8a43197a7729a71ac727a055372620eaad0662697e52af8475b85e5a06844",
+      "role": "HANDOFF_REPORT",
+      "adoption": "HISTORICAL_EVIDENCE",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 108565,
+        "observed_sha256": "6fd8a43197a7729a71ac727a055372620eaad0662697e52af8475b85e5a06844"
+      }
+    },
+    {
+      "source_id": "DMP-R02",
+      "label": "S",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP/OLD/FHS-5_PLP_PH01_W1_B0-DMP-r02.md",
+      "bytes": 32155,
+      "sha256": "15817c89151c83ea9519f6f53d729f2d78dcc4edaf228698472c3f32c771701d",
+      "role": "ADOPTED_BOUNDED_DELTA",
+      "adoption": "HISTORICAL_ADOPTED",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_bytes": 32155,
+        "observed_sha256": "15817c89151c83ea9519f6f53d729f2d78dcc4edaf228698472c3f32c771701d"
+      }
+    },
+    {
+      "source_id": "R4-DISCUSS",
+      "label": "S",
+      "root": "S",
+      "path": "FHS-5_PLP_PH01_W0-W4_MP/OLD/FHS-5_W1_B0-MP_工程方案_r4_升級討論.md",
+      "bytes": 93839,
+      "sha256": "7d08a97a6f46543f023f9f6b0c8535acacb95271583c11a8ebfa6b34a4538436",
+      "role": "DESIGN_DISCUSSION",
+      "adoption": "AUTHORING_INPUT",
+      "recheck": {
+        "status": "MATCH_PIN",
+        "observed_path": "FHS-5_PLP_PH01_W0-W4_MP/OLD/FHS-5_W1_B0-MP_工程方案_r4_升級討論.md",
+        "observed_bytes": 93839,
+        "observed_sha256": "7d08a97a6f46543f023f9f6b0c8535acacb95271583c11a8ebfa6b34a4538436",
+        "method": "sha256-scan-under-S",
+        "note": "locator repaired in r8 (missing OLD/)"
+      }
+    }
+  ],
+  "work_order_refs": [
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-O1",
+      "case_id": "W1-HOST-01"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-O1",
+      "case_id": "W1-HOST-02"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-O1",
+      "case_id": "W1-HOST-03"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-D4",
+      "case_id": "W1-HERMES-01"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-D2",
+      "case_id": "W1-ABI-01"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-D2",
+      "case_id": "W1-ABI-02"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-D1",
+      "case_id": "W1-SEC-01"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-D2",
+      "case_id": "W1-API-01"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-O3",
+      "case_id": "W1-R3-01"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-O3",
+      "case_id": "W1-R3-02"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-O3",
+      "case_id": "W1-R3-03"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-O3",
+      "case_id": "W1-R3-04"
+    },
+    {
+      "namespace": "Z1",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W1",
+      "scope": "W1-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W1",
+      "operation_id": "W1-O3",
+      "case_id": "W1-R3-05"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-DEV-01",
+      "case_id": "W2-DEV-01"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-DEV-02",
+      "case_id": "W2-DEV-02"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-OPS-01",
+      "case_id": "W2-OPS-01"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-OPS-02",
+      "case_id": "W2-OPS-02"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-EFFECT-01",
+      "case_id": "W2-EFFECT-01"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-AUTH-01",
+      "case_id": "W2-AUTH-01"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-RUNNER-01",
+      "case_id": "W2-RUNNER-01"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-DELTA-01",
+      "case_id": "W2-DELTA-01"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-R3-01",
+      "case_id": "W2-R3-01"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-R3-02",
+      "case_id": "W2-R3-02"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-R3-03",
+      "case_id": "W2-R3-03"
+    },
+    {
+      "namespace": "Z2",
+      "project_id": "FHS-5_PLP",
+      "subject_id": "FHS-5_PLP/W2",
+      "scope": "W2-NF-01",
+      "profile": "GENERIC_CODEX_NATIVE_FIRST",
+      "wave": "W2",
+      "operation_id": "RUN-R3-04",
+      "case_id": "W2-R3-04"
+    }
+  ],
+  "work_order_counts": {
+    "Z1": 13,
+    "Z2": 12
+  },
+  "target_case_ids": [
+    "W1-API-01",
+    "W1-ABI-01",
+    "W1-ABI-02",
+    "W1-R3-01",
+    "W1-R3-03",
+    "W1-R3-05",
+    "W1-HOST-02",
+    "W1-HOST-03",
+    "W1-SEC-01",
+    "W2-AUTH-01",
+    "W2-DELTA-01"
+  ],
+  "external_seal_ref": "EXTERNAL_RECORD:ADOPTION_RECEIPT_B.json (fixes exact 04 SHA; not embedded)",
+  "supersedes": {
+    "revision": "r7-candidate-20261203",
+    "path": "FHS-5_PLP_PH01_W0-W4_MP/FHS-5_PLP_PH01_W1_B0-MP_r7/04_SOURCE_MANIFEST.json",
+    "manifest_sha256": "eba46f097b2f1912fa55f799f4f30ad6c8ce38e07e1c48d9cb2af907b45f8bfa",
+    "bytes": 64555,
+    "note": "immediate authoring candidate; historical adopted r2-adopted-20261130 (04 d4b62b16…, 42,875 B) retained"
+  },
+  "local_binding": {
+    "S": {
+      "path": "C:\\Users\\user\\Downloads\\FHS-5",
+      "observed": true,
+      "role": "READ_ONLY_SOURCE_ROOT"
+    },
+    "R": {
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace",
+      "observed": true,
+      "writable": true,
+      "note": "2026-12-03 authorised write probe under R\\work succeeded; delivery root writable"
+    },
+    "W": {
+      "path": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\worktrees\\b0-r2-20261201",
+      "observed": true,
+      "head": "e059a04ec8612da7820e300fbadd8fa6fb3ec302",
+      "branch": "codex/w1-b0-r2-20261201",
+      "note": "HEAD/branch verified 2026-12-03; code pins under PH02_HISTORICAL/FHS_B0_B1"
+    },
+    "repo": {
+      "repository": "shw097-team/FHS-5",
+      "branch": "codex/w1-b0-r2-20261201",
+      "head": "e059a04ec8612da7820e300fbadd8fa6fb3ec302",
+      "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
+      "status": "LIVE_VERIFIED_20261203 (ls-remote); delivery branch separate"
+    }
+  },
+  "doc_check": {
+    "run_id": "b0mp-r8-20261203",
+    "status": "PASS",
+    "checks": {
+      "pack_files": "4/4",
+      "assets": "22/22",
+      "source_refs": "52/52 MATCH_PIN (R4-DISCUSS locator repaired)",
+      "work_order_unique": "25/25",
+      "strict_json": "dup/NaN rejected",
+      "selector_negative": "0/2 rejected",
+      "tamper": "pack/asset flip/swap rejected",
+      "body_derived": true,
+      "adoption_receipt": "EXTERNAL:ADOPTION_RECEIPT_B.json"
+    },
+    "scope": "document/JSON/selector/asset/readback only; product C/H NOT_RUN",
+    "independent": "AUTHOR_SIDE_READBACK_ONLY (not external independent)",
+    "evidence": "E02_檢測驗收暨主用宣達.md",
+    "note": "adoption B materialised; product acceptance NOT_CLAIMED"
+  },
+  "unbound": [
+    "host",
+    "policy_epoch",
+    "acl_protected_effect",
+    "principal_protected_effect",
+    "oracle_realization_executable",
+    "case_runner_13",
+    "w2_issued_grant",
+    "distinct_checker_principal",
+    "w1f_e01_e02",
+    "w0f_canonical_05_e01_e02",
+    "t3_local_bytes_pc10_ledger",
+    "matrix_118",
+    "b4_n07_09_b2_wm2e",
+    "version_drift_w_code",
+    "adoption_A_future_deltas"
+  ],
+  "claim_ceiling": {
+    "doc_delivery": "ADOPTED_AND_DELIVERED",
+    "doc_check": "PASS",
+    "construction_readiness": "PRIMARY_EXECUTABLE",
+    "adoption": "ADOPTED_B",
+    "product_execution": "NOT_RUN",
+    "independent_acceptance": "NOT_CLAIMED",
+    "release": "NOT_CLAIMED"
+  },
+  "digest_contract": {
+    "file_sha256": "sha256 over exact bytes; LF preserved, CRLF not normalized",
+    "pack_files": "00-03 only; 04 excluded",
+    "assets": "all files under assets/",
+    "manifest_self_hash": "EXTERNAL_RECORD_ONLY",
+    "source_set": "sha256(join(sorted(id|sha256|bytes),LF))",
+    "source_set_note": "sha256 of LF-joined sorted \"id|sha256|bytes\" lines; no trailing LF",
+    "source_set_value": "2580714eb72b6a64287ad414563c31e135b8cfa305d831406ad6fbe9e9ec0fe6",
+    "source_set_count": 52
+  },
+  "manifest_self_hash": "EXTERNAL_RECORD_ONLY",
+  "compatibility": {
+    "Z1_schema": "FHS5.PLP.W1.SourceManifest@2",
+    "B0_schema": "FHS5.PLP.PH01.W1.B0MP.SourceManifest@1",
+    "accepted_by": {
+      "Z1": [
+        "g3pack.load_pack",
+        "g3pack.verify_pack",
+        "g3pack.select_work_order",
+        "tpm_contracts_nf.build_contracts",
+        "tpm_contracts_nf.review",
+        "body_resolver"
+      ],
+      "B0": [
+        "direct strict read",
+        "hash checker"
+      ]
+    },
+    "rejected_by": {
+      "Z1": [
+        "nf_reader.inspect_package",
+        "bridge_nf.inspect_package",
+        "guide_nf.inspect_guide_request",
+        "w1_consumer.consume"
+      ],
+      "B0": [
+        "nf_reader.inspect_package",
+        "nf_reader.inspect_generic",
+        "bridge_nf.inspect_package",
+        "guide_nf.inspect_guide_request",
+        "tpm_contracts_nf.build_contracts"
+      ]
+    },
+    "first_fail": "SCHEMA_UNSUPPORTED",
+    "repair": "B0-BUILD-01/02/03/04",
+    "lookalike_copies": {
+      "note": "同名副本可能非 pinned 版本",
+      "examples": [
+        "20_W2_PACK_HERMES_FINAL_20261126 tpm_contracts_nf 20111",
+        "nf_reader 24272",
+        "w2_receiver 9336"
+      ]
+    }
+  },
+  "build_backlog": [
+    {
+      "id": "B0-BUILD-01",
+      "artifact": "b0_g3_consumer.py",
+      "for": "C1/C8",
+      "base": "g3pack + body_resolver",
+      "acceptance": "Z1 @2 case receipt; wrong SHA -> SOURCE_INTEGRITY_FAILED; no canonical write"
+    },
+    {
+      "id": "B0-BUILD-02",
+      "artifact": "b0_g3_bridge.py",
+      "for": "C3/C4",
+      "base": "g3pack texts + body_resolver.parse_clauses",
+      "acceptance": "four APIs; full body/span; read_only=true; wrote_bytes=0; path/UTF8/dup/oversize NEG"
+    },
+    {
+      "id": "B0-BUILD-03",
+      "artifact": "b0_b0mp_projection.py",
+      "for": "C5/C8",
+      "base": "04 + 00 locators + nf_reader generic schema",
+      "acceptance": "projection read by nf_reader.inspect_generic; wrong SHA -> SOURCE_DIGEST_MISMATCH; no ABI switch"
+    },
+    {
+      "id": "B0-BUILD-04",
+      "artifact": "b0_case_consumer.py",
+      "for": "C2/C8",
+      "base": "02_OVQP 11 cases + assets",
+      "acceptance": "case checklist from 02; ORACLE_DRIFT on wrong asset; W2 scope W2-NF-01 READ"
+    },
+    {
+      "id": "B0-BUILD-05",
+      "artifact": "b0_guide_verifier.py",
+      "for": "C4",
+      "base": "guide_nf.reconcile_guide_delta",
+      "acceptance": "verified=true only two independent periods; None/caller bool/foreign -> DELTA_UNVERIFIED"
+    },
+    {
+      "id": "B0-BUILD-06",
+      "artifact": "b0_trace_projection.py",
+      "for": "C2",
+      "base": "tpm views + source refs",
+      "acceptance": "bidirectional source->requirement->case->view; dangling -> TRACE_DANGLING"
+    },
+    {
+      "id": "B0-BUILD-07",
+      "artifact": "b0_case_runner.py",
+      "for": "Q1-Q7",
+      "base": "13 cases + original oracles",
+      "acceptance": "original kind/first_fail; observer positive control; no forced executable=true"
+    }
+  ]
+}

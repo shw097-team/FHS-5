@@ -1,0 +1,38 @@
+{
+  "schema": "FHS5.Session.Index/1",
+  "audited_at": "2026-12-03",
+  "repo": {
+    "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
+    "branch": "codex/w1-b0-r2-20261201",
+    "branch_head": "e059a04ec8612da7820e300fbadd8fa6fb3ec302"
+  },
+  "layers": {
+    "PRIMARY_ADOPTED": [
+      {
+        "path": "deliveries/FHS-5_PLP_PH01_W1_B0-MP/r8-adopted-20261203",
+        "state": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION",
+        "decision_id": "B0MP-ADOPT-20261203-R8-01",
+        "revision": "r8-adopted-20261203",
+        "manifest_sha256": "ac31c6811f59cc7b81798c83aee73a5daa10fd37d40c551e1f85f73e5dc98c6c",
+        "active_start": "03_START_THIN_PROMPT.md"
+      }
+    ],
+    "HISTORY": [
+      {
+        "path": "deliveries/FHS-5_PLP_PH01_W1_B0-MP/r2-adopted-20261130",
+        "state": "SUPERSEDED_PRIMARY_HISTORICAL"
+      },
+      {
+        "path": "FHS-5_PLP_PH01_W1_B0-MP_r7 (S source only)",
+        "state": "AUTHORING_CANDIDATE_NOT_ADOPTED"
+      }
+    ],
+    "DELIVERY_HISTORY": []
+  },
+  "notes": [
+    "B0-MP r8 adopted as the single primary B0 construction contract; r2 retained as history/LastGood.",
+    "Product execution NOT_RUN; B0 not accepted; B1 not admitted.",
+    "Adoption A per-SD EFFECTIVE_CITED; no new major delta adopted.",
+    "Remote readback recorded separately in the delivery REMOTE_READBACK.json."
+  ]
+}
