@@ -10,8 +10,8 @@
 
 | 檔 | bytes | SHA-256 | lines |
 |---|---:|---|---:|
-| `00_ORSP_INDEX.md` | 53846 | `ec6bc020a2244ecc29885eb14ceae097211a8a37d54c5f47bb8279a7361affea` | 570 |
-| `01_RECP.md` | 35816 | `402fde906dbf26b619536f3f61faaeaf936d9d53f2b1f003f96cfafeb9292270` | 428 |
+| `00_ORSP_INDEX.md` | 53929 | `2e2c94cde01c004243bc626034c187a443f78179a33a2228628a0cd7f40dd703` | 570 |
+| `01_RECP.md` | 35838 | `6a0206bbd13cc9091895d8efc439838bc4617b0b7f203ba41f8fbf88147baadf` | 428 |
 | `02_OVQP.md` | 27556 | `38a90c7b42de85e2fbd8c1a2a4bec62e2a1b9ae201732a266abf6c3e7f703129` | 349 |
 | `03_START_THIN_PROMPT.md` | 6172 | `27dbf66fab4f0e11e71ce6caef740b8212e1130451f7c8e1be391845e36211e2` | 84 |
 | `04_SOURCE_MANIFEST.json` | 66738 | 見外置採納／封存收據（不自 hash） | — |
@@ -86,7 +86,7 @@
 **身份與血緣的三層分帳**（不得互代）：
 
 1. **規格血緣**：G／A4／PH／W0F／W1F／N00–05 的 exact pins（§3、04）。
-2. **施工合同血緣**：r2 歷史採納 → 本 r7 候選（待採納 B）。
+2. **施工合同血緣**：r2 歷史採納 → r7 編製候選 → 本 r8 已採納（採納 B）。
 3. **產品／證據血緣**：Z1／Z2 原六檔與 26／25 assets、W0 P8／44 checklist、歷史 B0 Generic 候選與其 Raw。產品血緣不是合同採納，合同採納也不是產品資格。
 
 ---
@@ -140,7 +140,7 @@
 | 來源家族 | 代表 | 角色 | 本版用法 |
 |---|---|---|---|
 | 上游 GEN4／ADR | G、A4 | 原義、架構、分期、PC01–10 | 原條款引用，不改 |
-| 產品階段 | PH、N00–N05 | P0、五方、PH-O／PH-D、Product SPEC | 原義守恆；S-C 只作具名候選 |
+| 產品階段 | PH、N00–N05 | P0、五方、PH-O／PH-D、Product SPEC | 原義守恆；S-C 依既有具名記錄引用 |
 | 波次合同 | W0F、W1F、M0–M2、W1BP／B0BP | W0／W1 真接口、六檔、B0 藍圖歷史 | 真硬依賴回取；歷史藍圖不當 live |
 | 產品包 | Z1（W1 六檔＋26 assets `f00b…`）、Z2（W2 六檔＋25 assets `7bdc…`） | 真來源／CaseSet／Oracle／WorkOrder | 唯讀；Z2 只作第二包與 W2 minimal 材料 |
 | W0 真輸入 | P8 `1b4bbcc9…`、handoff `20b82d76…`、44 checklist `96e66d6f…`、consume `cc872413…` | C1 真輸入 | 不重跑 W0 全波；必要 H 才回取 |
@@ -382,7 +382,7 @@ W2 12 rows（Z2 05 原 `work_orders`；manifest subject 另為 `FHS-5_PLP/W2/CON
 
 `B0` 是本文件的 batch，不是 Z1／Z2 的 `batch_id`；把 `B0` 當 `batch_id` 餵 `build_contracts(Z1)` 會觸發 `IDENTITY_MISMATCH`。
 
-### 5.10 本批必要 predicate 與 SD 落點（採納前只作候選）
+### 5.10 本批必要 predicate 與 SD 落點（per-SD 生效狀態）
 
 任一 C 的「本批必要」只由 02 的 A 層與 01 的 WP 決定；下表是編製路由，不是採納：
 
@@ -466,7 +466,7 @@ W2 12 rows（Z2 05 原 `work_orders`；manifest subject 另為 `FHS-5_PLP/W2/CON
 | PH-O05 | 真 Generic E2E（W4 至少一個真非原域 PLP E2E） | 原 S-C 承載；FHS slice 具名 PH02；W4 責任不移 |
 | PH-O06 | 真回寫與 Checkpoint（AsBuilt／To-Be 分開） | 原義；SD-12 |
 
-### 9.2 S-C／Generic-only 的邊界（候選）
+### 9.2 S-C／Generic-only 的邊界（既有有效記錄引用）
 
 PH01 本身即整體 MVP；S-C 是**具名承載裁適**，不是把五方、必要安全或後波刪掉：
 
@@ -474,14 +474,14 @@ PH01 本身即整體 MVP；S-C 是**具名承載裁適**，不是把五方、必
 - FHS 必需 slice 與原域專用承載依具名 S-C 後置 PH02，保原 ID、必要性、恢復與 rollback；原域歷史分母 22/36/50/39/96/192/485/1011（及 435 缺槽）不作 Generic live gate，但不刪原 ID。
 - W2 真授權效果、W3 真 Challenge／FAR、W4 真整體 E2E 仍原波；W1 B0 不因 S-C 免驗必要安全或真 consumer。
 - 禁止以 `PH02_HISTORICAL/PH01_GENERIC_SPIKE`、10/10、R=2 充 PLP。
-- 若 S-C 的原 Owner exact supersession 未取得，本節保持「既有記錄優先＋候選待核」，不得把 spike 的廣泛退出內容覆寫 PH01。
+- 本節引用 `PH01-GENERIC-20261202-01` 既有記錄；若未來核出該記錄不成立，回復原 PH01 全 slice，不得把 spike 的廣泛退出內容覆寫 PH01。
 
 ### 9.3 PH-D01–08 的 exact 落位
 
 | ID | 原決策 | 本版 |
 |---|---|---|
 | PH-D01 | 其他 Host 受界後置 | 引用已採納受界部分；必要 CODEX 七階段／child 保（§5.6） |
-| PH-D02 | S-C 與 PH01 範圍 | §9.2；候選確認 |
+| PH-D02 | S-C 與 PH01 範圍 | §9.2；引用既有 S-C 記錄 |
 | PH-D03 | 安全／作用面 | 原規格不降；§8.1–8.6 |
 | PH-D04 | Native＋成熟工具 | §8.7；原義 |
 | PH-D05 | 真 SoD／權責 | 原規格；§8.5 |
@@ -583,7 +583,7 @@ B1_min = (R_required − V_existing − V_B0) ∪ I
 
 ## 附錄 A｜SD-01～12 的 00 側實質摘要（per-SD 生效狀態見 §5.10）
 
-| SD | 原問題 | 候選有效文字（摘要） | 若不採納的 fallback |
+| SD | 原問題 | 有效／引用文字（摘要） | 若撤回或不適用時的 fallback |
 |---|---|---|---|
 | SD-01 | S-C 與 PH01 原域 slice 衝突；Restore／VALUE_BASELINE 誤留 | Generic-only 真 PLP 價值；W4 至少一真非原域 E2E；五方與必要安全仍必需；FHS slice 具名 PH02 | 保原 PH01 全 slice；不刪原域分母；B0 只作原域內代表 slice |
 | SD-02 | 舊 g3pack／Reader／runner 綁定；工具 AVAILABLE 被當 PASS | Native 唯一 Executor；成熟工具＋薄語義；舊承載退出 live；原 7 BUILD 改薄接線 | 保原承載；以原 reader 為 live；不新增薄層 |
@@ -670,9 +670,9 @@ B1_min = (R_required − V_existing − V_B0) ∪ I
 | 欄 | 必要內容 | 本輪已知 | 取得方式 |
 |---|---|---|---|
 | repo | canonical root、HEAD、branch、dirty、untracked、allowed roots | 2026-12-03 live 核 branch `codex/w1-b0-r2-20261201` HEAD `e059a04e…`、main `307f8836…`；R 受權可寫 | `git rev-parse`／`status --porcelain=v2`（施工前重核） |
-| candidate | code／tree／pack identity | 原六檔 `f00b…`；本包 `r7-candidate`；產品 ABI 仍 legacy | pack 05／tree digest |
+| candidate | code／tree／pack identity | 原六檔 `f00b…`；本包 `r8-adopted-20261203`；產品 ABI 仍 legacy | pack 05／tree digest |
 | source | 原 raw refs／version／active digest | 22 DL＋12 Z 成員全命中；9 W code 在原歷史前綴下 9/9 命中 | 04／`Get-FileHash`／strict reader |
-| authority | subject／scope／roots／WriteSet／effect／issuer／principal／epoch／expiry／revoke | 本輪無產品 grant；採納 B 未發生 | 原 Issuer／ACL probe；不把候選當 grant |
+| authority | subject／scope／roots／WriteSet／effect／issuer／principal／epoch／expiry／revoke | 採納 B 已發生（見 04）；仍無產品 grant | 原 Issuer／ACL probe；不把合同採納當 grant |
 | target | 每檔 preimage bytes／SHA 或 `ABSENT` | 施工時逐檔快照 | 逐檔 hash／`Test-Path` |
 | run root | 新空目錄、無 reparse、與 source／LastGood 分離、ACL 可寫 | 本輪 `R\work` 受權寫入成功；交付根可寫 | `New-Item`＋canonical check |
 | toolchain | Python／Git／entry／版本 | Python 3.11.9／Git 2.53.0／PowerShell 可用；未核 Codex／OpenSpec 版本 | probe 記錄 |
@@ -1669,14 +1669,14 @@ Case Owner／Checker／Fresh Consumer／Publisher 及必要 principal／ACL 真�
   "active_index": {
     "path": "00_ORSP_INDEX.md",
     "revision": "r8-adopted-20261203",
-    "bytes": 53846,
-    "sha256": "ec6bc020a2244ecc29885eb14ceae097211a8a37d54c5f47bb8279a7361affea"
+    "bytes": 53929,
+    "sha256": "2e2c94cde01c004243bc626034c187a443f78179a33a2228628a0cd7f40dd703"
   },
   "recp": {
     "path": "01_RECP.md",
     "revision": "r8-adopted-20261203",
-    "bytes": 35816,
-    "sha256": "402fde906dbf26b619536f3f61faaeaf936d9d53f2b1f003f96cfafeb9292270"
+    "bytes": 35838,
+    "sha256": "6a0206bbd13cc9091895d8efc439838bc4617b0b7f203ba41f8fbf88147baadf"
   },
   "ovqp_baseline": {
     "path": "02_OVQP.md",
@@ -1689,14 +1689,14 @@ Case Owner／Checker／Fresh Consumer／Publisher 及必要 principal／ACL 真�
   "pack_files": [
     {
       "path": "00_ORSP_INDEX.md",
-      "bytes": 53846,
-      "sha256": "ec6bc020a2244ecc29885eb14ceae097211a8a37d54c5f47bb8279a7361affea",
+      "bytes": 53929,
+      "sha256": "2e2c94cde01c004243bc626034c187a443f78179a33a2228628a0cd7f40dd703",
       "lines": 570
     },
     {
       "path": "01_RECP.md",
-      "bytes": 35816,
-      "sha256": "402fde906dbf26b619536f3f61faaeaf936d9d53f2b1f003f96cfafeb9292270",
+      "bytes": 35838,
+      "sha256": "6a0206bbd13cc9091895d8efc439838bc4617b0b7f203ba41f8fbf88147baadf",
       "lines": 428
     },
     {

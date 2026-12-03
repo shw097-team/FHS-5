@@ -64,9 +64,9 @@
 | 欄 | 必要內容 | 本輪已知 | 取得方式 |
 |---|---|---|---|
 | repo | canonical root、HEAD、branch、dirty、untracked、allowed roots | 2026-12-03 live 核 branch `codex/w1-b0-r2-20261201` HEAD `e059a04e…`、main `307f8836…`；R 受權可寫 | `git rev-parse`／`status --porcelain=v2`（施工前重核） |
-| candidate | code／tree／pack identity | 原六檔 `f00b…`；本包 `r7-candidate`；產品 ABI 仍 legacy | pack 05／tree digest |
+| candidate | code／tree／pack identity | 原六檔 `f00b…`；本包 `r8-adopted-20261203`；產品 ABI 仍 legacy | pack 05／tree digest |
 | source | 原 raw refs／version／active digest | 22 DL＋12 Z 成員全命中；9 W code 在原歷史前綴下 9/9 命中 | 04／`Get-FileHash`／strict reader |
-| authority | subject／scope／roots／WriteSet／effect／issuer／principal／epoch／expiry／revoke | 本輪無產品 grant；採納 B 未發生 | 原 Issuer／ACL probe；不把候選當 grant |
+| authority | subject／scope／roots／WriteSet／effect／issuer／principal／epoch／expiry／revoke | 採納 B 已發生（見 04）；仍無產品 grant | 原 Issuer／ACL probe；不把合同採納當 grant |
 | target | 每檔 preimage bytes／SHA 或 `ABSENT` | 施工時逐檔快照 | 逐檔 hash／`Test-Path` |
 | run root | 新空目錄、無 reparse、與 source／LastGood 分離、ACL 可寫 | 本輪 `R\work` 受權寫入成功；交付根可寫 | `New-Item`＋canonical check |
 | toolchain | Python／Git／entry／版本 | Python 3.11.9／Git 2.53.0／PowerShell 可用；未核 Codex／OpenSpec 版本 | probe 記錄 |

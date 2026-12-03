@@ -184,14 +184,14 @@
   "active_index": {
     "path": "00_ORSP_INDEX.md",
     "revision": "r8-adopted-20261203",
-    "bytes": 53846,
-    "sha256": "ec6bc020a2244ecc29885eb14ceae097211a8a37d54c5f47bb8279a7361affea"
+    "bytes": 53929,
+    "sha256": "2e2c94cde01c004243bc626034c187a443f78179a33a2228628a0cd7f40dd703"
   },
   "recp": {
     "path": "01_RECP.md",
     "revision": "r8-adopted-20261203",
-    "bytes": 35816,
-    "sha256": "402fde906dbf26b619536f3f61faaeaf936d9d53f2b1f003f96cfafeb9292270"
+    "bytes": 35838,
+    "sha256": "6a0206bbd13cc9091895d8efc439838bc4617b0b7f203ba41f8fbf88147baadf"
   },
   "ovqp_baseline": {
     "path": "02_OVQP.md",
@@ -204,14 +204,14 @@
   "pack_files": [
     {
       "path": "00_ORSP_INDEX.md",
-      "bytes": 53846,
-      "sha256": "ec6bc020a2244ecc29885eb14ceae097211a8a37d54c5f47bb8279a7361affea",
+      "bytes": 53929,
+      "sha256": "2e2c94cde01c004243bc626034c187a443f78179a33a2228628a0cd7f40dd703",
       "lines": 570
     },
     {
       "path": "01_RECP.md",
-      "bytes": 35816,
-      "sha256": "402fde906dbf26b619536f3f61faaeaf936d9d53f2b1f003f96cfafeb9292270",
+      "bytes": 35838,
+      "sha256": "6a0206bbd13cc9091895d8efc439838bc4617b0b7f203ba41f8fbf88147baadf",
       "lines": 428
     },
     {
