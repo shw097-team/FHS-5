@@ -977,8 +977,8 @@
     },
     {
       "path": "HANDOFF/REMOTE_HEAD_FINAL.json",
-      "bytes": 1110,
-      "sha256": "3b1770054f816f0072628ddeb2eaa81959698c9456d41703aab3160fd843a4ab"
+      "bytes": 856,
+      "sha256": "dfaed40910e624ea24afa57e20c462c387013c553587d6cebef9dc11335deb76"
     },
     {
       "path": "HANDOFF/SESSION_HANDOFF.md",
@@ -1206,6 +1206,6 @@
       "sha256": "129dab9207ab2be5fe6460ee9bc182efbb5ca14bbe1ea791963d65b23d558d07"
     }
   ],
-  "aggregate_sha256": "4aae06115f2a12b2040f1f386f174ec27af3a5a05427f75e2a432a5acd003104",
+  "aggregate_sha256": "8b73bedb7e13f76a9e7c6620170566e6b6a5b33ca923fad977bc2ee0940cc69e",
   "claim_ceiling": "SCOPED_B0_QUALIFIED + one B1 admission; no release/protected effect"
 }
