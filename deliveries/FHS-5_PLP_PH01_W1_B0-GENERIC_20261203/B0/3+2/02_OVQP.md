@@ -15,8 +15,10 @@
 
 - candidate: `B0-GENERIC-20261203-01`
 - files: 152
-- aggregate: `2134dd44199a9a49df18210fdacd6bc00eab54387489470b739c7ab3dfa8815d`
+- aggregate: `7cef5f27561e9fa74893233014422d1b85c25b49b949be9009eb2f813111b32d`
 - status: `SCOPED_B0_QUALIFIED`
+- checker: `B0/checker.json` (independent process)
+- acceptance: `B0/acceptance.json` (CONDITIONAL_OWNER_DELEGATION)
 - seal: `B0/SEAL.json` (external; independent=false)
 
 ## B1 first admission

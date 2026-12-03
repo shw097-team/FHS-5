@@ -1,12 +1,13 @@
 {
   "schema": "FHS5.Hygiene.PrimaryLayer@1",
-  "audited_at": "2026-12-02",
-  "authority_ref": "OWNER-AUTH-20261202-01",
+  "audited_at": "2026-12-03",
+  "authority_ref": "OWNER-W1B0-B1-20261203-01",
   "branch": "codex/w1-b0-r2-20261201",
   "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
-  "primary_product": null,
-  "reason_no_primary": "No currently approved PH01 product. B0 is BLOCKED_INPUT/PARTIAL_SCOPED; B1 is NOT_ADMITTED. The earlier FHS B0/B1 and synthetic Generic acceptances were retracted.",
+  "primary_product": "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203",
+  "reason_no_primary": null,
   "active_records": [
+    "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203",
     "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202",
     "deliveries/FHS-5_PLP_GOVERNANCE_ASBUILT_20261202",
     "deliveries/_SESSION_INDEX/20261202_restored"
@@ -16,6 +17,6 @@
   "discard_layer": [],
   "wrongly_promoted": [],
   "wrongly_discarded": [],
-  "main_merge": "NOT_APPLICABLE: no approved primary product; branch delivery only",
-  "note": "Do not merge the historical FHS or synthetic Generic spikes to main. They are PH02_HISTORICAL."
+  "main_merge": "NOT_APPLICABLE: branch delivery only",
+  "note": "Generic-only W1 B0 is SCOPED_B0_QUALIFIED; B1 has one real remaining operation admitted. No release, protected effect, or main merge."
 }

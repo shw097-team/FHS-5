@@ -1,0 +1,16 @@
+{
+  "schema": "FHS5.PLP.B0Generic.Current@1",
+  "updated_at": "2026-12-03",
+  "authority": "OWNER-W1B0-B1-20261203-01",
+  "b0_contract": "B0/3+2/00_ORSP.md",
+  "b0_candidate": "B0/candidate.json",
+  "b0_checker": "B0/checker.json",
+  "b0_acceptance": "B0/acceptance.json",
+  "b0_seal": "B0/SEAL.json",
+  "b0_lastgood": "B0/LASTGOOD.json",
+  "b1_contract": "B1/3+2/00_ORSP.md",
+  "b1_rvi": "B1/RVI.json",
+  "b1_admission": "B1/admission.json",
+  "remote_readback": "PUBLICATION_READBACK.json",
+  "claim_ceiling": "SCOPED_B0_QUALIFIED + one B1 admission; no release/protected effect"
+}

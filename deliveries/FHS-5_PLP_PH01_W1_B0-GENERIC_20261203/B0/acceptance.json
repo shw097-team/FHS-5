@@ -35,5 +35,12 @@
     "W3/W4",
     "Release",
     "external independent"
-  ]
+  ],
+  "acceptance_type": "CONDITIONAL_OWNER_DELEGATION",
+  "checker_ref": "B0/checker.json",
+  "checker_ok": true,
+  "checker_checks": 180,
+  "consumer_ref": "B1/consumer.json",
+  "consumer_ok": true,
+  "accepted_at": "2026-12-03T09:34:55+0800"
 }

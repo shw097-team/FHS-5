@@ -5,27 +5,27 @@
   "members": [
     {
       "path": "b0/candidate.json",
-      "bytes": 26547,
-      "sha256": "731098cac02ae5e2f8d6cb854ea517b8478259b6739fe04077429426172e972f"
+      "bytes": 25763,
+      "sha256": "7a4e943228041832900b9e408360aa8d3429da76467053c1660638150b7292b5"
     },
     {
       "path": "b0/acceptance.json",
-      "bytes": 1042,
-      "sha256": "f209eaaeea227b9286944f07f8e842f25c4840d764d6f460adef4638977101bd"
+      "bytes": 1246,
+      "sha256": "cc04baa162988117e29483f5d9a9cccff6a74136433597d533246a5d40ca510b"
     },
     {
       "path": "b0/CH.md",
-      "bytes": 530,
-      "sha256": "5b18a44a912557ba166768876bc0ab867778ae379e3a7f7b902f312ba019b84d"
+      "bytes": 511,
+      "sha256": "e8ca1594e21c296ca88dc2fb0d5c6205f1dafcd4d1c41929a40b1581b4a8a47b"
     },
     {
       "path": "b0/LASTGOOD.json",
-      "bytes": 252,
-      "sha256": "dc6860e32cd6432a4f99dccb4f6963fbe6eb4c8117c5fc31035f3a19173c382c"
+      "bytes": 246,
+      "sha256": "0275c18933aecee0ab2ec13a3e7faa7bcc929edaad20e6ef1f2378039dfa2254"
     }
   ],
   "member_count": 4,
-  "aggregate_digest": "82235562e8198f5d311e614dbaeeb2127e88d387b6a239c92044de9664b4a6f3",
+  "aggregate_digest": "267a626b9fad489b9df871c8a682d26c43d16bdc8544eca99177cf921825c917",
   "independent": false,
   "note": "functional/process-separated evidence; not an external independent principal"
 }
