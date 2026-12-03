@@ -32,5 +32,5 @@
 ## 4. Delivery
 
 - [x] 4.1 Run unit tests
-- [ ] 4.2 Commit and push the named branch
-- [ ] 4.3 Remote readback
+- [x] 4.2 Commit and push the named branch (content 5cc4cc8)
+- [x] 4.3 Remote readback (exact-byte, 5cc4cc8; receipt B0 readback)
