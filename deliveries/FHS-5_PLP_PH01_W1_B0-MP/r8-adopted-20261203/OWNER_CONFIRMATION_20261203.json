@@ -1,0 +1,25 @@
+{
+  "schema": "FHS5.PLP.PH01.W1.B0MP.OwnerConfirmation@1",
+  "confirmation_id": "B0MP-CONFIRM-20261203-01",
+  "decision_id": "B0MP-ADOPT-20261203-R8-01",
+  "revision": "r8-adopted-20261203",
+  "subject_id": "FHS-5_PLP/W1",
+  "scope": "W1-NF-01",
+  "manifest_sha256": "298ac492a9023d10ec64778ffe18a9ab0038b8ab4938cb3da3ece887f4939689",
+  "issuer": "Human Owner (single natural person)",
+  "source": "User message in this session: 用戶授權：把修補新版升格為「主用 + 可執行施工」",
+  "confirmed_at": "2026-12-03 Asia/Taipei",
+  "effect": "reaffirms adoption B; primary use + executable construction; no new scope",
+  "not_granted": [
+    "product effect",
+    "product acceptance",
+    "W1 full",
+    "W2 protected",
+    "S5",
+    "W3/W4",
+    "Release",
+    "B1 per-op grant"
+  ],
+  "materialized_by": "CODEX",
+  "note": "External metadata only; frozen 00-04 bytes and the adoption receipt are unchanged."
+}

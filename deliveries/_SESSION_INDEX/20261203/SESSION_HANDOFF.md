@@ -17,8 +17,10 @@
 
 ## 3｜B0-MP r8
 
+- Owner 明示確認：2026-12-03（`OWNER_CONFIRMATION_20261203.json`）；升格「主用＋可執行施工」，不改 frozen 00–04。
+
 - 路徑 `R\deliveries\FHS-5_PLP_PH01_W1_B0-MP\r8-adopted-20261203`
-- 04 `ac31c681…`（66,738 B）；canonical 00–04＋22 assets
+- 04 `298ac492…`（66,738 B）；canonical 00–04＋22 assets
 - 文件檢查 `PASS`（19 checks、5/5 negative rejected；作者側，非獨立）
 - 正文 `194,913 B`；E01／E02 分置
 

@@ -13,8 +13,9 @@
         "state": "ADOPTED_PRIMARY_FOR_B0_CONSTRUCTION",
         "decision_id": "B0MP-ADOPT-20261203-R8-01",
         "revision": "r8-adopted-20261203",
-        "manifest_sha256": "ac31c6811f59cc7b81798c83aee73a5daa10fd37d40c551e1f85f73e5dc98c6c",
-        "active_start": "03_START_THIN_PROMPT.md"
+        "manifest_sha256": "298ac492a9023d10ec64778ffe18a9ab0038b8ab4938cb3da3ece887f4939689",
+        "active_start": "03_START_THIN_PROMPT.md",
+        "confirmation": "OWNER_CONFIRMATION_20261203.json"
       }
     ],
     "HISTORY": [
@@ -33,6 +34,7 @@
     "B0-MP r8 adopted as the single primary B0 construction contract; r2 retained as history/LastGood.",
     "Product execution NOT_RUN; B0 not accepted; B1 not admitted.",
     "Adoption A per-SD EFFECTIVE_CITED; no new major delta adopted.",
-    "Remote readback recorded separately in the delivery REMOTE_READBACK.json."
+    "Remote readback recorded separately in the delivery REMOTE_READBACK.json.",
+    "Human Owner explicitly confirmed promotion to primary + executable construction on 2026-12-03; frozen 00-04 unchanged."
   ]
 }
