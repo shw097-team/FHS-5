@@ -1,0 +1,76 @@
+{
+  "schema": "FHS5.Session.Index@7",
+  "audited_at": "2026-12-03",
+  "repo": {
+    "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
+    "branch": "codex/w1-b0-r2-20261201",
+    "base_head": "2e25b78a0bff1568a7770ef52ff5349a2c425307",
+    "hygiene_head": "the commit containing this index"
+  },
+  "authority": {
+    "owner": "OWNER-W1B0-B1-20261203-01",
+    "scope": "W1 full-wave scoped closeout and handoff",
+    "delivery": "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203"
+  },
+  "state": {
+    "b0": "SCOPED_B0_QUALIFIED_NOT_ACCEPTED_FINAL",
+    "b1_full": {
+      "R": 80,
+      "V_B0": 2,
+      "V_existing": 0,
+      "I": 0,
+      "B1_min": 78
+    },
+    "b1_first_admission": "W1-R3-02 / HOST_PENDING / effect_applied=false",
+    "w1": "W1_SCOPED_STOP",
+    "w1_matrix": {
+      "B0_LOCAL_MAP": 47,
+      "BUILD_FIRST": 11,
+      "NOT_ADMITTED_EXTERNAL_HOST": 4,
+      "NOT_ADMITTED_PROTECTED_EFFECT": 5
+    },
+    "w2": "NOT_ADMITTED_W1_NOT_FULL",
+    "primary_product": null,
+    "candidate_layer": [
+      "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203"
+    ]
+  },
+  "blockers": [
+    "11 BUILD_FIRST ECP rows require real entry/expected/Oracle",
+    "4 external Host/SoD rows need real ChatGPT/Hermes receipts",
+    "5 protected-effect rows need W2/Issuer grants",
+    "W1-ABI-01/02 and W1-R3-03/04/05 cases remain BUILD_FIRST",
+    "No external independent principal; HERMES data egress was policy-blocked"
+  ],
+  "layers": {
+    "primary_product": null,
+    "candidate": [
+      "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203"
+    ],
+    "active_records": [
+      "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203",
+      "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202",
+      "deliveries/FHS-5_PLP_GOVERNANCE_ASBUILT_20261202"
+    ],
+    "ph02_historical": "PH02_HISTORICAL",
+    "discard": []
+  },
+  "read_first": [
+    "deliveries/_SESSION_INDEX/20261203/SESSION_HANDOFF.md",
+    "deliveries/_SESSION_INDEX/20261203/PROMOTION_AUDIT.json",
+    "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203/W1/W1-MP/00_ORSP.md",
+    "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203/W1/RVI_FULL.json",
+    "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203/W1/CONSTRUCTION_MATRIX.json",
+    "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203/B0/acceptance.json",
+    "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203/W2/W2_MINIMAL_CONSUMER.json"
+  ],
+  "not_claimed": [
+    "W1 full wave",
+    "B0 final acceptance",
+    "W2 protected effect",
+    "W3/W4",
+    "S5",
+    "Release",
+    "external independent"
+  ]
+}

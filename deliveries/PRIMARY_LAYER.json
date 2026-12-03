@@ -4,19 +4,28 @@
   "authority_ref": "OWNER-W1B0-B1-20261203-01",
   "branch": "codex/w1-b0-r2-20261201",
   "main": "307f88367d4e93ccea66db0f253fff2b995437c4",
-  "primary_product": "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203",
-  "reason_no_primary": null,
+  "primary_product": null,
+  "reason_no_primary": "B0 final acceptance withheld (B1_min=78); W1_SCOPED_STOP; B0 evidence remains candidate",
   "active_records": [
     "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203",
     "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202",
     "deliveries/FHS-5_PLP_GOVERNANCE_ASBUILT_20261202",
-    "deliveries/_SESSION_INDEX/20261202_restored"
+    "deliveries/_SESSION_INDEX/20261203"
   ],
-  "candidate_layer": [],
+  "candidate_layer": [
+    "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203"
+  ],
   "ph02_historical": "PH02_HISTORICAL",
   "discard_layer": [],
-  "wrongly_promoted": [],
+  "wrongly_promoted": [
+    {
+      "path": "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203",
+      "previous": "primary_product",
+      "corrected_to": "candidate_layer",
+      "reason": "B0 SCOPED_B0_QUALIFIED_NOT_ACCEPTED_FINAL and W1 B1_min=78; candidate only"
+    }
+  ],
   "wrongly_discarded": [],
-  "main_merge": "NOT_APPLICABLE: branch delivery only",
-  "note": "W1 scoped stop: B0 is SCOPED_B0_QUALIFIED_NOT_ACCEPTED_FINAL; full R/V/I has B1_min=78 (11 BUILD_FIRST, 4 external Host, 5 protected effect); W2 minimal read is NOT_ADMITTED_W1_NOT_FULL."
+  "main_merge": "NOT_APPLICABLE: candidate only; branch delivery only",
+  "note": "W1 scoped stop. B0 product/evidence is a candidate, not primary. Full R/V/I R=80/B1_min=78; 11 BUILD_FIRST, 4 external Host, 5 protected effect. W2 minimal read is NOT_ADMITTED_W1_NOT_FULL."
 }

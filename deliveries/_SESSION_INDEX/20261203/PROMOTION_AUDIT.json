@@ -1,0 +1,54 @@
+{
+  "schema": "FHS5.Hygiene.PromotionAudit@1",
+  "audited_at": "2026-12-03",
+  "base_head": "2e25b78a0bff1568a7770ef52ff5349a2c425307",
+  "classification": [
+    {
+      "item": "B0 Generic product and evidence",
+      "evidence": "B0/candidate.json (152 files), B0/checker.json (180 checks), B0/SEAL.json",
+      "review": "local checker + fresh consumer; not external independent",
+      "layer": "candidate",
+      "promoted": false,
+      "reason": "B0 is SCOPED_B0_QUALIFIED_NOT_ACCEPTED_FINAL; full W1 B1_min=78"
+    },
+    {
+      "item": "B1 first admission W1-R3-02",
+      "evidence": "B1/admission.json, B1/consumer.json",
+      "layer": "candidate_evidence",
+      "promoted": false,
+      "reason": "1 real admission out of full B1_min=78"
+    },
+    {
+      "item": "W1 full R/V/I and W1-MP",
+      "evidence": "W1/RVI_FULL.json, W1/CONSTRUCTION_MATRIX.json, W1/W1-MP/00..05",
+      "layer": "handoff_candidate",
+      "promoted": false,
+      "reason": "W1_SCOPED_STOP; 11 BUILD_FIRST, 4 external, 5 protected"
+    },
+    {
+      "item": "W2 minimal read",
+      "evidence": "W2/W2_MINIMAL_CONSUMER.json",
+      "layer": "not_admitted",
+      "promoted": false,
+      "reason": "NOT_ADMITTED_W1_NOT_FULL"
+    },
+    {
+      "item": "b0-generic-20261203 OpenSpec",
+      "evidence": "openspec/changes/archive/2026-12-03-b0-generic-20261203",
+      "layer": "archived_implementation_complete",
+      "promoted": false,
+      "reason": "archived as implementation-complete, not final acceptance-complete"
+    }
+  ],
+  "previous_wrong_promotion": {
+    "path": "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203",
+    "previous_layer": "primary_product",
+    "corrected_to": "candidate_layer",
+    "reason": "B0 final acceptance withheld and W1 full not closed"
+  },
+  "discard_layer": [],
+  "wrongly_discarded": [],
+  "main_manifest": "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203/DELIVERY_MANIFEST.json",
+  "local_designated_folder": "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203",
+  "session_index": "deliveries/_SESSION_INDEX/20261203"
+}

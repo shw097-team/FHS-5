@@ -3,7 +3,7 @@
   "delivery": "FHS-5_PLP_PH01_W1_B0-GENERIC_20261203",
   "candidate": "B0-GENERIC-20261203-01",
   "generated_at": "2026-12-03",
-  "member_count": 227,
+  "member_count": 240,
   "members": [
     {
       "path": "B0/3+2/00_ORSP.md",
@@ -124,6 +124,11 @@
       "path": "CURRENT.json",
       "bytes": 838,
       "sha256": "85eac5003931eba496e293ead3453c12d17575222324abdc6de26e05cac6fbe3"
+    },
+    {
+      "path": "EVIDENCE/AUDIT_CONSUMER_RECEIPT.json",
+      "bytes": 814,
+      "sha256": "3134ae280ef3a99b2bf56e7678419f4bc2a7cd04e25faa2849aae8a9827ce722"
     },
     {
       "path": "EVIDENCE/run-final/b0/acceptance.json",
@@ -956,6 +961,31 @@
       "sha256": "129dab9207ab2be5fe6460ee9bc182efbb5ca14bbe1ea791963d65b23d558d07"
     },
     {
+      "path": "EVIDENCE/SOURCE_VERIFICATION.json",
+      "bytes": 17534,
+      "sha256": "d59fcb97497e631f37a1f17992e9a045beed9784326873e9219646127561a072"
+    },
+    {
+      "path": "HANDOFF/HYGIENE_REPORT.md",
+      "bytes": 761,
+      "sha256": "6a3dea5f82056fe9c4a63b2976c9b6cd9ec605677137d3d6d6e1745474efa4f6"
+    },
+    {
+      "path": "HANDOFF/PROMOTION_AUDIT.json",
+      "bytes": 2060,
+      "sha256": "0e2c93d8499a6d2c5fbd9b7205036f3ebe53db2fc34f834869bfcd4e07807b7b"
+    },
+    {
+      "path": "HANDOFF/REMOTE_HEAD_FINAL.json",
+      "bytes": 1110,
+      "sha256": "3b1770054f816f0072628ddeb2eaa81959698c9456d41703aab3160fd843a4ab"
+    },
+    {
+      "path": "HANDOFF/SESSION_HANDOFF.md",
+      "bytes": 406,
+      "sha256": "29681ebc37e2c1a73f392a4927176b6d2b79a852730333db2eaa37d6418cabc4"
+    },
+    {
       "path": "HANDOFF.md",
       "bytes": 366,
       "sha256": "a13c5a03c8829c4c84cbe123696ed6c7a6c84c4ddd26ee25929941d839a0ec09"
@@ -1076,6 +1106,41 @@
       "sha256": "48fc2811dac6fe8550efb33026a67e0e0eb66b880538033dd48114a5923059dd"
     },
     {
+      "path": "TOOLS/make_3plus2.py",
+      "bytes": 13871,
+      "sha256": "b5ae9ed5ee704508f84b35a9083d5075a72ffc9c9bcfe9bf8b6ab2c1541be478"
+    },
+    {
+      "path": "TOOLS/make_delivery.py",
+      "bytes": 3958,
+      "sha256": "ac63f05a9af4bb762d2f981639e27273d4110db49ab940f753228f1a60585284"
+    },
+    {
+      "path": "TOOLS/refresh_manifest.py",
+      "bytes": 1468,
+      "sha256": "d071f122f1af7a45369454bfbf6156afbff4b57e249836c86022ad72f9136833"
+    },
+    {
+      "path": "TOOLS/resign_lf.py",
+      "bytes": 6106,
+      "sha256": "cf6caad396261610d9c8c9181849622be19216d08a7286da144e71719bbc3fe4"
+    },
+    {
+      "path": "TOOLS/verify_remote_blob.py",
+      "bytes": 381,
+      "sha256": "a5ea5217fd2052e6f066b3592432e45976a18941a0f73569e7370a9054ff77d8"
+    },
+    {
+      "path": "TOOLS/verify_sources.py",
+      "bytes": 5910,
+      "sha256": "83702427a34a8272e0b7d0c1b85d3e74b108ac55d88deeccfd2d7dfb7b3c4a9c"
+    },
+    {
+      "path": "TOOLS/w1_full.py",
+      "bytes": 9818,
+      "sha256": "930c6e5dc77b51a50494e3ba2a3a8acbbbc84befbc2ea5722edbb0037a218ab4"
+    },
+    {
       "path": "W1/CONSTRUCTION_MATRIX.json",
       "bytes": 23370,
       "sha256": "54bf98c52f82bb47d0c578ef59f3cef0ab6ba8ff7cf2349b48fd7312e639ce6d"
@@ -1141,6 +1206,6 @@
       "sha256": "129dab9207ab2be5fe6460ee9bc182efbb5ca14bbe1ea791963d65b23d558d07"
     }
   ],
-  "aggregate_sha256": "2522a0f293842cdd41f68f4901a57e20eebc86c37a3b7b2778fd40e82c9e2514",
+  "aggregate_sha256": "4aae06115f2a12b2040f1f386f174ec27af3a5a05427f75e2a432a5acd003104",
   "claim_ceiling": "SCOPED_B0_QUALIFIED + one B1 admission; no release/protected effect"
 }

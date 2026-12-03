@@ -1,15 +1,14 @@
 {
   "schema": "FHS5.Session.Current@1",
-  "current": "20261202_restored",
-  "live_head_source": "deliveries/_SESSION_INDEX/20261202_restored/SESSION_INDEX.json",
+  "current": "20261203",
+  "live_head_source": "deliveries/_SESSION_INDEX/20261203/SESSION_INDEX.json",
   "read_first": [
-    "deliveries/_SESSION_INDEX/20261202_restored/SESSION_HANDOFF.md",
-    "deliveries/_SESSION_INDEX/20261202_restored/SESSION_INDEX.json",
-    "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202/VALUE_BASELINE.json",
-    "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202/B0_RESTORED_STATUS.json",
-    "deliveries/FHS-5_PLP_PH01_PLP_RESTORE_20261202/B1_RESTORED_STATUS.json",
-    "deliveries/FHS-5_PLP_GOVERNANCE_ASBUILT_20261202/GOVERNANCE_ASBUILT.md",
-    "deliveries/PRIMARY_LAYER.json",
-    "PH02_HISTORICAL/INDEX.json"
+    "deliveries/_SESSION_INDEX/20261203/SESSION_HANDOFF.md",
+    "deliveries/_SESSION_INDEX/20261203/SESSION_INDEX.json",
+    "deliveries/_SESSION_INDEX/20261203/PROMOTION_AUDIT.json",
+    "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203/W1/W1-MP/00_ORSP.md",
+    "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203/W1/RVI_FULL.json",
+    "deliveries/FHS-5_PLP_PH01_W1_B0-GENERIC_20261203/W1/CONSTRUCTION_MATRIX.json",
+    "deliveries/PRIMARY_LAYER.json"
   ]
 }

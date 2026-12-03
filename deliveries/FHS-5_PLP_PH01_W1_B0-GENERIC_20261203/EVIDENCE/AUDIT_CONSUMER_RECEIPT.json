@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "schema": "FHS5.PLP.Consumer.Receipt@1",
+  "consumer_id": "q8-audit-independent-20261203",
+  "pid": 11484,
+  "host": "DESKTOP-57EO414",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "context_path": "plp_generic\\out_full\\q8\\context.md",
+  "context_sha256": "a07d88119ec0c048b686769bbe8d8f0271f5e09318affc627e230ec871055f35",
+  "clause_id": "6.3",
+  "clause_sha256": "e5a801aa617c99d3f5dae6ac323a40d9ff60a6125ea17abf8ff5e9b9d4d41a2d",
+  "clause_bytes": 1959,
+  "used_fields": [
+    "context_sha256",
+    "clause_id",
+    "clause_text"
+  ],
+  "required_tokens": [
+    "inspect_package",
+    "render_agent_context"
+  ],
+  "missing_tokens": [],
+  "decision": "GO",
+  "consumed": true,
+  "readback": true,
+  "readback_at": "2026-12-03T00:56:33+0800"
+}
